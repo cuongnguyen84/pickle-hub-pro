@@ -97,11 +97,11 @@ export const TOOLS_HOWTO_EN: QaPair[] = [
   ],
   [
     "Enter players or teams",
-    "Type or paste 2 to 200+ names. Add a skill rating or DUPR score next to a name and the generator snake-seeds the groups, so strong players are spread evenly instead of stacked in one bracket.",
+    "Type or paste your names - Quick Tables takes 2 to 200 players, doubles elimination runs 40 to 128 teams, and flex holds up to 200 people. Add a skill rating or DUPR score next to a name and the generator snake-seeds the groups, so strong players are spread evenly instead of stacked in one bracket.",
   ],
   [
     "Set group size and court count",
-    "Tell the tool how many courts you have. It sizes the groups, inserts byes when the field is not a power of two, and rotates courts so nobody plays back-to-back. A 6-player round robin group is 15 matches — n × (n − 1) ÷ 2.",
+    "Tell the tool how many courts you have. It sizes the groups, inserts byes when the field is not a power of two, and orders the matches so nobody plays more than one match per round, optimizing the order to avoid anyone playing three in a row where the draw allows it - back-to-back matches can still happen. A 6-player round robin group is 15 matches — n × (n − 1) ÷ 2.",
   ],
   [
     "Generate the bracket",
@@ -109,7 +109,7 @@ export const TOOLS_HOWTO_EN: QaPair[] = [
   ],
   [
     "Share the link and score live",
-    "Every bracket gets one shareable URL. Players open it on any phone browser to see the schedule and live standings; you enter scores as matches finish and the table recomputes instantly, with point differential as the tiebreaker. Print the bracket for the venue wall if you want a paper copy.",
+    "Every bracket gets one shareable URL. Players open it on any phone browser to see the schedule and live standings; you enter scores as matches finish and the table recomputes instantly, with point differential as the tiebreaker. If you want a paper copy for the venue wall, print the bracket page from your browser.",
   ],
 ];
 

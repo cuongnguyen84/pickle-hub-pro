@@ -274,7 +274,7 @@ const Tools = () => {
             <Link to={lp("/tools/quick-tables")} className="tl-format-card" data-fmt="quick-tables" id="quick-tables-card">
               <div className="tl-format-head">
                 <div className="tl-format-kicker">
-                  {isVi ? "◆ Đánh vòng tròn · 4-32 người" : "◆ Round robin · 4-32 players"}
+                  {isVi ? "◆ Đánh vòng tròn · 4-32 người" : "◆ Round robin · 2-200 players"}
                 </div>
                 <span className="tl-format-badge">{isVi ? "Phổ biến nhất" : "Most popular"}</span>
               </div>
@@ -293,7 +293,7 @@ const Tools = () => {
             <Link to={lp("/tools/doubles-elimination/new")} className="tl-format-card" data-fmt="doubles-elim">
               <div className="tl-format-head">
                 <div className="tl-format-kicker">
-                  {isVi ? "◆ Loại trực tiếp đôi · 4-32 đội" : "◆ Double elim · 4-32 teams"}
+                  {isVi ? "◆ Loại trực tiếp đôi · 4-32 đội" : "◆ Double elim · 40-128 teams"}
                 </div>
                 <span className="tl-format-badge">{isVi ? "Đỉnh cao" : "Best of"}</span>
               </div>
@@ -301,7 +301,7 @@ const Tools = () => {
               <p className="tl-format-desc">
                 {isVi
                   ? "Thua một lần rơi xuống nhánh thua. Đánh ngược lên chung kết. Hoàn hảo cho thứ Bảy với 16 đội và áp lực thật."
-                  : "Lose once, drop to losers bracket. Fight back to the final. Perfect for a Saturday with 16 teams and stakes on the line."}
+                  : "Lose once, drop to losers bracket. Fight back to the final. Perfect for a Saturday with 40+ teams and stakes on the line."}
               </p>
               <div className="tl-format-foot">
                 <span>{activeDoublesElim.length} {isVi ? "đang chạy" : "running"}</span>
