@@ -79,7 +79,7 @@ const post: BlogPost = {
             "Share the link — Send the tournament link to all players. They can view brackets and scores in real-time from their phones."
           ],
           internalLinks: [
-            { text: "Free pickleball bracket generator — every format, no signup", path: "/tools" }
+            { text: "free pickleball bracket generator", path: "/tools" }
           ]
         },
         {

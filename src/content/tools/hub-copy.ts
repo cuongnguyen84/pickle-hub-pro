@@ -25,23 +25,35 @@ export type QaPair = [string, string];
 export const TOOLS_FAQ_EN: QaPair[] = [
   [
     "Is the pickleball bracket generator free?",
-    "Yes. Every format — round robin, single elimination, double elimination, MLP team match and flex — is free with no trial and no subscription. Viewing a public bracket needs no account at all; an account is only required to create and manage your own tournament.",
+    "Yes. Every format - round robin, single elimination, double elimination, MLP team match and flex - is free, with no trial and no subscription. Viewing a public bracket needs no account at all; an account is only needed to create and manage your own tournament.",
   ],
   [
     "How do I generate a round robin schedule?",
-    "Sign in, open Quick Tables, enter the player or team count, pick your group size, and the tool pairs every player against every other in their group, assigns courts, and keeps standings with point differential as the tiebreaker. A 6-player group is 15 matches; the formula is n × (n − 1) ÷ 2.",
+    "Open Quick Tables, enter your players or teams, pick a group size, and the tool pairs everyone in the group and keeps standings with point differential as the tiebreaker. A group of 6 is 15 matches - the formula is n x (n - 1) / 2.",
   ],
   [
     "Can it build a double elimination bracket?",
-    "Yes. The double elimination tool builds winners and losers brackets for 4–32 teams, handles byes, and creates the grand-final reset match automatically when the losers-bracket team wins the first final.",
+    "Yes. Bracket Lab's doubles elimination runs from 40 to 128 teams in stages - a winners round, a losers round, a merged round and then a seeded single-elimination playoff - so a team that loses early keeps playing, and the playoff decides the champion.",
   ],
   [
     "How many players or teams are supported?",
-    "From 2 to 200+ participants. Large fields are split into balanced groups automatically, with snake seeding across groups when you enter skill ratings or DUPR scores.",
+    "It depends on the format. Quick Tables takes 2 to 200 players, doubles elimination runs 40 to 128 teams, and a flex tournament holds up to 200 people. Large entries are split into balanced groups automatically, with seeding across groups when you add skill ratings or DUPR scores.",
   ],
   [
     "Can players follow the bracket on their phones?",
-    "Yes. Every tournament has one shareable link — players and spectators see the schedule, live scores and standings on any phone browser, with no app install. You can also print the bracket for the venue wall.",
+    "Yes. Every tournament has one shareable link - players and spectators see the schedule, live scores and standings on any phone browser, with no app install.",
+  ],
+  [
+    "Do I need an account to view a public bracket?",
+    "No. Public brackets are open to anyone who has the link. An account is only needed to create and manage your own tournament.",
+  ],
+  [
+    "Can I print the bracket?",
+    "Bracket Lab does not have a built-in print view for brackets. Most organizers share the live link instead; if you need a paper copy for the venue wall, print the bracket page from your browser.",
+  ],
+  [
+    "How is this different from drawing a bracket in Excel or on paper?",
+    "A spreadsheet bracket is a static picture: you redraw it after results change and send a new copy every time. Bracket Lab keeps one live bracket instead - scores are entered once and the standings, the next round and the shared link update for everyone at the same time, and the seeding, byes and match counts are calculated for you instead of by hand.",
   ],
 ];
 
@@ -148,7 +160,7 @@ export const TOOLS_HOWTO_META = {
 export const TOOLS_HUB_META = {
   en: {
     title: 'Free Pickleball Bracket Generator | ThePickleHub',
-    description: 'Free pickleball bracket generator: round robin, elimination and team formats. Sign in to create; public brackets need no login.',
+    description: 'Free pickleball bracket generator for round robin, single and double elimination and MLP team matches. Live scoring, one shareable link, no download.',
   },
   vi: {
     title: 'Tạo Bảng Đấu Pickleball Miễn Phí | ThePickleHub',

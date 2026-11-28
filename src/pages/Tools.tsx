@@ -189,7 +189,7 @@ const Tools = () => {
           <p>
             {isVi
               ? "Công cụ tạo bảng đấu pickleball miễn phí — đánh vòng tròn, loại trực tiếp đơn và đôi, đấu đồng đội, và định dạng linh hoạt. Chấm điểm trên điện thoại, gửi link bảng điểm, in bảng đấu. Đăng nhập để tạo và quản lý giải. Xem bảng đấu công khai không cần tài khoản."
-              : "A free pickleball tournament bracket generator — round robin, single and double elimination, MLP team match, and flex format. Live scoring on your phone, shareable scoreboard URL, printable bracket. Sign in to create and manage a tournament. Public brackets can be viewed without an account."}
+              : "Bracket Lab is a free pickleball bracket generator. Pick a format - round robin, single elimination, double elimination, MLP team match or flex - enter your players, and the tool builds the bracket, the match schedule and the scorecards for you. There is nothing to download and nothing to install, and anyone can open a public bracket and follow the scores without an account."}
           </p>
           <div style={{ display: "flex", gap: 10, marginTop: 28, flexWrap: "wrap" }}>
             <Link to={lp("/tools/quick-tables")} className="tl-btn green">
@@ -271,7 +271,7 @@ const Tools = () => {
           </div>
 
           <div className="tl-format-grid">
-            <Link to={lp("/tools/quick-tables")} className="tl-format-card" data-fmt="quick-tables">
+            <Link to={lp("/tools/quick-tables")} className="tl-format-card" data-fmt="quick-tables" id="quick-tables-card">
               <div className="tl-format-head">
                 <div className="tl-format-kicker">
                   {isVi ? "◆ Đánh vòng tròn · 4-32 người" : "◆ Round robin · 4-32 players"}
@@ -349,7 +349,12 @@ const Tools = () => {
           </div>
         </section>
 
-        {/* SEO pillar copy — explains what Bracket Lab is for crawlers + new visitors. */}
+        {/* Definition section — since the 2026-11-29 /tools EN refresh the
+            old standalone "What Bracket Lab actually does" pillar copy is
+            merged in as this section's closing paragraph (round-3 editorial
+            decision; no separate Bracket Lab heading). The EN text mirrors
+            the SSR bot body in functions/_lib/render/tools.ts. The VI text
+            is unchanged — /vi/tools stays as the measurement control. */}
         <section style={{ marginBottom: 56 }}>
           <div className="tl-sec-head">
             <h2>
@@ -360,8 +365,8 @@ const Tools = () => {
                 </>
               ) : (
                 <>
-                  What <em className="tl-serif">Bracket Lab</em>{" "}
-                  <span className="sans">actually does.</span>
+                  What is a <em className="tl-serif">pickleball bracket</em>{" "}
+                  <span className="sans">generator?</span>
                 </>
               )}
             </h2>
@@ -378,7 +383,15 @@ const Tools = () => {
             <p style={{ marginBottom: 16 }}>
               {isVi
                 ? "Đây là công cụ tạo bảng đấu pickleball miễn phí, dành cho câu lạc bộ, người tổ chức cuối tuần, và các sự kiện khắp châu Á. Chọn định dạng — đánh vòng tròn, loại trực tiếp đơn, loại trực tiếp đôi, đấu đồng đội, hay giải linh hoạt — rồi công cụ dựng bảng, xếp lịch, xoay sân và theo dõi điểm. Gửi một link cho người chơi và khán giả; in bảng đấu nếu cần."
-                : "Bracket Lab is a free pickleball tournament bracket generator built for clubs, weekend organizers, and pro events across Asia. Pick a format — round robin, single elimination, double elimination, MLP team match, or a fully custom flex tournament — and the tool builds the bracket, schedules matches, rotates courts, and tracks live scores. Share a single link with players and spectators; print a wall bracket if you need one."}
+                : (
+                  <>
+                    A pickleball bracket generator is a tool that turns a list of players or teams into a ready-to-play tournament draw. Instead of working out pairings by hand, the generator seeds the field, places byes when the numbers do not fill a bracket, builds the match schedule and updates the standings as scores come in. On ThePickleHub, that generator is Bracket Lab: the same tool that creates the draw also hosts it on one live link, so players check fixtures, live scores and results on their phones while the event is running, and the draw connects to the wider results and court ecosystem on the platform. If your player list is ready, start with{" "}
+                    <a href="#quick-tables-card" style={{ color: "var(--tl-green)" }}>
+                      Quick Tables
+                    </a>{" "}
+                    and your first bracket is about a minute away.
+                  </>
+                )}
             </p>
             <p>
               {isVi ? (
@@ -390,13 +403,7 @@ const Tools = () => {
                   , nền tảng song ngữ Việt-Anh đưa tin về PPA Tour Asia, MLP, và giải pro khu vực.
                 </>
               ) : (
-                <>
-                  Create and manage tournaments with a free account. Spectators can view public brackets without signing in. Built and maintained by{" "}
-                  <Link to="/blog/tournament-organizer-hub" style={{ color: "var(--tl-green)" }}>
-                    ThePickleHub
-                  </Link>
-                  , a bilingual Vietnamese-English platform reporting on PPA Tour Asia, MLP, and the regional pro circuit.
-                </>
+                "Bracket Lab is the free tournament bracket generator behind the tools on this page, built for clubs, weekend organizers and pro events across Asia. Pick a format - round robin, single elimination, double elimination, MLP team match or a flex workspace where you add matches by hand or generate a round robin inside the bracket - and it builds the bracket, schedules the matches and tracks live scores on one shareable link. Create and manage your tournaments with a free account; spectators can view public brackets without signing in."
               )}
             </p>
           </div>

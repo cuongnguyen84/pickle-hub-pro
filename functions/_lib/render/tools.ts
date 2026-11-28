@@ -128,15 +128,14 @@ export function renderTools(siteUrl: string, _rawPath = "/tools", lang: "en" | "
         },
       ],
     },
-    // Bot-visible body — mirrors hero + pillar copy from src/pages/Tools.tsx
-    // (lines 151-159 hero, 277-308 'What Bracket Lab actually does' section).
-    // Without this, Googlebot only saw a 4-link skeleton and missed the
-    // commercial keywords commit dd05713 added to the React source. Bing's
-    // bot runs JS so it already saw the copy, but Googlebot is SSR-only.
-    // Verified 2026-04-29 (curl `-A "Googlebot" /tools` was 5056 chars vs
-    // 7361 for homepage). Keep this block in sync if Tools.tsx hero or
-    // pillar prose changes — set a search alert for "free pickleball
-    // tournament bracket generator".
+    // Bot-visible body — the full /tools hub copy (2026-11-29 refresh):
+    // hero, definition (with the Bracket Lab pillar copy merged in as its
+    // closing paragraph, per the round-3 editorial decision), formats,
+    // round robin / single elimination / double elimination sections, chat,
+    // how-to, FAQ and organizer guides. The hero paragraph and the
+    // definition section are mirrored in src/pages/Tools.tsx for human
+    // visitors; the FAQ and how-to come from hub-copy.ts so they cannot
+    // drift. Keep the EN text in sync with the approved draft if it changes.
     // H2 (not H1) here — buildHtml already emits <h1>${title}</h1>
     // at the top of <main>; a second H1 in bodyContent caused Ahrefs
     // Site Audit to flag /tools + /vi/tools as "Multiple H1 tags".
@@ -169,21 +168,42 @@ ${TOOLS_FAQ_VI.map(([q, a]) => `<p><strong>${q}</strong> ${a}</p>`).join("\n")}
   <li><a href="${siteUrl}/vi/blog/lich-giai-pickleball-viet-nam-2026">Lịch giải pickleball Việt Nam 2026</a></li>
 </ul>`
       : `<h2>60 seconds to a pickleball bracket.</h2>
-<p>A free pickleball tournament bracket generator — round robin, single and double elimination, MLP team match, and flex format. Live scoring on your phone, shareable scoreboard URL, printable bracket. Sign in to create and manage a tournament. Public brackets can be viewed without an account.</p>
+<p>Bracket Lab is a free pickleball bracket generator. Pick a format - round robin, single elimination, double elimination, MLP team match or flex - enter your players, and the tool builds the bracket, the match schedule and the scorecards for you. There is nothing to download and nothing to install, and anyone can open a public bracket and follow the scores without an account.</p>
+<p>Short on time? Paste a player list into the chat builder and the whole tournament - groups, bracket and match order - is drafted in about 60 seconds, ready to play. A free account is only needed when you want to create, save and manage your own tournament; viewing is open to everyone.</p>
+<h2>What is a pickleball bracket generator?</h2>
+<p>A pickleball bracket generator is a tool that turns a list of players or teams into a ready-to-play tournament draw. Instead of working out pairings by hand, the generator seeds the field, places byes when the numbers do not fill a bracket, builds the match schedule and updates the standings as scores come in. On ThePickleHub, that generator is Bracket Lab: the same tool that creates the draw also hosts it on one live link, so players check fixtures, live scores and results on their phones while the event is running, and the draw connects to the wider results and court ecosystem on the platform. If your player list is ready, start with <a href="#quick-tables-card">Quick Tables</a> and your first bracket is about a minute away.</p>
+<p>Bracket Lab is the free tournament bracket generator behind the tools on this page, built for clubs, weekend organizers and pro events across Asia. Pick a format - round robin, single elimination, double elimination, MLP team match or a flex workspace where you add matches by hand or generate a round robin inside the bracket - and it builds the bracket, schedules the matches and tracks live scores on one shareable link. Create and manage your tournaments with a free account; spectators can view public brackets without signing in.</p>
 <h2>Tournament formats</h2>
 <ul>
-  <li><a href="${siteUrl}/tools/quick-tables">Quick Tables – Round Robin &amp; Single Elimination</a></li>
+  <li id="quick-tables-card"><a href="${siteUrl}/tools/quick-tables">Quick Tables – Round Robin &amp; Single Elimination</a></li>
   <li><a href="${siteUrl}/tools/team-match">Team Match – MLP Format</a></li>
   <li><a href="${siteUrl}/tools/doubles-elimination">Doubles Elimination Bracket</a></li>
   <li><a href="${siteUrl}/tools/flex-tournament">Flex Tournament</a></li>
 </ul>
+<h2>Round robin schedule generator for club play</h2>
+<p>Most club events are round robin, so that is what Quick Tables is tuned for. Quick Tables takes from 2 to 200 players. Enter your players or teams, choose a group size, and the generator pairs everyone against everyone else in their group and keeps live standings with point differential as the tiebreaker. For group play the tool suggests 2, 3, 4, 6 or 8 groups of 3 to 6 players, which covers fields up to 48 players; bigger fields move into a large playoff format instead. Add a skill rating or DUPR score next to a name and the groups are seeded snake-style, so the strongest players are spread across groups instead of stacked in one, and declared teammates are kept out of the same group. The schedule gives every player at most one match per round and orders the matches to avoid anyone playing three in a row where the draw allows it, though back-to-back matches can still happen at busy events.</p>
+<h3>How many matches is a round robin?</h3>
+<p>The math is n x (n - 1) / 2, where n is the number of players or teams in the group. A group of 6 plays 15 matches; a group of 8 plays 28. Splitting a big field into groups cuts the total fast: 32 players in one group would need 496 matches, while four groups of 8 need 28 matches each. Quick Tables runs these numbers for you and estimates the court time before the first match starts.</p>
+<h2>Single elimination bracket generator</h2>
+<p>Pick single elimination when your event needs a clear winner fast: one loss and a team is out. In Bracket Lab, you enter the field, set the seeds, and the tool builds the seeded bracket, places byes automatically when the field is not a power of two, and orders the rounds for you. Scores entered on the day flow straight into the same live bracket, so the draw on the venue wall and the draw on everyone's phone never drift apart. This page is about the tool itself; for the full walkthrough on seeding and running a knockout draw, see the organizer guides below.</p>
+<h3>Worked examples by team count: 8, 12, 16, 24 and 32 teams</h3>
+<p>The table below is worked out for one round robin group and for a standard seeded single elimination bracket. In single elimination, byes go to the top seeds.</p>
+<table>
+<thead><tr><th>Teams</th><th>Round robin, one group (matches)</th><th>Single elimination (matches)</th><th>Rounds</th><th>Byes</th></tr></thead>
+<tbody>
+<tr><td>8</td><td>28</td><td>7</td><td>3</td><td>0</td></tr>
+<tr><td>12</td><td>66</td><td>11</td><td>4</td><td>4</td></tr>
+<tr><td>16</td><td>120</td><td>15</td><td>4</td><td>0</td></tr>
+<tr><td>24</td><td>276</td><td>23</td><td>5</td><td>8</td></tr>
+<tr><td>32</td><td>496</td><td>31</td><td>5</td><td>0</td></tr>
+</tbody>
+</table>
+<h2>Double elimination bracket generator</h2>
+<p>Double elimination on Bracket Lab is built for big doubles fields, from 40 to 128 teams. It runs in stages rather than as one long winners-and-losers draw: a winners round first, then a losers round for the teams that drop their opener, then a merged round that brings both sides back together, and finally a seeded single-elimination playoff for the teams still standing. A team that loses early is not done - it keeps playing through the losers and merged rounds - but once the playoff starts, one loss ends a team's run, and the team that wins the playoff final is the champion.</p>
+<h3>A note on the classic format</h3>
+<p>In the classic textbook version of double elimination, the draw ends with a grand final between the winners bracket champion and the losers bracket champion, and some events add a reset match when the losers bracket champion wins that final, because the winners bracket champion has not lost a match yet. Bracket Lab does not use that ending: its playoff is single elimination, so the playoff final decides the title outright and no reset match is created.</p>
 <h2>Create the whole tournament by chat</h2>
 <p>The first AI chat tournament builder made specifically for pickleball. Paste any player list - a message, an email, a spreadsheet, a photo - and the AI reads the names, drafts the groups and builds the bracket in about 60 seconds, including MLP Team Matches. The draw then lives on ThePickleHub with results, livestreams and courts. <a href="${siteUrl}/tools/create-by-chat">AI bracket generator</a></p>
-<h2>What Bracket Lab actually does</h2>
-<p>Bracket Lab is a free pickleball tournament bracket generator built for clubs, weekend organizers, and pro events across Asia. Pick a format — round robin, single elimination, double elimination, MLP team match, or a fully custom flex tournament — and the tool builds the bracket, schedules matches, rotates courts, and tracks live scores. Share a single link with players and spectators; print a wall bracket if you need one.</p>
-<p>Create and manage tournaments with a free account. Spectators can view public brackets without signing in. Built and maintained by <a href="${siteUrl}/blog/tournament-organizer-hub">ThePickleHub</a>, a bilingual Vietnamese-English platform reporting on PPA Tour Asia, MLP, and the regional pro circuit.</p>
-<h2>Round robin generator for club play</h2>
-<p>Most club events are round robin, so that is what Quick Tables is tuned for: enter 4 to 200 players, choose a group size, and it pairs everyone against everyone in their group, rotates courts so nobody plays back-to-back, seeds groups by skill rating, and keeps live standings with point differential as the tiebreaker. A 6-player group is 15 matches — the tool does the n × (n − 1) ÷ 2 math and the court-time estimate for you.</p>
 <h2 id="how-to">${TOOLS_HOWTO_META.en.heading}</h2>
 <p>${TOOLS_HOWTO_META.en.description}</p>
 <ol>
