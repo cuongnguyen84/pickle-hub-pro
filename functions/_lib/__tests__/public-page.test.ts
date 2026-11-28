@@ -15,7 +15,7 @@ describe('public editorial HTML', () => {
     const parts = publicPageParts(await renderTools(site, '/tools', 'en').text());
     expect(parts.head).toContain(`${site}/tools`);
     expect(parts.head).toContain('application/ld+json');
-    expect(parts.body).toContain('Sign in to create');
+    expect(parts.body).toContain('Live scoring, one shareable link');
     expect(parts.head).not.toMatch(/<style|<script src=|name="viewport"/);
   });
   it('keeps credentials, private sessions and mutation routes outside the public path', () => {
@@ -111,18 +111,18 @@ describe('public editorial HTML', () => {
     const first = await servePublicPage(shell(), render, 2500, '/tools', cache);
     expect(first.headers.get('X-Public-Render')).toBe('content');
     expect(renders).toBe(1);
-    expect(stored).toContain('Sign in to create');
+    expect(stored).toContain('Live scoring, one shareable link');
     const second = await servePublicPage(shell(), render, 2500, '/tools', cache);
     expect(second.headers.get('X-Public-Render')).toBe('content-cache');
     expect(renders).toBe(1);
-    expect(await second.text()).toContain('Sign in to create');
+    expect(await second.text()).toContain('Live scoring, one shareable link');
   });
   it('falls back to a fresh render when the parts cache is corrupt', async () => {
     const shell = new Response('<html><head><title>shell</title></head><body><div id="root"></div></body></html>', { headers: { 'content-type': 'text/html' } });
     const cache = { get: async () => '{not json', put: async () => {} };
     const result = await servePublicPage(shell, async () => renderTools(site, '/tools', 'en'), 2500, '/tools', cache);
     expect(result.headers.get('X-Public-Render')).toBe('content');
-    expect(await result.text()).toContain('Sign in to create');
+    expect(await result.text()).toContain('Live scoring, one shareable link');
   });
   it('does not cache non-200 renders', async () => {
     const shell = new Response('<html><head><title>shell</title></head><body><div id="root"></div></body></html>', { headers: { 'content-type': 'text/html' } });

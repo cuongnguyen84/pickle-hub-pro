@@ -52,6 +52,7 @@ const post: BlogPost = {
           internalLinks: [
             { text: "Rally vs side-out scoring rules for round robin events", path: "/blog/pickleball-scoring-rules-guide" },
             { text: "Free pickleball bracket generator — every format, no signup", path: "/tools" },
+            { text: "round robin schedule generator", path: "/tools" },
             { text: "Quick Tables — round robin scheduling tool", path: "/tools/quick-tables" }
           ]
         },
