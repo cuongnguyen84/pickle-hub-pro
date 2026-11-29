@@ -378,10 +378,10 @@ export function unsupportedFormatNote(text: string, lang: "vi" | "en"): string |
 
 // Ca Anora Reunion 09/11: "2 hạng beginner + intermediate" trong một giải. Luật giữ nguyên:
 // một giải = một hạng → tạo từng hạng một giải, xong giải đầu thì đề nghị tạo tiếp giải sau.
-const LEVEL = "(beginner|intermediate|advanced|pro|open|nghiệp dư|trung bình|nâng cao|[2-5]\\.[05])";
+const LEVEL = "((?:low|high)[ -](?:novice|beginner|intermediate|advanced)|novice|beginner|intermediate|advanced|pro|open|nghiệp dư|trung bình|nâng cao|[2-5]\\.[05])";
 const LEVEL_ONE = new RegExp(`${LEVEL}(?![a-z0-9])`, "g");
 const LEVEL_LIST = new RegExp(`(?<![a-z0-9.])${LEVEL}s?(?:(?:\\s*[,&+/]\\s*|\\s+)(?:và |and |vs )?${LEVEL})+`);
-const DIV_COUNT = /(?<!lay |top )\b(\d|hai|ba|nhieu|two|three|multiple) (hang|trinh|levels?|divisions?)\b(?! (dau|nhat|cuoi|cao))/;
+const DIV_COUNT = /(?<!lay |top )\b(\d|hai|ba|nhieu|two|three|multiple) (different |separate |distinct )?(hang|trinh|levels?|divisions?|categor\w*)\b(?! (dau|nhat|cuoi|cao))/;
 
 /**
  * Người dùng muốn nhiều hạng/trình/division trong MỘT giải → nhãn các hạng theo thứ tự đã nói,
@@ -417,8 +417,11 @@ export function divisionsAsked(text: string, lang: "vi" | "en"): string[] | null
     if (plain.length >= 2) return plain.map(capFirst);
   }
   const n = !/vong loai|nhanh|series|playoff|knockout/.test(t) && t.match(DIV_COUNT)?.[1];
-  // ponytail: "ba/three hạng" vẫn ra 2 nhãn; số thì đúng số. Hạng sau cùng người dùng tự tạo tiếp.
-  return n ? Array.from({ length: Math.max(2, +n || 2) }, (_, i) => (lang === "vi" ? `Hạng ${i + 1}` : `Division ${i + 1}`)) : null;
+  // Số viết bằng chữ cũng đếm đúng ("three categories" = 3 nhãn chung) để chuỗi
+  // tạo nối tiếp biết còn bao nhiêu hạng; "nhiều" không rõ số thì tạm 2 nhãn.
+  const WORD_N: Record<string, number> = { two: 2, three: 3, four: 4, five: 5, hai: 2, ba: 3, bon: 4, tu: 4, nam: 5 };
+  const count = n ? (/\d/.test(n) ? +n : WORD_N[n] ?? 2) : 0;
+  return n ? Array.from({ length: Math.max(2, count) }, (_, i) => (lang === "vi" ? `Hạng ${i + 1}` : `Division ${i + 1}`)) : null;
 }
 
 /** unmet của AI nói người dùng muốn nhiều hạng trong một giải (prompt dùng đúng câu "Muốn nhiều hạng trong một giải"). */
@@ -459,6 +462,17 @@ export function nextDivisionDraft(d: Draft, name: string, sameRoster: boolean): 
   };
 }
 
+/**
+ * Tin tổng kết cuối chuỗi nhiều hạng: liệt kê mọi giải đã tạo kèm link, theo đúng
+ * mẫu tin xác nhận sau tạo giải (#1104) để người dùng không phải dán lại danh sách.
+ */
+export function chainSummaryText(items: { name: string; url: string }[], lang: "vi" | "en"): string {
+  const lines = items.map((t, i) => `${i + 1}. "${t.name}" - ${t.url}`);
+  return lang === "vi"
+    ? `🎉 Xong cả ${items.length} hạng! Các giải đã tạo:\n${lines.join("\n")}\nMở từng link để xem bảng đấu và gửi cho người chơi.`
+    : `🎉 All ${items.length} divisions are done! Tournaments created:\n${lines.join("\n")}\nOpen each link to view the draw and share it with your players.`;
+}
+
 export interface TeamList { label: string; names: string[] }
 const TEAM_HEAD = /^\s*((?:team|đội|doi|nhóm|nhom|clb|bên|ben)\s+(?:[a-z]|\d{1,2}))\b\s*(?:\([^)]*\))?\s*[:：\-–]?\s*(.*)$/i;
 
@@ -492,11 +506,55 @@ const DIV_HEAD = /^\s*((?:trình|trinh|hạng|hang|division|div|level)\s+(?:[a-z
  * Nhãn chuẩn hoá "Trình A" dù người dùng gõ "TRÌNH B". Mỗi hạng một giải riêng — không gộp tên.
  */
 export function divisionLists(text: string): TeamList[] | null {
-  const lists = teamLists(text, DIV_HEAD);
+  const lists = teamLists(text, DIV_HEAD) ?? categoryLists(text);
   return lists && lists.map((l) => {
-    const [word, code] = l.label.split(/\s+/);
+    const parts = l.label.split(/\s+/);
+    if (parts.length !== 2) return l;
+    const [word, code] = parts;
     return { ...l, label: `${word[0].toLocaleUpperCase("vi")}${word.slice(1).toLocaleLowerCase("vi")} ${code.toLocaleUpperCase("vi")}` };
   });
+}
+
+// Tiêu đề hạng trơn đứng đầu một danh sách: "NOVICE", "LOW-INTERMEDIATE",
+// "Novice Category" (ca log 141-148, 28/11/2026). Khác DIV_HEAD (bắt buộc có chữ
+// hạng/trình/division + mã): ở đây dòng tiêu đề CHỈ gồm từ hạng/trình/giới, và nhãn
+// giữ nguyên chữ người dùng (viết hoa toàn bộ thì chuyển Title Case cho dễ đọc).
+const CAT_TOKENS = new Set(["low", "high", "novice", "beginner", "intermediate", "advanced", "open", "pro", "men", "mens", "man", "women", "womens", "woman", "male", "female", "mixed", "nam", "nu"]);
+const CAT_LEVELS = new Set(["novice", "beginner", "intermediate", "advanced", "open", "pro"]);
+
+function categoryHeading(line: string): string | null {
+  const raw = line.replace(/[:：]\s*$/, "").trim();
+  if (!raw || raw.length > 40) return null;
+  const body = raw.replace(/\s+(category|categories|division|divisions)$/i, "");
+  const tokens = fold(body).split(/[\s-]+/).filter(Boolean);
+  if (!tokens.length || tokens.length > 4) return null;
+  if (!tokens.every((t) => CAT_TOKENS.has(t))) return null;
+  if (!tokens.some((t) => CAT_LEVELS.has(t) || t === "mixed") && tokens.length < 2) return null;
+  if (body === body.toUpperCase()) {
+    return body.toLowerCase().split(/(\s+|-)/).map((w) => (/^[a-z]/.test(w) ? w[0].toUpperCase() + w.slice(1) : w)).join("");
+  }
+  return body;
+}
+
+/**
+ * Danh sách tên chia theo tiêu đề hạng trơn ("NOVICE" + đội…, "LOW-INTERMEDIATE" + đội…),
+ * hoặc null. Điều kiện chặt như teamLists nhưng nới số tên tối thiểu mỗi hạng xuống 1
+ * (hạng ít đội là thật: ca 28/11 hạng Novice chỉ có 1-2 đội): ≥2 hạng, tổng ≥4 tên,
+ * và không có tên nào nằm trước tiêu đề đầu tiên.
+ */
+export function categoryLists(text: string): TeamList[] | null {
+  const lists: TeamList[] = [];
+  let before = 0;
+  for (const line of text.normalize("NFC").split(/\n/)) {
+    const head = categoryHeading(line);
+    if (head) { lists.push({ label: head, names: [] }); continue; }
+    const names = line.split(/[;]/).map((n) => n.replace(/^\s*\d+\s*[.)\-:]*\s*/, "").trim()).filter(Boolean);
+    if (!lists.length) { before += names.length; continue; }
+    lists[lists.length - 1].names.push(...names);
+  }
+  if (before > 0 || lists.length < 2) return null;
+  const total = lists.reduce((a, l) => a + l.names.length, 0);
+  return lists.every((l) => l.names.length >= 1) && total >= 4 ? lists : null;
 }
 
 /**

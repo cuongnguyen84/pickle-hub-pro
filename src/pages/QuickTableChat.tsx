@@ -27,7 +27,7 @@ import { cn } from "@/lib/utils";
 import { seriesLine, seriesName, seriesPlan, slot as seriesSlot, type SeriesStyle } from "@/lib/quick-table-series";
 import {
   affirmsDraftName, applyPatch, applySpokenEdit, buildRoster, chatFacts, clarifyDoublesCount, cleanTournamentName, customSeries, defaultName, draftSeriesPlan, dropInventedRoster, duplicateIndexes, entryCount, entryLabel, factualAck, findGroupOption, googleSheetRef, groupChoices, groupSuggestion, headcountAsk, headcountChoices, headcountResolvedNote,
-  fallbackReply, groupCourtsLine, mergeTm, nameAnswer, nameConfirmAsk, nextTmSlot, tmAnswer, tmDefaultName, tmKnockoutOk, tmPlayoffCount, typedTournamentName, wantsTeamMatch, divisionsAsked, divisionBase, divisionDraft, divisionLists, divisionNote, nextDivisionDraft, pendingDoublesHeadcount, rankSeriesOffer, unmetWantsDivisions, teamLists, pairTeamLists, type TeamList, groupSizes, groupLists, groupDraft, groupNote, keepOrAssign, localSlotPatch, lockAdvance, looksLikeNameList, MAX_CHAT_ENTRIES, mergeRoster, messageNeedsModel, needsPairing, nextSlot, pairEntries, parseSheet, playoffSummary, previewAssignments, replyFromDraft, seriesCap, trustPatch,
+  fallbackReply, groupCourtsLine, mergeTm, nameAnswer, nameConfirmAsk, nextTmSlot, tmAnswer, tmDefaultName, tmKnockoutOk, tmPlayoffCount, typedTournamentName, wantsTeamMatch, divisionsAsked, divisionBase, divisionDraft, divisionLists, divisionNote, nextDivisionDraft, pendingDoublesHeadcount, rankSeriesOffer, unmetWantsDivisions, teamLists, pairTeamLists, type TeamList, groupSizes, groupLists, groupDraft, groupNote, keepOrAssign, localSlotPatch, lockAdvance, looksLikeNameList, MAX_CHAT_ENTRIES, mergeRoster, messageNeedsModel, needsPairing, nextSlot, pairEntries, parseSheet, playoffSummary, previewAssignments, replyFromDraft, seriesCap, trustPatch, chainSummaryText,
   type Draft, type Entry, type GroupOption, type PairingMode, type Slot, type TmDraft, type TmFormat,
 } from "@/lib/quick-table-chat";
 import { createTeamMatchTournament } from "@/hooks/useTeamMatch";
@@ -456,6 +456,8 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
   const [assignments, setAssignments] = useState<number[]>([]);
   const [creating, setCreating] = useState(false);
   const [created, setCreated] = useState<{ table: QuickTable; rosterOk: boolean } | null>(null);
+  // Các giải đã tạo trong chuỗi nhiều hạng hiện tại (cho tin tổng kết cuối chuỗi).
+  const chainRef = useRef<{ name: string; url: string }[]>([]);
   const [quotaFull, setQuotaFull] = useState<number | null>(null);
   const [quotaTables, setQuotaTables] = useState<QuickTable[]>([]);
   const [draftOpen, setDraftOpen] = useState(false);
@@ -540,7 +542,10 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
       let text = (lead && q && lead.includes(q) ? lead : [lead, q].filter(Boolean).join(" "))
         .replace(/\.\s+\./g, ".")
         .replace(/[ \t]{2,}/g, " ");
-      if (q && last.includes(q) && unchanged) text = c.rephrase;
+      // Ca log 142/156 (28/11/2026): bản cũ chỉ hiện câu cụt "chưa đổi được" và
+      // nuốt mất câu hỏi đang chờ → người dùng tưởng không ai trả lời. Nói lại
+      // kèm nguyên câu hỏi để họ biết cần trả lời gì.
+      if (q && last.includes(q) && unchanged) text = `${c.rephrase} ${q}`;
       return [...m, { id: uid(), role: "bot", text }];
     });
   }, [c, lang]);
@@ -659,6 +664,12 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
       // Câu đòi nhiều hạng đi qua AI để giữ các thông tin khác; câu trả lời kèm luật mỗi hạng một giải.
       divs = div ? null : divisionsAsked(msg.text, lang);
       if (divs) setDiv({ labels: divs, done: 0 });
+      // Đã chốt số hạng bằng nhãn chung ("three different categories") mà lượt này
+      // người dùng liệt kê tên hạng thật → thay nhãn để tên giải + lời mời đúng hạng.
+      if (div && div.labels.every((l) => /^(Division|Hạng) \d+$/.test(l))) {
+        const refined = divisionsAsked(msg.text, lang);
+        if (refined && !refined.every((l) => /^(Division|Hạng) \d+$/.test(l))) setDiv({ ...div, labels: refined });
+      }
       const sheet = googleSheetRef(msg.text);
       if (sheet) {
         setInput("");
@@ -1148,6 +1159,7 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
     }
     setCreating(false);
     setCreated({ table, rosterOk });
+    if (!div || div.done === 0) chainRef.current = [];
     if (div) setDiv({ ...div, done: div.done + 1 });
     // Tin nhắn xác nhận ngay trong luồng chat: nêu rõ giải nào + link, để người
     // dùng biết giải đã xong và không dán lại danh sách (ca trùng 3 giải 21/11).
@@ -1158,6 +1170,14 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
     let message = c.createdMsg(draft.name ?? table.name, detail, url);
     if (!rosterOk) message += " " + c.rosterFailed;
     pushBot(message);
+    // Chuỗi nhiều hạng: ghi lại từng giải; hạng cuối xong thì đăng tin TỔNG KẾT
+    // liệt kê mọi giải + link (mẫu tin xác nhận #1104) để khỏi tìm lại từng tin.
+    if (div) {
+      chainRef.current = [...chainRef.current, { name: draft.name ?? table.name, url }];
+      if (div.done + 1 >= div.labels.length && chainRef.current.length >= 2) {
+        pushBot(chainSummaryText(chainRef.current, lang));
+      }
+    }
   };
 
   // Hạng tiếp theo: tên chung + hậu tố hạng; chip hiện ngay dưới thẻ "đã tạo".

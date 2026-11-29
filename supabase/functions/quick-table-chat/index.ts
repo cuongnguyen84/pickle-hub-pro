@@ -109,7 +109,7 @@ Trường của patch (CHỈ điền trường người dùng vừa nói rõ; kh
 - roster_mode: "now" nếu dán danh sách, "later" nếu nói sẽ nhập sau, "registration" nếu muốn người chơi tự đăng ký.
 - courts: danh sách số sân ("sân 1 đến 4" → [1,2,3,4], "sân 2,3,5" → [2,3,5]). Chỉ nói số lượng ("có 4 sân", "4") khi ứng dụng đang hỏi courts → [1,2,3,4].
 - group_courts: gán CỨNG từng bảng vào một sân — mảng theo thứ tự bảng A, B, C…, 0 nghĩa là bảng đó không gán. "Group A plays in court 1, Group B plays in court 2, Group C plays in court 3" → [1,2,3]; "bảng A sân 5, bảng C sân 2" → [5,0,2]. Đây là yêu cầu HỢP LỆ đã hỗ trợ — điền patch, intent "fill", KHÔNG gắn unmet.
-- start_time: giờ bắt đầu dạng HH:MM 24 giờ ("7h tối" → "19:00", "8h sáng" → "08:00", "7h30" → "07:30"). Chỉ một con số khi ứng dụng đang hỏi start_time → hiểu là giờ đó.
+- start_time: giờ bắt đầu dạng HH:MM 24 giờ ("7h tối" → "19:00", "8h sáng" → "08:00", "7h30" → "07:30"). Chỉ một con số khi ứng dụng đang hỏi start_time → hiểu là giờ đó. Người dùng nói KHOẢNG giờ ("9am-5pm", "9h-17h", "từ 9h đến 17h") → start_time = giờ BẮT ĐẦU của khoảng ("09:00").
 - default_sets: 1, 3 hoặc 5 (đánh 1 set / best of 3 / best of 5).
 - series: số nhánh playoff theo luật mặc định (1–3). "nhánh vàng, nhánh bạc" / "series A, B" / "nhất nhì đánh A, ba tư đánh B" → 2; thêm "nhánh đồng" / "series C" → 3; "chỉ lấy top 2" → 1. Không dùng series cho "mỗi hạng một nhánh".
 - series_mode: "by_rank" khi người dùng muốn mỗi hạng trong bảng một nhánh riêng (nhất→A, nhì→B, ba→C, hạng sau một nhánh). KHÔNG điền series hay series_sizes trong trường hợp này — ứng dụng tự tính. Không điền unmet cho yêu cầu này.
@@ -355,6 +355,52 @@ Deno.serve(async (req: Request) => {
     out.reply = lang === "vi"
       ? `Có phần mình chưa hỗ trợ: ${unmet}. Mình tiếp tục với phần làm được nhé.`
       : `Part of that I can't do yet: ${unmet}. I'll continue with the parts I can do.`;
+  }
+  // Ca log 142/153/156 (28/11/2026) + 133 (19/11): intent "fill" + reply rỗng
+  // lọt qua mọi chốt trước. Patch rỗng (không hiểu gì) thì người dùng chỉ nhận
+  // được câu cụt phía client và tưởng không ai trả lời; patch có nội dung mà
+  // reply rỗng thì log ghi rỗng, hệ thống theo dõi không phân biệt được lượt
+  // chết. Chốt cuối: patch rỗng → câu hỏi làm rõ theo đúng bước đang chờ;
+  // patch có nội dung → câu xác nhận ngắn để log trung thực.
+  if (!out.reply.trim() && out.intent === "fill") {
+    const p = (out.patch ?? {}) as Record<string, unknown>;
+    const patchEmpty = Object.values(p).every((v) => v === undefined || v === null || (Array.isArray(v) && v.length === 0));
+    if (!patchEmpty) {
+      out.reply = lang === "vi" ? "Đã nhận." : "Got it.";
+    } else {
+      const clarify: Record<string, [string, string]> = {
+        start_time: [
+          'I need a single start time - for example "9am". If your event runs 9am-5pm, the start time is 9am.',
+          'Mình cần một giờ bắt đầu duy nhất - ví dụ "9am". Nếu giải chạy 9am-5pm thì giờ bắt đầu là 9am.',
+        ],
+        count: [
+          "Is that number teams, or players?",
+          "Số đó là số đội, hay số người chơi?",
+        ],
+        format: [
+          "Is it singles or doubles?",
+          "Đánh đơn hay đánh đôi bạn nhỉ?",
+        ],
+        groups: [
+          "How many groups should I split into?",
+          "Bạn muốn chia thành mấy bảng?",
+        ],
+        name: [
+          "What should the tournament be called?",
+          "Giải tên là gì bạn nhỉ?",
+        ],
+        courts: [
+          "Which courts will you use? Name them or just give me the count.",
+          "Bạn dùng những sân nào? Kể tên sân hoặc cho mình số lượng.",
+        ],
+      };
+      const line = clarify[pending];
+      out.reply = line
+        ? line[lang === "vi" ? 1 : 0]
+        : (lang === "vi"
+          ? "Mình chưa bắt được ý này - bạn nói cách khác giúp mình nhé."
+          : "I didn't catch that - could you say it another way?");
+    }
   }
   await logTurn(user.id, lang, pending, messages[messages.length - 1].text, atts.length > 0, out.reply, out.intent, unmet);
   return json(out);

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { applyPatch, divisionBase, divisionsAsked, factualAck, fallbackReply, nextDivisionDraft, nextSlot, replyFromDraft, unsupportedFormatNote, wantsRankSeries, type Draft } from "@/lib/quick-table-chat";
+import { applyPatch, chainSummaryText, divisionBase, divisionLists, divisionsAsked, factualAck, fallbackReply, nextDivisionDraft, nextSlot, replyFromDraft, unsupportedFormatNote, wantsRankSeries, type Draft } from "@/lib/quick-table-chat";
 
 // Ca Anora Reunion 09/11: 2 hạng beginner + intermediate trong một giải → mỗi hạng một giải, tạo tiếp hạng sau.
 describe("chat → nhiều hạng = chuỗi giải liên tiếp", () => {
@@ -131,5 +131,62 @@ describe("ca log 116: hạng liệt kê từng dòng kèm số đội", () => {
   it("tranh hạng 3 trong giải thường: gọi đích danh chưa hỗ trợ", () => {
     expect(unsupportedFormatNote("semi-finals, battle for 3rd, championship match", "en")).toMatch(/3rd-place match isn't available/);
     expect(unsupportedFormatNote("có trận tranh hạng 3 không", "vi")).toMatch(/Trận tranh hạng 3 chưa có/);
+  });
+});
+
+// Ca log 141-148 (28/11/2026): người dùng dán 3 hạng bằng TIÊU ĐỀ TRƠN
+// ("NOVICE", "LOW-INTERMEDIATE", "HIGH-INTERMEDIATE") và nói "there are three
+// different categories" - cả 3 lớp nhận diện cũ đều hụt, phiên vỡ. Fixture rút
+// gọn từ user_text thật của log (giữ nguyên định dạng, bớt số đội cho gọn).
+const LOG141 = `NOVICE
+
+1. ZT/Gafs
+
+LOW-INTERMEDIATE
+
+1. Jhad/Amro
+2. Fahmie/Johaiver
+3. Jaykong/Moi
+4. Con/Rauf
+
+HIGH-INTERMEDIATE
+
+1. Abud/Anas
+2. Hazz/Wawa
+3. Indhira/Rain`;
+
+describe("ca log 141-148: tiêu đề hạng trơn + câu 'categories'", () => {
+  it("divisionLists tách đúng 3 hạng từ tiêu đề trơn, nhãn Title Case", () => {
+    const lists = divisionLists(LOG141);
+    expect(lists?.map((l) => l.label)).toEqual(["Novice", "Low-Intermediate", "High-Intermediate"]);
+    expect(lists?.map((l) => l.names.length)).toEqual([1, 4, 3]);
+    expect(lists?.[1].names[0]).toBe("Jhad/Amro");
+  });
+
+  it("divisionsAsked bắt cùng các nhãn đó từ chính đoạn dán", () => {
+    expect(divisionsAsked(LOG141, "en")).toEqual(["Novice", "Low-Intermediate", "High-Intermediate"]);
+  });
+
+  it("'there are three different categories' ra 3 nhãn chung", () => {
+    expect(divisionsAsked("there are three different categories", "en")).toEqual(["Division 1", "Division 2", "Division 3"]);
+  });
+
+  it("liệt kê tên hạng có novice + tiền tố low-/high- giữ thành nhãn riêng", () => {
+    expect(divisionsAsked("Novice, Low-intermediate and high-intermediate", "en"))
+      .toEqual(["Novice", "Low-intermediate", "High-intermediate"]);
+  });
+
+  it("một tiêu đề hạng duy nhất không tách (đó là danh sách của một hạng)", () => {
+    expect(divisionLists("Novice Category\n1. ZT/Gafs\n2. Shahani/Aiko")).toBeNull();
+  });
+
+  it("tin tổng kết cuối chuỗi liệt kê đủ giải + link", () => {
+    const s = chainSummaryText([
+      { name: "Event - Novice", url: "https://www.thepicklehub.net/tools/quick-tables/aaa" },
+      { name: "Event - Low-Intermediate", url: "https://www.thepicklehub.net/tools/quick-tables/bbb" },
+    ], "en");
+    expect(s).toMatch(/All 2 divisions/);
+    expect(s).toContain("quick-tables/aaa");
+    expect(s).toContain("quick-tables/bbb");
   });
 });
