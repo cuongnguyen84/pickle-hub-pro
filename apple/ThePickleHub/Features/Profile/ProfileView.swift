@@ -47,6 +47,11 @@ struct ProfileView: View {
 
                 case .loaded(let profile):
                     RatingCardView(profile: profile, isOwn: true)
+                    if let username = profile.username?.nonEmpty {
+                        NavigationLink { PlayerProfileView(username: username) } label: {
+                            publicProfileRowLabel
+                        }.buttonStyle(.plain)
+                    }
                     NavigationLink { OnboardingView(profile: profile) { Task { await model.load() } } } label: {
                         onboardingRowLabel(profile)
                     }.buttonStyle(.plain)
@@ -99,6 +104,22 @@ struct ProfileView: View {
         .padding(14)
         .background((needs ? TLColor.accent.opacity(0.06) : TLColor.surface), in: RoundedRectangle(cornerRadius: TLRadius.sm, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: TLRadius.sm, style: .continuous).strokeBorder(needs ? TLColor.accent.opacity(0.4) : TLColor.border, lineWidth: 1))
+    }
+
+    /// "Xem trang cá nhân" - the owner's door to their own public
+    /// profile (the N4 screen with cover + tabs), which the account hub
+    /// alone never reached (real-device report, 29/11).
+    private var publicProfileRowLabel: some View {
+        HStack(spacing: 12) {
+            Image(systemName: "person.crop.circle.fill")
+                .font(.system(size: 15)).foregroundStyle(TLColor.accentText).frame(width: 22)
+            Text("Xem trang cá nhân").font(TLFont.sans(15, .medium)).foregroundStyle(TLColor.fg)
+            Spacer()
+            Image(systemName: "chevron.right").font(.system(size: 13, weight: .semibold)).foregroundStyle(TLColor.fg3)
+        }
+        .padding(14)
+        .background(TLColor.surface, in: RoundedRectangle(cornerRadius: TLRadius.sm, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: TLRadius.sm, style: .continuous).strokeBorder(TLColor.border, lineWidth: 1))
     }
 
     private var communitySection: some View {

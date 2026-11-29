@@ -35,7 +35,7 @@ struct EngagementBarView: View {
                         }
                     }
                     .foregroundStyle(counts.viewerKudoed ? TLColor.accentText : TLColor.fg3)
-                    .frame(minHeight: 32)
+                    .frame(minHeight: 40)
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
@@ -56,7 +56,7 @@ struct EngagementBarView: View {
                             .font(TLFont.sans(13))
                     }
                     .foregroundStyle(expanded ? TLColor.fg : TLColor.fg3)
-                    .frame(minHeight: 32)
+                    .frame(minHeight: 40)
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
@@ -75,6 +75,7 @@ struct EngagementBarView: View {
             }
         }
         .padding(.horizontal, 16)
+        .padding(.top, 4)
         .padding(.bottom, 12)
         .alert("Cần đăng nhập", isPresented: $showSignInAlert) {
             Button("Đã hiểu", role: .cancel) {}

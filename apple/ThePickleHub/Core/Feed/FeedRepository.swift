@@ -122,10 +122,12 @@ struct FeedRepository {
             .execute()
             .value
         var names: [UUID: String] = [:]
+        var usernames: [UUID: String] = [:]
         var avatars: [UUID: URL] = [:]
         var verified: [UUID: Bool] = [:]
         for profile in profiles {
             names[profile.id] = profile.displayName?.nonEmpty ?? profile.username?.nonEmpty ?? "ThePickleHub"
+            if let username = profile.username?.nonEmpty { usernames[profile.id] = username }
             if let avatar = profile.avatarURL?.nonEmpty { avatars[profile.id] = URL(string: avatar) }
             verified[profile.id] = profile.isVerified ?? false
         }
@@ -134,7 +136,8 @@ struct FeedRepository {
                 socialPost: $0,
                 authorName: names[$0.authorID] ?? "ThePickleHub",
                 authorAvatarURL: avatars[$0.authorID],
-                authorVerified: verified[$0.authorID] ?? false
+                authorVerified: verified[$0.authorID] ?? false,
+                authorUsername: usernames[$0.authorID]
             )
         }
     }

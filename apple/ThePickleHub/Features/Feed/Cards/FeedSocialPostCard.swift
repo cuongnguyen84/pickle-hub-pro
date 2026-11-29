@@ -25,35 +25,18 @@ struct FeedSocialPostCard: View {
             }
 
             // Author row (web #1128): avatar + name + verified seal.
-            HStack(spacing: 8) {
-                Group {
-                    if let avatarURL = post.authorAvatarURL {
-                        AsyncImage(url: avatarURL) { phase in
-                            if let image = phase.image {
-                                image.resizable().scaledToFill()
-                            } else {
-                                Circle().fill(TLColor.surface2)
-                            }
-                        }
-                    } else {
-                        Circle().fill(TLColor.surface2)
-                            .overlay(
-                                Text(String(post.authorName.prefix(1)).uppercased())
-                                    .font(TLFont.serif(13))
-                                    .foregroundStyle(TLColor.fg3)
-                            )
-                    }
+            // Tapping it opens the author's public profile (the N4
+            // screen), like the match cards already do for players.
+            // Authors without a username keep a plain, inert row.
+            if let username = post.authorUsername?.nonEmpty {
+                NavigationLink {
+                    PlayerProfileView(username: username)
+                } label: {
+                    authorRow
                 }
-                .frame(width: 28, height: 28)
-                .clipShape(Circle())
-
-                Text(post.authorName)
-                    .font(TLFont.sans(15, .semibold))
-                    .foregroundStyle(TLColor.fg)
-                    .lineLimit(1)
-                if post.authorVerified {
-                    VerifiedBadge(size: 15)
-                }
+                .buttonStyle(.plain)
+            } else {
+                authorRow
             }
 
             // Community photos arrive in any aspect (the create-post
@@ -70,5 +53,40 @@ struct FeedSocialPostCard: View {
             }
         }
         .feedCard()
+    }
+
+    /// Avatar + display name + verified seal (web #1128).
+    private var authorRow: some View {
+        HStack(spacing: 8) {
+            Group {
+                if let avatarURL = post.authorAvatarURL {
+                    AsyncImage(url: avatarURL) { phase in
+                        if let image = phase.image {
+                            image.resizable().scaledToFill()
+                        } else {
+                            Circle().fill(TLColor.surface2)
+                        }
+                    }
+                } else {
+                    Circle().fill(TLColor.surface2)
+                        .overlay(
+                            Text(String(post.authorName.prefix(1)).uppercased())
+                                .font(TLFont.serif(13))
+                                .foregroundStyle(TLColor.fg3)
+                        )
+                }
+            }
+            .frame(width: 28, height: 28)
+            .clipShape(Circle())
+
+            Text(post.authorName)
+                .font(TLFont.sans(15, .semibold))
+                .foregroundStyle(TLColor.fg)
+                .lineLimit(1)
+            if post.authorVerified {
+                VerifiedBadge(size: 15)
+            }
+        }
+        .contentShape(Rectangle())
     }
 }
