@@ -46,7 +46,7 @@ const post: BlogPost = {
         {
           heading: "What is next for Sophia Phuong Anh?",
           content:
-            "Pickleball appears in the official programme of Vietnam's National Sports Games for the first time in 2026, with more than 100 athletes from 11 delegations contesting five events from December 5 to December 9, 2026 in Ho Chi Minh City. The People's Public Security delegation is rated among the strongest at the Games, and Sophia Phuong Anh enters as one of its medal candidates in the women's and mixed events.",
+            "Pickleball appears in the official programme of Vietnam's National Sports Games for the first time in 2026, with 98 athletes from 11 delegations contesting five events from December 5 to December 9, 2026 in Ho Chi Minh City. The People's Public Security delegation is rated among the strongest at the Games, and Sophia Phuong Anh enters as one of its medal candidates in the women's and mixed events.",
         },
         {
           heading: "",
@@ -93,7 +93,7 @@ const post: BlogPost = {
         {
           heading: "Sophia Phương Anh thi đấu cho đoàn nào tại Đại hội Thể thao toàn quốc 2026?",
           content:
-            "Tại Đại hội Thể thao toàn quốc lần thứ X năm 2026, Sophia Phương Anh khoác áo đoàn Công an nhân dân ở môn pickleball. Môn pickleball lần đầu tiên xuất hiện trong chương trình thi đấu chính thức của Đại hội, diễn ra từ ngày 5 đến ngày 9/12/2026 tại cụm sân NSC The Global City, TP.HCM, quy tụ hơn 100 vận động viên thuộc 11 đơn vị, tranh tài ở 5 nội dung: đơn nam, đơn nữ, đôi nam, đôi nữ và đôi nam nữ phối hợp.\n\nĐoàn Công an nhân dân được đánh giá sở hữu đội hình mạnh bậc nhất giải, với cựu tay vợt số 1 quần vợt Việt Nam Lý Hoàng Nam cùng Trịnh Linh Giang, Trương Vinh Hiển, Đỗ Minh Quân và Sophia Huỳnh Trần Ngọc Nhi. Sự hiện diện của Sophia Phương Anh trong đội hình này đặt cô vào nhóm ứng viên huy chương ở các nội dung nữ và đôi nam nữ, đồng thời biến kỳ Đại hội đầu tiên của pickleball thành sân khấu lớn nhất trong nước mà tay vợt 18 tuổi từng bước lên. Sau canh bạc chuyển môn năm nào, đây là lúc Sophia Phương Anh kiểm chứng bản lĩnh của mình trước khán giả nhà.",
+            "Tại Đại hội Thể thao toàn quốc lần thứ X năm 2026, Sophia Phương Anh khoác áo đoàn Công an nhân dân ở môn pickleball. Môn pickleball lần đầu tiên xuất hiện trong chương trình thi đấu chính thức của Đại hội, diễn ra từ ngày 5 đến ngày 9/12/2026 tại cụm sân NSC The Global City, TP.HCM, quy tụ 98 vận động viên thuộc 11 đơn vị, tranh tài ở 5 nội dung: đơn nam, đơn nữ, đôi nam, đôi nữ và đôi nam nữ phối hợp.\n\nĐoàn Công an nhân dân được đánh giá sở hữu đội hình mạnh bậc nhất giải, với cựu tay vợt số 1 quần vợt Việt Nam Lý Hoàng Nam cùng Trịnh Linh Giang, Trương Vinh Hiển, Đỗ Minh Quân và Sophia Huỳnh Trần Ngọc Nhi. Sự hiện diện của Sophia Phương Anh trong đội hình này đặt cô vào nhóm ứng viên huy chương ở các nội dung nữ và đôi nam nữ, đồng thời biến kỳ Đại hội đầu tiên của pickleball thành sân khấu lớn nhất trong nước mà tay vợt 18 tuổi từng bước lên. Sau canh bạc chuyển môn năm nào, đây là lúc Sophia Phương Anh kiểm chứng bản lĩnh của mình trước khán giả nhà.",
         }
       ],
       faqItems: [

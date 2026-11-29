@@ -1,3 +1,4 @@
+// v167 (2026-11-29): National Games athlete count corrected to the official 98 athletes / 11 delegations in the medal-debut and Sophia Phuong Anh blog posts; cached v166 HTML still says more than 100.
 // v166 (2026-11-29): /tools EN micro-fix - HowTo steps 2/3/5 corrected to per-format capacity, best-effort no-three-in-a-row scheduling and browser printing; format card kickers corrected to 2-200 players / 40-128 teams.
 // v165 (2026-11-29): /tools EN hub refresh - new bracket generator copy (definition, round robin, single and double elimination sections), 8-question FAQ, corrected doubles elimination range (40-128 teams) and scheduling claims; cached v164 HTML still carries the superseded copy.
 // v164 (2026-11-27): National Games pickleball dates corrected to Dec 5-9, 2026 in three blog posts (medal-debut, Sophia Phuong Anh, Ly Hoang Nam); cached v163 HTML still shows the superseded Dec 3 start.
@@ -9,5 +10,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v166:${human ? "human:" : ""}${pathname}`;
+  return `pr:v167:${human ? "human:" : ""}${pathname}`;
 }
