@@ -94,6 +94,12 @@ struct ProfileRedesignTests {
 
     // MARK: - Match history row decoding (shape verified live 2026-11-25)
 
+    @Test func profileNavigationTitlePrefersDisplayName() {
+        #expect(PlayerProfileViewModel.navigationTitle(displayName: "Admin", username: "thecuong-685w") == "Admin")
+        #expect(PlayerProfileViewModel.navigationTitle(displayName: nil, username: "thecuong-685w") == "@thecuong-685w")
+        #expect(PlayerProfileViewModel.navigationTitle(displayName: "  ", username: "thecuong-685w") == "@thecuong-685w")
+    }
+
     @Test func matchHistoryRowDecodes() throws {
         let json = """
         {

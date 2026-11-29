@@ -109,6 +109,7 @@ struct ProfileRepository {
 
     private struct DisplayNameUpdate: Encodable { let display_name: String }
     private struct AvatarUpdate: Encodable { let avatar_url: String }
+    private struct CoverUpdate: Encodable { let cover_url: String }
     private struct PublicUpdate: Encodable { let is_public_profile: Bool }
 
     func updateDisplayName(_ name: String) async throws {
@@ -145,6 +146,22 @@ struct ProfileRepository {
         let url = try client.storage.from("avatars").getPublicURL(path: path).absoluteString
         try await client.from("profiles")
             .update(AvatarUpdate(avatar_url: url))
+            .eq("id", value: userID).execute()
+        return url
+    }
+
+    /// Upload a cover image to the `avatars` bucket (path
+    /// `{uid}/cover-{ts}.{ext}`, upsert), set `profiles.cover_url`,
+    /// return the public URL - mirrors `useUserProfile.uploadCover`.
+    func uploadCover(image: ProcessedImage) async throws -> String {
+        let userID = try await client.auth.session.user.id
+        let stamp = Int(Date().timeIntervalSince1970 * 1000)
+        let path = "\(userID.uuidString.lowercased())/cover-\(stamp).\(image.fileExtension)"
+        _ = try await client.storage.from("avatars")
+            .upload(path, data: image.data, options: FileOptions(cacheControl: "3600", contentType: image.contentType, upsert: true))
+        let url = try client.storage.from("avatars").getPublicURL(path: path).absoluteString
+        try await client.from("profiles")
+            .update(CoverUpdate(cover_url: url))
             .eq("id", value: userID).execute()
         return url
     }
