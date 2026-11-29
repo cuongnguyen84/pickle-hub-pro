@@ -247,7 +247,7 @@ struct PlayerProfileView: View {
                 // Owner only, mirroring the web ProfileCover control:
                 // pick a photo, it uploads and replaces the band at once.
                 if model.isOwn {
-                    PhotosPicker(item: $coverItem, matching: .images, photoLibrary: .shared()) {
+                    PhotosPicker(selection: $coverItem, matching: .images) {
                         HStack(spacing: 6) {
                             if isUploadingCover {
                                 ProgressView().controlSize(.small).tint(.white)
