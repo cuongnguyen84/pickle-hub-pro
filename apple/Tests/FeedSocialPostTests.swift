@@ -42,6 +42,16 @@ struct FeedSocialPostTests {
         #expect(item.publishedAt == item.rankedAt)
     }
 
+    @Test func itemCarriesAuthorUsernameForTheProfileLink() throws {
+        let row = try JSONDecoder().decode(FeedSocialPostRow.self, from: rowJSON())
+        let item = try #require(FeedItem(socialPost: row, authorName: "A", authorUsername: "thecuong-685w"))
+        guard case .socialPost(let post) = item.kind else {
+            Issue.record("expected a socialPost item")
+            return
+        }
+        #expect(post.authorUsername == "thecuong-685w")
+    }
+
     @Test func approvedPostIsNotPending() throws {
         let row = try JSONDecoder().decode(FeedSocialPostRow.self, from: rowJSON(status: "approved"))
         let item = try #require(FeedItem(socialPost: row, authorName: "A"))

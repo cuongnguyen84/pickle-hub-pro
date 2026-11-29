@@ -375,6 +375,10 @@ enum SocialPostTopic: String, CaseIterable, Equatable {
 struct FeedSocialPost: Equatable {
     let authorID: UUID
     let authorName: String
+    /// Author username for the public-profile link on the author row
+    /// (PlayerProfileView is username-keyed). Nil when the author has
+    /// no username yet - the row then renders without a link.
+    let authorUsername: String?
     /// Author avatar + verified flag (web #1128): resolved in the same
     /// batched profiles query as the display name.
     let authorAvatarURL: URL?
@@ -566,12 +570,13 @@ struct FeedItem: Identifiable, Equatable {
     /// Community photo post overlay. Ordering is pure recency
     /// (`FeedRecency`), so no score is computed — the score field only
     /// drives the RPC keyset cursor, which overlay items never advance.
-    init?(socialPost row: FeedSocialPostRow, authorName: String, authorAvatarURL: URL? = nil, authorVerified: Bool = false) {
+    init?(socialPost row: FeedSocialPostRow, authorName: String, authorAvatarURL: URL? = nil, authorVerified: Bool = false, authorUsername: String? = nil) {
         guard let url = URL(string: row.imageURL) else { return nil }
         let date = FeedDate.parse(row.createdAt)
         let post = FeedSocialPost(
             authorID: row.authorID,
             authorName: authorName,
+            authorUsername: authorUsername,
             authorAvatarURL: authorAvatarURL,
             authorVerified: authorVerified,
             body: row.body,
