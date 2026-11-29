@@ -33,6 +33,14 @@ struct ImageProcessingPolicy: Equatable, Sendable {
         maxInputBytes: 30 * 1_024 * 1_024,
         maxInputPixelCount: 80_000_000
     )
+
+    /// Profile cover band (3:1): the forum envelope, wide-image friendly.
+    static let cover = ImageProcessingPolicy(
+        maxPixelDimension: 2_048,
+        maxOutputBytes: 4 * 1_024 * 1_024,
+        maxInputBytes: 30 * 1_024 * 1_024,
+        maxInputPixelCount: 80_000_000
+    )
 }
 
 enum ImagePipelineError: LocalizedError, Equatable {

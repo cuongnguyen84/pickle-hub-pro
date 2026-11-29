@@ -1,3 +1,4 @@
+import PhotosUI
 import SwiftUI
 
 /// The profile tab system (web `ProfileTabs`, PR #1135): which tabs a
@@ -63,8 +64,33 @@ final class PlayerProfileViewModel {
     var matchRows: [PlayerMatchHistoryRow] = []
     var matchesLoaded = false
     var matchesReachedEnd = false
+    // Owner cover change (web ProfileCover parity): the picked cover is
+    // applied over the loaded profile's cover_url so the new band shows
+    // immediately, without a full reload.
+    var uploadingCover = false
+    var coverError: String?
+    var coverOverride: String?
 
     private let repo = ProfileRepository()
+
+    /// Nav-bar title rule for the public profile: the display name when
+    /// the profile has one, else the @username (owner request 29/11 -
+    /// the bar showed the raw username even for named users).
+    static func navigationTitle(displayName: String?, username: String) -> String {
+        displayName?.nonEmpty ?? "@\(username)"
+    }
+
+    @MainActor
+    func uploadCover(_ item: PhotosPickerItem?) async {
+        guard let item else { return }
+        uploadingCover = true; coverError = nil
+        do {
+            let image = try await ImagePipeline.load(item, policy: .cover)
+            coverOverride = try await repo.uploadCover(image: image)
+            Haptics.success()
+        } catch { coverError = error.localizedDescription }
+        uploadingCover = false
+    }
 
     @MainActor
     func load(username: String) async {
@@ -137,6 +163,7 @@ struct PlayerProfileView: View {
     @State private var model = PlayerProfileViewModel()
     @State private var pickedTab: ProfileTab?
     @State private var followListKind: ProfileRepository.FollowKind?
+    @State private var coverItem: PhotosPickerItem?
 
     var body: some View {
         ScrollView {
@@ -173,14 +200,26 @@ struct PlayerProfileView: View {
         }
         .background(TLColor.bg)
         .assistantContext({ if case .loaded(let p, let st) = model.phase { return SiteAssistant.context(profile: p, stats: st) }; return nil }())
-        .navigationTitle("@\(username)")
+        .navigationTitle(navTitle)
         .navigationBarTitleDisplayMode(.inline)
         .task(id: username) { await model.load(username: username) }
+        .onChange(of: coverItem) { _, item in
+            Task { await model.uploadCover(item) }
+        }
         .sheet(item: followListBinding) { kind in
             if case .loaded(let profile, _) = model.phase {
                 FollowListView(userID: profile.id, kind: kind.kind)
             }
         }
+    }
+
+    /// Display name once the profile is loaded; the @username while
+    /// loading or when the profile has no display name.
+    private var navTitle: String {
+        if case .loaded(let profile, _) = model.phase {
+            return PlayerProfileViewModel.navigationTitle(displayName: profile.displayName, username: username)
+        }
+        return "@\(username)"
     }
 
     private var followListBinding: Binding<FollowListKindItem?> {
@@ -193,12 +232,45 @@ struct PlayerProfileView: View {
     // MARK: Hero
 
     private func hero(profile: Profile, stats: PlayerStats?) -> some View {
-        VStack(alignment: .leading, spacing: 0) {
-            ProfileCoverView(
-                coverURL: profile.coverURL,
-                username: profile.username,
-                displayName: profile.resolvedDisplayName
-            )
+        // Hoisted for the PhotosPicker label below: its builder is
+        // nonisolated, so it may only capture values, never the model
+        // (the PR #1141 lesson).
+        let changeCoverText = String(localized: "Đổi ảnh bìa")
+        let isUploadingCover = model.uploadingCover
+        return VStack(alignment: .leading, spacing: 0) {
+            ZStack(alignment: .bottomTrailing) {
+                ProfileCoverView(
+                    coverURL: model.coverOverride ?? profile.coverURL,
+                    username: profile.username,
+                    displayName: profile.resolvedDisplayName
+                )
+                // Owner only, mirroring the web ProfileCover control:
+                // pick a photo, it uploads and replaces the band at once.
+                if model.isOwn {
+                    PhotosPicker(item: $coverItem, matching: .images, photoLibrary: .shared()) {
+                        HStack(spacing: 6) {
+                            if isUploadingCover {
+                                ProgressView().controlSize(.small).tint(.white)
+                            } else {
+                                Image(systemName: "camera.fill").font(.system(size: 12))
+                            }
+                            Text(changeCoverText).font(TLFont.sans(12, .semibold))
+                        }
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 7)
+                        .background(.black.opacity(0.55), in: Capsule())
+                    }
+                    .disabled(isUploadingCover)
+                    .padding(10)
+                }
+            }
+            if let coverError = model.coverError {
+                Text(coverError)
+                    .font(TLFont.sans(12))
+                    .foregroundStyle(TLColor.live)
+                    .padding(.top, 8)
+            }
 
             // Avatar overlaps the cover's bottom edge; actions sit right.
             HStack(alignment: .top, spacing: 12) {
