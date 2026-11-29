@@ -476,6 +476,8 @@ return ({
     },
   },
   build: {
+    // Preserve the Vite 5 browser floor while upgrading the build tool.
+    target: ["es2020", "edge88", "firefox78", "chrome87", "safari14"],
     sourcemap: false,
     rollupOptions: {
       output: {
