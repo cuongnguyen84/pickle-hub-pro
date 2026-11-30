@@ -43,7 +43,7 @@ extension SocialPostUploadError: LocalizedError {
         case .imageUndecodable:
             return String(localized: "Ảnh bị lỗi, vui lòng chọn ảnh khác.")
         case .bodyTooLong:
-            return String(localized: "Chú thích quá dài, tối đa 2.000 ký tự.")
+            return String(localized: "Chú thích quá dài, tối đa 5.000 ký tự.")
         case .topicNotAllowed:
             return String(localized: "Chủ đề chưa hợp lệ, vui lòng chọn lại.")
         case .server, .malformedResponse:

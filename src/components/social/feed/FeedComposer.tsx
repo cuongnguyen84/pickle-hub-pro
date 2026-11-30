@@ -23,7 +23,7 @@ import { type Language } from "@/lib/social/feed-formatters";
  * feed's initial chunk for everyone who never posts.
  */
 
-const MAX_BODY_CHARS = 2000;
+const MAX_BODY_CHARS = 5000;
 const MAX_UPLOAD_LONG_EDGE = 1600;
 
 /**
@@ -83,8 +83,8 @@ const POST_ERROR_MESSAGES: Record<string, { vi: string; en: string }> = {
     en: "Please choose a photo before posting",
   },
   body_too_long: {
-    vi: "Nội dung vượt quá 2000 ký tự",
-    en: "The caption is over 2000 characters",
+    vi: "Nội dung vượt quá 5000 ký tự",
+    en: "The caption is over 5000 characters",
   },
   unauthorized: {
     vi: "Phiên đăng nhập đã hết hạn - hãy đăng nhập lại",
