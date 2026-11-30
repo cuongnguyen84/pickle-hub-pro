@@ -1,3 +1,6 @@
+// v168 (2026-11-30): PPA WPR snapshot fetched-at 2026-11-30. Top 25 unchanged;
+// Vietnam-flag highlight ranks reshuffled on tied points. Cached v167 HTML
+// would keep the 2026-11-25 table.
 // v167 (2026-11-29): National Games athlete count corrected to the official 98 athletes / 11 delegations in the medal-debut and Sophia Phuong Anh blog posts; cached v166 HTML still says more than 100.
 // v166 (2026-11-29): /tools EN micro-fix - HowTo steps 2/3/5 corrected to per-format capacity, best-effort no-three-in-a-row scheduling and browser printing; format card kickers corrected to 2-200 players / 40-128 teams.
 // v165 (2026-11-29): /tools EN hub refresh - new bracket generator copy (definition, round robin, single and double elimination sections), 8-question FAQ, corrected doubles elimination range (40-128 teams) and scheduling claims; cached v164 HTML still carries the superseded copy.
@@ -10,5 +13,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v167:${human ? "human:" : ""}${pathname}`;
+  return `pr:v168:${human ? "human:" : ""}${pathname}`;
 }
