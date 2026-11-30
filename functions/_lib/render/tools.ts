@@ -402,7 +402,7 @@ export function renderToolNewPage(toolSlug: string, siteUrl: string, rawPath: st
 // create-by-chat landing: copy shared with the React page
 // (src/pages/RoundRobin.tsx) via src/content/tools/round-robin-copy.ts.
 // FAQ answers rendered in the body match the FAQPage JSON-LD verbatim.
-export function renderRoundRobinPage(siteUrl: string, rawPath: string): Response {
+export function renderRoundRobinPage(siteUrl: string, _rawPath: string): Response {
   const c = ROUND_ROBIN_COPY;
   const canonical = `${siteUrl}${ROUND_ROBIN_PATH}`;
   const esc = escapeHtml;
