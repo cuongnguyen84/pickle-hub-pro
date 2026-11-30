@@ -297,6 +297,8 @@ export const BLOG_IMAGE_DIMS: Record<string, readonly [number, number]> = {
   "/images/blog/world-championships-2026-new-generation-analysis-hero.webp": [1536, 1024],
   "/images/blog/world-pickleball-rankings-wpr-hero-768.webp": [768, 432],
   "/images/blog/world-pickleball-rankings-wpr-hero.webp": [1600, 900],
+  "/images/blog/worlds-2026-by-the-numbers-hero-768.webp": [768, 512],
+  "/images/blog/worlds-2026-by-the-numbers-hero.webp": [1536, 1024],
 };
 
 /**
