@@ -89,7 +89,7 @@
     "eslint": "^10.13.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.7",
-    "fast-xml-parser": "^4.5.7",
+    "fast-xml-parser": "^5.12.1",
     "globals": "^15.15.0",
     "jsdom": "^29.1.1",
     "postcss": "^8.5.32",
@@ -97,9 +97,14 @@
     "tailwindcss": "^3.4.17",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.72.1",
-    "vite": "^5.4.19",
+    "vite": "^7.3.8",
     "vite-plugin-pwa": "^1.2.0",
     "vitest": "^4.1.5",
     "workbox-window": "^7.4.0"
+  },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.6"
+    }
   }
 }
