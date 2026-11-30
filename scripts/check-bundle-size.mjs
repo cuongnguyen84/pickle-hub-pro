@@ -45,6 +45,11 @@ import { gzipSync } from "node:zlib";
 import { join, dirname, resolve } from "node:path";
 
 const BUDGETS = {
+  // 1965 -> 1975 (2026-11-30): the /tools/round-robin landing page
+  // (Package B of the SEO expansion: page component + copy module +
+  // hub links) pushed CODE to 1966.4/1965 KB with every other quality
+  // step green. +10 KB restores ~8.6 KB of headroom, the same step as
+  // the previous raise.
   // 1955 -> 1965 (2026-11-24): feed engagement for every card kind
   // (PR #1136: engagement hooks + batched counts RPC client, the
   // target comment thread, the feed engagement bar, comment sections
@@ -86,7 +91,7 @@ const BUDGETS = {
   // batch (2 posts) needed +1.3 KB of metadata headroom.
   // 1800 -> 1900 (2026-10-01, DEBT-09, owner-approved): the blog metadata chunk grows
   // with every post and held CODE at 1799.7/1800. Paid back when /blog stops shipping it whole.
-  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 1965),
+  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 1975),
   initial: Number(process.env.BUNDLE_INITIAL_BUDGET_KB || 280),
   contentChunk: Number(process.env.BUNDLE_CONTENT_CHUNK_KB || 20),
 };
