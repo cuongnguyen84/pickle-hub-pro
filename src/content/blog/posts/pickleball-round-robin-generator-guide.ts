@@ -39,11 +39,11 @@ const post: BlogPost = {
         },
         {
           heading: "How to Build the Schedule in Quick Tables",
-          content: "Quick Tables is the free pickleball scheduling tool on ThePickleHub — it handles everything from schedule creation to live standings, with no account required. Here's the full workflow:",
+          content: "Quick Tables is the free pickleball scheduling tool on ThePickleHub — it handles everything from schedule creation to live standings. Organizing an event takes a free account (a free account can create up to 3 tournaments in total across ThePickleHub tools); a shared schedule or standings link is public, so players can follow along with no account. Here's the full workflow:",
           orderedList: [
-            "Open Quick Tables — Navigate to thepicklehub.net/tools/quick-tables. The tool loads instantly in your browser — no download, no signup for basic use.",
+            "Open Quick Tables — Navigate to thepicklehub.net/tools/quick-tables. The tool loads instantly in your browser — no download; sign in with a free account to create and run your event.",
             "Set your player count — Enter the total number of players or teams. The tool supports 2 to 200+ participants in a single event, automatically splitting large fields into multiple groups.",
-            "Choose singles or doubles format — Select whether matches are singles (1v1) or doubles (2v2). For rotating-partner doubles round robins, the tool handles partner assignment per round.",
+            "Choose singles or doubles format — Select whether matches are singles (1v1) or doubles (2v2). Doubles in Quick Tables means fixed teams: the same two players stay together for the whole event.",
             "Configure group size — Set how many players per group. Groups of 4-5 finish fastest; groups of 6-8 give players more matches. The generator optimizes group balance automatically.",
             "Enter player names and optional seeds — Add player names and skill ratings (DUPR scores work perfectly). The generator distributes top seeds across groups for competitive balance.",
             "Auto-generate the full match schedule — Click generate. Every match is instantly created with court assignments and sequential round numbering. The schedule is shareable via link.",
@@ -51,7 +51,7 @@ const post: BlogPost = {
           ],
           internalLinks: [
             { text: "Rally vs side-out scoring rules for round robin events", path: "/blog/pickleball-scoring-rules-guide" },
-            { text: "Free pickleball bracket generator — every format, no signup", path: "/tools" },
+            { text: "Free pickleball bracket generator — every format", path: "/tools" },
             { text: "round robin schedule generator", path: "/tools" },
             { text: "Quick Tables — round robin scheduling tool", path: "/tools/quick-tables" },
             { text: "free round robin generator", path: "/tools/round-robin" }
@@ -102,7 +102,7 @@ const post: BlogPost = {
             "Snake-seed your groups — If you have DUPR ratings, rank players 1-N and snake them across groups (Group A gets seeds 1, 8, 9, 16; Group B gets 2, 7, 10, 15). This balances average group strength and prevents one runaway group.",
             "Use a shared digital standings link — The Quick Tables generator produces a shareable link so players can view match schedules and current standings on their phones. This eliminates the queue of players asking 'who do I play next?'",
             "Plan your tiebreaker rule before the event starts — Default order: (1) head-to-head if exactly two are tied, (2) point differential (points won minus points lost across all matches), (3) total points scored. Announce this before the first match or expect disputes.",
-            "For doubles round robins with rotating partners — Assign partners for each round in advance. Use the Quick Tables generator's partner rotation feature so players know their partner and opponent before each round starts.",
+            "For doubles round robins with rotating partners — assign partners for each round in advance and post the list where everyone can see it. Quick Tables runs fixed teams and singles, so a rotating-partner schedule is worked out outside the tool; the format itself is explained in the FAQ below.",
             "Add a playoff round for events with multiple groups — After round robin completes, the top 1-2 finishers from each group advance to a short elimination bracket. This keeps late-stage play competitive and gives top players a meaningful finish beyond group standings."
           ]
         },
@@ -125,7 +125,7 @@ const post: BlogPost = {
             "How long does a 16-player pickleball round robin take? If you run all 16 as one group (120 matches), budget 8+ hours — not practical. Standard approach: four groups of 4, each completing 6 matches in ~60-75 minutes with 2 courts per group, followed by a 4-team playoff. Total event time: approximately 3-3.5 hours.",
             "Can you combine round robin with playoffs? Yes — this is the most popular structure for mid-size events. Run round robin in the morning to determine group rankings, then run a 4-8 team single or double elimination playoff in the afternoon. ThePickleHub tools support this structure natively.",
             "What's the best way to handle an odd number of players in round robin? A 'bye' is assigned to the extra player each round. That player sits out one round, then returns normally. A 5-player group needs 5 rounds (one player byes each round). The Quick Tables generator handles bye scheduling automatically.",
-            "Can you run a doubles round robin where partners rotate every match? Yes. Rotating-partner doubles round robins are popular at social events. Each player gets a different partner each round, creating a social mixing format. Generate the schedule in Quick Tables using the partner rotation setting.",
+            "Can you run a doubles round robin where partners rotate every match? Yes. Rotating-partner doubles round robins are popular at social events. Each player gets a different partner each round, creating a social mixing format. Quick Tables runs fixed teams and singles and has no rotating-partner mode, so this schedule is worked out manually.",
             "Is round robin fair when players have different skill levels? It's fair in that everyone plays the same number of matches. But without seeded groups, beginners often face advanced players every match, which isn't enjoyable for either side. Solve this by splitting players into skill-based pools (e.g., 3.0-3.5 and 4.0+ groups) or use DUPR ratings to balance group composition."
           ],
           internalLinks: [
@@ -152,7 +152,7 @@ const post: BlogPost = {
         },
         {
           question: "Can you run a doubles round robin where partners rotate every match?",
-          answer: "Yes. Rotating-partner doubles round robins assign each player a different partner each round. It's popular for social mixing events because players get to pair with and compete against many different people. Use Quick Tables with the partner rotation setting enabled to auto-generate the pairings — manual scheduling for rotating partners is extremely complex."
+          answer: "Yes. Rotating-partner doubles round robins assign each player a different partner each round. It's popular for social mixing events because players get to pair with and compete against many different people. Quick Tables runs fixed teams and singles and has no rotating-partner mode, so the pairings are worked out manually — which is exactly why this format takes planning."
         },
         {
           question: "Is round robin fair when players have different skill levels?",
@@ -162,7 +162,7 @@ const post: BlogPost = {
       howToSteps: [
         {
           name: "Open Quick Tables",
-          text: "Navigate to thepicklehub.net/tools/quick-tables. The tool loads in your browser instantly — no account required for basic bracket generation."
+          text: "Navigate to thepicklehub.net/tools/quick-tables. The tool loads in your browser instantly. Creating and running an event takes a free account; shared schedule and standings links are public for anyone to view."
         },
         {
           name: "Enter your player list",
@@ -170,7 +170,7 @@ const post: BlogPost = {
         },
         {
           name: "Choose singles or doubles format",
-          text: "Select whether matches are 1v1 (singles) or 2v2 (doubles). For rotating-partner doubles events, enable the partner rotation setting to auto-assign partners each round."
+          text: "Select whether matches are 1v1 (singles) or 2v2 (doubles). Doubles in Quick Tables means fixed teams — partners stay together for the whole event."
         },
         {
           name: "Set group size and court count",
@@ -214,7 +214,7 @@ const post: BlogPost = {
           heading: "Cách dựng lịch bằng Bảng đấu nhanh (Quick Tables)",
           content: "Quick Tables là công cụ tạo vòng tròn chuyên cho pickleball. Đây là cách sử dụng:",
           orderedList: [
-            "Mở Quick Tables — Vào trang công cụ. Không cần tài khoản hay tải xuống.",
+            "Mở Quick Tables — Vào trang công cụ. Không cần tải xuống; tạo giải cần đăng nhập tài khoản miễn phí, còn link lịch đấu và bảng xếp hạng thì ai cũng xem được.",
             "Đặt số người chơi — Nhập tổng số người. Hỗ trợ 4 đến 200+.",
             "Chọn cấu hình bảng — Chọn chia bao nhiêu bảng. Bảng nhỏ (4-5) xong nhanh; bảng lớn (6-8) chơi nhiều hơn.",
             "Nhập tên và seed — Thêm tên và mức kỹ năng tùy chọn. Hệ thống phân đều seed cao vào các bảng.",
