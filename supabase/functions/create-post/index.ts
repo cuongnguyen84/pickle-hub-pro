@@ -22,7 +22,7 @@ import { getAuthUser } from "../_shared/auth.ts";
 import { supabaseClientPostCorsHeaders as corsHeaders } from "../_shared/cors.ts";
 
 const MAX_IMAGE_BYTES = 10 * 1024 * 1024;
-const MAX_BODY_CHARS = 2000;
+const MAX_BODY_CHARS = 5000;
 const MAX_DIMENSION = 12000;
 const TOPICS = new Set([
   "tim-ban-danh",
