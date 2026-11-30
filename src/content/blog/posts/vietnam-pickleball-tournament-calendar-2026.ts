@@ -224,11 +224,11 @@ const post: BlogPost = {
         },
         {
           "heading": "D-Joy Vietnam Masters Petrolimex Cup 2026",
-          "content": "The D-Joy Vietnam Masters Petrolimex Cup 2026 ran from November 24 to November 29, 2026 at D-Joy Nam Sai Gon in Ho Chi Minh City. It was the fourth and final leg of the D-Joy Tour 2026, with a total prize pool of more than 6 billion VND, the richest domestic purse of the year. The tournament has just finished; see our finals-day preview for the five Pro finals and the all-Vietnamese men's singles final.",
+          "content": "The D-Joy Vietnam Masters Petrolimex Cup 2026 ran from November 24 to November 29, 2026 at D-Joy Nam Sai Gon in Ho Chi Minh City. It was the fourth and final leg of the D-Joy Tour 2026, with a total prize pool of more than 6 billion VND, the richest domestic purse of the year. The tournament has just finished; see our finals recap for all five Pro finals, headlined by Ly Hoang Nam winning the men's singles title.",
           "internalLinks": [
             {
-              "text": "Vietnam Masters 2026 finals-day preview - five Pro finals and the all-Vietnamese men's singles final",
-              "path": "/news/vietnam-masters-2026-finals-day-preview-ba210c67"
+              "text": "Vietnam Masters 2026 finals recap - Ly Hoang Nam champion, two titles for Van Reek",
+              "path": "/news/vietnam-masters-2026-finals-recap-ly-hoang-nam-champion-c29fda65"
             }
           ]
         },
