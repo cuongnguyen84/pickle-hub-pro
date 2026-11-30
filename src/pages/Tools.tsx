@@ -290,6 +290,23 @@ const Tools = () => {
               </div>
             </Link>
 
+            {!isVi && (
+              <Link to="/tools/round-robin" className="tl-format-card" data-fmt="round-robin">
+                <div className="tl-format-head">
+                  <div className="tl-format-kicker">{"◆ Round robin · 2-200 players"}</div>
+                  <span className="tl-format-badge">{"Generator"}</span>
+                </div>
+                <h3 className="tl-format-title">{"Round Robin Generator"}</h3>
+                <p className="tl-format-desc">
+                  {"Snake-seeded groups, live standings with point differential and one shareable link - the club format, generated in seconds."}
+                </p>
+                <div className="tl-format-foot">
+                  <span>{"Free"}</span>
+                  <span className="cta">{"Open the generator →"}</span>
+                </div>
+              </Link>
+            )}
+
             <Link to={lp("/tools/doubles-elimination/new")} className="tl-format-card" data-fmt="doubles-elim">
               <div className="tl-format-head">
                 <div className="tl-format-kicker">
