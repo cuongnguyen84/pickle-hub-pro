@@ -12,7 +12,7 @@ struct RootView: View {
             case .unknown:
                 ProgressView().tint(TLColor.accentText)
             case .signedOut, .signedIn:
-                AppTabView()
+                AppTabView(sessionSignedIn: session.state.isSignedIn)
             }
         }
         .overlay(alignment: .top) {
