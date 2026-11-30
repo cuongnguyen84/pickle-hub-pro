@@ -151,6 +151,26 @@
         }
       }
     },
+    "Cập nhật" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update"
+          }
+        }
+      }
+    },
+    "Đã có bản mới của ThePickleHub" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A new version of ThePickleHub is available"
+          }
+        }
+      }
+    },
     "Đã gửi cho admin ThePickleHub. Bọn mình sẽ liên hệ lại sớm." : {
       "localizations" : {
         "en" : {
@@ -187,6 +207,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Open AI assistant"
+          }
+        }
+      }
+    },
+    "Để sau" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Later"
           }
         }
       }
