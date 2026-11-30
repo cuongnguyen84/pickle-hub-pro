@@ -242,7 +242,11 @@ export const QuickTablesSeoContent = () => {
           </li>
           <li style={liStyle}>
             <span style={{ position: "absolute", left: 0, top: 0, color: "var(--tl-green)", fontFamily: "Geist Mono, ui-monospace, monospace", fontSize: 13 }}>◆</span>
-            <Link to="/tools" style={linkStyle}>All pickleball tournament tools</Link> — Browse the complete suite of free tournament management tools.
+            <Link to="/tools/round-robin" style={linkStyle}>Round robin generator</Link> — The dedicated round robin page: snake-seeded groups, live standings and worked examples for 8 to 24 players.
+          </li>
+          <li style={liStyle}>
+            <span style={{ position: "absolute", left: 0, top: 0, color: "var(--tl-green)", fontFamily: "Geist Mono, ui-monospace, monospace", fontSize: 13 }}>◆</span>
+                        <Link to="/tools" style={linkStyle}>All pickleball tournament tools</Link> — Browse the complete suite of free tournament management tools.
           </li>
         </ul>
       </div>

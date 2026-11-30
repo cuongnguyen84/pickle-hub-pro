@@ -1,3 +1,4 @@
+// v171 (2026-11-30): new /tools/round-robin landing (SEO package B) + round robin links on the /tools hub, Quick Tables page and the round robin guide post; cached v170 HTML has no route entry for the new page.
 // v168 (2026-11-30): Vietnam pickleball tournament calendar 2026 blog refresh - December dates (National Games Dec 5-9, APP Asia HCMC Open, VTV Cup, MLP Asia Finals), Vietnam Masters closed Nov 29; cached v167 HTML still shows the September calendar.
 // v167 (2026-11-29): National Games athlete count corrected to the official 98 athletes / 11 delegations in the medal-debut and Sophia Phuong Anh blog posts; cached v166 HTML still says more than 100.
 // v166 (2026-11-29): /tools EN micro-fix - HowTo steps 2/3/5 corrected to per-format capacity, best-effort no-three-in-a-row scheduling and browser printing; format card kickers corrected to 2-200 players / 40-128 teams.
@@ -11,5 +12,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v170:${human ? "human:" : ""}${pathname}`;
+  return `pr:v171:${human ? "human:" : ""}${pathname}`;
 }

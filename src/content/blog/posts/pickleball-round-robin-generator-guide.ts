@@ -53,7 +53,8 @@ const post: BlogPost = {
             { text: "Rally vs side-out scoring rules for round robin events", path: "/blog/pickleball-scoring-rules-guide" },
             { text: "Free pickleball bracket generator — every format, no signup", path: "/tools" },
             { text: "round robin schedule generator", path: "/tools" },
-            { text: "Quick Tables — round robin scheduling tool", path: "/tools/quick-tables" }
+            { text: "Quick Tables — round robin scheduling tool", path: "/tools/quick-tables" },
+            { text: "free round robin generator", path: "/tools/round-robin" }
           ]
         },
         {
@@ -126,6 +127,9 @@ const post: BlogPost = {
             "What's the best way to handle an odd number of players in round robin? A 'bye' is assigned to the extra player each round. That player sits out one round, then returns normally. A 5-player group needs 5 rounds (one player byes each round). The Quick Tables generator handles bye scheduling automatically.",
             "Can you run a doubles round robin where partners rotate every match? Yes. Rotating-partner doubles round robins are popular at social events. Each player gets a different partner each round, creating a social mixing format. Generate the schedule in Quick Tables using the partner rotation setting.",
             "Is round robin fair when players have different skill levels? It's fair in that everyone plays the same number of matches. But without seeded groups, beginners often face advanced players every match, which isn't enjoyable for either side. Solve this by splitting players into skill-based pools (e.g., 3.0-3.5 and 4.0+ groups) or use DUPR ratings to balance group composition."
+          ],
+          internalLinks: [
+            { text: "round robin generator", path: "/tools/round-robin" }
           ]
         }
       ],
