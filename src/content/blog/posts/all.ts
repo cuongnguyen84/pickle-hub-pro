@@ -3,7 +3,7 @@
 // import.meta.glob (Cloudflare Pages Functions / the SSR bot path).
 //
 // Loaders, not values, on purpose: _middleware.ts runs for EVERY request, and
-// a static import list would construct all 130 post objects at worker
+// a static import list would construct all 131 post objects at worker
 // startup. esbuild wraps dynamically-imported modules in lazy __esm() inits, so
 // a request only pays for the one post it renders.
 //
@@ -141,6 +141,7 @@ export const blogPostLoaders: Record<string, () => Promise<{ default: BlogPost }
   "why-your-backhand-flick-has-no-power": () => import("./why-your-backhand-flick-has-no-power"),
   "world-championships-2026-new-generation-analysis": () => import("./world-championships-2026-new-generation-analysis"),
   "world-pickleball-rankings-wpr-explained": () => import("./world-pickleball-rankings-wpr-explained"),
+  "worlds-2026-by-the-numbers": () => import("./worlds-2026-by-the-numbers"),
 };
 
 export const blogPostSlugs = Object.keys(blogPostLoaders);
