@@ -10,7 +10,17 @@ struct AppTabView: View {
         case home, live, social, shop, feed, tools, more
     }
 
-    @State private var selection: Tab = Self.launchTab
+    @Environment(SessionStore.self) private var session
+    @State private var selection: Tab
+
+    /// RootView mounts this shell only once the session state has settled
+    /// (bootstrap shows a spinner while `.unknown`), so the initial tab can
+    /// be decided from the settled signed-in flag with no flicker: members
+    /// land on the Feed, guests on Home - the same rule as the web, where
+    /// signed-in users are routed to /feed.
+    init(sessionSignedIn: Bool) {
+        _selection = State(initialValue: Self.initialTab(sessionSignedIn: sessionSignedIn))
+    }
 
     var body: some View {
         TabView(selection: $selection) {
@@ -47,6 +57,14 @@ struct AppTabView: View {
             }
         }
         .tint(TLColor.accent)
+        // Auth flips move the user to their landing tab: signing in lands
+        // on the Feed, signing out returns to Home. Identity refreshes that
+        // keep the same signed-in flag leave the current tab alone.
+        .onChange(of: session.state) { oldState, newState in
+            selection = Self.tabAfterAuthChange(wasSignedIn: oldState.isSignedIn,
+                                                 isSignedIn: newState.isSignedIn,
+                                                 current: selection)
+        }
         // Trợ lý AI chung (site-assistant): nút nổi trên mọi tab, ngay trên thanh tab.
         .assistantLauncher(page: SiteAssistant.page(for: selection), tab: selection.rawValue, bottomPadding: 61) { route($0) }
         // Chip bấm từ trợ lý trong sheet deep-link: sheet đã đóng, tab bar nhận việc điều hướng.
@@ -69,15 +87,45 @@ struct AppTabView: View {
 
     @Environment(\.openURL) private var openURL
 
-    /// Initial tab, overridable via the `-startTab <tab>` launch argument
-    /// (lands in the UserDefaults argument domain). Foundation for deep links.
-    private static var launchTab: Tab {
+    /// Landing tab when no launch argument overrides it: signed-in members
+    /// land on the Feed, guests on Home.
+    static func defaultTab(sessionSignedIn: Bool) -> Tab {
+        sessionSignedIn ? .feed : .home
+    }
+
+    /// The tab to select when the shell first appears. An explicit
+    /// `-startTab` launch argument wins over the session default.
+    static func initialTab(sessionSignedIn: Bool, launchArgument: Tab?) -> Tab {
+        launchArgument ?? defaultTab(sessionSignedIn: sessionSignedIn)
+    }
+
+    static func initialTab(sessionSignedIn: Bool) -> Tab {
+        initialTab(sessionSignedIn: sessionSignedIn, launchArgument: launchArgumentTab)
+    }
+
+    /// Tab after an auth-state change: a sign-in flip selects the Feed, a
+    /// sign-out flip selects Home, anything else keeps the current tab.
+    static func tabAfterAuthChange(wasSignedIn: Bool, isSignedIn: Bool, current: Tab) -> Tab {
+        guard wasSignedIn != isSignedIn else { return current }
+        return defaultTab(sessionSignedIn: isSignedIn)
+    }
+
+    /// The `-startTab <tab>` launch argument (lands in the UserDefaults
+    /// argument domain), remapped through the Shop gate; nil when absent.
+    /// Foundation for deep links.
+    private static var launchArgumentTab: Tab? {
         guard let requested = UserDefaults.standard.string(forKey: "startTab").flatMap(Tab.init) else {
-            return .home
+            return nil
         }
-        if requested == .shop && !ShopFeatureGate.isEnabled { return .home }
-        if ShopFeatureGate.isEnabled && (requested == .social || requested == .tools) { return .more }
-        if requested == .more && !ShopFeatureGate.isEnabled { return .home }
+        return remappedLaunchTab(requested, shopEnabled: ShopFeatureGate.isEnabled)
+    }
+
+    /// Shop-gate remap for a requested tab: Shop needs the gate on, and
+    /// with the gate on the displaced Social and Tools live under More.
+    static func remappedLaunchTab(_ requested: Tab, shopEnabled: Bool) -> Tab {
+        if requested == .shop && !shopEnabled { return .home }
+        if shopEnabled && (requested == .social || requested == .tools) { return .more }
+        if requested == .more && !shopEnabled { return .home }
         return requested
     }
 
@@ -253,6 +301,15 @@ struct AppTabView: View {
             } else {
                 Image(systemName: "person.crop.circle.fill").foregroundStyle(TLColor.accentText)
             }
+        }
+    }
+}
+
+extension SessionStore.State {
+    var isSignedIn: Bool {
+        switch self {
+        case .signedIn: return true
+        case .unknown, .signedOut: return false
         }
     }
 }
