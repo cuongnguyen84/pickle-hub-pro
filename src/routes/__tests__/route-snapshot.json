@@ -140,6 +140,10 @@
     "element": "<CreateByChat />"
   },
   {
+    "path": "/tools/round-robin",
+    "element": "<RoundRobin />"
+  },
+  {
     "path": "/vi/tools/tao-giai-bang-chat",
     "element": "<ViLanguageWrapper><CreateByChat /></ViLanguageWrapper>"
   },
