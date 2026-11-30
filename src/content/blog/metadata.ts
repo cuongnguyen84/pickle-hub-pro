@@ -2719,7 +2719,7 @@ export const blogMetadata: BlogPostMetadata[] = [
   {
     slug: "vietnam-pickleball-tournament-calendar-2026",
     publishedDate: "2026-07-06",
-    updatedDate: "2026-09-14",
+    updatedDate: "2026-11-30",
     author: "Cuong Nguyen",
     tags: [
       "vietnam pickleball tournament calendar 2026",
@@ -2743,8 +2743,10 @@ export const blogMetadata: BlogPostMetadata[] = [
     titleVi: "Lịch Giải Pickleball Việt Nam 2026: Toàn Bộ Sự Kiện Lớn",
     metaTitleEn: "Vietnam Pickleball Tournament Calendar 2026 | Dates & Venues",
     metaTitleVi: "Lịch giải Pickleball Việt Nam 2026",
-    metaDescriptionEn: "The complete 2026 pickleball tournament calendar for Vietnam: HCMC Open, the Da Nang World Cup, the PPA Tour Asia schedule and domestic events.",
-    metaDescriptionVi: "Lịch giải pickleball Việt Nam 2026: HCMC Open, World Cup Đà Nẵng, lịch PPA Tour Asia và các giải trong nước.",
+    metaDescriptionEn:
+      "Vietnam pickleball tournament calendar 2026: National Games Dec 5-9, VTV Cup, Vietnam Masters, MLP Asia and the full PPA Tour Asia schedule.",
+    metaDescriptionVi:
+      "Lịch giải pickleball Việt Nam 2026: Đại hội TDTT 5-9/12, VTV Cup, Vietnam Masters, MLP Asia và toàn bộ lịch PPA Tour Asia.",
   },
   {
     slug: "ppa-beijing-open-2026-recap",
