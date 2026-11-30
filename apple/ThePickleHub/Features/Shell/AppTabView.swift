@@ -89,13 +89,13 @@ struct AppTabView: View {
 
     /// Landing tab when no launch argument overrides it: signed-in members
     /// land on the Feed, guests on Home.
-    static func defaultTab(sessionSignedIn: Bool) -> Tab {
+    nonisolated static func defaultTab(sessionSignedIn: Bool) -> Tab {
         sessionSignedIn ? .feed : .home
     }
 
     /// The tab to select when the shell first appears. An explicit
     /// `-startTab` launch argument wins over the session default.
-    static func initialTab(sessionSignedIn: Bool, launchArgument: Tab?) -> Tab {
+    nonisolated static func initialTab(sessionSignedIn: Bool, launchArgument: Tab?) -> Tab {
         launchArgument ?? defaultTab(sessionSignedIn: sessionSignedIn)
     }
 
@@ -105,7 +105,7 @@ struct AppTabView: View {
 
     /// Tab after an auth-state change: a sign-in flip selects the Feed, a
     /// sign-out flip selects Home, anything else keeps the current tab.
-    static func tabAfterAuthChange(wasSignedIn: Bool, isSignedIn: Bool, current: Tab) -> Tab {
+    nonisolated static func tabAfterAuthChange(wasSignedIn: Bool, isSignedIn: Bool, current: Tab) -> Tab {
         guard wasSignedIn != isSignedIn else { return current }
         return defaultTab(sessionSignedIn: isSignedIn)
     }
@@ -122,7 +122,7 @@ struct AppTabView: View {
 
     /// Shop-gate remap for a requested tab: Shop needs the gate on, and
     /// with the gate on the displaced Social and Tools live under More.
-    static func remappedLaunchTab(_ requested: Tab, shopEnabled: Bool) -> Tab {
+    nonisolated static func remappedLaunchTab(_ requested: Tab, shopEnabled: Bool) -> Tab {
         if requested == .shop && !shopEnabled { return .home }
         if shopEnabled && (requested == .social || requested == .tools) { return .more }
         if requested == .more && !shopEnabled { return .home }
