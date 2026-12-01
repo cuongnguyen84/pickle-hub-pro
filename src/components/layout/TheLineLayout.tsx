@@ -177,10 +177,15 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
     return VI_ENABLED_FIRST_SEGMENTS.has(seg);
   };
   const switchLanguage = (next: "en" | "vi") => {
-    if (next === language) return;
-    setLanguage(next);
     const cur = location.pathname;
-    if (!hasViTwin(cur)) return; // no localized twin → keep URL, flip state only
+    // Stored state can lag the route - comparing against it made the first click a silent no-op.
+    const routeLang = cur === "/vi" || cur.startsWith("/vi/") ? "vi" : "en";
+    if (next === routeLang) {
+      if (next !== language) setLanguage(next);
+      return;
+    }
+    setLanguage(next);
+    if (!hasViTwin(cur)) return; // no localized twin - keep URL, flip state only
     // EN-canonical form of the current path (strip the "/vi" prefix).
     let en = cur === "/vi" || cur === "/vi/"
       ? "/"
