@@ -148,6 +148,22 @@
     "element": "<ViLanguageWrapper><CreateByChat /></ViLanguageWrapper>"
   },
   {
+    "path": "/players",
+    "element": "<ProPlayersHub />"
+  },
+  {
+    "path": "/players/:slug",
+    "element": "<ProPlayerProfile />"
+  },
+  {
+    "path": "/vi/van-dong-vien",
+    "element": "<ViLanguageWrapper><ProPlayersHub lang=\"vi\" /></ViLanguageWrapper>"
+  },
+  {
+    "path": "/vi/van-dong-vien/:slug",
+    "element": "<ViLanguageWrapper><ProPlayerProfile lang=\"vi\" /></ViLanguageWrapper>"
+  },
+  {
     "path": "/match",
     "element": "<RequireAuth><MatchSubmitPage /></RequireAuth>"
   },
