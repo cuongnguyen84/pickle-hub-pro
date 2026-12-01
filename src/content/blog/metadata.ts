@@ -10,6 +10,24 @@ import type { BlogPostMetadata } from "./types";
  */
 export const blogMetadata: BlogPostMetadata[] = [
   {
+    "slug": "djoy-tour-2026-season-review",
+    "publishedDate": "2026-12-01",
+    "updatedDate": "2026-12-01",
+    "author": "The PickleHub Team",
+    "tags": [
+      "results",
+      "d-joy tour",
+      "vietnam masters",
+      "ly hoang nam",
+      "roos van reek"
+    ],
+    "ctaPath": "/live",
+    "ctaLabel": {
+      "en": "See live results on ThePickleHub",
+      "vi": "Xem kết quả trực tiếp trên ThePickleHub"
+    }
+  },
+  {
     "slug": "worlds-2026-by-the-numbers",
     "publishedDate": "2026-11-30",
     "updatedDate": "2026-11-30",
