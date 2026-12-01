@@ -34,6 +34,8 @@ const LABELS: Record<
     faq: string;
     wprRank: string;
     wprPoints: string;
+    duprSingles: string;
+    duprDoubles: string;
     asOf: string;
     tripleCrowns: string;
     turnedPro: string;
@@ -59,6 +61,8 @@ const LABELS: Record<
     faq: "FAQ",
     wprRank: "WPR rank",
     wprPoints: "WPR points",
+    duprSingles: "DUPR singles",
+    duprDoubles: "DUPR doubles",
     asOf: "as of",
     tripleCrowns: "Career triple crowns",
     turnedPro: "Turned pro",
@@ -83,6 +87,8 @@ const LABELS: Record<
     faq: "Hỏi đáp",
     wprRank: "Hạng WPR",
     wprPoints: "Điểm WPR",
+    duprSingles: "DUPR đơn",
+    duprDoubles: "DUPR đôi",
     asOf: "tính đến",
     tripleCrowns: "Cú ăn ba sự nghiệp",
     turnedPro: "Chuyển chuyên nghiệp",
@@ -212,7 +218,7 @@ export default function ProPlayerProfile({ lang = "en" }: { lang?: Lang }) {
                 {profile.nextEvent.dates[lang]}
               </span>
             </div>
-            <div className="mt-8 grid max-w-2xl grid-cols-2 divide-x divide-white/10 rounded-2xl bg-white/5 ring-1 ring-white/10 backdrop-blur md:grid-cols-4">
+            <div className="mt-8 grid max-w-2xl grid-cols-2 divide-x divide-white/10 rounded-2xl bg-white/5 ring-1 ring-white/10 backdrop-blur md:grid-cols-3">
               <StatCell label={t.wprRank} value={`#${profile.wprRank}`} />
               <StatCell
                 label={t.wprPoints}
@@ -221,7 +227,16 @@ export default function ProPlayerProfile({ lang = "en" }: { lang?: Lang }) {
               />
               <StatCell label={t.tripleCrowns} value={String(profile.tripleCrowns)} />
               <StatCell label={t.turnedPro} value={String(profile.turnedPro)} />
+              {profile.dupr ? (
+                <>
+                  <StatCell label={t.duprSingles} value={profile.dupr.singles} />
+                  <StatCell label={t.duprDoubles} value={profile.dupr.doubles} />
+                </>
+              ) : null}
             </div>
+            {profile.dupr ? (
+              <p className="mt-3 text-xs text-slate-400">{profile.dupr.note[lang]}</p>
+            ) : null}
           </div>
           <img
             src={profile.heroImage}

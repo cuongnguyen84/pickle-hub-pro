@@ -98,6 +98,8 @@ export async function renderPlayerProfile(
       ? {
           rank: "Hạng WPR",
           points: "Điểm WPR",
+          duprSingles: "DUPR đơn",
+          duprDoubles: "DUPR đôi",
           asOf: "tính đến",
           crowns: "Cú ăn ba sự nghiệp",
           pro: "Chuyển chuyên nghiệp",
@@ -109,6 +111,8 @@ export async function renderPlayerProfile(
       : {
           rank: "WPR rank",
           points: "WPR points",
+          duprSingles: "DUPR singles",
+          duprDoubles: "DUPR doubles",
           asOf: "as of",
           crowns: "Career triple crowns",
           pro: "Turned pro",
@@ -117,6 +121,12 @@ export async function renderPlayerProfile(
           faq: "FAQ",
           next: "Next event",
         };
+
+  const duprHtml = profile.dupr
+    ? `<li>${esc(labels.duprSingles)}: ${esc(profile.dupr.singles)}</li>
+<li>${esc(labels.duprDoubles)}: ${esc(profile.dupr.doubles)}</li>`
+    : "";
+  const duprNoteHtml = profile.dupr ? `<p>${esc(profile.dupr.note[lang])}</p>` : "";
 
   const newsBase = lang === "vi" ? `${siteUrl}/vi/news/` : `${siteUrl}/news/`;
   const newsHtml =
@@ -139,8 +149,10 @@ ${news
 <li>${esc(labels.points)}: ${esc(profile.wprPoints)} (${esc(labels.asOf)} ${esc(profile.wprAsOf[lang])})</li>
 <li>${esc(labels.crowns)}: ${profile.tripleCrowns}</li>
 <li>${esc(labels.pro)}: ${profile.turnedPro}</li>
+${duprHtml}
 <li>${esc(labels.next)}: ${esc(profile.nextEvent.name)} - ${esc(profile.nextEvent.dates[lang])}, ${esc(profile.nextEvent.location[lang])}</li>
 </ul>
+${duprNoteHtml}
 <img src="${siteUrl}${profile.heroImage}" alt="${esc(profile.heroAlt[lang])}" width="1536" height="1024">
 ${profile.bio[lang].map((p) => `<p>${esc(p)}</p>`).join("\n")}
 <h2>${esc(labels.titles)}</h2>
