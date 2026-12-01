@@ -25,7 +25,17 @@ export const blogMetadata: BlogPostMetadata[] = [
     "ctaLabel": {
       "en": "See live results on ThePickleHub",
       "vi": "Xem kết quả trực tiếp trên ThePickleHub"
-    }
+    },
+    "heroImage": {
+      "src": "/images/blog/djoy-tour-2026-season-review-hero.webp",
+      "alt": "Players celebrate a point on centre court during the Vietnam Masters 2026 finals at D-Joy Pickleball South Saigon, with the official D-Joy logo"
+    },
+    "titleEn": "D-Joy Tour 2026 Season in Review: Nam Takes the Masters, Huynh Tops the Race",
+    "titleVi": "D-Joy 2026 khép lại: Lý Hoàng Nam vô địch, Phúc Huỳnh số 1 mùa giải và những con số đáng nhớ",
+    "metaTitleEn": "D-Joy Tour 2026 Season Review: Nam Wins, Huynh Tops Race",
+    "metaTitleVi": "Tổng kết mùa D-Joy 2026: Hoàng Nam vô địch Masters",
+    "metaDescriptionEn": "The D-Joy Tour 2026 season closed at the Vietnam Masters: Ly Hoang Nam won men's singles, Phuc Huynh kept the season No. 1, Van Reek topped two tables.",
+    "metaDescriptionVi": "Mùa D-Joy Tour 2026 khép lại tại Vietnam Masters: Hoàng Nam vô địch đơn nam, Huỳnh giữ số 1 mùa, Van Reek đứng đầu 2 bảng đôi."
   },
   {
     "slug": "worlds-2026-by-the-numbers",
