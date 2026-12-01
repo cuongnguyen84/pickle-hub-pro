@@ -26,6 +26,11 @@ export interface PlayerProfile {
   wprRank: number;
   wprPoints: string;
   wprAsOf: LocalizedText;
+  dupr?: {
+    singles: string;
+    doubles: string;
+    note: LocalizedText;
+  };
   turnedPro: number;
   heightCm: number;
   plays: LocalizedText;
@@ -78,6 +83,14 @@ export const ANNA_LEIGH_WATERS: PlayerProfile = {
   wprAsOf: {
     en: "December 1, 2026",
     vi: "Ngày 1 tháng 12 năm 2026",
+  },
+  dupr: {
+    singles: "6.704",
+    doubles: "6.999",
+    note: {
+      en: "DUPR ratings from the dupr.com rankings, read Dec 1, 2026.",
+      vi: "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 1 tháng 12 năm 2026.",
+    },
   },
   turnedPro: 2019,
   heightCm: 167,
