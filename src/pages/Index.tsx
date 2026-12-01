@@ -790,7 +790,8 @@ const Index = () => {
                     <h3>01 / Báo chí thật</h3>
                     <p>
                       Tường thuật trận đấu, chân dung vận động viên, phân tích — viết bởi phóng viên{" "}
-                      <em>có mặt tại sân.</em> Không tổng hợp. No AI slop.
+                      <em>có mặt tại sân.</em> Không tổng hợp. No AI slop.{" "}
+                      <Link to="/vi/van-dong-vien">Hồ sơ vận động viên chuyên nghiệp →</Link>
                     </p>
                   </div>
                   <div className="item">
@@ -830,7 +831,8 @@ const Index = () => {
                     <h3>01 / Real journalism</h3>
                     <p>
                       Match reports, player features, and analysis written by reporters who were{" "}
-                      <em>at the court.</em> No aggregation. No AI slop.
+                      <em>at the court.</em> No aggregation. No AI slop.{" "}
+                      <Link to="/players">Pro player profiles →</Link>
                     </p>
                   </div>
                   <div className="item">

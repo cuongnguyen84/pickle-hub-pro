@@ -14,7 +14,7 @@ import { UnifiedNotificationBell } from "@/components/social/notifications";
 import { ConnectDuprBanner } from "@/components/dupr/ConnectDuprBanner";
 import { HeaderDuprBadge } from "@/components/dupr/HeaderDuprBadge";
 import { supabase } from "@/integrations/supabase/client";
-import { NAV_ITEMS, type Active } from "./navItems";
+import { NAV_ITEMS, type Active, type NavLeaf } from "./navItems";
 import { editorialHomeHref } from "@/lib/home-feed-redirect";
 import "@/styles/the-line.css";
 
@@ -50,6 +50,9 @@ const STORAGE_KEY = "tl-theme-mode";
  */
 const localizedPath = (path: string, language: "vi" | "en"): string =>
   language === "vi" ? `/vi${path}` : path;
+
+const navPath = (leaf: NavLeaf, language: "vi" | "en"): string =>
+  language === "vi" && leaf.toVi ? leaf.toVi : localizedPath(leaf.to, language);
 
 /**
  * UX-08 — deep-link back fallback. A fresh tab landing directly on a
@@ -537,7 +540,7 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
               return (
                 <Link
                   key={item.key}
-                  to={localizedPath(item.to, language)}
+                  to={navPath(item, language)}
                   className={active === item.key ? "active" : ""}
                 >
                   {label}
@@ -583,7 +586,7 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
                       <Link
                         key={child.key}
                         role="menuitem"
-                        to={localizedPath(child.to, language)}
+                        to={navPath(child, language)}
                         className={active === child.key ? "active" : ""}
                         onClick={() => setOpenNavKey(null)}
                       >
@@ -909,7 +912,7 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
                   return (
                     <Link
                       key={item.key}
-                      to={localizedPath(item.to, language)}
+                      to={navPath(item, language)}
                       onClick={() => setMenuOpen(false)}
                       className={active === item.key ? "active" : ""}
                     >
@@ -928,7 +931,7 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
                     {item.children.map((child) => (
                       <Link
                         key={child.key}
-                        to={localizedPath(child.to, language)}
+                        to={navPath(child, language)}
                         onClick={() => setMenuOpen(false)}
                         className={active === child.key ? "active tl-drawer-nav-child" : "tl-drawer-nav-child"}
                       >
@@ -1086,6 +1089,7 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
               <ul>
                 <li><Link to={language === "vi" ? "/vi/blog" : "/blog"}>{language === "vi" ? "Bài viết" : "Stories"}</Link></li>
                 <li><Link to={localizedPath("/news", language)}>{language === "vi" ? "Tin tức" : "News"}</Link></li>
+                <li><Link to={language === "vi" ? "/vi/van-dong-vien" : "/players"}>{language === "vi" ? "Hồ sơ vận động viên" : "Player profiles"}</Link></li>
               </ul>
             </div>
             {/* Chân trang là chỗ người mua đến sau khi cuộn hết một trang sản

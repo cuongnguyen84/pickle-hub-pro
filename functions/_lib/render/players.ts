@@ -27,7 +27,8 @@ function hubCanonical(siteUrl: string, lang: Lang): string {
 export function renderPlayersHub(siteUrl: string, _rawPath: string, lang: Lang): Response {
   const c = PLAYERS_HUB_COPY;
   const canonical = hubCanonical(siteUrl, lang);
-  const cards = PLAYER_INDEX.map((entry) => {
+  const visibleIndex = lang === "vi" ? PLAYER_INDEX.filter((e) => e.hasVi) : PLAYER_INDEX;
+  const cards = visibleIndex.map((entry) => {
     const name = lang === "vi" && entry.nameVi ? entry.nameVi : entry.name;
     if (entry.status === "live") {
       const href = `${siteUrl}${playerProfilePath(entry.slug, lang)}`;
@@ -50,7 +51,7 @@ export function renderPlayersHub(siteUrl: string, _rawPath: string, lang: Lang):
         name: c.h1[lang],
         url: canonical,
         inLanguage: lang,
-        itemListElement: PLAYER_INDEX.filter((e) => e.status === "live").map((e, i) => ({
+        itemListElement: visibleIndex.filter((e) => e.status === "live").map((e, i) => ({
           "@type": "ListItem",
           position: i + 1,
           name: e.name,
@@ -79,7 +80,7 @@ export async function renderPlayerProfile(
   slug: string,
 ): Promise<Response | null> {
   const profile = getPlayerProfile(slug);
-  if (!profile) return null;
+  if (!profile || (lang === "vi" && !profile.hasVi)) return null;
   const canonical = `${siteUrl}${playerProfilePath(profile.slug, lang)}`;
   const enUrl = `${siteUrl}${playerProfilePath(profile.slug, "en")}`;
   const viUrl = `${siteUrl}${playerProfilePath(profile.slug, "vi")}`;
@@ -122,11 +123,44 @@ export async function renderPlayerProfile(
           next: "Next event",
         };
 
-  const duprHtml = profile.dupr
-    ? `<li>${esc(labels.duprSingles)}: ${esc(profile.dupr.singles)}</li>
-<li>${esc(labels.duprDoubles)}: ${esc(profile.dupr.doubles)}</li>`
-    : "";
+  const factLines: string[] = [];
+  if (
+    profile.wprRank !== undefined &&
+    profile.wprPoints !== undefined &&
+    profile.wprAsOf
+  ) {
+    factLines.push(
+      `<li>${esc(labels.rank)}: #${esc(String(profile.wprRank))}</li>`,
+      `<li>${esc(labels.points)}: ${esc(profile.wprPoints)} (${esc(labels.asOf)} ${esc(profile.wprAsOf[lang])})</li>`,
+    );
+  }
+  if (profile.tripleCrowns !== undefined) {
+    factLines.push(`<li>${esc(labels.crowns)}: ${esc(String(profile.tripleCrowns))}</li>`);
+  }
+  if (profile.turnedPro !== undefined) {
+    factLines.push(`<li>${esc(labels.pro)}: ${esc(String(profile.turnedPro))}</li>`);
+  }
+  for (const stat of profile.extraStats ?? []) {
+    factLines.push(
+      `<li>${esc(stat.label[lang])}: ${esc(stat.value[lang])}${stat.sub ? ` (${esc(stat.sub[lang])})` : ""}</li>`,
+    );
+  }
+  if (profile.dupr?.singles !== undefined) {
+    factLines.push(`<li>${esc(labels.duprSingles)}: ${esc(profile.dupr.singles)}</li>`);
+  }
+  if (profile.dupr?.doubles !== undefined) {
+    factLines.push(`<li>${esc(labels.duprDoubles)}: ${esc(profile.dupr.doubles)}</li>`);
+  }
+  if (profile.nextEvent) {
+    factLines.push(
+      `<li>${esc(labels.next)}: ${esc(profile.nextEvent.name)} - ${esc(profile.nextEvent.dates[lang])}, ${esc(profile.nextEvent.location[lang])}</li>`,
+    );
+  }
   const duprNoteHtml = profile.dupr ? `<p>${esc(profile.dupr.note[lang])}</p>` : "";
+  const heroImgHtml =
+    profile.heroImage && profile.heroAlt
+      ? `<img src="${siteUrl}${profile.heroImage}" alt="${esc(profile.heroAlt[lang])}" width="1536" height="1024">`
+      : "";
 
   const newsBase = lang === "vi" ? `${siteUrl}/vi/news/` : `${siteUrl}/news/`;
   const newsHtml =
@@ -143,17 +177,12 @@ ${news
 </ul>`;
 
   const bodyContent = `<h1>${esc(profile.name)}</h1>
-<p>${esc(profile.tourLabel)} - ${esc(labels.rank)} #${profile.wprRank} - ${esc(profile.country[lang])}</p>
+<p>${esc(profile.tourLabel)}${profile.wprRank !== undefined ? ` - ${esc(labels.rank)} #${profile.wprRank}` : ""} - ${esc(profile.country[lang])}</p>
 <ul>
-<li>${esc(labels.rank)}: #${profile.wprRank}</li>
-<li>${esc(labels.points)}: ${esc(profile.wprPoints)} (${esc(labels.asOf)} ${esc(profile.wprAsOf[lang])})</li>
-<li>${esc(labels.crowns)}: ${profile.tripleCrowns}</li>
-<li>${esc(labels.pro)}: ${profile.turnedPro}</li>
-${duprHtml}
-<li>${esc(labels.next)}: ${esc(profile.nextEvent.name)} - ${esc(profile.nextEvent.dates[lang])}, ${esc(profile.nextEvent.location[lang])}</li>
+${factLines.join("\n")}
 </ul>
 ${duprNoteHtml}
-<img src="${siteUrl}${profile.heroImage}" alt="${esc(profile.heroAlt[lang])}" width="1536" height="1024">
+${heroImgHtml}
 ${profile.bio[lang].map((p) => `<p>${esc(p)}</p>`).join("\n")}
 <h2>${esc(labels.titles)}</h2>
 <ol>
@@ -177,9 +206,12 @@ ${profile.faq[lang]
       url: canonical,
       siteUrl,
       lang,
-      image: `${siteUrl}${profile.heroImage}`,
+      ...(profile.heroImage ? { image: `${siteUrl}${profile.heroImage}` } : {}),
       omitAutoHeader: true,
-      extraMeta: bilingualHreflang(enUrl, viUrl),
+      extraMeta: profile.hasVi
+        ? bilingualHreflang(enUrl, viUrl)
+        : `<link rel="alternate" hreflang="en" href="${enUrl}"/>
+<link rel="alternate" hreflang="x-default" href="${enUrl}"/>`,
       jsonLd: {
         "@context": "https://schema.org",
         "@graph": [
@@ -188,10 +220,18 @@ ${profile.faq[lang]
             "@id": `${canonical}#person`,
             name: profile.name,
             nationality: { "@type": "Country", name: profile.country.en },
-            birthDate: profile.birthDateISO,
-            height: { "@type": "QuantitativeValue", value: profile.heightCm, unitCode: "CMT" },
+            ...(profile.birthDateISO ? { birthDate: profile.birthDateISO } : {}),
+            ...(profile.heightCm !== undefined
+              ? {
+                  height: {
+                    "@type": "QuantitativeValue",
+                    value: profile.heightCm,
+                    unitCode: "CMT",
+                  },
+                }
+              : {}),
             url: canonical,
-            image: `${siteUrl}${profile.heroImage}`,
+            ...(profile.heroImage ? { image: `${siteUrl}${profile.heroImage}` } : {}),
           },
           {
             "@type": "FAQPage",

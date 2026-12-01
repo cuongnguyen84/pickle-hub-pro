@@ -8,21 +8,22 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { searchPlayers } from "@/content/players/player-search";
 import {
-  ANNA_LEIGH_WATERS,
   PLAYER_INDEX,
   PLAYERS_HUB_COPY,
+  getPlayerProfile,
   playerProfilePath,
 } from "@/content/players/players";
 
 /**
- * Pro player profiles hub - trial (SEO expansion round 2, 2026-12-01).
- * Lists the one live profile plus frames for the nine profiles that
- * follow once their data passes the fact gate.
+ * Pro player profiles hub (SEO expansion round 2, 2026-12-01).
+ * Lists all ten live profiles; the Vietnamese hub lists only the
+ * profiles that have a real Vietnamese version (hasVi).
  */
 export default function ProPlayersHub({ lang = "en" }: { lang?: "en" | "vi" }) {
   const c = PLAYERS_HUB_COPY;
   const [query, setQuery] = useState("");
-  const filteredPlayers = searchPlayers(PLAYER_INDEX, query, lang);
+  const visibleIndex = lang === "vi" ? PLAYER_INDEX.filter((entry) => entry.hasVi) : PLAYER_INDEX;
+  const filteredPlayers = searchPlayers(visibleIndex, query, lang);
   const hasQuery = query.length > 0;
 
   return (
@@ -77,15 +78,18 @@ export default function ProPlayersHub({ lang = "en" }: { lang?: "en" | "vi" }) {
             {filteredPlayers.map((entry) => {
               const displayName = lang === "vi" && entry.nameVi ? entry.nameVi : entry.name;
               if (entry.status === "live") {
+                const profile = getPlayerProfile(entry.slug);
                 return (
                   <Link key={entry.slug} to={playerProfilePath(entry.slug, lang)} className="group">
                     <Card className="h-full overflow-hidden transition-shadow group-hover:shadow-md">
-                      <img
-                        src={ANNA_LEIGH_WATERS.heroImage768}
-                        alt={ANNA_LEIGH_WATERS.heroAlt[lang]}
-                        className="aspect-[3/2] w-full object-cover"
-                        loading="lazy"
-                      />
+                      {profile?.heroImage768 && profile.heroAlt ? (
+                        <img
+                          src={profile.heroImage768}
+                          alt={profile.heroAlt[lang]}
+                          className="aspect-[3/2] w-full object-cover"
+                          loading="lazy"
+                        />
+                      ) : null}
                       <CardContent className="p-4">
                         <div className="flex items-center justify-between gap-2">
                           <div className="font-semibold leading-snug">{displayName}</div>
@@ -94,7 +98,7 @@ export default function ProPlayersHub({ lang = "en" }: { lang?: "en" | "vi" }) {
                           </Badge>
                         </div>
                         <div className="mt-1 text-sm text-muted-foreground">
-                          {ANNA_LEIGH_WATERS.tourLabel} · {c.viewProfile[lang]}
+                          {profile ? `${profile.tourLabel} · ${c.viewProfile[lang]}` : c.viewProfile[lang]}
                         </div>
                       </CardContent>
                     </Card>
