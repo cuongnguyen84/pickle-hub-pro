@@ -162,7 +162,7 @@ export default function ProPlayerProfile({ lang = "en" }: { lang?: Lang }) {
   const t = LABELS[lang];
   const news = usePlayerNews(profile, lang);
 
-  if (!profile) {
+  if (!profile || (lang === "vi" && !profile.hasVi)) {
     return (
       <TheLineLayout title={t.comingSoonTitle} description={t.comingSoonBody} noindex>
         <div className="tl-shell py-16 text-center">
@@ -178,14 +178,22 @@ export default function ProPlayerProfile({ lang = "en" }: { lang?: Lang }) {
     );
   }
 
-  const facts: [string, string][] = [
-    [t.country, profile.country[lang]],
-    [t.born, profile.born[lang]],
-    [t.height, `${profile.heightCm} ${t.cm}`],
-    [t.plays, profile.plays[lang]],
-    [t.resides, profile.residence[lang]],
-    [t.tour, profile.tourLabel],
-  ];
+  const facts: [string, string][] = [[t.country, profile.country[lang]]];
+
+  if (profile.born) {
+    facts.push([t.born, profile.born[lang]]);
+  }
+  if (profile.heightCm !== undefined) {
+    facts.push([t.height, `${profile.heightCm} ${t.cm}`]);
+  }
+  if (profile.plays) {
+    facts.push([t.plays, profile.plays[lang]]);
+  }
+  if (profile.residence) {
+    facts.push([t.resides, profile.residence[lang]]);
+  }
+
+  facts.push([t.tour, profile.tourLabel]);
 
   return (
     <TheLineLayout title={profile.meta[lang].title} description={profile.meta[lang].description}>
@@ -193,59 +201,104 @@ export default function ProPlayerProfile({ lang = "en" }: { lang?: Lang }) {
 
       {/* Hero - dark gradient, stat strip, achievement + next-event badges */}
       <section className="bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950">
-        <div className="tl-shell grid items-center gap-8 py-10 md:grid-cols-[1fr_auto] md:py-14">
+        <div
+          className={`tl-shell grid items-center gap-8 py-10${profile.heroImage && profile.heroImage768 && profile.heroAlt ? " md:grid-cols-[1fr_auto]" : ""} md:py-14`}
+        >
           <div>
             <div className="flex flex-wrap items-center gap-2">
               <Badge className="bg-emerald-500 text-emerald-950 hover:bg-emerald-500">
                 {profile.tourLabel}
               </Badge>
-              <Badge variant="outline" className="border-white/30 text-white">
-                {t.wprRank} #{profile.wprRank}
-              </Badge>
-              <span className="inline-flex items-center gap-1 text-sm text-slate-300">
-                <MapPin className="h-4 w-4" /> {profile.residence[lang]}
-              </span>
+              {profile.wprRank !== undefined ? (
+                <Badge variant="outline" className="border-white/30 text-white">
+                  {t.wprRank} #{profile.wprRank}
+                </Badge>
+              ) : null}
+              {profile.residence ? (
+                <span className="inline-flex items-center gap-1 text-sm text-slate-300">
+                  <MapPin className="h-4 w-4" /> {profile.residence[lang]}
+                </span>
+              ) : null}
             </div>
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-white md:text-6xl">
               {profile.name}
             </h1>
             <div className="mt-4 flex flex-wrap gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-sm text-amber-300">
-                <Trophy className="h-4 w-4" /> {profile.tripleCrowns} {t.tripleCrowns.toLowerCase()}
-              </span>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-sm text-slate-100">
-                <CalendarDays className="h-4 w-4" /> {t.nextEvent}: {profile.nextEvent.name} -{" "}
-                {profile.nextEvent.dates[lang]}
-              </span>
-            </div>
-            <div className="mt-8 grid max-w-2xl grid-cols-2 divide-x divide-white/10 rounded-2xl bg-white/5 ring-1 ring-white/10 backdrop-blur md:grid-cols-3">
-              <StatCell label={t.wprRank} value={`#${profile.wprRank}`} />
-              <StatCell
-                label={t.wprPoints}
-                value={profile.wprPoints}
-                sub={`${t.asOf} ${profile.wprAsOf[lang]}`}
-              />
-              <StatCell label={t.tripleCrowns} value={String(profile.tripleCrowns)} />
-              <StatCell label={t.turnedPro} value={String(profile.turnedPro)} />
-              {profile.dupr ? (
-                <>
-                  <StatCell label={t.duprSingles} value={profile.dupr.singles} />
-                  <StatCell label={t.duprDoubles} value={profile.dupr.doubles} />
-                </>
+              {profile.tripleCrowns !== undefined ? (
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-sm text-amber-300">
+                  <Trophy className="h-4 w-4" /> {profile.tripleCrowns} {t.tripleCrowns.toLowerCase()}
+                </span>
+              ) : null}
+              {profile.nextEvent ? (
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-sm text-slate-100">
+                  <CalendarDays className="h-4 w-4" /> {t.nextEvent}: {profile.nextEvent.name} -{" "}
+                  {profile.nextEvent.dates[lang]}
+                </span>
               ) : null}
             </div>
+            {(() => {
+              const cells = [
+                profile.wprRank !== undefined ? (
+                  <StatCell key="wpr-rank" label={t.wprRank} value={`#${profile.wprRank}`} />
+                ) : null,
+                profile.wprPoints !== undefined && profile.wprAsOf !== undefined ? (
+                  <StatCell
+                    key="wpr-points"
+                    label={t.wprPoints}
+                    value={profile.wprPoints}
+                    sub={`${t.asOf} ${profile.wprAsOf[lang]}`}
+                  />
+                ) : null,
+                profile.tripleCrowns !== undefined ? (
+                  <StatCell
+                    key="triple-crowns"
+                    label={t.tripleCrowns}
+                    value={String(profile.tripleCrowns)}
+                  />
+                ) : null,
+                profile.turnedPro !== undefined ? (
+                  <StatCell
+                    key="turned-pro"
+                    label={t.turnedPro}
+                    value={String(profile.turnedPro)}
+                  />
+                ) : null,
+                ...(profile.extraStats?.map((stat, index) => (
+                  <StatCell
+                    key={`extra-stat-${index}`}
+                    label={stat.label[lang]}
+                    value={stat.value[lang]}
+                    sub={stat.sub?.[lang]}
+                  />
+                )) ?? []),
+                profile.dupr?.singles !== undefined ? (
+                  <StatCell key="dupr-singles" label={t.duprSingles} value={profile.dupr.singles} />
+                ) : null,
+                profile.dupr?.doubles !== undefined ? (
+                  <StatCell key="dupr-doubles" label={t.duprDoubles} value={profile.dupr.doubles} />
+                ) : null,
+              ].filter((cell) => cell !== null);
+
+              return cells.length > 0 ? (
+                <div className="mt-8 grid max-w-2xl grid-cols-2 divide-x divide-white/10 rounded-2xl bg-white/5 ring-1 ring-white/10 backdrop-blur md:grid-cols-3">
+                  {cells}
+                </div>
+              ) : null;
+            })()}
             {profile.dupr ? (
               <p className="mt-3 text-xs text-slate-400">{profile.dupr.note[lang]}</p>
             ) : null}
           </div>
-          <img
-            src={profile.heroImage}
-            srcSet={`${profile.heroImage768} 768w, ${profile.heroImage} 1536w`}
-            sizes="(max-width: 768px) 100vw, 420px"
-            alt={profile.heroAlt[lang]}
-            className="mx-auto w-full max-w-md rounded-2xl object-cover shadow-2xl ring-1 ring-white/20 md:w-[420px]"
-            loading="eager"
-          />
+          {profile.heroImage && profile.heroImage768 && profile.heroAlt ? (
+            <img
+              src={profile.heroImage}
+              srcSet={`${profile.heroImage768} 768w, ${profile.heroImage} 1536w`}
+              sizes="(max-width: 768px) 100vw, 420px"
+              alt={profile.heroAlt[lang]}
+              className="mx-auto w-full max-w-md rounded-2xl object-cover shadow-2xl ring-1 ring-white/20 md:w-[420px]"
+              loading="eager"
+            />
+          ) : null}
         </div>
       </section>
 

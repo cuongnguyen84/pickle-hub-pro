@@ -1,3 +1,4 @@
+// v178 (2026-12-01): player-profiles cluster scaled from 1 to 10 profiles (9 new: Johns, Quang Duong, Ly Hoang Nam, Phuc Huynh with VI; Bright, Tardio, Staksrud, H. Johnson, Haworth EN-only); hub lists all live profiles and the VI hub lists only hasVi profiles; bump so hub and profile SSR re-render instead of serving the v177 trial shell.
 // v177 (2026-12-01): DUPR ratings (public dupr.com rankings values, read 2026-12-01) added to the Waters profile SSR facts; bump so the profile re-renders instead of serving the v176-cached shell.
 // v172 (2026-11-30): static copy layer for the Hanoi and Ho Chi Minh City venue hubs (SEO package D) - new meta, district overview, featured courts and FAQ on /san/khu-vuc/ha-noi and /san/khu-vuc/tp-hcm (EN + VI); cached v171 HTML has only the dynamic hub shell.
 // v171 (2026-11-30): new /tools/round-robin landing (SEO package B) + round robin links on the /tools hub, Quick Tables page and the round robin guide post; cached v170 HTML has no route entry for the new page.
@@ -14,5 +15,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v177:${human ? "human:" : ""}${pathname}`;
+  return `pr:v178:${human ? "human:" : ""}${pathname}`;
 }
