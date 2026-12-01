@@ -62,8 +62,6 @@ final class FeedViewModel {
         viewedTracker.markViewed(item)
     }
 
-    /// Called as the last few rows appear; fetches the next RPC page once.
-    @MainActor
     /// Pagination entry point for the feed's bottom sentinel: the
     /// timeline is a plain VStack (see FeedView), so the "near the end"
     /// signal is the sentinel appearing, not a row's task firing.
@@ -72,6 +70,7 @@ final class FeedViewModel {
         await loadMoreIfNeeded(currentItem: last)
     }
 
+    /// Fetches the next RPC page when `item` sits in the last few rows.
     func loadMoreIfNeeded(currentItem item: FeedItem) async {
         guard !isLoadingMore, !reachedEnd, phase == .loaded else { return }
         let threshold = items.index(items.endIndex, offsetBy: -5, limitedBy: items.startIndex) ?? items.startIndex
