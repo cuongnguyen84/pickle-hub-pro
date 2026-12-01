@@ -122,6 +122,8 @@ const SellerOrderDetail = lazyRetry(() => import("./pages/shop/SellerOrderDetail
 const Tools = lazyRetry(() => import("./pages/Tools"));
 const CreateByChat = lazyRetry(() => import("./pages/CreateByChat"));
 const RoundRobin = lazyRetry(() => import("./pages/RoundRobin"));
+const ProPlayersHub = lazyRetry(() => import("./pages/ProPlayersHub"));
+const ProPlayerProfile = lazyRetry(() => import("./pages/ProPlayerProfile"));
 const QuickTables = lazyRetry(() => import("./pages/QuickTables"));
 const QuickTableSetup = lazyRetry(() => import("./pages/QuickTableSetup"));
 const QuickTableChat = lazyRetry(() => import("./pages/QuickTableChat"));
@@ -836,6 +838,10 @@ const App = () => (
                     {/* Round robin generator landing (package B, 2026-11-30) - EN only, no /vi twin, same intentional absence pattern as create-by-chat on the VI side. */}
                     <Route path="/tools/round-robin" element={<RoundRobin />} />
                     <Route path="/vi/tools/tao-giai-bang-chat" element={<ViLanguageWrapper><CreateByChat /></ViLanguageWrapper>} />
+                    <Route path="/players" element={<ProPlayersHub />} />
+                    <Route path="/players/:slug" element={<ProPlayerProfile />} />
+                    <Route path="/vi/van-dong-vien" element={<ViLanguageWrapper><ProPlayersHub lang="vi" /></ViLanguageWrapper>} />
+                    <Route path="/vi/van-dong-vien/:slug" element={<ViLanguageWrapper><ProPlayerProfile lang="vi" /></ViLanguageWrapper>} />
                     <Route path="/match" element={<RequireAuth><MatchSubmitPage /></RequireAuth>} />
                     <Route path="/match/new" element={<RequireAuth><MatchNewPage /></RequireAuth>} />
                     <Route path="/match/confirm" element={<RequireAuth><MatchConfirm /></RequireAuth>} />
