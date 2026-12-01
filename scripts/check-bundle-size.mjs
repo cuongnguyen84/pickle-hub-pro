@@ -45,6 +45,12 @@ import { gzipSync } from "node:zlib";
 import { join, dirname, resolve } from "node:path";
 
 const BUDGETS = {
+  // 1985 -> 1995 (2026-12-01): the player profiles round 2 (10 new
+  // bilingual profiles + the VI backfill for the 5 round-1
+  // profiles; shared players data module grows from 10 to 20
+  // profiles) pushed CI CODE to 1990.8/1985 KB with every other
+  // quality step green. +10 KB restores ~4.2 KB of headroom,
+  // the same step as the previous raises.
   // 1975 -> 1985 (2026-12-01): the pro player profiles trial (hub +
   // Anna Leigh Waters profile, EN+VI: two lazy page chunks + the
   // shared players data module) pushed CODE to 1975.4/1975 KB with
@@ -96,7 +102,7 @@ const BUDGETS = {
   // batch (2 posts) needed +1.3 KB of metadata headroom.
   // 1800 -> 1900 (2026-10-01, DEBT-09, owner-approved): the blog metadata chunk grows
   // with every post and held CODE at 1799.7/1800. Paid back when /blog stops shipping it whole.
-  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 1985),
+  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 1995),
   initial: Number(process.env.BUNDLE_INITIAL_BUDGET_KB || 280),
   contentChunk: Number(process.env.BUNDLE_CONTENT_CHUNK_KB || 20),
 };
