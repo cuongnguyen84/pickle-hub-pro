@@ -1,4 +1,4 @@
-// v173 (2026-11-30): round robin guide post corrected - Quick Tables organizing takes a free account (3-tournament free quota) and rotating partners is a manual format, not a Quick Tables mode; cached v172 HTML still carries the two superseded claims.
+// v174 (2026-12-01): new D-Joy Tour 2026 season review blog post (EN+VI) added; bump so the new post and refreshed listing surfaces render fresh instead of serving v173-cached shells.
 // v172 (2026-11-30): static copy layer for the Hanoi and Ho Chi Minh City venue hubs (SEO package D) - new meta, district overview, featured courts and FAQ on /san/khu-vuc/ha-noi and /san/khu-vuc/tp-hcm (EN + VI); cached v171 HTML has only the dynamic hub shell.
 // v171 (2026-11-30): new /tools/round-robin landing (SEO package B) + round robin links on the /tools hub, Quick Tables page and the round robin guide post; cached v170 HTML has no route entry for the new page.
 // v168 (2026-11-30): Vietnam pickleball tournament calendar 2026 blog refresh - December dates (National Games Dec 5-9, APP Asia HCMC Open, VTV Cup, MLP Asia Finals), Vietnam Masters closed Nov 29; cached v167 HTML still shows the September calendar.
@@ -14,5 +14,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v173:${human ? "human:" : ""}${pathname}`;
+  return `pr:v174:${human ? "human:" : ""}${pathname}`;
 }
