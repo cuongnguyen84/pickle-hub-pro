@@ -49,7 +49,7 @@ describe('public editorial HTML', () => {
     expect(html).toContain('/blog/pickleball-world-cup-2026-da-nang-from-the-stands');
     const body = await renderEnBlogBody('vietnam-pickleball-tournament-calendar-2026', site);
     expect(body).toContain('/authors/cuong-nguyen');
-    expect(body).toContain('2026-09-14');
+    expect(body).toContain('2026-11-30');
   });
   it('preloads the homepage and English blog heroes, and skips pages with no known hero', () => {
     const home = lcpPreloadTag('/');

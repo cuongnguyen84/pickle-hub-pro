@@ -10,6 +10,34 @@ import type { BlogPostMetadata } from "./types";
  */
 export const blogMetadata: BlogPostMetadata[] = [
   {
+    "slug": "worlds-2026-by-the-numbers",
+    "publishedDate": "2026-11-30",
+    "updatedDate": "2026-11-30",
+    "author": "The PickleHub Team",
+    "tags": [
+      "results",
+      "ppa tour",
+      "world championships",
+      "anna leigh waters",
+      "tama shimabukuro"
+    ],
+    "ctaPath": "/live",
+    "ctaLabel": {
+      "en": "See live results on ThePickleHub",
+      "vi": "Xem kết quả trực tiếp trên ThePickleHub"
+    },
+    "heroImage": {
+      "src": "/images/blog/worlds-2026-by-the-numbers-hero.webp",
+      "alt": "Aerial view of the Opendoor Pickleball World Championships venue at Brookhaven Country Club in Farmers Branch, Texas, with the official tournament logo"
+    },
+    "titleEn": "Worlds 2026 by the Numbers: 70,000 Fans, $2 Million and a 46th Triple Crown",
+    "titleVi": "Worlds 2026 qua con số: 70.000 khán giả, 2 triệu USD và cú ăn ba thứ 46",
+    "metaTitleEn": "Worlds 2026 by the Numbers: 70,000 Fans, $2M Revenue",
+    "metaTitleVi": "Worlds 2026 qua con số: 70.000 khán giả, 2 triệu USD",
+    "metaDescriptionEn": "Worlds 2026 set all-time PPA records: 70,000 fans, $2M revenue, 79M minutes watched, plus Waters' 46th Triple Crown and a 15-year-old champion.",
+    "metaDescriptionVi": "Worlds 2026 lập kỷ lục PPA: 70.000 khán giả, 2 triệu USD, 79 triệu phút xem, cú ăn ba thứ 46 của Waters và nhà vô địch 15 tuổi."
+  },
+  {
     "slug": "is-kiora-kunimoto-the-next-star-of-womens-pickleball",
     "publishedDate": "2026-11-28",
     "updatedDate": "2026-11-28",
@@ -2719,7 +2747,7 @@ export const blogMetadata: BlogPostMetadata[] = [
   {
     slug: "vietnam-pickleball-tournament-calendar-2026",
     publishedDate: "2026-07-06",
-    updatedDate: "2026-09-14",
+    updatedDate: "2026-11-30",
     author: "Cuong Nguyen",
     tags: [
       "vietnam pickleball tournament calendar 2026",
@@ -2743,8 +2771,10 @@ export const blogMetadata: BlogPostMetadata[] = [
     titleVi: "Lịch Giải Pickleball Việt Nam 2026: Toàn Bộ Sự Kiện Lớn",
     metaTitleEn: "Vietnam Pickleball Tournament Calendar 2026 | Dates & Venues",
     metaTitleVi: "Lịch giải Pickleball Việt Nam 2026",
-    metaDescriptionEn: "The complete 2026 pickleball tournament calendar for Vietnam: HCMC Open, the Da Nang World Cup, the PPA Tour Asia schedule and domestic events.",
-    metaDescriptionVi: "Lịch giải pickleball Việt Nam 2026: HCMC Open, World Cup Đà Nẵng, lịch PPA Tour Asia và các giải trong nước.",
+    metaDescriptionEn:
+      "Vietnam pickleball tournament calendar 2026: National Games Dec 5-9, VTV Cup, Vietnam Masters, MLP Asia and the full PPA Tour Asia schedule.",
+    metaDescriptionVi:
+      "Lịch giải pickleball Việt Nam 2026: Đại hội TDTT 5-9/12, VTV Cup, Vietnam Masters, MLP Asia và toàn bộ lịch PPA Tour Asia.",
   },
   {
     slug: "ppa-beijing-open-2026-recap",

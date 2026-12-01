@@ -17,6 +17,10 @@ import {
   CREATE_BY_CHAT_COPY,
   CREATE_BY_CHAT_PATHS,
 } from "../../../src/content/tools/create-by-chat-copy";
+import {
+  ROUND_ROBIN_COPY,
+  ROUND_ROBIN_PATH,
+} from "../../../src/content/tools/round-robin-copy";
 import { renderNoindexShell } from "./static-pages";
 
 // ─── Tools hub ─────────────────────────────���──────────────
@@ -81,6 +85,7 @@ export function renderTools(siteUrl: string, _rawPath = "/tools", lang: "en" | "
               { "@type": "ListItem", position: 2, name: "Doubles Elimination Bracket", url: `${siteUrl}/tools/doubles-elimination` },
               { "@type": "ListItem", position: 3, name: "Flex Tournament", url: `${siteUrl}/tools/flex-tournament` },
               { "@type": "ListItem", position: 4, name: "Team Match (MLP Format)", url: `${siteUrl}/tools/team-match` },
+              { "@type": "ListItem", position: 5, name: "Round Robin Generator", url: `${siteUrl}/tools/round-robin` },
             ],
         },
         // FAQPage — every Q&A below is also rendered in bodyContent (and in
@@ -179,9 +184,10 @@ ${TOOLS_FAQ_VI.map(([q, a]) => `<p><strong>${q}</strong> ${a}</p>`).join("\n")}
   <li><a href="${siteUrl}/tools/team-match">Team Match – MLP Format</a></li>
   <li><a href="${siteUrl}/tools/doubles-elimination">Doubles Elimination Bracket</a></li>
   <li><a href="${siteUrl}/tools/flex-tournament">Flex Tournament</a></li>
+  <li><a href="${siteUrl}/tools/round-robin">Round Robin Generator</a></li>
 </ul>
 <h2>Round robin schedule generator for club play</h2>
-<p>Most club events are round robin, so that is what Quick Tables is tuned for. Quick Tables takes from 2 to 200 players. Enter your players or teams, choose a group size, and the generator pairs everyone against everyone else in their group and keeps live standings with point differential as the tiebreaker. For group play the tool suggests 2, 3, 4, 6 or 8 groups of 3 to 6 players, which covers fields up to 48 players; bigger fields move into a large playoff format instead. Add a skill rating or DUPR score next to a name and the groups are seeded snake-style, so the strongest players are spread across groups instead of stacked in one, and declared teammates are kept out of the same group. The schedule gives every player at most one match per round and orders the matches to avoid anyone playing three in a row where the draw allows it, though back-to-back matches can still happen at busy events.</p>
+<p>Most club events are round robin, so that is what Quick Tables is tuned for. Quick Tables takes from 2 to 200 players. Enter your players or teams, choose a group size, and the generator pairs everyone against everyone else in their group and keeps live standings with point differential as the tiebreaker. For group play the tool suggests 2, 3, 4, 6 or 8 groups of 3 to 6 players, which covers fields up to 48 players; bigger fields move into a large playoff format instead. Add a skill rating or DUPR score next to a name and the groups are seeded snake-style, so the strongest players are spread across groups instead of stacked in one, and declared teammates are kept out of the same group. The schedule gives every player at most one match per round and orders the matches to avoid anyone playing three in a row where the draw allows it, though back-to-back matches can still happen at busy events. For the format in full - worked examples for 8 to 24 players, the three round robin variants and the FAQ - open the <a href="${siteUrl}/tools/round-robin">pickleball round robin generator</a>.</p>
 <h3>How many matches is a round robin?</h3>
 <p>The math is n x (n - 1) / 2, where n is the number of players or teams in the group. A group of 6 plays 15 matches; a group of 8 plays 28. Splitting a big field into groups cuts the total fast: 32 players in one group would need 496 matches, while four groups of 8 need 28 matches each. Quick Tables runs these numbers for you and estimates the court time before the first match starts.</p>
 <h2>Single elimination bracket generator</h2>
@@ -388,6 +394,96 @@ export function renderToolNewPage(toolSlug: string, siteUrl: string, rawPath: st
   const back = lang === "vi" ? `${siteUrl}/vi/tools/${toolSlug}` : `${siteUrl}/tools/${toolSlug}`;
   const backLabel = lang === "vi" ? "← Quay lại" : "← Back";
   return renderToolShell(meta, siteUrl, rawPath, lang, `/tools/${toolSlug}/new`, back, backLabel);
+}
+
+// ─── Round robin generator landing ───
+// /tools/round-robin (EN only, package B 2026-11-30) - the format
+// landing for the Quick Tables round robin engine, modeled on the
+// create-by-chat landing: copy shared with the React page
+// (src/pages/RoundRobin.tsx) via src/content/tools/round-robin-copy.ts.
+// FAQ answers rendered in the body match the FAQPage JSON-LD verbatim.
+export function renderRoundRobinPage(siteUrl: string, _rawPath: string): Response {
+  const c = ROUND_ROBIN_COPY;
+  const canonical = `${siteUrl}${ROUND_ROBIN_PATH}`;
+  const esc = escapeHtml;
+  const inline = (t: string) =>
+    esc(t).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_m, text: string, path: string) =>
+      `<a href="${siteUrl}${path}">${text}</a>`);
+  return htmlResponse(buildHtml({
+    title: c.metaTitle,
+    description: c.metaDescription,
+    url: canonical,
+    siteUrl,
+    lang: "en",
+    omitAutoHeader: true,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "@id": `${canonical}#app`,
+          name: c.h1,
+          url: canonical,
+          inLanguage: "en",
+          applicationCategory: "SportsApplication",
+          operatingSystem: "Web",
+          offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+          description: c.metaDescription,
+        },
+        {
+          "@type": "FAQPage",
+          "@id": `${canonical}#faq`,
+          mainEntity: c.faq.map(([q, a]) => ({
+            "@type": "Question",
+            name: q,
+            acceptedAnswer: { "@type": "Answer", text: a },
+          })),
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": `${canonical}#breadcrumb`,
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
+            { "@type": "ListItem", position: 2, name: "Tools", item: `${siteUrl}/tools` },
+            { "@type": "ListItem", position: 3, name: "Round Robin Generator", item: canonical },
+          ],
+        },
+      ],
+    },
+    bodyContent: `<h1>${esc(c.h1)}</h1>
+<h2>${esc(c.tagline)}</h2>
+<p>${inline(c.lead)}</p>
+<p><a href="${siteUrl}/tools/quick-tables">${esc(c.ctaPrimary)}</a> · <a href="${siteUrl}/tools/create-by-chat">${esc(c.ctaSecondary)}</a></p>
+<h2>${esc(c.definitionHeading)}</h2>
+${c.definition.map((para) => `<p>${inline(para)}</p>`).join("\n")}
+<h2>${esc(c.stepsHeading)}</h2>
+<ol>
+${c.steps.map((step, i) => `  <li id="step-${i + 1}">${inline(step)}</li>`).join("\n")}
+</ol>
+<p>${inline(c.stepsNote)}</p>
+<h2>${esc(c.formatsHeading)}</h2>
+${c.formats.map((f) => `<h3>${esc(f.heading)}</h3>\n${f.paras.map((para) => `<p>${inline(para)}</p>`).join("\n")}`).join("\n")}
+<h2>${esc(c.builtForHeading)}</h2>
+<ul>
+${c.builtFor.map((b) => `  <li>${inline(b)}</li>`).join("\n")}
+</ul>
+<h2>${esc(c.examplesHeading)}</h2>
+<p>${inline(c.examplesIntro)}</p>
+<table>
+<thead><tr>${c.examplesHeaders.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead>
+<tbody>
+${c.examplesRows.map((row) => `<tr>${row.map((cell) => `<td>${esc(cell)}</td>`).join("")}</tr>`).join("\n")}
+</tbody>
+</table>
+${c.examplesNotes.map((para) => `<p>${inline(para)}</p>`).join("\n")}
+<h2>${esc(c.faqHeading)}</h2>
+${c.faq.map(([q, a]) => `<p><strong>${esc(q)}</strong> ${inline(a)}</p>`).join("\n")}
+<h2>${esc(c.exploreHeading)}</h2>
+<ul>
+${c.explore.map(([text, path]) => `  <li><a href="${siteUrl}${path}">${esc(text)}</a></li>`).join("\n")}
+</ul>
+<p><a href="${siteUrl}/tools">${esc(c.backLabel)}</a></p>`,
+  }));
 }
 
 // ─── AI-chat tournament creator landing ─────────────────────────────────────

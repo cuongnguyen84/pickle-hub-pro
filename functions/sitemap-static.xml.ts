@@ -76,6 +76,7 @@ export const onRequest: PagesFunction<Env> = async (context) => {
     { loc: "/vi/tools", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/tools", "/vi/tools") },
     { loc: "/tools/create-by-chat", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/tools/create-by-chat", "/vi/tools/tao-giai-bang-chat") },
     { loc: "/vi/tools/tao-giai-bang-chat", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/tools/create-by-chat", "/vi/tools/tao-giai-bang-chat") },
+    { loc: "/tools/round-robin", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: enOnly("/tools/round-robin") },
     { loc: "/tools/flex-tournament", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/tools/flex-tournament", "/vi/tools/flex-tournament") },
     { loc: "/vi/tools/flex-tournament", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/tools/flex-tournament", "/vi/tools/flex-tournament") },
     { loc: "/tools/doubles-elimination", changefreq: "weekly", priority: "0.7", lastmod: TODAY, hreflang: bilingual("/tools/doubles-elimination", "/vi/tools/doubles-elimination") },

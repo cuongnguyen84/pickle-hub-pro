@@ -17,6 +17,7 @@ import { escapeHtml, buildTitle, breadcrumb, type Lang } from "../utils";
 import { fitLead, fitSegments, pickMetaDescription, upperFirst } from "../seo-helpers";
 import { render404 } from "./index";
 import { districtSlug, MIN_DISTRICT_HUB_VENUES } from "../../../src/lib/venues";
+import { CITY_HUB_COPY, type CityHubCopy } from "../../../src/content/venues/city-hub-copy";
 
 const LIST_LIMIT = 100;
 
@@ -1225,6 +1226,92 @@ function cityCountry(citySlug: string): { code: string; en: string; vi: string }
   return CITY_COUNTRY[citySlug] ?? { code: "VN", en: "Vietnam", vi: "Việt Nam" };
 }
 
+// -- Package D (2026-11-30): static copy layer for the Hanoi and Ho Chi
+// Minh City hubs. The copy lives in src/content/venues/city-hub-copy.ts
+// (approved drafts of 2026-11-29; district counts are the finalized
+// figures after district normalization). Cities without an entry render
+// exactly as before. Featured cards show a price only for
+// partner-verified courts and hours only from those same courts
+// (PRICE-01, round 2 conclusion: verified prices are sparse in both
+// cities, so the hub meta carries no price promise either).
+function hubRichText(text: string, siteUrl: string): string {
+  return escapeHtml(text).replace(
+    /\[([^\]]+)\]\(([^)]+)\)/g,
+    (_m, label: string, href: string) =>
+      `<a href="${href.startsWith("/") ? siteUrl + href : href}">${label}</a>`,
+  );
+}
+
+function hubPlainText(text: string): string {
+  return text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+}
+
+function renderCityHubBlocks(
+  copy: CityHubCopy,
+  lang: Lang,
+  siteUrl: string,
+  sanBase: string,
+): { introHtml: string; districtsHtml: string; featuredHtml: string; guideHtml: string; faqHtml: string; linksHtml: string } {
+  const introHtml =
+    copy.intro.map((p) => `<p>${hubRichText(p, siteUrl)}</p>`).join("") +
+    `<p>${hubRichText(copy.quickView, siteUrl)}</p>`;
+
+  const districtRows = copy.districts
+    .map(
+      (d) =>
+        `<tr><td>${escapeHtml(d.name)}</td><td>${d.count}</td></tr>`,
+    )
+    .join("");
+  const districtsHtml =
+    `<h2 id="${escapeHtml(copy.districtsAnchor)}">${escapeHtml(copy.districtsHeading)}</h2>` +
+    `<table><thead><tr><th>${escapeHtml(copy.districtsColArea)}</th><th>${escapeHtml(copy.districtsColCount)}</th></tr></thead><tbody>${districtRows}</tbody></table>` +
+    `<p>${hubRichText(copy.districtsFootnote, siteUrl)}</p>` +
+    `<p>${hubRichText(copy.districtsAfter, siteUrl)}</p>`;
+
+  const courtsLabel = lang === "vi" ? "Số sân con" : "Number of courts";
+  const hoursLabelText = lang === "vi" ? "Giờ mở cửa" : "Opening hours";
+  const priceLabel = lang === "vi" ? "Giá thuê" : "Rental price";
+  const featuredHtml =
+    `<h2>${escapeHtml(copy.featuredHeading)}</h2>` +
+    copy.featuredDistricts
+      .map((d) => {
+        const cards = d.venues
+          .map((v) => {
+            const fields: string[] = [];
+            if (v.numCourts != null) fields.push(`<li>${escapeHtml(courtsLabel)}: ${v.numCourts}</li>`);
+            const hours = lang === "vi" ? v.hoursVi : v.hoursEn;
+            if (hours) fields.push(`<li>${escapeHtml(hoursLabelText)}: ${escapeHtml(hours)}</li>`);
+            if (v.price) fields.push(`<li>${escapeHtml(priceLabel)}: ${escapeHtml(v.price)}</li>`);
+            return (
+              `<p><strong><a href="${sanBase}/${escapeHtml(v.slug)}">${escapeHtml(v.name)}</a></strong></p>` +
+              (fields.length > 0 ? `<ul>${fields.join("")}</ul>` : "")
+            );
+          })
+          .join("");
+        return `<h3>${escapeHtml(lang === "vi" ? d.vi : d.en)}</h3>${cards}`;
+      })
+      .join("");
+
+  const guideHtml =
+    `<h2>${escapeHtml(copy.guideHeading)}</h2>` +
+    copy.guide
+      .map((g) => `<p><strong>${escapeHtml(g.lead)}</strong> ${hubRichText(g.text, siteUrl)}</p>`)
+      .join("");
+
+  const faqHtml =
+    `<h2>${escapeHtml(copy.faqHeading)}</h2>` +
+    copy.faqs
+      .map((f) => `<h3>${escapeHtml(f.q)}</h3><p>${hubRichText(f.a, siteUrl)}</p>`)
+      .join("");
+
+  const linksHtml =
+    `<ul>` +
+    copy.links.map((l) => `<li>${hubRichText(l, siteUrl)}</li>`).join("") +
+    `</ul>`;
+
+  return { introHtml, districtsHtml, featuredHtml, guideHtml, faqHtml, linksHtml };
+}
+
 export async function renderVenuesCity(
   supabase: SupabaseClient,
   citySlug: string,
@@ -1258,12 +1345,15 @@ export async function renderVenuesCity(
   }
 
   const n = rows.length;
-  const title =
-    lang === "vi"
+  const hubCopy = CITY_HUB_COPY[citySlug]?.[lang];
+  const title = hubCopy
+    ? `${hubCopy.metaTitle} | ThePickleHub`
+    : lang === "vi"
       ? `Sân Pickleball ${cityName} — ${n} sân | ThePickleHub`
       : `Pickleball Courts in ${cityName} (${n}) | ThePickleHub`;
-  const description =
-    lang === "vi"
+  const description = hubCopy
+    ? hubCopy.metaDescription
+    : lang === "vi"
       ? `${n} sân pickleball tại ${cityName} — địa chỉ, số sân, bản đồ và chỉ đường. Cộng đồng cùng đóng góp trên ThePickleHub.`
       : `${n} pickleball courts in ${localeEn} — address, court count, map and directions on ThePickleHub.`;
 
@@ -1396,14 +1486,37 @@ export async function renderVenuesCity(
     `<li><a href="${lang === "vi" ? `${siteUrl}/vi/news` : `${siteUrl}/news`}">${lang === "vi" ? "Tin tức pickleball" : "Pickleball news"}</a></li>`,
   ].join("");
 
+  const hub = hubCopy ? renderCityHubBlocks(hubCopy, lang, siteUrl, sanBase) : null;
   const bodyContent =
     `${bc}<h1>${escapeHtml(h1)}</h1>` +
-    introHtml +
+    (hub ? hub.introHtml : introHtml) +
     eventHtml +
+    (hub ? hub.districtsHtml + hub.featuredHtml : "") +
     (n > 0 ? itemsHtml : `<p>${escapeHtml(emptyMsg)}</p>`) +
+    (hub ? hub.guideHtml + hub.faqHtml + hub.linksHtml : "") +
     guidesHtml +
     `<nav><h2>${escapeHtml(otherCitiesHeading)}</h2><ul>${otherCitiesHtml}</ul></nav>` +
     `<nav><h2>${escapeHtml(moreHeading)}</h2><ul>${moreLinks}</ul></nav>`;
+
+  const faqJsonLd = hubCopy
+    ? {
+        "@type": "FAQPage",
+        mainEntity: hubCopy.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: hubPlainText(f.a) },
+        })),
+      }
+    : null;
+  const cityJsonLd =
+    hubCopy && itemListJsonLd
+      ? {
+          "@context": "https://schema.org",
+          "@graph": [itemListJsonLd, faqJsonLd],
+        }
+      : hubCopy
+        ? { "@context": "https://schema.org", ...faqJsonLd }
+        : itemListJsonLd;
 
   return htmlResponse(
     buildHtml({
@@ -1413,7 +1526,7 @@ export async function renderVenuesCity(
       siteUrl,
       lang,
       type: "website",
-      jsonLd: itemListJsonLd,
+      jsonLd: cityJsonLd,
       bodyContent,
       alternates: [
         { hreflang: "en", href: enUrl },

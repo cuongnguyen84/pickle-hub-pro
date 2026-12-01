@@ -349,3 +349,5 @@ Theo dõi
 Chờ duyệt
 Lịch sử
 Duyệt bài cộng đồng
+# --- 30/11: "Để sau" = Later, một nghĩa ở cả hai chỗ (chip giờ bắt đầu QuickTableChatView / nút tắt banner cập nhật AppUpdateBannerView) ---
+Để sau
