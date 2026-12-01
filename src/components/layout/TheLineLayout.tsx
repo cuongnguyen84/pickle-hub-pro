@@ -151,6 +151,9 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
     "rankings", "live", "social", "su-kien",
     "u", "org", "account", "notifications", "thong-bao",
     "dang-ky", "khoi-phuc-dang-ky", "search",
+    // 2026-12-01: the pro-player cluster (/players <-> /vi/van-dong-vien)
+    // has real EN/VI route twins, so the toggle must navigate there too.
+    "players", "van-dong-vien",
     // NOTE: "livestream" is intentionally NOT whitelisted. /livestream and
     // /livestream/:id are legacy 301 redirects to /live and /live/:id (App.tsx)
     // and have NO /vi/livestream* route. Prepending /vi here sent the toggle to
@@ -175,18 +178,26 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
     setLanguage(next);
     const cur = location.pathname;
     if (!hasViTwin(cur)) return; // no localized twin → keep URL, flip state only
-    let target = cur;
+    // EN-canonical form of the current path (strip the "/vi" prefix).
+    let en = cur === "/vi" || cur === "/vi/"
+      ? "/"
+      : cur.startsWith("/vi/")
+        ? cur.slice(3)
+        : cur;
+
+    // 2026-12-01: one route pair changes its first segment with the
+    // language instead of only the "/vi" prefix - the pro-player cluster
+    // is "/players" in EN and "/van-dong-vien" in VI. Translate the
+    // segment so the toggle lands on the real twin route.
     if (next === "vi") {
-      if (!cur.startsWith("/vi/") && cur !== "/vi") {
-        target = cur === "/" ? "/vi" : `/vi${cur}`;
-      }
+      en = en.replace(/^\/players(?=\/|$)/, "/van-dong-vien");
     } else {
-      if (cur === "/vi" || cur === "/vi/") {
-        target = "/";
-      } else if (cur.startsWith("/vi/")) {
-        target = cur.slice(3); // "/vi/news" → "/news"
-      }
+      en = en.replace(/^\/van-dong-vien(?=\/|$)/, "/players");
     }
+
+    const target = next === "vi"
+      ? en === "/" ? "/vi" : `/vi${en}`
+      : en;
     if (target !== cur) navigate(target + location.search + location.hash);
   };
   // gives us auth.users only. Defaults to undefined while loading; the
