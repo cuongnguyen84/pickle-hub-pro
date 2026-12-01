@@ -1,4 +1,4 @@
-// v175 (2026-12-01): pro player profiles trial (hub + Anna Leigh Waters EN+VI) added; bump so the new surfaces render fresh instead of serving v174-cached shells.
+// v176 (2026-12-01): HCMC hub EN title shortened (meta layer cuts at 60 chars; the 70-char title lost the brand suffix); bump so the hub renders fresh instead of serving v175-cached shells.
 // v172 (2026-11-30): static copy layer for the Hanoi and Ho Chi Minh City venue hubs (SEO package D) - new meta, district overview, featured courts and FAQ on /san/khu-vuc/ha-noi and /san/khu-vuc/tp-hcm (EN + VI); cached v171 HTML has only the dynamic hub shell.
 // v171 (2026-11-30): new /tools/round-robin landing (SEO package B) + round robin links on the /tools hub, Quick Tables page and the round robin guide post; cached v170 HTML has no route entry for the new page.
 // v168 (2026-11-30): Vietnam pickleball tournament calendar 2026 blog refresh - December dates (National Games Dec 5-9, APP Asia HCMC Open, VTV Cup, MLP Asia Finals), Vietnam Masters closed Nov 29; cached v167 HTML still shows the September calendar.
@@ -14,5 +14,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v175:${human ? "human:" : ""}${pathname}`;
+  return `pr:v176:${human ? "human:" : ""}${pathname}`;
 }
