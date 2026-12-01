@@ -22,7 +22,7 @@ export default function CreateByChat() {
   const guideHref = vi ? "/vi/blog/tao-giai-pickleball-bang-ai" : "/blog/create-tournament-by-chat";
 
   return (
-    <TheLineLayout title={c.metaTitle} description={c.metaDescription} active="lab">
+    <TheLineLayout title={c.metaTitle} description={c.metaDescription} active="lab" alternatePaths={{ en: "/tools/create-by-chat", vi: "/vi/tools/tao-giai-bang-chat" }}>
       <HreflangTags enPath={CREATE_BY_CHAT_PATHS.en} viPath={CREATE_BY_CHAT_PATHS.vi} />
       <div className="tl-shell">
         <nav className="tl-breadcrumb">
