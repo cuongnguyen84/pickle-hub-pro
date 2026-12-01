@@ -310,4 +310,16 @@ export const PLAYERS_HUB_COPY = {
     en: "Profile coming soon",
     vi: "Hồ sơ sắp ra mắt",
   },
+  searchPlaceholder: {
+    en: "Search players by name...",
+    vi: "Tìm vận động viên theo tên...",
+  },
+  noResults: {
+    en: "No players found for \"{name}\".",
+    vi: "Không tìm thấy vận động viên nào khớp \"{name}\".",
+  },
+  clearSearch: {
+    en: "Clear search",
+    vi: "Xoá tìm kiếm",
+  },
 } as const;
