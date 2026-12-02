@@ -90,7 +90,12 @@ test.describe("visual regression", () => {
       if (state === 'populated') {
         await expect(page.getByText('Visual live doubles match', { exact: true })).toBeVisible();
       } else {
-        await expect(page.getByRole('heading', { name: 'No matches in this view.' })).toBeVisible();
+        // The page h1 is in the shell immediately; the empty h3 is client-rendered
+        // after the three livestream reads. Under parallel CI load that paint
+        // has missed the default 5s expect timeout while the same assertion
+        // passed on mobile and against the same preview locally.
+        await expect(page.getByText('Loading live courts…')).toHaveCount(0, { timeout: 15_000 });
+        await expect(page.getByRole('heading', { name: 'No matches in this view.' })).toBeVisible({ timeout: 15_000 });
         await expect(page.getByText('Visual live doubles match', { exact: true })).toHaveCount(0);
       }
       await assertNavigationUnmasked(page);
