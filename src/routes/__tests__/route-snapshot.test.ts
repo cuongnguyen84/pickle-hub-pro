@@ -107,7 +107,9 @@ describe("App.tsx route table characterization", () => {
     // 75 -> 76: quick-table referee scoring keeps /vi.
     // 76 -> 77: district court hub /san/khu-vuc/:city/:district.
     // 77 -> 78: PPA Tour Asia hub /ppa-tour-asia.
-    expect(mirrored.length).toBe(78);
+    // 78 -> 79: round-robin tools landing /tools/round-robin (was a literal
+    // EN-only Route; its /vi twin 404ed in the SPA).
+    expect(mirrored.length).toBe(79);
   });
 
   it("route table matches the checked-in snapshot exactly", () => {
