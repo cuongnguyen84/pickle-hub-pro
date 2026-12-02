@@ -76,7 +76,7 @@ export const onRequest: PagesFunction<Env> = async (context) => {
     { loc: "/vi/tools", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/tools", "/vi/tools") },
     { loc: "/tools/create-by-chat", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/tools/create-by-chat", "/vi/tools/tao-giai-bang-chat") },
     { loc: "/vi/tools/tao-giai-bang-chat", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/tools/create-by-chat", "/vi/tools/tao-giai-bang-chat") },
-    { loc: "/tools/round-robin", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: enOnly("/tools/round-robin") },
+    { loc: "/tools/round-robin", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/tools/round-robin", "/vi/tools/round-robin"), },
     { loc: "/players", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players", "/vi/van-dong-vien") },
     { loc: "/vi/van-dong-vien", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players", "/vi/van-dong-vien") },
     { loc: "/players/anna-leigh-waters", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players/anna-leigh-waters", "/vi/van-dong-vien/anna-leigh-waters") },
