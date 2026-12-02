@@ -1,3 +1,4 @@
+// v180 - 2026-12-02: Round-robin VI landing at /vi/tools/round-robin with bilingual copy, canonical URLs, hreflang and localized navigation.
 // v179 (2026-12-01): player-profiles round 2 - 10 new bilingual profiles (Parenteau, JW Johnson, Jack Wong, Alix Truong, Jonathan Truong, Patriquin, Navratil, Goins, Shimabukuro, Dan Linh Huong), VI backfilled for the 5 round-1 EN-only profiles, Phuc Huynh hero added; hub now lists 20 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v178 shell.
 // v177 (2026-12-01): DUPR ratings (public dupr.com rankings values, read 2026-12-01) added to the Waters profile SSR facts; bump so the profile re-renders instead of serving the v176-cached shell.
 // v172 (2026-11-30): static copy layer for the Hanoi and Ho Chi Minh City venue hubs (SEO package D) - new meta, district overview, featured courts and FAQ on /san/khu-vuc/ha-noi and /san/khu-vuc/tp-hcm (EN + VI); cached v171 HTML has only the dynamic hub shell.
@@ -15,5 +16,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v179:${human ? "human:" : ""}${pathname}`;
+  return `pr:v180:${human ? "human:" : ""}${pathname}`;
 }
