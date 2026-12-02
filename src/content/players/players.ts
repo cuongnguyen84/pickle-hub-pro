@@ -12056,6 +12056,1657 @@ export const LINGWEI_KONG: PlayerProfile = {
   "newsTitleToken": "Lingwei Kong"
 };
 
+export const RIKA_FUJIWARA: PlayerProfile = {
+  "slug": "rika-fujiwara",
+  "name": "Rika Fujiwara",
+  "hasVi": true,
+  "country": {
+    "en": "Japan",
+    "vi": "Nhật Bản"
+  },
+  "countryCode": "jp",
+  "tourLabel": "PPA Tour Asia",
+  "dupr": {
+    "singles": "5.455",
+    "doubles": "5.398",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Tennis background",
+        "vi": "Nền tảng quần vợt"
+      },
+      "value": {
+        "en": "WTA doubles career-high No. 13",
+        "vi": "Hạng 13 đôi nữ WTA - cao nhất sự nghiệp"
+      },
+      "sub": {
+        "en": "Turned to pickleball full-time in 2026",
+        "vi": "Chuyển hẳn sang pickleball năm 2026"
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "heightCm": 154,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heroImage": "/images/players/rika-fujiwara-hero.webp",
+  "heroImage768": "/images/players/rika-fujiwara-hero-768.webp",
+  "heroAlt": {
+    "en": "Rika Fujiwara, the only player in frame, hits a two-handed backhand mid-rally at the Hong Kong Slam in a white Yonex cap and top.",
+    "vi": "Rika Fujiwara, tay vợt duy nhất trong khung hình, đội mũ Yonex trắng và mặc áo trắng khi thực hiện cú trái tay bằng hai tay trong một pha bóng tại Hong Kong Slam."
+  },
+  "meta": {
+    "en": {
+      "title": "Rika Fujiwara - Profile, Rankings, Titles and News",
+      "description": "Rika Fujiwara represents Japan and won the women's singles titles at the Macao Open 2026 and Sansan Tokyo Open 2026."
+    },
+    "vi": {
+      "title": "Rika Fujiwara - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Rika Fujiwara đại diện Nhật Bản và đã giành chức vô địch đơn nữ tại Macao Open 2026 và Sansan Tokyo Open 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Rika Fujiwara represents Japan on the PPA Tour and moved into full-time pickleball in 2026. Her DUPR ratings are 5.455 in singles and 5.398 in doubles, placing her No. 8 and No. 17 respectively on the DUPR Asia continental table.",
+      "After taking women's singles bronze at the MB Vietnam Open 2025, Fujiwara won the Macao Open 2026 to become the first Japanese women's singles gold medallist on PPA Tour Asia. She followed with the Sansan Tokyo Open 2026 title, coming back from 5-10 down in the deciding game against Pei-Chuan Kao. With Kei Sawaki, she also earned women's doubles bronze in Macao and finished runner-up in Tokyo.",
+      "Fujiwara stands 154 cm tall and plays right-handed. Before pickleball, she reached a career-high WTA doubles ranking of No. 13 and won one WTA doubles title. Her team commitments now include a domestic-player role with THE DOTS TOKYO in MLP Asia under captain Yuta Funemizu."
+    ],
+    "vi": [
+      "Rika Fujiwara đại diện Nhật Bản trên PPA Tour và chuyển sang thi đấu pickleball toàn thời gian vào năm 2026. Cô có điểm DUPR đơn là 5.455 và đôi là 5.398, lần lượt xếp thứ 8 và 17 trên bảng xếp hạng DUPR châu Á.",
+      "Sau khi giành huy chương đồng đơn nữ tại MB Vietnam Open 2025, Fujiwara vô địch Macao Open 2026 và trở thành tay vợt Nhật Bản đầu tiên giành huy chương vàng đơn nữ trên PPA Tour Asia. Cô tiếp tục giành chức vô địch đơn nữ tại Sansan Tokyo Open 2026, lội ngược dòng sau khi bị Pei-Chuan Kao dẫn 5-10 ở ván quyết định. Ở nội dung đôi nữ, cô cùng Kei Sawaki giành huy chương đồng tại Macao và ngôi á quân tại Tokyo.",
+      "Fujiwara cao 154 cm và thuận tay phải. Trước khi chuyển sang pickleball, cô từng đạt thứ hạng đôi cao nhất sự nghiệp là hạng 13 thế giới trên WTA Tour và giành một danh hiệu đôi WTA. Ở đấu trường đồng đội, cô là vận động viên nội địa của THE DOTS TOKYO tại MLP Asia, trong đội hình do Yuta Funemizu làm đội trưởng."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macao Open 2026 - Women's singles champion",
+        "vi": "Macao Open 2026 - Vô địch đơn nữ"
+      },
+      "detail": {
+        "en": "Beat Ho Tam 11-4, 11-4 in the final to win the first women's singles gold by a Japanese player on PPA Tour Asia.",
+        "vi": "Đánh bại Ho Tam 11-4, 11-4 trong trận chung kết, trở thành tay vợt Nhật Bản đầu tiên giành huy chương vàng đơn nữ trên PPA Tour Asia."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Sansan Tokyo Open 2026 - Women's singles champion",
+        "vi": "Sansan Tokyo Open 2026 - Vô địch đơn nữ"
+      },
+      "detail": {
+        "en": "Beat Pei-Chuan Kao 7-11, 11-7, 12-10 in the final after trailing 5-10 in the deciding game.",
+        "vi": "Đánh bại Pei-Chuan Kao 7-11, 11-7, 12-10 trong trận chung kết sau khi bị dẫn 5-10 ở ván quyết định."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Skechers Shenzhen Open 2026 - Women's singles runner-up",
+        "vi": "Skechers Shenzhen Open 2026 - Á quân đơn nữ"
+      },
+      "detail": {
+        "en": "Finished runner-up to Chao Yi Wang, who won the final 11-4, 11-8.",
+        "vi": "Giành ngôi á quân sau Chao Yi Wang, người thắng trận chung kết với tỷ số 11-4, 11-8."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Sansan Tokyo Open 2026 - Women's doubles runner-up",
+        "vi": "Sansan Tokyo Open 2026 - Á quân đôi nữ"
+      },
+      "detail": {
+        "en": "Partnered Kei Sawaki and lost the final 4-11, 5-11 to Sahra Dennehy and Danni-Elle Townsend.",
+        "vi": "Đánh cặp cùng Kei Sawaki, thua Sahra Dennehy và Danni-Elle Townsend 4-11, 5-11 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "MB Vietnam Open 2025 - Women's singles bronze",
+        "vi": "MB Vietnam Open 2025 - Huy chương đồng đơn nữ"
+      },
+      "detail": {
+        "en": "Won bronze in Ho Chi Minh City, behind gold medallist Yufei Long and silver medallist Sahra Dennehy.",
+        "vi": "Giành huy chương đồng tại Thành phố Hồ Chí Minh, trong khi Yufei Long giành huy chương vàng và Sahra Dennehy giành huy chương bạc."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macao Open 2026 - Women's doubles bronze",
+        "vi": "Macao Open 2026 - Huy chương đồng đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles bronze with Kei Sawaki.",
+        "vi": "Cùng Kei Sawaki giành huy chương đồng đôi nữ."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Rika Fujiwara?",
+        "a": "Rika Fujiwara is a Japanese professional pickleball player on the PPA Tour and a former WTA tennis professional. She moved into full-time pickleball in 2026 and plays right-handed."
+      },
+      {
+        "q": "Did Rika Fujiwara win the Sansan Tokyo Open 2026 singles title?",
+        "a": "Yes. She beat Pei-Chuan Kao 7-11, 11-7, 12-10 in the final on July 4, 2026, after trailing 5-10 in the deciding game."
+      },
+      {
+        "q": "Who was Rika Fujiwara's doubles partner at the Sansan Tokyo Open 2026, and what was their result?",
+        "a": "She and Kei Sawaki were the women's doubles runners-up, losing the final 4-11, 5-11 to Sahra Dennehy and Danni-Elle Townsend."
+      },
+      {
+        "q": "What did Rika Fujiwara win at the MB Vietnam Open 2025?",
+        "a": "She won women's singles bronze in Ho Chi Minh City, behind gold medallist Yufei Long and silver medallist Sahra Dennehy."
+      },
+      {
+        "q": "Which MLP Asia team does Rika Fujiwara play for, and what is her DUPR ID?",
+        "a": "She plays for THE DOTS TOKYO in MLP Asia. Her DUPR ID is X2JN4R."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Rika Fujiwara là ai?",
+        "a": "Rika Fujiwara là tay vợt pickleball chuyên nghiệp đại diện Nhật Bản trên PPA Tour, từng thi đấu quần vợt chuyên nghiệp trên WTA Tour. Cô chuyển sang thi đấu pickleball toàn thời gian vào năm 2026 và thuận tay phải."
+      },
+      {
+        "q": "Rika Fujiwara có giành chức vô địch đơn tại Sansan Tokyo Open 2026 không?",
+        "a": "Có. Cô đánh bại Pei-Chuan Kao với tỷ số 7-11, 11-7, 12-10 ở trận chung kết ngày 4 tháng 7 năm 2026, sau khi bị dẫn 5-10 trong ván quyết định."
+      },
+      {
+        "q": "Ai là đồng đội đánh đôi của Rika Fujiwara tại Sansan Tokyo Open 2026 và họ đạt kết quả gì?",
+        "a": "Cô cùng Kei Sawaki giành ngôi á quân đôi nữ, thua Sahra Dennehy và Danni-Elle Townsend 4-11, 5-11 trong trận chung kết."
+      },
+      {
+        "q": "Rika Fujiwara giành huy chương gì tại MB Vietnam Open 2025?",
+        "a": "Cô giành huy chương đồng đơn nữ tại Thành phố Hồ Chí Minh, trong khi Yufei Long giành huy chương vàng và Sahra Dennehy giành huy chương bạc."
+      },
+      {
+        "q": "Rika Fujiwara thi đấu cho đội MLP Asia nào và có mã DUPR là gì?",
+        "a": "Cô thi đấu cho THE DOTS TOKYO tại MLP Asia. Mã DUPR của cô là X2JN4R."
+      }
+    ]
+  },
+  "newsSlugToken": "rika-fujiwara",
+  "newsTitleToken": "Rika Fujiwara"
+};
+
+export const THOMAS_YU: PlayerProfile = {
+  "slug": "thomas-yu",
+  "name": "Thomas Yu",
+  "hasVi": true,
+  "country": {
+    "en": "China",
+    "vi": "Trung Quốc"
+  },
+  "countryCode": "cn",
+  "tourLabel": "PPA Tour Asia",
+  "dupr": {
+    "doubles": "6.017",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "heroImage": "/images/players/thomas-yu-hero.webp",
+  "heroImage768": "/images/players/thomas-yu-hero-768.webp",
+  "heroAlt": {
+    "en": "Thomas Yu is airborne at the net, hitting an overhead on a blue indoor court, with no other player in frame.",
+    "vi": "Thomas Yu đang bật nhảy sát lưới để thực hiện cú đánh trên đầu trên sân trong nhà màu xanh dương, là vận động viên duy nhất trong khung hình."
+  },
+  "meta": {
+    "en": {
+      "title": "Thomas Yu - Profile, Rankings, Titles and News",
+      "description": "Thomas Yu represents China on PPA Tour Asia, holds a DUPR doubles rating of 6.017 and won men's doubles gold at the Hong Kong Open 2025."
+    },
+    "vi": {
+      "title": "Thomas Yu - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Thomas Yu đại diện Trung Quốc tại PPA Tour Asia, có điểm DUPR đôi 6.017 và giành huy chương vàng đôi nam tại Hong Kong Open 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Thomas Yu is a professional pickleball player who represents China on PPA Tour Asia. His DUPR doubles rating is 6.017.",
+      "Yu won men's doubles gold at the Hong Kong Open 2025 with Len Yang, defeating Eunggwon Kim and Hong Kit Wong in a three-game final. At the MB Vietnam Cup 2025, he upset top seed Eric Oncins on his way to the men's singles semifinals. He later won men's doubles bronze with Yang at the Vibrant Linping Hangzhou Open 2025.",
+      "Len Yang is Yu's regular men's doubles partner, while Yu also teamed with Santhosh Narayanan for a quarter-final run at the MB Vietnam Cup 2025. His pickleball.com profile lists no upcoming tournaments."
+    ],
+    "vi": [
+      "Thomas Yu là vận động viên pickleball chuyên nghiệp, đại diện Trung Quốc tại PPA Tour Asia. Anh có điểm DUPR nội dung đôi là 6.017.",
+      "Yu giành huy chương vàng đôi nam tại Hong Kong Open 2025 cùng Len Yang, sau khi đánh bại Eunggwon Kim và Hong Kit Wong trong trận chung kết kéo dài ba ván. Tại MB Vietnam Cup 2025, anh vượt qua hạt giống cao nhất Eric Oncins trên hành trình vào bán kết đơn nam. Sau đó, anh cùng Yang giành huy chương đồng đôi nam tại Vibrant Linping Hangzhou Open 2025.",
+      "Len Yang là bạn đánh đôi nam thường xuyên của Yu, trong khi anh cũng từng kết hợp với Santhosh Narayanan để vào tứ kết MB Vietnam Cup 2025. Hồ sơ của anh trên pickleball.com hiện không liệt kê giải đấu sắp tới."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Hong Kong Open 2025 - Men's doubles gold",
+        "vi": "Hong Kong Open 2025 - Huy chương vàng đôi nam"
+      },
+      "detail": {
+        "en": "Won gold with Len Yang, beating Eunggwon Kim and Hong Kit Wong 11-6, 9-11, 12-10 in the final.",
+        "vi": "Giành huy chương vàng cùng Len Yang, đánh bại Eunggwon Kim và Hong Kit Wong với tỷ số 11-6, 9-11, 12-10 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Vibrant Linping Hangzhou Open 2025 - Men's doubles bronze",
+        "vi": "Vibrant Linping Hangzhou Open 2025 - Huy chương đồng đôi nam"
+      },
+      "detail": {
+        "en": "Won bronze with Len Yang after losing to Federico Staksrud and Armaan Bhatia in the semifinal.",
+        "vi": "Giành huy chương đồng cùng Len Yang sau khi thua Federico Staksrud và Armaan Bhatia ở bán kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "MB Vietnam Cup 2025 - Men's singles semifinal",
+        "vi": "MB Vietnam Cup 2025 - Bán kết đơn nam"
+      },
+      "detail": {
+        "en": "Upset top seed Eric Oncins and reached the semifinal after beating Kenta Miyoshi 4-11, 11-6, 11-0 in the quarter-final.",
+        "vi": "Vượt qua hạt giống cao nhất Eric Oncins và vào bán kết sau khi đánh bại Kenta Miyoshi với tỷ số 4-11, 11-6, 11-0 ở tứ kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "MB Vietnam Cup 2025 - Men's doubles quarter-final",
+        "vi": "MB Vietnam Cup 2025 - Tứ kết đôi nam"
+      },
+      "detail": {
+        "en": "With Santhosh Narayanan, beat Jason Taylor and Mitchell Hargreaves 10-12, 12-10, 12-10 in the opening round before losing to Ben Johns and Dekel Bar in the quarter-final.",
+        "vi": "Cùng Santhosh Narayanan đánh bại Jason Taylor và Mitchell Hargreaves với tỷ số 10-12, 12-10, 12-10 ở vòng đầu, trước khi thua Ben Johns và Dekel Bar tại tứ kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who did Thomas Yu win the Hong Kong Open 2025 men's doubles title with?",
+        "a": "He won the title with Len Yang, beating Eunggwon Kim and Hong Kit Wong 11-6, 9-11, 12-10 in the final."
+      },
+      {
+        "q": "What country does Thomas Yu compete for on PPA Tour Asia?",
+        "a": "He represents China and is listed as Thomas Yu (CHN) in PPA Tour Asia results."
+      },
+      {
+        "q": "What is Thomas Yu's DUPR doubles rating?",
+        "a": "His DUPR doubles rating is 6.017."
+      },
+      {
+        "q": "What was Thomas Yu's biggest singles result on PPA Tour Asia in 2025?",
+        "a": "He reached the men's singles semifinals at the MB Vietnam Cup 2025, upsetting top seed Eric Oncins and beating Kenta Miyoshi in the quarter-final. His run ended with an 11-7, 11-5 semifinal defeat to Phuc Huynh."
+      },
+      {
+        "q": "Did Thomas Yu win any other PPA Tour Asia medal in 2025 besides the Hong Kong gold?",
+        "a": "Yes. He won men's doubles bronze with Len Yang at the Vibrant Linping Hangzhou Open in December 2025."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Thomas Yu giành chức vô địch đôi nam Hong Kong Open 2025 cùng ai?",
+        "a": "Anh giành chức vô địch cùng Len Yang, đánh bại Eunggwon Kim và Hong Kit Wong với tỷ số 11-6, 9-11, 12-10 trong trận chung kết."
+      },
+      {
+        "q": "Thomas Yu đại diện quốc gia nào tại PPA Tour Asia?",
+        "a": "Anh đại diện Trung Quốc và được ghi tên là Thomas Yu (CHN) trong kết quả PPA Tour Asia."
+      },
+      {
+        "q": "Điểm DUPR đôi của Thomas Yu là bao nhiêu?",
+        "a": "Điểm DUPR đôi của anh là 6.017."
+      },
+      {
+        "q": "Thành tích đơn nam tốt nhất của Thomas Yu tại PPA Tour Asia trong năm 2025 là gì?",
+        "a": "Anh vào bán kết đơn nam MB Vietnam Cup 2025, vượt qua hạt giống cao nhất Eric Oncins và đánh bại Kenta Miyoshi ở tứ kết. Hành trình của anh kết thúc khi thua Phuc Huynh với tỷ số 11-7, 11-5 tại bán kết."
+      },
+      {
+        "q": "Ngoài huy chương vàng tại Hong Kong, Thomas Yu còn giành huy chương nào khác ở PPA Tour Asia trong năm 2025 không?",
+        "a": "Có. Anh giành huy chương đồng đôi nam cùng Len Yang tại Vibrant Linping Hangzhou Open vào tháng 12 năm 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "thomas-yu",
+  "newsTitleToken": "Thomas Yu"
+};
+
+export const KENTA_MIYOSHI: PlayerProfile = {
+  "slug": "kenta-miyoshi",
+  "name": "Kenta Miyoshi",
+  "hasVi": true,
+  "country": {
+    "en": "Japan",
+    "vi": "Nhật Bản"
+  },
+  "countryCode": "jp",
+  "tourLabel": "PPA Tour Asia",
+  "dupr": {
+    "singles": "5.627",
+    "doubles": "5.767",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "heightCm": 180,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Saitama, Japan",
+    "vi": "Saitama, Nhật Bản"
+  },
+  "born": {
+    "en": "May 24, 1995, Japan",
+    "vi": "Ngày 24 tháng 5 năm 1995, Nhật Bản"
+  },
+  "birthDateISO": "1995-05-24",
+  "heroImage": "/images/players/kenta-miyoshi-hero.webp",
+  "heroImage768": "/images/players/kenta-miyoshi-hero-768.webp",
+  "heroAlt": {
+    "en": "A head-and-shoulders studio portrait shows Kenta Miyoshi alone in a white JOOLA shirt against a plain background.",
+    "vi": "Kenta Miyoshi xuất hiện một mình trong ảnh chân dung chụp từ vai trở lên tại phòng chụp ảnh, mặc áo JOOLA trắng trước phông nền trơn."
+  },
+  "meta": {
+    "en": {
+      "title": "Kenta Miyoshi - Profile, Rankings, Titles and News",
+      "description": "Kenta Miyoshi represents Japan and has won four men's doubles silver medals on PPA Tour Asia."
+    },
+    "vi": {
+      "title": "Kenta Miyoshi - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Kenta Miyoshi đại diện Nhật Bản và đã giành bốn huy chương bạc đôi nam trên PPA Tour Asia."
+    }
+  },
+  "bio": {
+    "en": [
+      "Kenta Miyoshi is a professional pickleball player representing Japan and based in Saitama. On the DUPR Asia continental tables, he has a men's doubles rating of 5.767, ranked No. 23 in Asia, and a men's singles rating of 5.627, ranked No. 14.",
+      "Before competing on PPA Tour Asia, Miyoshi won the men's doubles title at the JPA Tsukuba Open. His first PPA Tour Asia medal was men's doubles bronze at the Panas Malaysia Open 2025 with Lucas Pascoe. Four men's doubles finals followed, all ending in silver: the Sansan Fukuoka Open 2025 with Robert Stirling, the Macao Open 2026 with Mitchell Hargreaves, the Capital Securities Beijing Open 2026 with Robert Stirling, and the Leapmotor Singapore Open 2026 with Truong Vinh Hien.",
+      "Born on May 24, 1995, Miyoshi attended Shumei Eiko High School and graduated from Waseda University. The 180 cm, right-handed player captained the Asia Aces in MLP Australia in 2025. After four silver medals, a first PPA Tour Asia men's doubles title remains a milestone he has yet to reach."
+    ],
+    "vi": [
+      "Kenta Miyoshi là tay vợt pickleball chuyên nghiệp đại diện Nhật Bản và hiện sống tại Saitama. Trên các bảng xếp hạng châu Á của DUPR, anh có điểm đôi nam 5.767, xếp thứ 23, và điểm đơn nam 5.627, xếp thứ 14.",
+      "Trước khi thi đấu trên PPA Tour Asia, Miyoshi từng vô địch đôi nam tại JPA Tsukuba Open. Anh giành huy chương đầu tiên trên PPA Tour Asia khi đoạt huy chương đồng đôi nam cùng Lucas Pascoe tại Panas Malaysia Open 2025. Sau đó, anh vào bốn trận chung kết đôi nam và đều giành huy chương bạc: tại Sansan Fukuoka Open 2025 cùng Robert Stirling, Macao Open 2026 cùng Mitchell Hargreaves, Capital Securities Beijing Open 2026 cùng Robert Stirling và Leapmotor Singapore Open 2026 cùng Truong Vinh Hien.",
+      "Miyoshi sinh ngày 24 tháng 5 năm 1995, từng theo học Shumei Eiko High School và tốt nghiệp Waseda University. Tay vợt cao 180 cm, thuận tay phải này từng làm đội trưởng Asia Aces tại MLP Australia năm 2025. Sau bốn huy chương bạc, danh hiệu đôi nam PPA Tour Asia đầu tiên vẫn là cột mốc anh chưa đạt được."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Leapmotor Singapore Open 2026 - Men's doubles silver",
+        "vi": "Leapmotor Singapore Open 2026 - Huy chương bạc đôi nam"
+      },
+      "detail": {
+        "en": "Miyoshi and Truong Vinh Hien beat Eunggwon Kim and Hong Kit Wong 11-9, 11-8 in the semifinal before losing the final to Len Yang and Collin Johns.",
+        "vi": "Miyoshi cùng Truong Vinh Hien thắng Eunggwon Kim và Hong Kit Wong 11-9, 11-8 ở bán kết trước khi thua Len Yang và Collin Johns trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Capital Securities Beijing Open 2026 - Men's doubles silver",
+        "vi": "Capital Securities Beijing Open 2026 - Huy chương bạc đôi nam"
+      },
+      "detail": {
+        "en": "With Robert Stirling, he beat top seeds Eunggwon Kim and Hong Kit Wong in the semifinal before losing the final to Truong Vinh Hien and Quan Do.",
+        "vi": "Cùng Robert Stirling, anh đánh bại cặp được xếp hạt giống cao nhất là Eunggwon Kim và Hong Kit Wong ở bán kết, rồi thua Truong Vinh Hien và Quan Do trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macao Open 2026 - Men's doubles silver",
+        "vi": "Macao Open 2026 - Huy chương bạc đôi nam"
+      },
+      "detail": {
+        "en": "He won silver with Mitchell Hargreaves; Armaan Bhatia and Tama Shimabukuro won the final 12-10, 11-5.",
+        "vi": "Anh giành huy chương bạc cùng Mitchell Hargreaves; Armaan Bhatia và Tama Shimabukuro thắng trận chung kết với tỷ số 12-10, 11-5."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Sansan Fukuoka Open 2025 - Men's doubles silver",
+        "vi": "Sansan Fukuoka Open 2025 - Huy chương bạc đôi nam"
+      },
+      "detail": {
+        "en": "He won silver with Robert Stirling; Connor Garnett and Tyler Loong won the final 11-3, 12-10.",
+        "vi": "Anh giành huy chương bạc cùng Robert Stirling; Connor Garnett và Tyler Loong thắng trận chung kết với tỷ số 11-3, 12-10."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open 2025 - Men's doubles bronze",
+        "vi": "Panas Malaysia Open 2025 - Huy chương đồng đôi nam"
+      },
+      "detail": {
+        "en": "He earned his first PPA Tour Asia medal with Lucas Pascoe, beating Mitchell Hargreaves and Robert Stirling 11-6, 11-1 in the bronze match.",
+        "vi": "Anh giành huy chương đầu tiên trên PPA Tour Asia cùng Lucas Pascoe khi đánh bại Mitchell Hargreaves và Robert Stirling 11-6, 11-1 trong trận tranh huy chương đồng."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Kenta Miyoshi?",
+        "a": "Kenta Miyoshi is a professional pickleball player representing Japan on the PPA Tour and PPA Tour Asia. He has won multiple men's doubles medals on PPA Tour Asia."
+      },
+      {
+        "q": "What did Kenta Miyoshi win at the Leapmotor Singapore Open 2026?",
+        "a": "He won men's doubles silver with Vietnam's Truong Vinh Hien. They lost the final to Len Yang and Collin Johns in three games."
+      },
+      {
+        "q": "What was Kenta Miyoshi's first PPA Tour Asia medal?",
+        "a": "His first PPA Tour Asia medal was men's doubles bronze at the Panas Malaysia Open 2025 with Lucas Pascoe. They beat Mitchell Hargreaves and Robert Stirling 11-6, 11-1 in the bronze match."
+      },
+      {
+        "q": "What are Kenta Miyoshi's DUPR ratings?",
+        "a": "His DUPR rating is 5.767 in men's doubles and 5.627 in men's singles. On the Asia continental tables, he represents Japan and ranks No. 23 in men's doubles and No. 14 in men's singles."
+      },
+      {
+        "q": "How tall is Kenta Miyoshi and which hand does he play with?",
+        "a": "He is 180 cm tall and plays right-handed, according to the Pickleball Japan Federation's professional listing."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Kenta Miyoshi là ai?",
+        "a": "Kenta Miyoshi là tay vợt pickleball chuyên nghiệp đại diện Nhật Bản, thi đấu trên PPA Tour và PPA Tour Asia. Anh đã giành nhiều huy chương đôi nam trên PPA Tour Asia."
+      },
+      {
+        "q": "Kenta Miyoshi giành được gì tại Leapmotor Singapore Open 2026?",
+        "a": "Anh giành huy chương bạc đôi nam cùng Truong Vinh Hien của Việt Nam. Họ thua Len Yang và Collin Johns trong trận chung kết kéo dài ba ván."
+      },
+      {
+        "q": "Huy chương đầu tiên của Kenta Miyoshi trên PPA Tour Asia là gì?",
+        "a": "Đó là huy chương đồng đôi nam tại Panas Malaysia Open 2025 cùng Lucas Pascoe. Họ thắng Mitchell Hargreaves và Robert Stirling 11-6, 11-1 trong trận tranh huy chương đồng."
+      },
+      {
+        "q": "Điểm DUPR của Kenta Miyoshi là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 5.767 ở đôi nam và 5.627 ở đơn nam. Trên các bảng xếp hạng châu Á, anh đại diện Nhật Bản và đứng thứ 23 ở đôi nam, thứ 14 ở đơn nam."
+      },
+      {
+        "q": "Kenta Miyoshi cao bao nhiêu và thi đấu bằng tay nào?",
+        "a": "Theo danh sách vận động viên chuyên nghiệp của Pickleball Japan Federation, anh cao 180 cm và thuận tay phải."
+      }
+    ]
+  },
+  "newsSlugToken": "kenta-miyoshi",
+  "newsTitleToken": "Kenta Miyoshi"
+};
+
+export const DANIEL_MOORE: PlayerProfile = {
+  "slug": "daniel-moore",
+  "name": "Daniel Moore",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "MLP Asia / PPA Tour Asia",
+  "dupr": {
+    "note": {
+      "en": "No current DUPR rating was available from the public dupr.com rankings as of Dec 2, 2026.",
+      "vi": "Chưa có điểm DUPR hiện tại trên bảng xếp hạng công khai của dupr.com tính đến ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Major titles, early pro era",
+        "vi": "Danh hiệu lớn, giai đoạn đầu của pickleball chuyên nghiệp"
+      },
+      "value": {
+        "en": "9",
+        "vi": "9"
+      },
+      "sub": {
+        "en": "Including the 2017 USAPA Nationals men's doubles title",
+        "vi": "Gồm danh hiệu đôi nam USAPA Nationals 2017"
+      }
+    }
+  ],
+  "turnedPro": 2014,
+  "residence": {
+    "en": "Japan",
+    "vi": "Nhật Bản"
+  },
+  "heroImage": "/images/players/daniel-moore-hero.webp",
+  "heroImage768": "/images/players/daniel-moore-hero-768.webp",
+  "heroAlt": {
+    "en": "Daniel Moore stands alone in a wide ready stance at the net on an indoor wood court, wearing a black Diadem cap and a long-sleeve top.",
+    "vi": "Daniel Moore đứng một mình trong tư thế sẵn sàng với hai chân mở rộng sát lưới trên sân gỗ trong nhà, đội mũ Diadem đen và mặc áo dài tay."
+  },
+  "meta": {
+    "en": {
+      "title": "Daniel Moore - Profile, Rankings, Titles and News",
+      "description": "Daniel Moore represents the United States, has 9 major titles and is player-coach of THE DOTS TOKYO in MLP Asia."
+    },
+    "vi": {
+      "title": "Daniel Moore - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Daniel Moore đại diện Hoa Kỳ, có 9 danh hiệu lớn và là tay vợt kiêm huấn luyện viên của THE DOTS TOKYO tại MLP Asia."
+    }
+  },
+  "bio": {
+    "en": [
+      "Daniel Moore represents the United States in professional pickleball and is based in Japan. He serves as player-coach of THE DOTS TOKYO in MLP Asia and was selected at pick No. 13 in the MLP Asia 2026 International Draft.",
+      "Moore turned professional in 2014 and became a leading figure of pickleball's early pro era. His official bios credit him with 9 major titles, including Men's Open Singles gold at the 2014 USAPA Nationals and Open Men's Doubles gold with Matt Wright at the 2017 USAPA Nationals. He also won Open Men's Doubles gold with Matthew Blom at the 2015 USAPA Nationals.",
+      "Raised in Japan from infancy, Moore played collegiate tennis at Azusa Pacific University and earned a degree in international business. He is credited with introducing pickleball to Japan and previously headed the Japan Pickleball Association. His work now combines MLP Asia competition with serving as head coach at Pickleball X Academy and running his travel business, Active Travel Japan."
+    ],
+    "vi": [
+      "Daniel Moore là tay vợt pickleball chuyên nghiệp đại diện Hoa Kỳ và hiện sống tại Nhật Bản. Anh là tay vợt kiêm huấn luyện viên của THE DOTS TOKYO tại MLP Asia, được chọn ở lượt số 13 trong MLP Asia 2026 International Draft.",
+      "Moore chuyển sang thi đấu chuyên nghiệp năm 2014 và trở thành một gương mặt tiêu biểu trong giai đoạn đầu của pickleball chuyên nghiệp. Các tiểu sử chính thức ghi nhận anh có 9 danh hiệu lớn, bao gồm huy chương vàng đơn nam Open tại USAPA Nationals năm 2014 và huy chương vàng đôi nam Open cùng Matt Wright tại USAPA Nationals năm 2017. Anh cũng giành huy chương vàng đôi nam Open cùng Matthew Blom tại USAPA Nationals năm 2015.",
+      "Lớn lên tại Nhật Bản từ thuở nằm nôi, Moore từng chơi quần vợt ở bậc đại học tại Azusa Pacific University và tốt nghiệp ngành kinh doanh quốc tế. Anh được ghi nhận là người đưa pickleball đến Nhật Bản và từng đứng đầu Japan Pickleball Association. Hiện anh vừa thi đấu tại MLP Asia, vừa làm huấn luyện viên trưởng tại Pickleball X Academy và điều hành doanh nghiệp du lịch Active Travel Japan của mình."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2017,
+      "title": {
+        "en": "USAPA Nationals - Open Men's Doubles gold",
+        "vi": "USAPA Nationals - Huy chương vàng đôi nam Open"
+      },
+      "detail": {
+        "en": "Won with Matt Wright, defeating Kyle Yates and Wesley Gabrielsen in the final after coming through the consolation bracket.",
+        "vi": "Giành huy chương vàng cùng Matt Wright sau khi vượt qua nhánh thua rồi đánh bại Kyle Yates và Wesley Gabrielsen trong trận chung kết."
+      }
+    },
+    {
+      "year": 2014,
+      "title": {
+        "en": "USAPA Nationals - Men's Open Singles gold",
+        "vi": "USAPA Nationals - Huy chương vàng đơn nam Open"
+      },
+      "detail": {
+        "en": "Won the Men's Open Singles title on the same day his father, Scott Moore, captured the Senior Open title.",
+        "vi": "Giành danh hiệu đơn nam Open trong cùng ngày cha anh, Scott Moore, vô địch hạng Senior Open."
+      }
+    },
+    {
+      "year": 2015,
+      "title": {
+        "en": "USAPA Nationals - Open Men's Doubles gold",
+        "vi": "USAPA Nationals - Huy chương vàng đôi nam Open"
+      },
+      "detail": {
+        "en": "Won the Open Men's Doubles title with Matthew Blom.",
+        "vi": "Giành huy chương vàng đôi nam Open cùng Matthew Blom."
+      }
+    },
+    {
+      "year": 2015,
+      "title": {
+        "en": "Tournament of Champions - Masters singles and doubles titles",
+        "vi": "Tournament of Champions - Vô địch đơn và đôi hạng Masters"
+      },
+      "detail": {
+        "en": "Won masters singles and teamed with Matt Staub to win masters doubles.",
+        "vi": "Vô địch đơn hạng Masters và giành danh hiệu đôi hạng Masters cùng Matt Staub."
+      }
+    },
+    {
+      "year": 2017,
+      "title": {
+        "en": "Spanish Open - Men's doubles title",
+        "vi": "Spanish Open - Vô địch đôi nam"
+      },
+      "detail": {
+        "en": "Won the men's doubles title in the same year as his USAPA Nationals Open Men's Doubles gold.",
+        "vi": "Giành chức vô địch đôi nam trong cùng năm đoạt huy chương vàng đôi nam Open tại USAPA Nationals."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "How many major or national titles has Daniel Moore won?",
+        "a": "His official bios credit him with 9 major titles, with his national title wins spanning 2014 through 2017."
+      },
+      {
+        "q": "Who did Daniel Moore win the 2017 USAPA Nationals men's doubles title with?",
+        "a": "He won the Open Men's Doubles title with Matt Wright after defeating Kyle Yates and Wesley Gabrielsen in the final."
+      },
+      {
+        "q": "Did Daniel Moore introduce pickleball to Japan?",
+        "a": "Yes. His bio credits him with introducing pickleball to Japan, and a 2016 report described the Japan Pickleball Association as headed by Moore."
+      },
+      {
+        "q": "Which MLP Asia team does Daniel Moore play for, and what was his draft pick?",
+        "a": "He is the player-coach of THE DOTS TOKYO and was selected at pick No. 13 in the MLP Asia 2026 International Draft."
+      },
+      {
+        "q": "Is Daniel Moore Japanese or American?",
+        "a": "He is American and represents the United States, though he grew up in Japan from infancy and is based there."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Daniel Moore đã giành bao nhiêu danh hiệu lớn hoặc chức vô địch quốc gia?",
+        "a": "Các tiểu sử chính thức ghi nhận anh có 9 danh hiệu lớn, với các chức vô địch quốc gia giành được từ năm 2014 đến năm 2017."
+      },
+      {
+        "q": "Daniel Moore giành chức vô địch đôi nam tại USAPA Nationals năm 2017 cùng ai?",
+        "a": "Anh giành danh hiệu đôi nam Open cùng Matt Wright sau khi đánh bại Kyle Yates và Wesley Gabrielsen trong trận chung kết."
+      },
+      {
+        "q": "Daniel Moore có phải là người đưa pickleball đến Nhật Bản không?",
+        "a": "Có. Tiểu sử của anh ghi nhận anh đã đưa pickleball đến Nhật Bản, còn một bài viết năm 2016 cho biết Japan Pickleball Association do anh đứng đầu."
+      },
+      {
+        "q": "Daniel Moore thi đấu cho đội MLP Asia nào và được chọn ở lượt nào?",
+        "a": "Anh là tay vợt kiêm huấn luyện viên của THE DOTS TOKYO và được chọn ở lượt số 13 tại MLP Asia 2026 International Draft."
+      },
+      {
+        "q": "Daniel Moore là người Nhật Bản hay người Hoa Kỳ?",
+        "a": "Anh là người Hoa Kỳ và đại diện Hoa Kỳ thi đấu, dù lớn lên tại Nhật Bản từ thuở nằm nôi và hiện sống ở đó."
+      }
+    ]
+  },
+  "newsSlugToken": "daniel-moore",
+  "newsTitleToken": "Daniel Moore"
+};
+
+export const MATT_WRIGHT: PlayerProfile = {
+  "slug": "matt-wright",
+  "name": "Matt Wright",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "note": {
+      "en": "No current DUPR rating was available from the public dupr.com rankings as of Dec 2, 2026.",
+      "vi": "Chưa có điểm DUPR hiện tại trên bảng xếp hạng công khai của dupr.com tính đến ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career PPA Tour titles",
+        "vi": "Danh hiệu PPA Tour trong sự nghiệp"
+      },
+      "value": {
+        "en": "20",
+        "vi": "20"
+      },
+      "sub": {
+        "en": "18 doubles and 2 mixed doubles, per the PPA title race",
+        "vi": "18 danh hiệu đôi và 2 danh hiệu đôi nam nữ, theo bảng PPA Title Race"
+      }
+    }
+  ],
+  "turnedPro": 2016,
+  "heightCm": 187,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Wichita, Kansas",
+    "vi": "Wichita, Kansas"
+  },
+  "heroImage": "/images/players/matt-wright-hero.webp",
+  "heroImage768": "/images/players/matt-wright-hero-768.webp",
+  "heroAlt": {
+    "en": "Matt Wright is alone on court at the Bristol Open, laughing with his paddle in hand while wearing a navy polo and white cap.",
+    "vi": "Matt Wright đang cười và cầm vợt một mình trên sân tại Bristol Open, mặc áo polo xanh than và đội mũ trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Matt Wright - Profile, Rankings, Titles and News",
+      "description": "Matt Wright represents the United States, has won 20 PPA Tour titles and entered the Pickleball Hall of Fame in 2026."
+    },
+    "vi": {
+      "title": "Matt Wright - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Matt Wright đại diện Hoa Kỳ, đã giành 20 danh hiệu PPA Tour và được ghi danh vào Pickleball Hall of Fame năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Matt Wright represents the United States on the PPA Tour and is based in Wichita, Kansas. The right-handed player stands 187 cm and turned pro in 2016. The official PPA Title Race credits him with 20 career titles, including 18 in men's doubles and 2 in mixed doubles. No current DUPR rating is available in the profile data.",
+      "In 2018, Wright won open-division gold at the US Open Pickleball Championship, the Tournament of Champions and the USA Pickleball National Championships. According to pickleball.com's retrospective, he and Riley Newman medaled at every event they played together across 2022-2023. He won men's doubles at the 2023 Vulcan Kansas City Open with Ben Johns and the 2024 Veolia Austin Open with Andrei Daescu. He then took men's doubles bronze at the 2024 Lapiplasty Pickleball World Championships with Federico Staksrud.",
+      "Before pickleball, Wright was a tennis standout at the University of Michigan, and he has continued to work full-time as a corporate attorney alongside his pro career. Lucy Kovalova is his longtime mixed doubles partner. His run to the 2025 Veolia Bristol Open men's doubles final with Jaume Martinez Vich preceded his induction into the Pickleball Hall of Fame Class of 2026."
+    ],
+    "vi": [
+      "Matt Wright đại diện Hoa Kỳ trên PPA Tour và sinh sống tại Wichita, Kansas. Anh thuận tay phải, cao 187 cm và chuyển sang thi đấu chuyên nghiệp năm 2016. Theo bảng PPA Title Race chính thức, Wright có 20 danh hiệu trong sự nghiệp, gồm 18 danh hiệu đôi nam và 2 danh hiệu đôi nam nữ. Dữ liệu hồ sơ hiện có không cung cấp điểm DUPR hiện tại của anh.",
+      "Năm 2018, Wright giành huy chương vàng ở hạng đấu mở tại US Open Pickleball Championship, Tournament of Champions và USA Pickleball National Championships. Theo bài nhìn lại của pickleball.com, anh và Riley Newman giành huy chương ở mọi giải họ cùng thi đấu trong giai đoạn 2022-2023. Wright vô địch đôi nam tại Vulcan Kansas City Open năm 2023 cùng Ben Johns và Veolia Austin Open năm 2024 cùng Andrei Daescu. Sau đó, anh giành huy chương đồng đôi nam tại Lapiplasty Pickleball World Championships năm 2024 cùng Federico Staksrud.",
+      "Trước khi đến với pickleball, Wright là tay vợt quần vợt nổi bật tại University of Michigan; anh vẫn làm luật sư doanh nghiệp toàn thời gian song song với sự nghiệp thi đấu chuyên nghiệp. Lucy Kovalova là người đánh cặp lâu năm với anh ở nội dung đôi nam nữ. Sau khi cùng Jaume Martinez Vich vào chung kết đôi nam tại Veolia Bristol Open năm 2025, Wright được ghi danh vào Pickleball Hall of Fame trong đợt vinh danh năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Pickleball Hall of Fame Class of 2026",
+        "vi": "Ghi danh vào Pickleball Hall of Fame trong đợt vinh danh năm 2026"
+      },
+      "detail": {
+        "en": "Inducted alongside Lucy Kovalova and Dave Weinbach as player members of the Class of 2026.",
+        "vi": "Được ghi danh cùng Lucy Kovalova và Dave Weinbach ở hạng mục vận động viên trong đợt vinh danh năm 2026."
+      }
+    },
+    {
+      "year": 2018,
+      "title": {
+        "en": "Gold at all three major tournaments",
+        "vi": "Huy chương vàng tại cả ba giải lớn"
+      },
+      "detail": {
+        "en": "Won open-division gold at the US Open Pickleball Championship, the Tournament of Champions and the USA Pickleball National Championships.",
+        "vi": "Giành huy chương vàng ở hạng đấu mở tại US Open Pickleball Championship, Tournament of Champions và USA Pickleball National Championships."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Veolia Austin Open men's doubles title",
+        "vi": "Vô địch đôi nam tại Veolia Austin Open"
+      },
+      "detail": {
+        "en": "Won men's doubles with Andrei Daescu; Christian Alshon and Zane Navratil were runners-up.",
+        "vi": "Giành chức vô địch đôi nam cùng Andrei Daescu; Christian Alshon và Zane Navratil là cặp á quân."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "Vulcan Kansas City Open men's doubles title",
+        "vi": "Vô địch đôi nam tại Vulcan Kansas City Open"
+      },
+      "detail": {
+        "en": "Teamed with Ben Johns to beat Dylan Frazier and JW Johnson in the final.",
+        "vi": "Đánh cặp cùng Ben Johns và đánh bại Dylan Frazier cùng JW Johnson trong trận chung kết."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Lapiplasty Pickleball World Championships bronze",
+        "vi": "Huy chương đồng tại Lapiplasty Pickleball World Championships"
+      },
+      "detail": {
+        "en": "Earned men's doubles bronze with Federico Staksrud.",
+        "vi": "Giành huy chương đồng đôi nam cùng Federico Staksrud."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Veolia Bristol Open men's doubles final",
+        "vi": "Chung kết đôi nam tại Veolia Bristol Open"
+      },
+      "detail": {
+        "en": "Reached the final with Jaume Martinez Vich, finishing runners-up to Ben Johns and Gabriel Tardio.",
+        "vi": "Vào chung kết cùng Jaume Martinez Vich và giành ngôi á quân sau Ben Johns cùng Gabriel Tardio."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "How many PPA Tour titles has Matt Wright won?",
+        "a": "He has won 20 PPA Tour titles: 18 in men's doubles and 2 in mixed doubles, according to the official PPA Title Race."
+      },
+      {
+        "q": "Did Matt Wright win the men's doubles title with Hayden Patriquin at the November 2024 Lapiplasty Pickleball World Championships?",
+        "a": "No. Riley Newman and Hayden Patriquin won the title, while Wright earned bronze with Federico Staksrud."
+      },
+      {
+        "q": "What was the Newman-Wright partnership record?",
+        "a": "According to pickleball.com's retrospective, they medaled at every event they played together across 2022-2023. The retrospective counts 27 events and 8 titles, while PPA's June 2023 report records 23 medals and 6 golds."
+      },
+      {
+        "q": "What is Matt Wright's DUPR ID and rating?",
+        "a": "His DUPR ID is 1RDGXQ, according to his pickleball.com profile. No current singles or doubles rating was retrieved from that profile or the DUPR North America tables."
+      },
+      {
+        "q": "What does Matt Wright do besides pickleball, and where is he based?",
+        "a": "Wright works full-time as a corporate attorney and is based in Wichita, Kansas."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Matt Wright đã giành bao nhiêu danh hiệu PPA Tour?",
+        "a": "Theo bảng PPA Title Race chính thức, anh đã giành 20 danh hiệu PPA Tour: 18 ở nội dung đôi nam và 2 ở nội dung đôi nam nữ."
+      },
+      {
+        "q": "Matt Wright có vô địch đôi nam cùng Hayden Patriquin tại Lapiplasty Pickleball World Championships tháng 11 năm 2024 không?",
+        "a": "Không. Riley Newman và Hayden Patriquin giành chức vô địch, còn Wright giành huy chương đồng cùng Federico Staksrud."
+      },
+      {
+        "q": "Cặp Newman-Wright đã đạt thành tích như thế nào?",
+        "a": "Theo bài nhìn lại của pickleball.com, họ giành huy chương ở mọi giải cùng thi đấu trong giai đoạn 2022-2023. Bài này ghi nhận 27 giải và 8 danh hiệu, trong khi báo cáo tháng 6 năm 2023 của PPA nêu 23 huy chương và 6 huy chương vàng."
+      },
+      {
+        "q": "DUPR ID và điểm DUPR của Matt Wright là gì?",
+        "a": "Theo hồ sơ trên pickleball.com, DUPR ID của anh là 1RDGXQ. Không tìm thấy điểm đơn hoặc đôi hiện tại trong dữ liệu thu thập từ hồ sơ này hay các bảng DUPR khu vực Bắc Mỹ."
+      },
+      {
+        "q": "Ngoài pickleball, Matt Wright làm công việc gì và sống ở đâu?",
+        "a": "Wright là luật sư doanh nghiệp làm việc toàn thời gian và sinh sống tại Wichita, Kansas."
+      }
+    ]
+  },
+  "newsSlugToken": "matt-wright",
+  "newsTitleToken": "Matt Wright"
+};
+
+export const KIORA_KUNIMOTO: PlayerProfile = {
+  "slug": "kiora-kunimoto",
+  "name": "Kiora Kunimoto",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "wprRank": 25,
+  "wprPoints": "3,080",
+  "wprAsOf": {
+    "en": "November 25, 2026",
+    "vi": "Ngày 25 tháng 11 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.732",
+    "doubles": "5.926",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "heroImage": "/images/players/kiora-kunimoto-hero.webp",
+  "heroImage768": "/images/players/kiora-kunimoto-hero-768.webp",
+  "heroAlt": {
+    "en": "A studio portrait shows Kiora Kunimoto alone in a white halter top against a plain background.",
+    "vi": "Kiora Kunimoto được chụp chân dung một mình trong phòng chụp ảnh, mặc áo cổ yếm màu trắng trước phông nền trơn."
+  },
+  "meta": {
+    "en": {
+      "title": "Kiora Kunimoto - Profile, Rankings, Titles and News",
+      "description": "Kiora Kunimoto represents the United States and ranks No. 25 in women's WPR with 3,080 points as of November 25, 2026."
+    },
+    "vi": {
+      "title": "Kiora Kunimoto - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Kiora Kunimoto đại diện Hoa Kỳ và đứng thứ 25 trên bảng WPR nữ với 3,080 điểm theo dữ liệu ngày 25 tháng 11 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Kiora Kunimoto represents the United States in professional pickleball. The November 25, 2026 WPR snapshot ranks her No. 25 among women with 3,080 points. She is No. 1 in both DUPR junior women's singles and doubles, with ratings of 5.732 and 5.926 respectively.",
+      "Kunimoto chose pickleball over college tennis after winning the 2025 Hawaii state high school tennis singles championship. She won gold in women's singles and mixed doubles, along with silver in women's doubles, at the Raleigh PPA Challenger in December 2025. In fall 2026, she reached consecutive PPA Tour women's singles finals. At the Las Vegas Open, she upset No. 1 seed Kate Fahey in the semifinal before losing to Kaitlyn Christian in the final. At the Proton Daytona Beach Open, she beat defending champion Catherine Parenteau in the semifinal before losing to Judit Castillo in the final.",
+      "From the Big Island of Hawaii, Kunimoto was introduced to pickleball by her father, Randy, a tennis and pickleball instructor. She moved from the California Black Bears to the Bay Area Breakers in a July 2026 MLP trade, and the Bay Area Breakers list her as a keeper for 2027."
+    ],
+    "vi": [
+      "Kiora Kunimoto là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ. Trong bản cập nhật WPR ngày 25 tháng 11 năm 2026, cô đứng thứ 25 ở bảng nữ với 3,080 điểm. Cô xếp hạng 1 ở cả đơn nữ trẻ và đôi nữ trẻ trên bảng DUPR, với điểm đánh giá lần lượt là 5.732 và 5.926.",
+      "Sau khi giành chức vô địch đơn quần vợt trung học bang Hawaii năm 2025, Kunimoto chọn pickleball thay vì quần vợt đại học. Tại Raleigh PPA Challenger vào tháng 12 năm 2025, cô giành huy chương vàng đơn nữ và đôi nam nữ, cùng huy chương bạc đôi nữ. Mùa thu năm 2026, cô liên tiếp vào chung kết đơn nữ PPA Tour. Ở Las Vegas Open, cô vượt qua hạt giống số 1 Kate Fahey tại bán kết trước khi thua Kaitlyn Christian ở chung kết. Tại Proton Daytona Beach Open, cô đánh bại đương kim vô địch Catherine Parenteau ở bán kết rồi thua Judit Castillo trong trận chung kết.",
+      "Kunimoto đến từ Big Island của Hawaii và làm quen với pickleball nhờ cha cô, Randy, một huấn luyện viên quần vợt và pickleball. Cô chuyển từ California Black Bears sang Bay Area Breakers trong một thương vụ trao đổi vận động viên tại MLP vào tháng 7 năm 2026. Bay Area Breakers đưa cô vào danh sách giữ lại cho năm 2027."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Proton Daytona Beach Open - Women's singles silver",
+        "vi": "Proton Daytona Beach Open - Huy chương bạc đơn nữ"
+      },
+      "detail": {
+        "en": "On November 22, 2026, she reached her second straight PPA Tour women's singles final after beating defending champion Catherine Parenteau in the semifinal, then lost to Judit Castillo.",
+        "vi": "Ngày 22 tháng 11 năm 2026, cô vào chung kết đơn nữ PPA Tour lần thứ hai liên tiếp sau khi thắng đương kim vô địch Catherine Parenteau ở bán kết, rồi thua Judit Castillo trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Las Vegas Open - Women's singles silver",
+        "vi": "Las Vegas Open - Huy chương bạc đơn nữ"
+      },
+      "detail": {
+        "en": "On October 4, 2026, she finished runner-up to Kaitlyn Christian after upsetting No. 1 seed Kate Fahey in the semifinal.",
+        "vi": "Ngày 4 tháng 10 năm 2026, cô giành ngôi á quân sau khi vượt qua hạt giống số 1 Kate Fahey ở bán kết và thua Kaitlyn Christian ở chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Raleigh PPA Challenger - Women's singles and mixed doubles gold",
+        "vi": "Raleigh PPA Challenger - Huy chương vàng đơn nữ và đôi nam nữ"
+      },
+      "detail": {
+        "en": "In December 2025, she won women's singles gold and mixed doubles gold with Will MacKinnon, as well as women's doubles silver with Ella Yeh.",
+        "vi": "Tháng 12 năm 2025, cô giành huy chương vàng đơn nữ, huy chương vàng đôi nam nữ với Will MacKinnon và huy chương bạc đôi nữ với Ella Yeh."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Pickleball Central Indoor National Championships - Wins over Brooke Buckner and Zoey Wang",
+        "vi": "Pickleball Central Indoor National Championships - Chiến thắng trước Brooke Buckner và Zoey Wang"
+      },
+      "detail": {
+        "en": "She recorded upset wins over established professionals Brooke Buckner and Zoey Wang at the 2026 event.",
+        "vi": "Tại giải năm 2026, cô đã gây bất ngờ khi đánh bại hai tay vợt chuyên nghiệp có tên tuổi là Brooke Buckner và Zoey Wang."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Hawaii state high school tennis - Singles champion",
+        "vi": "Quần vợt trung học bang Hawaii - Vô địch đơn"
+      },
+      "detail": {
+        "en": "She won the 2025 Hawaii state high school tennis singles championship before choosing pickleball over college tennis.",
+        "vi": "Cô giành chức vô địch đơn quần vợt trung học bang Hawaii năm 2025 trước khi chọn pickleball thay vì theo đuổi quần vợt đại học."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What did Kiora Kunimoto win at the Raleigh PPA Challenger?",
+        "a": "At the Raleigh PPA Challenger in December 2025, she won women's singles gold, mixed doubles gold with Will MacKinnon and women's doubles silver with Ella Yeh."
+      },
+      {
+        "q": "Which two PPA Tour women's singles finals did Kiora Kunimoto reach in fall 2026?",
+        "a": "She reached the Las Vegas Open final, losing to Kaitlyn Christian, and the Proton Daytona Beach Open final, losing to Judit Castillo."
+      },
+      {
+        "q": "What is Kiora Kunimoto's DUPR ranking in junior women's singles?",
+        "a": "She is No. 1 on the DUPR junior women's singles table with a rating of 5.732."
+      },
+      {
+        "q": "What is Kiora Kunimoto's DUPR ranking in junior women's doubles?",
+        "a": "She is No. 1 on the DUPR junior women's doubles table with a rating of 5.926."
+      },
+      {
+        "q": "Which MLP teams has Kiora Kunimoto played for?",
+        "a": "She started the 2026 MLP season with the California Black Bears and was traded to the Bay Area Breakers in July 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Kiora Kunimoto đã giành những huy chương nào tại Raleigh PPA Challenger?",
+        "a": "Tại Raleigh PPA Challenger vào tháng 12 năm 2025, cô giành huy chương vàng đơn nữ, huy chương vàng đôi nam nữ với Will MacKinnon và huy chương bạc đôi nữ với Ella Yeh."
+      },
+      {
+        "q": "Kiora Kunimoto đã vào chung kết đơn nữ tại hai giải PPA Tour nào trong mùa thu năm 2026?",
+        "a": "Cô vào chung kết Las Vegas Open và thua Kaitlyn Christian, sau đó vào chung kết Proton Daytona Beach Open và thua Judit Castillo."
+      },
+      {
+        "q": "Kiora Kunimoto xếp hạng bao nhiêu trên bảng DUPR đơn nữ trẻ?",
+        "a": "Cô xếp hạng 1 trên bảng DUPR đơn nữ trẻ với điểm đánh giá 5.732."
+      },
+      {
+        "q": "Kiora Kunimoto xếp hạng bao nhiêu trên bảng DUPR đôi nữ trẻ?",
+        "a": "Cô xếp hạng 1 trên bảng DUPR đôi nữ trẻ với điểm đánh giá 5.926."
+      },
+      {
+        "q": "Kiora Kunimoto đã thi đấu cho những đội MLP nào?",
+        "a": "Cô bắt đầu mùa giải MLP 2026 cùng California Black Bears, rồi được chuyển sang Bay Area Breakers trong một thương vụ trao đổi vận động viên vào tháng 7 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "kiora-kunimoto",
+  "newsTitleToken": "Kiora Kunimoto"
+};
+
+export const CALLIE_SMITH: PlayerProfile = {
+  "slug": "callie-smith",
+  "name": "Callie Smith",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "doubles": "5.749",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career PPA Tour titles",
+        "vi": "Danh hiệu PPA Tour trong sự nghiệp"
+      },
+      "value": {
+        "en": "10",
+        "vi": "10"
+      },
+      "sub": {
+        "en": "9 doubles and 1 mixed doubles, per the PPA title race",
+        "vi": "9 danh hiệu đôi và 1 danh hiệu đôi nam nữ, theo bảng xếp hạng cuộc đua danh hiệu PPA"
+      }
+    }
+  ],
+  "turnedPro": 2019,
+  "heroImage": "/images/players/callie-smith-hero.webp",
+  "heroImage768": "/images/players/callie-smith-hero-768.webp",
+  "heroAlt": {
+    "en": "Callie Smith stands alone in a low ready stance in side profile, wearing a white cap and orange top, with a long braid.",
+    "vi": "Callie Smith đứng một mình trong tư thế sẵn sàng thấp, nhìn nghiêng, đội mũ trắng, mặc áo cam và để bím tóc dài."
+  },
+  "meta": {
+    "en": {
+      "title": "Callie Smith - Profile, Rankings, Titles and News",
+      "description": "Callie Smith represents the United States and has a DUPR doubles rating of 5.749, ranked No. 38 on the North American women's doubles table."
+    },
+    "vi": {
+      "title": "Callie Smith - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Callie Smith đại diện Hoa Kỳ, có điểm DUPR đôi 5.749 và đứng thứ 38 trên bảng xếp hạng đôi nữ Bắc Mỹ."
+    }
+  },
+  "bio": {
+    "en": [
+      "Callie Smith represents the United States and has a DUPR doubles rating of 5.749, placing her at No. 38 on the North American women's doubles table.",
+      "A former Division I tennis player at the University of Utah, Smith turned pro in 2019. She has won 10 career PPA Tour titles - 9 in doubles and 1 in mixed doubles - including 8 doubles titles with Lucy Kovalova; their last together came at Newport Beach in April 2023.",
+      "Smith's long braid earned her the nickname 'Rapunzel'. She also coaches Nike pickleball camps and clinics and is part owner of The Kitchen Indoor Pickleball Courts. The supplied career notes do not identify a next tournament or career target."
+    ],
+    "vi": [
+      "Callie Smith đại diện Hoa Kỳ, có điểm DUPR đôi 5.749 và đứng thứ 38 trên bảng xếp hạng đôi nữ Bắc Mỹ.",
+      "Từng chơi quần vợt Division I tại University of Utah, Smith chuyển sang thi đấu chuyên nghiệp năm 2019. Cô đã giành 10 danh hiệu PPA Tour - 9 danh hiệu đôi và 1 danh hiệu đôi nam nữ - trong đó có 8 danh hiệu đôi cùng Lucy Kovalova; lần gần nhất họ cùng vô địch là tại Newport Beach vào tháng 4 năm 2023.",
+      "Bím tóc dài giúp Smith có biệt danh 'Rapunzel'. Cô cũng huấn luyện tại các trại và lớp pickleball của Nike, đồng thời là đồng chủ sở hữu The Kitchen Indoor Pickleball Courts. Thông tin sự nghiệp được cung cấp không nêu giải đấu tiếp theo hoặc mục tiêu trong sự nghiệp."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "PPA Indoor National Championships - Women's Doubles",
+        "vi": "PPA Indoor National Championships - đôi nữ"
+      },
+      "detail": {
+        "en": "Smith and Lucy Kovalova won the women's doubles title at the PPA Indoor National Championships.",
+        "vi": "Smith và Lucy Kovalova giành danh hiệu đôi nữ tại PPA Indoor National Championships."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "Newport Beach Shootout - Women's Doubles",
+        "vi": "Newport Beach Shootout - đôi nữ"
+      },
+      "detail": {
+        "en": "Smith and Lucy Kovalova won the women's doubles title at the Newport Beach Shootout in April.",
+        "vi": "Smith và Lucy Kovalova giành danh hiệu đôi nữ tại Newport Beach Shootout vào tháng 4."
+      }
+    },
+    {
+      "year": 2021,
+      "title": {
+        "en": "US Open - Women's Doubles",
+        "vi": "US Open - đôi nữ"
+      },
+      "detail": {
+        "en": "Secondary sources report that Smith won women's doubles gold with Catherine Parenteau.",
+        "vi": "Các nguồn thứ cấp cho biết Smith giành huy chương vàng đôi nữ cùng Catherine Parenteau."
+      }
+    },
+    {
+      "year": 2019,
+      "title": {
+        "en": "Mesa Grand Slam - Women's Doubles",
+        "vi": "Mesa Grand Slam - đôi nữ"
+      },
+      "detail": {
+        "en": "Secondary sources report that Smith won the women's doubles title with Simone Jardim.",
+        "vi": "Các nguồn thứ cấp cho biết Smith giành danh hiệu đôi nữ cùng Simone Jardim."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "How many PPA Tour titles has Callie Smith won?",
+        "a": "She has won 10 career titles - 9 in doubles and 1 in mixed doubles."
+      },
+      {
+        "q": "Who is Callie Smith's most successful doubles partner?",
+        "a": "Lucy Kovalova; they won 8 PPA titles together, last at Newport Beach in April 2023."
+      },
+      {
+        "q": "Why is Callie Smith nicknamed 'Rapunzel'?",
+        "a": "The nickname refers to her signature long on-court braid, known as the 'Callie braid'."
+      },
+      {
+        "q": "When did Callie Smith turn pro?",
+        "a": "She turned pro in 2019 after playing Division I tennis at the University of Utah."
+      },
+      {
+        "q": "What is Callie Smith's DUPR doubles rating?",
+        "a": "Her rating is 5.749, listed at No. 38 on the DUPR North America continental women's doubles table read on December 2, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Callie Smith đã giành bao nhiêu danh hiệu PPA Tour?",
+        "a": "Cô đã giành 10 danh hiệu trong sự nghiệp - 9 danh hiệu đôi và 1 danh hiệu đôi nam nữ."
+      },
+      {
+        "q": "Callie Smith thi đấu đôi thành công nhất khi kết hợp với ai?",
+        "a": "Lucy Kovalova; họ đã cùng giành 8 danh hiệu PPA, gần nhất tại Newport Beach vào tháng 4 năm 2023."
+      },
+      {
+        "q": "Vì sao Callie Smith có biệt danh 'Rapunzel'?",
+        "a": "Biệt danh này nói đến bím tóc dài đặc trưng của cô khi thi đấu, được gọi là 'Callie braid'."
+      },
+      {
+        "q": "Callie Smith chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp năm 2019 sau khi chơi quần vợt Division I tại University of Utah."
+      },
+      {
+        "q": "Điểm DUPR đôi của Callie Smith là bao nhiêu?",
+        "a": "Điểm của cô là 5.749, đứng thứ 38 trên bảng xếp hạng đôi nữ lục địa Bắc Mỹ của DUPR được tra cứu ngày 2 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "callie-smith",
+  "newsTitleToken": "Callie Smith"
+};
+
+export const LUCY_KOVALOVA: PlayerProfile = {
+  "slug": "lucy-kovalova",
+  "name": "Lucy Kovalova",
+  "hasVi": true,
+  "country": {
+    "en": "Slovakia",
+    "vi": "Slovakia"
+  },
+  "countryCode": "sk",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "doubles": "5.603",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career PPA Tour titles",
+        "vi": "Danh hiệu PPA Tour trong sự nghiệp"
+      },
+      "value": {
+        "en": "23",
+        "vi": "23"
+      },
+      "sub": {
+        "en": "21 doubles and 2 mixed doubles, per the PPA title race",
+        "vi": "21 danh hiệu đôi và 2 danh hiệu đôi nam nữ, theo bảng xếp hạng cuộc đua danh hiệu PPA."
+      }
+    }
+  ],
+  "turnedPro": 2016,
+  "heightCm": 180,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Wichita, Kansas",
+    "vi": "Wichita, Kansas"
+  },
+  "heroImage": "/images/players/lucy-kovalova-hero.webp",
+  "heroImage768": "/images/players/lucy-kovalova-hero-768.webp",
+  "heroAlt": {
+    "en": "Lucy Kovalova is alone mid-stride with her paddle cocked overhead, wearing a fuchsia dress and white visor.",
+    "vi": "Lucy Kovalova đang sải bước một mình, vợt giơ cao qua đầu, mặc váy màu hồng cánh sen và đội mũ lưỡi trai hở đỉnh màu trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Lucy Kovalova - Profile, Rankings, Titles and News",
+      "description": "Slovak player Lucy Kovalova is based in Wichita and has a DUPR doubles rating of 5.603."
+    },
+    "vi": {
+      "title": "Lucy Kovalova - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Lucy Kovalova là vận động viên pickleball người Slovakia, hiện sống tại Wichita và có điểm DUPR đôi 5.603."
+    }
+  },
+  "bio": {
+    "en": [
+      "Lucy Kovalova is a Slovak pickleball player based in Wichita, Kansas, with a DUPR doubles rating of 5.603.",
+      "Since turning pro in 2016, she has won 23 PPA Tour titles: 21 in doubles and 2 in mixed doubles, placing No. 10 on the all-time PPA title race list. With Simone Jardim, she won the first-ever PPA women's doubles title at the Mesa Grand Slam in February 2020, and the pair claimed 12 consecutive women's doubles titles across 2020-2021.",
+      "Originally from Slovakia, Kovalova is 180 cm tall, right-handed, and has long been based in Wichita, where she has taught pickleball and tennis at a country club. Known as a right-side player and Matt Wright's longtime mixed doubles partner, she was inducted into the Pickleball Hall of Fame as part of the Class of 2026."
+    ],
+    "vi": [
+      "Lucy Kovalova là vận động viên pickleball người Slovakia, hiện sống tại Wichita, Kansas, với điểm DUPR đôi 5.603.",
+      "Kể từ khi thi đấu chuyên nghiệp vào năm 2016, cô đã giành 23 danh hiệu PPA Tour: 21 danh hiệu đôi và 2 danh hiệu đôi nam nữ, xếp thứ 10 trên bảng xếp hạng cuộc đua danh hiệu PPA mọi thời đại. Cùng Simone Jardim, cô giành danh hiệu đôi nữ PPA đầu tiên trong lịch sử tại Mesa Grand Slam vào tháng 2 năm 2020; cặp đôi này sau đó giành 12 danh hiệu đôi nữ liên tiếp trong giai đoạn 2020-2021.",
+      "Xuất thân từ Slovakia, Kovalova cao 180 cm, thuận tay phải và đã sống lâu năm tại Wichita, nơi cô từng dạy pickleball và quần vợt tại một câu lạc bộ thể thao tư nhân. Được biết đến là người thường chơi ở bên phải sân và là đối tác đánh đôi nam nữ lâu năm của Matt Wright, cô được ghi danh vào Pickleball Hall of Fame với tư cách thành viên khóa 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Pickleball Hall of Fame Class of 2026",
+        "vi": "Pickleball Hall of Fame Class of 2026"
+      },
+      "detail": {
+        "en": "Inducted in November 2026 as part of the Class of 2026.",
+        "vi": "Được kết nạp vào Pickleball Hall of Fame vào tháng 11 năm 2026, thuộc khóa năm 2026."
+      }
+    },
+    {
+      "year": 2020,
+      "title": {
+        "en": "Mesa Grand Slam",
+        "vi": "Mesa Grand Slam"
+      },
+      "detail": {
+        "en": "With Simone Jardim, she won the first-ever PPA women's doubles title in February 2020.",
+        "vi": "Cùng Simone Jardim, cô giành danh hiệu đôi nữ PPA đầu tiên trong lịch sử vào tháng 2 năm 2020."
+      }
+    },
+    {
+      "year": 2020,
+      "title": {
+        "en": "12 consecutive women's doubles titles",
+        "vi": "12 danh hiệu đôi nữ liên tiếp"
+      },
+      "detail": {
+        "en": "Kovalova and Simone Jardim won 12 consecutive women's doubles titles across 2020-2021, the longest such streak on record at the time.",
+        "vi": "Kovalova và Simone Jardim giành 12 danh hiệu đôi nữ liên tiếp trong giai đoạn 2020-2021, chuỗi dài nhất được ghi nhận vào thời điểm đó."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "Newport Beach",
+        "vi": "Newport Beach"
+      },
+      "detail": {
+        "en": "She won her most recent PPA title there with Callie Smith in April 2023; the pair won 8 PPA titles together.",
+        "vi": "Cô giành danh hiệu PPA gần nhất tại đây cùng Callie Smith vào tháng 4 năm 2023; cả hai đã cùng nhau giành 8 danh hiệu PPA."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Lucy Kovalova represent?",
+        "a": "She represents Slovakia and is based in Wichita, Kansas."
+      },
+      {
+        "q": "How many PPA Tour titles has Lucy Kovalova won?",
+        "a": "She has won 23 career titles: 21 in doubles and 2 in mixed doubles."
+      },
+      {
+        "q": "Who did Lucy Kovalova win the first-ever PPA women's doubles title with?",
+        "a": "She won it with Simone Jardim at the Mesa Grand Slam in February 2020."
+      },
+      {
+        "q": "Who is Lucy Kovalova's longtime mixed doubles partner?",
+        "a": "Her longtime mixed doubles partner is Matt Wright."
+      },
+      {
+        "q": "When was Lucy Kovalova inducted into the Pickleball Hall of Fame?",
+        "a": "She was inducted in November 2026 as part of the Class of 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Lucy Kovalova đại diện cho quốc gia nào?",
+        "a": "Cô đại diện Slovakia và hiện sống tại Wichita, Kansas."
+      },
+      {
+        "q": "Lucy Kovalova đã giành bao nhiêu danh hiệu PPA Tour?",
+        "a": "Cô đã giành tổng cộng 23 danh hiệu trong sự nghiệp: 21 ở nội dung đôi và 2 ở đôi nam nữ."
+      },
+      {
+        "q": "Lucy Kovalova giành danh hiệu đôi nữ PPA đầu tiên trong lịch sử cùng ai?",
+        "a": "Cô giành danh hiệu này cùng Simone Jardim tại Mesa Grand Slam vào tháng 2 năm 2020."
+      },
+      {
+        "q": "Ai là bạn đánh đôi nam nữ lâu năm của Lucy Kovalova?",
+        "a": "Bạn đánh đôi nam nữ lâu năm của cô là Matt Wright."
+      },
+      {
+        "q": "Lucy Kovalova được đưa vào Pickleball Hall of Fame khi nào?",
+        "a": "Cô được kết nạp vào Pickleball Hall of Fame vào tháng 11 năm 2026, thuộc khóa năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "lucy-kovalova",
+  "newsTitleToken": "Lucy Kovalova"
+};
+
+export const DEKEL_BAR: PlayerProfile = {
+  "slug": "dekel-bar",
+  "name": "Dekel Bar",
+  "hasVi": true,
+  "country": {
+    "en": "Israel",
+    "vi": "Israel"
+  },
+  "countryCode": "il",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "doubles": "6.444",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2018,
+  "heightCm": 190,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Austin, Texas",
+    "vi": "Austin, Texas"
+  },
+  "heroImage": "/images/players/dekel-bar-hero.webp",
+  "heroImage768": "/images/players/dekel-bar-hero-768.webp",
+  "heroAlt": {
+    "en": "Dekel Bar appears alone in a head-and-shoulders studio portrait, wearing a JOOLA cap and navy shirt against a deep blue background.",
+    "vi": "Dekel Bar xuất hiện một mình trong ảnh chân dung chụp từ đầu đến vai tại phòng chụp ảnh, đội mũ JOOLA và mặc áo xanh than trên nền xanh dương đậm."
+  },
+  "meta": {
+    "en": {
+      "title": "Dekel Bar - Profile, Rankings, Titles and News",
+      "description": "Dekel Bar represents Israel, has a DUPR doubles rating of 6.444 and turned professional in pickleball in 2018."
+    },
+    "vi": {
+      "title": "Dekel Bar - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Dekel Bar đại diện Israel, có điểm DUPR đôi 6.444 và trở thành tay vợt pickleball chuyên nghiệp năm 2018."
+    }
+  },
+  "bio": {
+    "en": [
+      "Dekel Bar is a professional pickleball player representing Israel. As of November 30, 2026, his DUPR doubles rating is 6.444, with a ranking of No. 18 on the global men's doubles table and No. 5 on DUPR's Europe men's doubles table, which includes Israel.",
+      "A former professional tennis player, Bar switched to pickleball after abdominal injuries and was introduced to the sport by Collin Johns and Ben Johns. He turned professional in pickleball in 2018. In October 2021, he won the PPA Championships men's doubles title with Adam Stone, beating Riley Newman and Tyson McGuffin in the final. He reached the 2024 Lapiplasty Pickleball World Championships men's doubles final with Pablo Tellez, then won the 2025 Black Desert Resort Red Rock Open mixed doubles title with Parris Todd. The Red Rock victory was his first mixed doubles title and his first PPA gold since 2021.",
+      "Nicknamed \"Big D\", Bar is right-handed, stands 190 cm tall and lives in Austin, Texas, United States. His tennis background includes being Israel's No. 3 player and reaching a career-high ATP doubles ranking of No. 370. Alongside his playing career, he is a co-owner of Pickleball 360 and Pickleball Getaways."
+    ],
+    "vi": [
+      "Dekel Bar là tay vợt pickleball chuyên nghiệp đại diện Israel. Tính đến ngày 30 tháng 11 năm 2026, anh có điểm DUPR đôi 6.444, đứng thứ 18 trong bảng xếp hạng đôi nam toàn cầu và thứ 5 trong bảng xếp hạng đôi nam châu Âu của DUPR, nơi Israel được xếp chung.",
+      "Từng thi đấu quần vợt chuyên nghiệp, Bar chuyển sang pickleball sau những chấn thương vùng bụng và được Collin Johns cùng Ben Johns giới thiệu môn thể thao này. Anh trở thành tay vợt pickleball chuyên nghiệp năm 2018. Tháng 10 năm 2021, anh giành chức vô địch đôi nam tại PPA Championships cùng Adam Stone, đánh bại Riley Newman và Tyson McGuffin trong trận chung kết. Anh vào chung kết đôi nam tại Lapiplasty Pickleball World Championships năm 2024 cùng Pablo Tellez, rồi vô địch đôi nam nữ tại Black Desert Resort Red Rock Open năm 2025 cùng Parris Todd. Chiến thắng tại Red Rock là danh hiệu đôi nam nữ đầu tiên của anh và là huy chương vàng PPA đầu tiên kể từ năm 2021.",
+      "Có biệt danh \"Big D\", Bar thuận tay phải, cao 190 cm và sống tại Austin, Texas, Hoa Kỳ. Trong quần vợt, anh từng đứng thứ 3 Israel và đạt thứ hạng đôi ATP cao nhất là 370. Bên cạnh sự nghiệp thi đấu, anh còn là đồng sở hữu Pickleball 360 và Pickleball Getaways."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2021,
+      "title": {
+        "en": "PPA Championships - Men's Doubles Champion",
+        "vi": "PPA Championships - Vô địch đôi nam"
+      },
+      "detail": {
+        "en": "Won in Las Vegas with Adam Stone, beating Riley Newman and Tyson McGuffin in the final.",
+        "vi": "Giành chức vô địch tại Las Vegas cùng Adam Stone, đánh bại Riley Newman và Tyson McGuffin trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Black Desert Resort Red Rock Open - Mixed Doubles Champion",
+        "vi": "Black Desert Resort Red Rock Open - Vô địch đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won his first mixed doubles title with Parris Todd, beating Catherine Parenteau and Christian Alshon in the final for his first PPA gold since 2021.",
+        "vi": "Giành danh hiệu đôi nam nữ đầu tiên cùng Parris Todd, đánh bại Catherine Parenteau và Christian Alshon trong trận chung kết để có huy chương vàng PPA đầu tiên kể từ năm 2021."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Lapiplasty Pickleball World Championships - Men's Doubles Finalist",
+        "vi": "Lapiplasty Pickleball World Championships - Á quân đôi nam"
+      },
+      "detail": {
+        "en": "Reached the final in Farmers Branch, Texas, with Pablo Tellez, finishing runner-up to Riley Newman and Hayden Patriquin.",
+        "vi": "Vào chung kết tại Farmers Branch, Texas, cùng Pablo Tellez và giành ngôi á quân sau khi thua Riley Newman và Hayden Patriquin."
+      }
+    },
+    {
+      "year": 2021,
+      "title": {
+        "en": "US Open - Men's Doubles Silver",
+        "vi": "US Open - Huy chương bạc đôi nam"
+      },
+      "detail": {
+        "en": "Won men's doubles silver with Adam Stone, finishing behind Collin Johns and Ben Johns.",
+        "vi": "Giành huy chương bạc đôi nam cùng Adam Stone, xếp sau Collin Johns và Ben Johns."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Daytona Beach Open - Men's Doubles Finalist",
+        "vi": "Daytona Beach Open - Á quân đôi nam"
+      },
+      "detail": {
+        "en": "Reached a second consecutive major men's doubles final with Pablo Tellez, finishing runner-up to Andrei Daescu and CJ Klinger.",
+        "vi": "Cùng Pablo Tellez vào chung kết đôi nam tại một giải lớn lần thứ hai liên tiếp, giành ngôi á quân sau khi thua Andrei Daescu và CJ Klinger."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Dekel Bar represent?",
+        "a": "Dekel Bar represents Israel."
+      },
+      {
+        "q": "What was Dekel Bar's first PPA Tour title?",
+        "a": "His first PPA Tour title was the 2021 PPA Championships men's doubles title in Las Vegas, won with Adam Stone."
+      },
+      {
+        "q": "Who did Dekel Bar reach back-to-back major men's doubles finals with in late 2024?",
+        "a": "Pablo Tellez was his partner in both finals, at the Lapiplasty Pickleball World Championships and the Daytona Beach Open."
+      },
+      {
+        "q": "What did Dekel Bar win at the 2025 Red Rock Open?",
+        "a": "He won his first career mixed doubles title with Parris Todd, beating Catherine Parenteau and Christian Alshon in the final. It was his first PPA gold since 2021."
+      },
+      {
+        "q": "What is Dekel Bar's sports background?",
+        "a": "Bar is a former professional tennis player who was Israel's No. 3 and reached a career-high ATP doubles ranking of No. 370. He switched to pickleball in 2018 after abdominal injuries."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Dekel Bar đại diện quốc gia nào?",
+        "a": "Dekel Bar đại diện Israel."
+      },
+      {
+        "q": "Danh hiệu PPA Tour đầu tiên của Dekel Bar là gì?",
+        "a": "Danh hiệu PPA Tour đầu tiên của anh là chức vô địch đôi nam tại PPA Championships năm 2021 ở Las Vegas, giành được cùng Adam Stone."
+      },
+      {
+        "q": "Dekel Bar cùng ai vào chung kết đôi nam tại các giải lớn liên tiếp vào cuối năm 2024?",
+        "a": "Pablo Tellez là đồng đội của anh trong cả hai trận chung kết, tại Lapiplasty Pickleball World Championships và Daytona Beach Open."
+      },
+      {
+        "q": "Dekel Bar giành được danh hiệu gì tại Red Rock Open năm 2025?",
+        "a": "Anh giành danh hiệu đôi nam nữ đầu tiên trong sự nghiệp cùng Parris Todd, đánh bại Catherine Parenteau và Christian Alshon trong trận chung kết. Đây là huy chương vàng PPA đầu tiên của anh kể từ năm 2021."
+      },
+      {
+        "q": "Dekel Bar có nền tảng thể thao như thế nào?",
+        "a": "Bar từng thi đấu quần vợt chuyên nghiệp, đứng thứ 3 Israel và đạt thứ hạng đôi ATP cao nhất là 370. Anh chuyển sang pickleball năm 2018 sau những chấn thương vùng bụng."
+      }
+    ]
+  },
+  "newsSlugToken": "dekel-bar",
+  "newsTitleToken": "Dekel Bar"
+};
+
+export const PABLO_TELLEZ: PlayerProfile = {
+  "slug": "pablo-tellez",
+  "name": "Pablo Tellez",
+  "hasVi": true,
+  "country": {
+    "en": "Colombia",
+    "vi": "Colombia"
+  },
+  "countryCode": "co",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "doubles": "6.332",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2022,
+  "heightCm": 182,
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Boca Raton, Florida",
+    "vi": "Boca Raton, Florida"
+  },
+  "heroImage": "/images/players/pablo-tellez-hero.webp",
+  "heroImage768": "/images/players/pablo-tellez-hero-768.webp",
+  "heroAlt": {
+    "en": "Pablo Tellez is alone in a low two-handed dink stance, wearing Selkirk kit in front of a PPA Tour banner.",
+    "vi": "Pablo Tellez đứng một mình trong tư thế thấp, đánh bóng nhẹ qua lưới bằng hai tay, mặc trang phục Selkirk trước biểu ngữ PPA Tour."
+  },
+  "meta": {
+    "en": {
+      "title": "Pablo Tellez - Profile, Rankings, Titles and News",
+      "description": "Pablo Tellez represents Colombia, has a doubles DUPR rating of 6.332 and reached 7 PPA doubles finals without a title."
+    },
+    "vi": {
+      "title": "Pablo Tellez - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Pablo Tellez đại diện Colombia, có điểm DUPR đôi 6.332 và đã vào 7 trận chung kết đôi PPA mà chưa giành danh hiệu."
+    }
+  },
+  "bio": {
+    "en": [
+      "Pablo Tellez represents Colombia and has a doubles DUPR rating of 6.332. He is left-handed, stands 182 cm tall and lives in Boca Raton, Florida.",
+      "He turned pro in 2022 and reached back-to-back major men's doubles finals with Dekel Bar in late 2024, at the World Championships and the Daytona Beach Open, losing both. His PPA record includes 7 doubles finals without a title; in August 2025, he won an MLP Challenger title with the Las Vegas Night Owls.",
+      "Tellez played college tennis at the University of West Florida and was part of its 2017 NCAA Division II national championship team. A first PPA title is the next milestone after 7 doubles finals."
+    ],
+    "vi": [
+      "Pablo Tellez đại diện Colombia và có điểm DUPR đôi 6.332. Anh thuận tay trái, cao 182 cm và sống tại Boca Raton, Florida.",
+      "Anh chuyển sang thi đấu chuyên nghiệp năm 2022 và cùng Dekel Bar liên tiếp vào chung kết đôi nam tại hai giải đấu lớn vào cuối năm 2024, World Championships và Daytona Beach Open, nhưng đều thất bại. Thành tích PPA của anh gồm 7 lần vào chung kết đôi mà chưa có danh hiệu; tháng 8 năm 2025, anh cùng Las Vegas Night Owls giành danh hiệu MLP Challenger.",
+      "Tellez từng chơi quần vợt đại học tại University of West Florida và là thành viên đội vô địch quốc gia NCAA Division II của trường năm 2017. Danh hiệu PPA đầu tiên là cột mốc tiếp theo sau 7 lần vào chung kết đôi."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "MLP Challenger title",
+        "vi": "Danh hiệu MLP Challenger"
+      },
+      "detail": {
+        "en": "Won the title with the Las Vegas Night Owls at the DoorDash MLP Finals.",
+        "vi": "Giành danh hiệu cùng Las Vegas Night Owls tại DoorDash MLP Finals."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Lapiplasty Pickleball World Championships men's doubles final",
+        "vi": "Chung kết đôi nam Lapiplasty Pickleball World Championships"
+      },
+      "detail": {
+        "en": "Reached the final with Dekel Bar and lost to Riley Newman and Hayden Patriquin.",
+        "vi": "Cùng Dekel Bar vào chung kết và để thua Riley Newman cùng Hayden Patriquin."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Daytona Beach Open men's doubles final",
+        "vi": "Chung kết đôi nam Daytona Beach Open"
+      },
+      "detail": {
+        "en": "Reached the final with Dekel Bar and lost to Andrei Daescu and CJ Klinger.",
+        "vi": "Cùng Dekel Bar vào chung kết và để thua Andrei Daescu cùng CJ Klinger."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "First final of 2024",
+        "vi": "Trận chung kết đầu tiên năm 2024"
+      },
+      "detail": {
+        "en": "Reached the final with Federico Staksrud after beating Christian Alshon and Tyler Loong in the semifinal.",
+        "vi": "Cùng Federico Staksrud vào chung kết sau khi đánh bại Christian Alshon và Tyler Loong ở bán kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Pablo Tellez represent?",
+        "a": "He represents Colombia, although he lives in Boca Raton, Florida."
+      },
+      {
+        "q": "Who did Pablo Tellez reach back-to-back major men's doubles finals with in late 2024?",
+        "a": "He reached them with Dekel Bar: the World Championships in November 2024 and the Daytona Beach Open in December 2024."
+      },
+      {
+        "q": "Has Pablo Tellez won a PPA Tour title?",
+        "a": "He has not won a PPA Tour title; his record includes 7 doubles finals. He won an MLP Challenger title with the Las Vegas Night Owls in August 2025."
+      },
+      {
+        "q": "What is unusual about Pablo Tellez's game?",
+        "a": "He is left-handed, which lets him pair naturally with right-handed players. He entered a pro tournament before having played pickleball."
+      },
+      {
+        "q": "What is Pablo Tellez's tennis background?",
+        "a": "He played college tennis at the University of West Florida and was on its 2017 NCAA Division II national championship team."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Pablo Tellez đại diện cho quốc gia nào?",
+        "a": "Anh đại diện Colombia, dù sống tại Boca Raton, Florida."
+      },
+      {
+        "q": "Pablo Tellez cùng ai liên tiếp vào chung kết đôi nam các giải đấu lớn vào cuối năm 2024?",
+        "a": "Anh cùng Dekel Bar vào chung kết World Championships vào tháng 11 năm 2024 và Daytona Beach Open vào tháng 12 năm 2024."
+      },
+      {
+        "q": "Pablo Tellez đã giành danh hiệu PPA Tour chưa?",
+        "a": "Anh chưa giành danh hiệu PPA Tour; thành tích của anh gồm 7 lần vào chung kết đôi. Tháng 8 năm 2025, anh cùng Las Vegas Night Owls giành danh hiệu MLP Challenger."
+      },
+      {
+        "q": "Điều gì đặc biệt trong lối chơi của Pablo Tellez?",
+        "a": "Anh thuận tay trái, nên có thể kết hợp tự nhiên với các đồng đội thuận tay phải. Anh từng tham gia một giải đấu chuyên nghiệp trước khi chơi pickleball."
+      },
+      {
+        "q": "Pablo Tellez có nền tảng quần vợt như thế nào?",
+        "a": "Anh chơi quần vợt đại học tại University of West Florida và là thành viên đội vô địch quốc gia NCAA Division II của trường năm 2017."
+      }
+    ]
+  },
+  "newsSlugToken": "pablo-tellez",
+  "newsTitleToken": "Pablo Tellez"
+};
+
 export interface PlayerIndexEntry {
   slug: string;
   name: string;
@@ -12136,6 +13787,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "grayson-goldin", name: "Grayson Goldin", countryCode: "us", status: "live", hasVi: true },
   { slug: "ho-tam", name: "Ho Tam", countryCode: "vn", status: "live", hasVi: true },
   { slug: "lingwei-kong", name: "Lingwei Kong", countryCode: "cn", status: "live", hasVi: true },
+  { slug: "rika-fujiwara", name: "Rika Fujiwara", countryCode: "jp", status: "live", hasVi: true },
+  { slug: "thomas-yu", name: "Thomas Yu", countryCode: "cn", status: "live", hasVi: true },
+  { slug: "kenta-miyoshi", name: "Kenta Miyoshi", countryCode: "jp", status: "live", hasVi: true },
+  { slug: "daniel-moore", name: "Daniel Moore", countryCode: "us", status: "live", hasVi: true },
+  { slug: "matt-wright", name: "Matt Wright", countryCode: "us", status: "live", hasVi: true },
+  { slug: "kiora-kunimoto", name: "Kiora Kunimoto", countryCode: "us", status: "live", hasVi: true },
+  { slug: "callie-smith", name: "Callie Smith", countryCode: "us", status: "live", hasVi: true },
+  { slug: "lucy-kovalova", name: "Lucy Kovalova", countryCode: "sk", status: "live", hasVi: true },
+  { slug: "dekel-bar", name: "Dekel Bar", countryCode: "il", status: "live", hasVi: true },
+  { slug: "pablo-tellez", name: "Pablo Tellez", countryCode: "co", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -12209,6 +13870,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [GRAYSON_GOLDIN.slug]: GRAYSON_GOLDIN,
   [HO_TAM.slug]: HO_TAM,
   [LINGWEI_KONG.slug]: LINGWEI_KONG,
+  [RIKA_FUJIWARA.slug]: RIKA_FUJIWARA,
+  [THOMAS_YU.slug]: THOMAS_YU,
+  [KENTA_MIYOSHI.slug]: KENTA_MIYOSHI,
+  [DANIEL_MOORE.slug]: DANIEL_MOORE,
+  [MATT_WRIGHT.slug]: MATT_WRIGHT,
+  [KIORA_KUNIMOTO.slug]: KIORA_KUNIMOTO,
+  [CALLIE_SMITH.slug]: CALLIE_SMITH,
+  [LUCY_KOVALOVA.slug]: LUCY_KOVALOVA,
+  [DEKEL_BAR.slug]: DEKEL_BAR,
+  [PABLO_TELLEZ.slug]: PABLO_TELLEZ,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
