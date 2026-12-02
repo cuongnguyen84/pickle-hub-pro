@@ -150,6 +150,55 @@ return ({
         return "export function fromJSONSchema() { throw new Error('zod fromJSONSchema is not shipped in the client bundle'); }\n";
       },
     },
+    // auth-js statically imports the WebAuthn ceremony (credential parse,
+    // serialize, navigator.credentials). Nothing in src calls passkeys or
+    // mfa.webauthn — admin MFA is TOTP on GoTrueClient itself — but the
+    // minor/patch bumps (mux-embed, hls.js, react-hook-form, supabase-js)
+    // added ~7 KB gzip and put CODE over the 1985 KB budget. GoTrueClient
+    // only constructs WebAuthnApi at init; the methods throw if a passkey
+    // flow is ever invoked. Budget stays 1985.
+    {
+      name: "strip-unused-webauthn",
+      enforce: "pre",
+      resolveId(source: string, importer: string | undefined) {
+        if (!importer || !importer.includes(`${path.sep}auth-js${path.sep}`)) return null;
+        const base = path.basename(source.split("?")[0]);
+        if (base !== "webauthn" && base !== "webauthn.js") return null;
+        return "\0supabase-webauthn-stub";
+      },
+      load(id: string) {
+        if (id !== "\0supabase-webauthn-stub") return null;
+        return [
+          "const unused = () => { throw new Error('WebAuthn passkeys are not shipped in the client bundle'); };",
+          "export class WebAuthnAbortService {",
+          "  createNewAbortSignal() { return new AbortController().signal; }",
+          "  cancelCeremony() {}",
+          "}",
+          "export const webAuthnAbortService = new WebAuthnAbortService();",
+          "export function browserSupportsWebAuthn() { return false; }",
+          "export function deserializeCredentialCreationOptions() { return unused(); }",
+          "export function deserializeCredentialRequestOptions() { return unused(); }",
+          "export function serializeCredentialCreationResponse() { return unused(); }",
+          "export function serializeCredentialRequestResponse() { return unused(); }",
+          "export function createCredential() { return unused(); }",
+          "export function getCredential() { return unused(); }",
+          "export class WebAuthnError extends Error {}",
+          "export function isWebAuthnError() { return false; }",
+          "export function identifyRegistrationError() { return unused(); }",
+          "export function identifyAuthenticationError() { return unused(); }",
+          "export class WebAuthnApi {",
+          "  constructor(client) {",
+          "    this.client = client;",
+          "    this.enroll = unused;",
+          "    this.challenge = unused;",
+          "    this.verify = unused;",
+          "    this.authenticate = unused;",
+          "    this.register = unused;",
+          "  }",
+          "}",
+        ].join("\n");
+      },
+    },
     // DUPR snapshot is 700 rows of {rank,name,age,rating}. Rank is the
     // 1-based index, so the client chunk ships [name, age, rating] tuples
     // and rebuilds the same objects at module init. Source file stays the
