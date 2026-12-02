@@ -3001,8 +3001,8 @@ export const DAN_LINH_HUONG: PlayerProfile = {
   "heroImage": "/images/players/dan-linh-huong-hero.webp",
   "heroImage768": "/images/players/dan-linh-huong-hero-768.webp",
   "heroAlt": {
-    "en": "Dan Linh Huong holds up her three gold medals from the 2026 World Championships while wearing a white Bestmix shirt.",
-    "vi": "Đan Linh Hương mặc áo Bestmix trắng, giơ cao ba huy chương vàng giành được tại World Championships 2026."
+    "en": "Close portrait of Dan Linh Huong wearing a white Bestmix shirt and medal ribbons from the 2026 World Championships around her neck.",
+    "vi": "Ảnh chân dung cận cảnh Đan Linh Hương mặc áo Bestmix trắng và đeo dây huy chương của World Championships 2026 quanh cổ."
   },
   "meta": {
     "en": {
