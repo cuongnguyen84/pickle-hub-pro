@@ -313,7 +313,11 @@ test("J10 connected player: home log-match CTA reaches the /match/new form", asy
 }) => {
   test.skip(!hasMintEnv, "Auth env not set — local run without secrets");
   const { loginAs } = await import("./helpers/auth");
-  await loginAs(page, "viewerConnected", "/");
+  // #1107 sends a signed-in visitor who opens / straight to /feed. The
+  // editorial homepage — and its log-match CTA — stays at ?home=1, which is
+  // what the header Home link writes (editorialHomeHref). The journey is
+  // still that CTA reaching the form.
+  await loginAs(page, "viewerConnected", "/?home=1");
 
   // Home renders the log-match affordance in one of two surfaces (the DUPR
   // partnership banner's "Log match" link, or HomeLogMatchCTA's

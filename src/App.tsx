@@ -771,6 +771,7 @@ const MIRRORED: MirroredRoute[] = [
   { path: "/tools/flex-tournament/:shareId", element: <ConditionalAuth><FlexTournamentView /></ConditionalAuth> },
   { path: "/tools/dashboard", element: <DashboardPicker /> },
   { path: "/tools/dashboard/:type/:id", element: <TournamentDashboard /> },
+  { path: "/tools/round-robin", element: <RoundRobin /> },
   { path: "/privacy", element: <Privacy /> },
   { path: "/terms", element: <Terms /> },
   { path: "/authors/cuong-nguyen", element: <Author /> },
@@ -835,8 +836,6 @@ const App = () => (
                     <Route path="/admin/errors" element={<RequireAuth requiredRole="admin"><AdminErrors /></RequireAuth>} />
                     {/* AI-chat tournament creator landing - literal pair because the VI slug differs from the EN slug (no MIRRORED mirror, so /vi/tools/create-by-chat intentionally does not exist). */}
                     <Route path="/tools/create-by-chat" element={<CreateByChat />} />
-                    {/* Round robin generator landing (package B, 2026-11-30) - EN only, no /vi twin, same intentional absence pattern as create-by-chat on the VI side. */}
-                    <Route path="/tools/round-robin" element={<RoundRobin />} />
                     <Route path="/vi/tools/tao-giai-bang-chat" element={<ViLanguageWrapper><CreateByChat /></ViLanguageWrapper>} />
                     <Route path="/players" element={<ProPlayersHub />} />
                     <Route path="/players/:slug" element={<ProPlayerProfile />} />
