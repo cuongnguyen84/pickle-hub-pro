@@ -124,7 +124,7 @@ const post: BlogPost = {
     },
     {
       "heading": "",
-      "content": "Lỗi thường gặp: Trả giao bóng xong vẫn đứng yên ở cuối sân. Trong trận thật, đội trả giao bóng cần tiến lên vạch bếp ngay sau cú trả để chiếm vị trí tốt nhất trên sân. Người phát cũng hay lỗi giao bóng volley không đạt tiêu chí ở mục 4.A.5; chưa chắc tay thì chuyển sang drop serve."
+      "content": "Lỗi thường gặp: Trả giao bóng xong vẫn đứng yên ở cuối sân. Trong trận thật, đội trả giao bóng cần tiến lên vạch bếp ngay sau cú trả để chiếm vị trí tốt nhất trên sân. Người phát cũng hay mắc lỗi giao bóng volley không đạt tiêu chí ở mục 4.A.5; chưa chắc tay thì chuyển sang drop serve."
     },
     {
       "heading": "Bài tập 3: Dink chéo sân ở vạch bếp",
@@ -145,7 +145,7 @@ const post: BlogPost = {
     },
     {
       "heading": "",
-      "content": "Lỗi thường gặp: Dink bay cao qua lưới. Bóng cao sẽ trở thành cơ hội tấn công cho đối thủ, nên hãy ưu tiên đường bóng thấp và mềm trước khi nghĩ tới việc đổi hướng. Một lỗi khác là bước chân vào bếp khi với bóng; dink là cú đánh sau khi bóng nảy nên bạn được đứng trong bếp, nhưng phải lùi ra sau vạch trước khi đánh volley."
+      "content": "Lỗi thường gặp: Dink bay cao qua lưới. Bóng cao sẽ trở thành cơ hội tấn công cho đối thủ, nên hãy ưu tiên đường bóng thấp và mềm trước khi nghĩ tới việc đổi hướng. Một lỗi khác về vị trí là với tay và nghiêng người đón bóng thay vì di chuyển chân tới bóng; dink là cú đánh sau khi bóng nảy nên bạn được đứng trong bếp, nhưng phải lùi ra sau vạch trước khi đánh volley."
     },
     {
       "heading": "Bài tập 4: Volley mềm ở vạch bếp",
@@ -187,7 +187,7 @@ const post: BlogPost = {
     },
     {
       "heading": "",
-      "content": "Lỗi thường gặp: Các cú drop liên tục bay cao. Hãy nới lỏng tay cầm xuống khoảng 4 trên thang 10 và giữ mặt vợt hướng về mục tiêu trong suốt điểm tiếp xúc với bóng, theo đúng hướng dẫn của DUPR."
+      "content": "Lỗi thường gặp: Các cú drop liên tục bay cao. Hãy nới lỏng tay cầm xuống khoảng 4 trên thang 10 và giữ mặt vợt hướng về mục tiêu tại thời điểm tiếp xúc với bóng, theo đúng hướng dẫn của DUPR."
     },
     {
       "heading": "Bài tập 6: Reset ở khu vực giữa sân",
