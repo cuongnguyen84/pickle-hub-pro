@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-02T10:46:59.127103+00:00",
+  "scope": "Read-only inventory; no auth sessions, fixtures, device app launch or deployment",
+  "native_inventory": {
+    "exit_code": 0,
+    "listed_devices": 9,
+    "connection_states": {
+      "disconnected": 9
+    },
+    "acceptance": "No physical-device test performed; inventory is not scenario acceptance"
+  },
+  "staging_root": {
+    "available": false,
+    "reason": "URLError"
+  }
+}

@@ -8,7 +8,7 @@ Owner for implementation/review: current Codex session. Physical-device operator
 | T02 | Schema upgrade | IN PROGRESS | 86 missing staging versions: reviewed rehearsal, containment, ledger/catalog parity |
 | T03 | Staging containment | IN PROGRESS | Disable scheduler safely; isolate outbound triggers/providers; verify Pages bindings/SHA/noindex |
 | T04 | Persisted journeys | WAIT T02/T03 | SW1–SW5 non-skipped UI, retry/negative and independent DB assertions |
-| T05 | Atomicity | LOCAL SQL PASS; broader acceptance OPEN | Current-source races and score/bracket/OTP/payment invariant inventory |
+| T05 | Atomicity | LOCAL SQL + RACES PASS; broader acceptance OPEN | Current-source races and score/bracket/OTP/payment invariant inventory |
 | T06 | Dependencies / CodeQL | PR1191 MERGED; production verification OPEN | Post-merge build and deployed version read-back |
 | T07 | DUPR | OPEN: key custody dependency | Encryption reader/writer parity, recovery, rotation/revocation, plaintext audit |
 | T08 | Token lifecycle | OPEN | Review default-off drafts; SQL/races, sandbox delivery, rollout/read-back |
@@ -77,3 +77,9 @@ T12 scoped save/claim module review and 19/19 targeted tests passed; no demonstr
 ## Catalog inventory gate
 
 Fresh public-catalog comparison was executed read-only against production and staging. Production ledger equality does not establish catalog equality. Raw production catalog difference count: 2,822; staging: 3,388. These are object-level inventory differences, not vulnerability counts. Triage ignoring ACL grantor identity is recorded separately; structural, owner, policy, grant-option and effective-role behavior still need review. Do not fix these wholesale from counts. See public-catalog-comparison and catalog-grantor-triage reports. T02/DB-1 remains OPEN.
+
+## Final restored-race and device checks
+
+Current-source race harnesses ran on the isolated restored keyed database: 272 capacity/stock/pending-limit/scoring/rollback assertions and 15 synchronized IndexNow final-slot races passed. Transport was a strict fixed-container psql wrapper; no TCP destination or DB_URL override was allowed. This does not close untested payment settlement or authenticated staging invariants. See 2026-12-02-restored-races.json.
+
+Physical-device inventory returned nine known devices, all disconnected. No physical scenario was executed. The staging root request failed with a transport URLError; it is not evidence that staging itself is down or isolated. See 2026-12-02-device-staging-inventory.json.
