@@ -53,9 +53,17 @@ const Rankings = () => {
     fallback: defaultFormatForScope(scope),
   });
 
-  // Switching scope might leave `format` invalid for the new scope's
-  // available formats (e.g. vietnam → europe). Reset to a sensible
-  // default whenever scope changes.
+  // Vietnam has no gendered formats. Correct the format in the same turn
+  // as the scope write — a later setFormat used to navigate from the
+  // pre-click query and leave ?scope= unchanged (react-router 7, journeys J8).
+  const selectScope = (next: DuprScope) => {
+    const available = getAvailableFormats(next);
+    const nextFormat = available.includes(format) ? format : defaultFormatForScope(next);
+    setScope(next);
+    if (nextFormat !== format) setFormat(nextFormat);
+  };
+
+  // Deep links can still arrive with an illegal pair (?scope=vietnam&format=mens-doubles).
   useEffect(() => {
     const available = getAvailableFormats(scope);
     if (!available.includes(format)) {
@@ -168,7 +176,7 @@ const Rankings = () => {
                 type="button"
                 className={`tl-rank-scope ${scope === s.key ? "active" : ""}`}
                 aria-pressed={scope === s.key}
-                onClick={() => setScope(s.key)}
+                onClick={() => selectScope(s.key)}
               >
                 {language === "vi" ? s.labelVi : s.labelEn}
               </button>
@@ -188,7 +196,7 @@ const Rankings = () => {
                 type="button"
                 className={`tl-rank-scope ${scope === s.key ? "active" : ""}`}
                 aria-pressed={scope === s.key}
-                onClick={() => setScope(s.key)}
+                onClick={() => selectScope(s.key)}
               >
                 {language === "vi" ? s.labelVi : s.labelEn}
               </button>
@@ -208,7 +216,7 @@ const Rankings = () => {
                 type="button"
                 className={`tl-rank-scope ${scope === s.key ? "active" : ""}`}
                 aria-pressed={scope === s.key}
-                onClick={() => setScope(s.key)}
+                onClick={() => selectScope(s.key)}
               >
                 {language === "vi" ? s.labelVi : s.labelEn}
               </button>
