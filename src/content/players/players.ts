@@ -3411,7 +3411,7 @@ export const COLLIN_JOHNS: PlayerProfile = {
   },
   "titles": [
     {
-      "year": "2022-2024",
+      "year": 2022,
       "title": {
         "en": "World No. 1 men's doubles team",
         "vi": "Cặp đôi nam số 1 thế giới"
@@ -3422,7 +3422,7 @@ export const COLLIN_JOHNS: PlayerProfile = {
       }
     },
     {
-      "year": "2021",
+      "year": 2021,
       "title": {
         "en": "US Open men's doubles champion",
         "vi": "Vô địch đôi nam US Open"
@@ -3433,7 +3433,7 @@ export const COLLIN_JOHNS: PlayerProfile = {
       }
     },
     {
-      "year": "2022",
+      "year": 2022,
       "title": {
         "en": "USAP National Championships gold",
         "vi": "Huy chương vàng USAP National Championships"
@@ -3444,7 +3444,7 @@ export const COLLIN_JOHNS: PlayerProfile = {
       }
     },
     {
-      "year": "2025",
+      "year": 2025,
       "title": {
         "en": "Final title with Ben Johns at the 2025 PPA Masters",
         "vi": "Danh hiệu cuối cùng với Ben Johns tại 2025 PPA Masters"
@@ -3455,7 +3455,7 @@ export const COLLIN_JOHNS: PlayerProfile = {
       }
     },
     {
-      "year": "2026",
+      "year": 2026,
       "title": {
         "en": "Kuala Lumpur Open and Singapore Open men's doubles titles",
         "vi": "Vô địch đôi nam Kuala Lumpur Open và Singapore Open"
@@ -3466,7 +3466,7 @@ export const COLLIN_JOHNS: PlayerProfile = {
       }
     },
     {
-      "year": "2026",
+      "year": 2026,
       "title": {
         "en": "Shenzhen Open men's doubles title",
         "vi": "Vô địch đôi nam Shenzhen Open"
@@ -3607,7 +3607,7 @@ export const CHRISTIAN_ALSHON: PlayerProfile = {
   },
   "titles": [
     {
-      "year": "2026",
+      "year": 2026,
       "title": {
         "en": "Las Vegas Open men's doubles champion",
         "vi": "Vô địch đôi nam Las Vegas Open"
@@ -3618,7 +3618,7 @@ export const CHRISTIAN_ALSHON: PlayerProfile = {
       }
     },
     {
-      "year": "2026",
+      "year": 2026,
       "title": {
         "en": "PPA men's doubles title in Mesa",
         "vi": "Danh hiệu đôi nam PPA tại Mesa"
@@ -3629,7 +3629,7 @@ export const CHRISTIAN_ALSHON: PlayerProfile = {
       }
     },
     {
-      "year": "2023-2024",
+      "year": 2023,
       "title": {
         "en": "MLP championships at Challenger and Premier levels",
         "vi": "Vô địch MLP ở cả cấp Challenger và Premier"
@@ -3640,7 +3640,7 @@ export const CHRISTIAN_ALSHON: PlayerProfile = {
       }
     },
     {
-      "year": "2023",
+      "year": 2023,
       "title": {
         "en": "MLP Dallas team champion and MVP",
         "vi": "Vô địch đồng đội MLP Dallas và MVP"
@@ -3651,7 +3651,7 @@ export const CHRISTIAN_ALSHON: PlayerProfile = {
       }
     },
     {
-      "year": "2024",
+      "year": 2024,
       "title": {
         "en": "First PPA Tour men's doubles title at IHG Hotels Bristol Open",
         "vi": "Danh hiệu đôi nam PPA Tour đầu tiên tại IHG Hotels Bristol Open"
@@ -4165,7 +4165,7 @@ export const CONNOR_GARNETT: PlayerProfile = {
   },
   "titles": [
     {
-      "year": "2025",
+      "year": 2025,
       "title": {
         "en": "First Triple Crown in PPA Asia history",
         "vi": "Cú ăn ba đầu tiên trong lịch sử PPA Asia"
@@ -4176,7 +4176,7 @@ export const CONNOR_GARNETT: PlayerProfile = {
       }
     },
     {
-      "year": "2025-2026",
+      "year": 2025,
       "title": {
         "en": "Career PPA medal milestones",
         "vi": "Các cột mốc huy chương PPA trong sự nghiệp"
@@ -4187,7 +4187,7 @@ export const CONNOR_GARNETT: PlayerProfile = {
       }
     },
     {
-      "year": "2022",
+      "year": 2022,
       "title": {
         "en": "Silver in singles and doubles on pro debut",
         "vi": "Huy chương bạc đơn và đôi tại giải chuyên nghiệp đầu tiên"
@@ -4198,7 +4198,7 @@ export const CONNOR_GARNETT: PlayerProfile = {
       }
     },
     {
-      "year": "2023",
+      "year": 2023,
       "title": {
         "en": "Move to full-time pickleball",
         "vi": "Chuyển sang thi đấu pickleball toàn thời gian"
