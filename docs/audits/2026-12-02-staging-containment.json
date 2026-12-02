@@ -1,0 +1,17 @@
+{
+  "request_ok": true,
+  "result": [
+    {
+      "containment": {
+        "cron_launcher": "on",
+        "active_jobs": 2,
+        "pending_net_requests": 0,
+        "vault_key_names": [
+          "cron_secret",
+          "project_url"
+        ],
+        "outbound_trigger_count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "checked_at": "2026-12-02T09:54:59.623396+00:00",
+  "before": {
+    "headRefOid": "ff4a5ff327ec29ebe7ea54e671f3ac1379b7144f",
+    "mergeStateStatus": "BEHIND",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:30:58Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646835950/job/142640212713",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-01T12:30:39Z",
+        "status": "COMPLETED",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:33:51Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646835947/job/142640213441",
+        "name": "quality",
+        "startedAt": "2026-12-01T12:30:40Z",
+        "status": "COMPLETED",
+        "workflowName": "Quality gate"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:31:11Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646836027/job/142640213057",
+        "name": "npm-audit",
+        "startedAt": "2026-12-01T12:30:40Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:31:07Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646836149/job/142640214021",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-01T12:30:40Z",
+        "status": "COMPLETED",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:32:43Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646835950/job/142640418371",
+        "name": "smoke",
+        "startedAt": "2026-12-01T12:31:01Z",
+        "status": "COMPLETED",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:34:10Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646836027/job/142640213582",
+        "name": "codeql",
+        "startedAt": "2026-12-01T12:30:40Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:34:26Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646836149/job/142640502750",
+        "name": "visual",
+        "startedAt": "2026-12-01T12:31:09Z",
+        "status": "COMPLETED",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:34:10Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646836027/job/142642274200",
+        "name": "notify",
+        "startedAt": "2026-12-01T12:34:11Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:31:36Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/pickle-hub-pro/be9b3113-a3f3-48fa-be38-c05b3e56af50",
+        "name": "Cloudflare Pages: pickle-hub-pro",
+        "startedAt": "2026-12-01T12:31:36Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:32:32Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/thepicklehub-shop-staging/2d4b88c8-4344-4233-a7c8-f10f0df7cd79",
+        "name": "Cloudflare Pages: thepicklehub-shop-staging",
+        "startedAt": "2026-12-01T12:32:32Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      }
+    ],
+    "url": "https://github.com/cuongnguyen84/pickle-hub-pro/pull/1191"
+  },
+  "update_branch": {
+    "exit_code": 0,
+    "response": "{\"message\":\"Updating pull request branch.\",\"url\":\"https://api.github.com/repos/cuongnguyen84/pickle-hub-pro/pulls/1191\"}"
+  },
+  "after": {
+    "headRefOid": "ff4a5ff327ec29ebe7ea54e671f3ac1379b7144f",
+    "mergeStateStatus": "UNKNOWN",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:30:58Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646835950/job/142640212713",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-01T12:30:39Z",
+        "status": "COMPLETED",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:33:51Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646835947/job/142640213441",
+        "name": "quality",
+        "startedAt": "2026-12-01T12:30:40Z",
+        "status": "COMPLETED",
+        "workflowName": "Quality gate"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:31:11Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646836027/job/142640213057",
+        "name": "npm-audit",
+        "startedAt": "2026-12-01T12:30:40Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:31:07Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646836149/job/142640214021",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-01T12:30:40Z",
+        "status": "COMPLETED",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:32:43Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646835950/job/142640418371",
+        "name": "smoke",
+        "startedAt": "2026-12-01T12:31:01Z",
+        "status": "COMPLETED",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:34:10Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646836027/job/142640213582",
+        "name": "codeql",
+        "startedAt": "2026-12-01T12:30:40Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:34:26Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646836149/job/142640502750",
+        "name": "visual",
+        "startedAt": "2026-12-01T12:31:09Z",
+        "status": "COMPLETED",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:34:10Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46646836027/job/142642274200",
+        "name": "notify",
+        "startedAt": "2026-12-01T12:34:11Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:31:36Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/pickle-hub-pro/be9b3113-a3f3-48fa-be38-c05b3e56af50",
+        "name": "Cloudflare Pages: pickle-hub-pro",
+        "startedAt": "2026-12-01T12:31:36Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-01T12:32:32Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/thepicklehub-shop-staging/2d4b88c8-4344-4233-a7c8-f10f0df7cd79",
+        "name": "Cloudflare Pages: thepicklehub-shop-staging",
+        "startedAt": "2026-12-01T12:32:32Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      }
+    ],
+    "url": "https://github.com/cuongnguyen84/pickle-hub-pro/pull/1191"
+  },
+  "confirmed_after": {
+    "headRefOid": "5549472573eefffe8ff0142f1076e3d2fb6df4de",
+    "mergeStateStatus": "BLOCKED",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836149/job/143372027857",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836190/job/143372026109",
+        "name": "quality",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Quality gate"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836369/job/143372025804",
+        "name": "npm-audit",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836435/job/143372027235",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-02T09:55:09Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836369/job/143372026379",
+        "name": "codeql",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/thepicklehub-shop-staging/19c34325-c438-4d33-a2fb-076be21169e2",
+        "name": "Cloudflare Pages: thepicklehub-shop-staging",
+        "startedAt": "2026-12-02T09:55:03Z",
+        "status": "IN_PROGRESS",
+        "workflowName": ""
+      }
+    ]
+  },
+  "latest_check": {
+    "headRefOid": "5549472573eefffe8ff0142f1076e3d2fb6df4de",
+    "mergeStateStatus": "BLOCKED",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836190/job/143372026109",
+        "name": "quality",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Quality gate"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:28Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836149/job/143372027857",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "COMPLETED",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:29Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836369/job/143372025804",
+        "name": "npm-audit",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:31Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836435/job/143372027235",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-02T09:55:09Z",
+        "status": "COMPLETED",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836369/job/143372026379",
+        "name": "codeql",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836435/job/143372276968",
+        "name": "visual",
+        "startedAt": "2026-12-02T09:55:34Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:57:15Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836149/job/143372252196",
+        "name": "smoke",
+        "startedAt": "2026-12-02T09:55:30Z",
+        "status": "COMPLETED",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:58Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/pickle-hub-pro/6786a18b-2098-4bd2-ba99-f6714861944a",
+        "name": "Cloudflare Pages: pickle-hub-pro",
+        "startedAt": "2026-12-02T09:55:58Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:56:57Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/thepicklehub-shop-staging/19c34325-c438-4d33-a2fb-076be21169e2",
+        "name": "Cloudflare Pages: thepicklehub-shop-staging",
+        "startedAt": "2026-12-02T09:56:57Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      }
+    ]
+  },
+  "latest_checked_at": "2026-12-02T09:58:28.327839+00:00",
+  "pre_merge": {
+    "headRefOid": "5549472573eefffe8ff0142f1076e3d2fb6df4de",
+    "mergeCommit": null,
+    "mergeStateStatus": "CLEAN",
+    "mergedAt": null,
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:28Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836149/job/143372027857",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "COMPLETED",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:59:05Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836190/job/143372026109",
+        "name": "quality",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "COMPLETED",
+        "workflowName": "Quality gate"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:29Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836369/job/143372025804",
+        "name": "npm-audit",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:31Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836435/job/143372027235",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-02T09:55:09Z",
+        "status": "COMPLETED",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:57:15Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836149/job/143372252196",
+        "name": "smoke",
+        "startedAt": "2026-12-02T09:55:30Z",
+        "status": "COMPLETED",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:58:40Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836369/job/143372026379",
+        "name": "codeql",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:58:46Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836435/job/143372276968",
+        "name": "visual",
+        "startedAt": "2026-12-02T09:55:34Z",
+        "status": "COMPLETED",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:58:40Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836369/job/143374118654",
+        "name": "notify",
+        "startedAt": "2026-12-02T09:58:40Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:58Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/pickle-hub-pro/6786a18b-2098-4bd2-ba99-f6714861944a",
+        "name": "Cloudflare Pages: pickle-hub-pro",
+        "startedAt": "2026-12-02T09:55:58Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:56:57Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/thepicklehub-shop-staging/19c34325-c438-4d33-a2fb-076be21169e2",
+        "name": "Cloudflare Pages: thepicklehub-shop-staging",
+        "startedAt": "2026-12-02T09:56:57Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      }
+    ],
+    "url": "https://github.com/cuongnguyen84/pickle-hub-pro/pull/1191"
+  },
+  "merge_attempt": {
+    "exit_code": 0,
+    "output": ""
+  },
+  "post_merge": {
+    "headRefOid": "5549472573eefffe8ff0142f1076e3d2fb6df4de",
+    "mergeCommit": {
+      "oid": "54c91c221c1453403c73858b14f0ec39d5f86f51"
+    },
+    "mergeStateStatus": "UNKNOWN",
+    "mergedAt": "2026-12-02T10:00:38Z",
+    "state": "MERGED",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:28Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836149/job/143372027857",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "COMPLETED",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:59:05Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836190/job/143372026109",
+        "name": "quality",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "COMPLETED",
+        "workflowName": "Quality gate"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:29Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836369/job/143372025804",
+        "name": "npm-audit",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:31Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836435/job/143372027235",
+        "name": "resolve-playwright",
+        "startedAt": "2026-12-02T09:55:09Z",
+        "status": "COMPLETED",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:57:15Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836149/job/143372252196",
+        "name": "smoke",
+        "startedAt": "2026-12-02T09:55:30Z",
+        "status": "COMPLETED",
+        "workflowName": "Playwright smoke"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:58:40Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836369/job/143372026379",
+        "name": "codeql",
+        "startedAt": "2026-12-02T09:55:08Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:58:46Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836435/job/143372276968",
+        "name": "visual",
+        "startedAt": "2026-12-02T09:55:34Z",
+        "status": "COMPLETED",
+        "workflowName": "Visual regression"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:58:40Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46855836369/job/143374118654",
+        "name": "notify",
+        "startedAt": "2026-12-02T09:58:40Z",
+        "status": "COMPLETED",
+        "workflowName": "Security"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:55:58Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/pickle-hub-pro/6786a18b-2098-4bd2-ba99-f6714861944a",
+        "name": "Cloudflare Pages: pickle-hub-pro",
+        "startedAt": "2026-12-02T09:55:58Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-02T09:56:57Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://dash.cloudflare.com/?to=/7888e97076d4eadd9a8fa409d11dc281/pages/view/thepicklehub-shop-staging/19c34325-c438-4d33-a2fb-076be21169e2",
+        "name": "Cloudflare Pages: thepicklehub-shop-staging",
+        "startedAt": "2026-12-02T09:56:57Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      }
+    ],
+    "url": "https://github.com/cuongnguyen84/pickle-hub-pro/pull/1191"
+  },
+  "verified_at": "2026-12-02T10:00:40.565167+00:00"
+}

@@ -1,0 +1,138 @@
+{
+  "checked_at": "2026-12-02T10:34:57.949942+00:00",
+  "scope": "Read-only GitHub release checks; no production database writes or deployment",
+  "merge_sha": "54c91c221c1453403c73858b14f0ec39d5f86f51",
+  "post_merge_workflows": [
+    {
+      "conclusion": "success",
+      "databaseId": 46857021381,
+      "event": "dynamic",
+      "headSha": "54c91c221c1453403c73858b14f0ec39d5f86f51",
+      "name": "npm_and_yarn in / for react-dom, @types/react-dom - Update #1748365085",
+      "status": "completed",
+      "url": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46857021381"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46857020032,
+      "event": "dynamic",
+      "headSha": "54c91c221c1453403c73858b14f0ec39d5f86f51",
+      "name": "npm_and_yarn in / for tailwindcss - Update #1748365019",
+      "status": "completed",
+      "url": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46857020032"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46857020471,
+      "event": "dynamic",
+      "headSha": "54c91c221c1453403c73858b14f0ec39d5f86f51",
+      "name": "npm_and_yarn in / for sonner - Update #1748365069",
+      "status": "completed",
+      "url": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46857020471"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46856780413,
+      "event": "push",
+      "headSha": "54c91c221c1453403c73858b14f0ec39d5f86f51",
+      "name": "Quality gate",
+      "status": "completed",
+      "url": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46856780413"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46856780482,
+      "event": "push",
+      "headSha": "54c91c221c1453403c73858b14f0ec39d5f86f51",
+      "name": "Security",
+      "status": "completed",
+      "url": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46856780482"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46856780443,
+      "event": "push",
+      "headSha": "54c91c221c1453403c73858b14f0ec39d5f86f51",
+      "name": "Playwright smoke",
+      "status": "completed",
+      "url": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46856780443"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 46856780297,
+      "event": "push",
+      "headSha": "54c91c221c1453403c73858b14f0ec39d5f86f51",
+      "name": "Deploy guard",
+      "status": "completed",
+      "url": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46856780297"
+    }
+  ],
+  "branch_protection": {
+    "url": "https://api.github.com/repos/cuongnguyen84/pickle-hub-pro/branches/main/protection",
+    "required_status_checks": {
+      "url": "https://api.github.com/repos/cuongnguyen84/pickle-hub-pro/branches/main/protection/required_status_checks",
+      "strict": true,
+      "contexts": [
+        "quality",
+        "smoke"
+      ],
+      "contexts_url": "https://api.github.com/repos/cuongnguyen84/pickle-hub-pro/branches/main/protection/required_status_checks/contexts",
+      "checks": [
+        {
+          "context": "quality",
+          "app_id": 15368
+        },
+        {
+          "context": "smoke",
+          "app_id": 15368
+        }
+      ]
+    },
+    "required_pull_request_reviews": {
+      "url": "https://api.github.com/repos/cuongnguyen84/pickle-hub-pro/branches/main/protection/required_pull_request_reviews",
+      "dismiss_stale_reviews": true,
+      "require_code_owner_reviews": false,
+      "require_last_push_approval": false,
+      "required_approving_review_count": 0
+    },
+    "required_signatures": {
+      "url": "https://api.github.com/repos/cuongnguyen84/pickle-hub-pro/branches/main/protection/required_signatures",
+      "enabled": false
+    },
+    "enforce_admins": {
+      "url": "https://api.github.com/repos/cuongnguyen84/pickle-hub-pro/branches/main/protection/enforce_admins",
+      "enabled": true
+    },
+    "required_linear_history": {
+      "enabled": false
+    },
+    "allow_force_pushes": {
+      "enabled": false
+    },
+    "allow_deletions": {
+      "enabled": false
+    },
+    "block_creations": {
+      "enabled": false
+    },
+    "required_conversation_resolution": {
+      "enabled": true
+    },
+    "lock_branch": {
+      "enabled": false
+    },
+    "allow_fork_syncing": {
+      "enabled": false
+    }
+  },
+  "current_main": {
+    "date": "2026-12-02T10:00:37Z",
+    "sha": "54c91c221c1453403c73858b14f0ec39d5f86f51"
+  },
+  "deploy_guard_rerun": {
+    "attempt": 2,
+    "conclusion": "success",
+    "status": "completed",
+    "url": "https://github.com/cuongnguyen84/pickle-hub-pro/actions/runs/46856780297"
+  }
+}

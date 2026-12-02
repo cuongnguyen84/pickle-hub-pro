@@ -1,0 +1,16 @@
+{
+  "scope": "Synthetic backup full-row fingerprint verification",
+  "schemas": [
+    "public",
+    "auth",
+    "storage",
+    "supabase_migrations"
+  ],
+  "source_tables": 208,
+  "restored_tables": 208,
+  "source_rows": 1121,
+  "restored_rows": 1121,
+  "all_table_counts_and_digests_match": true,
+  "source_digest": "9ae0542df395814c7eecc7a49db8e7442c92b3c1aa0b27e681e9629c8caa6323",
+  "restored_digest": "9ae0542df395814c7eecc7a49db8e7442c92b3c1aa0b27e681e9629c8caa6323"
+}

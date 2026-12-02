@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-12-02T10:36:26.424096+00:00",
+  "source_sha": "54c91c221c1453403c73858b14f0ec39d5f86f51",
+  "migration": "supabase/migrations/20261121100000_service_secret_read_parity.sql",
+  "sha256": "fc85c49831bee4adee2852afbe848c6bd80c43ff8cff7bd4b740e4d4d5a02448",
+  "before": [
+    {
+      "verification": {
+        "ledgered": false,
+        "ledger_count": 446,
+        "privileges": [
+          {
+            "tablename": "dupr_partner_tokens",
+            "service_select": true,
+            "anon_select": false,
+            "authenticated_select": false
+          },
+          {
+            "tablename": "dupr_user_tokens",
+            "service_select": true,
+            "anon_select": false,
+            "authenticated_select": false
+          },
+          {
+            "tablename": "registration_secrets",
+            "service_select": true,
+            "anon_select": false,
+            "authenticated_select": false
+          }
+        ]
+      }
+    }
+  ],
+  "scope": "Exact reviewed idempotent service SELECT grants plus atomic migration ledger entry; no browser grants/data mutation",
+  "apply_response": [],
+  "after": [
+    {
+      "verification": {
+        "ledgered": true,
+        "ledger_count": 447,
+        "privileges": [
+          {
+            "tablename": "dupr_partner_tokens",
+            "service_select": true,
+            "anon_select": false,
+            "authenticated_select": false
+          },
+          {
+            "tablename": "dupr_user_tokens",
+            "service_select": true,
+            "anon_select": false,
+            "authenticated_select": false
+          },
+          {
+            "tablename": "registration_secrets",
+            "service_select": true,
+            "anon_select": false,
+            "authenticated_select": false
+          }
+        ]
+      }
+    }
+  ],
+  "passed": true
+}
