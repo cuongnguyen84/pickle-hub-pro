@@ -29,6 +29,7 @@ struct PlayerStoreTests {
               "countryCode": "US",
               "tourLabel": "PPA Tour",
               "hasVi": false,
+              "titles": [],
               "bio": {
                 "en": [],
                 "vi": []
