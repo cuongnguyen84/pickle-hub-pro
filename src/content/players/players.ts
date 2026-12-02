@@ -1140,7 +1140,7 @@ export const FEDERICO_STAKSRUD: PlayerProfile = {
       "description": "Federico Staksrud's profile, WPR ranking, DUPR ratings and results, including his 2026 Hong Kong Slam doubles title and 2025 PPA Masters singles title."
     },
     "vi": {
-      "title": "Federico Staksrud - Hồ sơ, thứ hạng và tin tức | ThePickleHub",
+      "title": "Federico Staksrud - Hồ sơ, thứ hạng và tin tức",
       "description": "Hồ sơ của Federico Staksrud, thứ hạng WPR, điểm DUPR và kết quả thi đấu, bao gồm chức vô địch đôi Hong Kong Slam 2026 và chức vô địch đơn PPA Masters 2025."
     }
   },
@@ -1282,7 +1282,7 @@ export const HUNTER_JOHNSON: PlayerProfile = {
       "description": "Explore Hunter Johnson's pickleball profile, WPR No. 13 ranking, DUPR ratings, tennis background and 2026 Daytona Beach Open men's singles title."
     },
     "vi": {
-      "title": "Hunter Johnson - Hồ sơ, thứ hạng và tin tức | ThePickleHub",
+      "title": "Hunter Johnson - Hồ sơ, thứ hạng và tin tức",
       "description": "Khám phá hồ sơ pickleball của Hunter Johnson, vị trí số 13 trên bảng xếp hạng WPR, điểm DUPR, nền tảng quần vợt và chức vô địch đơn nam Daytona Beach Open 2026."
     }
   },
@@ -1413,7 +1413,7 @@ export const CHRIS_HAWORTH: PlayerProfile = {
       "description": "Explore Christopher Haworth's pickleball profile, including his WPR ranking, DUPR singles rating, career milestones and 2024 Orange County Cup title."
     },
     "vi": {
-      "title": "Christopher Haworth - Hồ sơ, thứ hạng và tin tức | ThePickleHub",
+      "title": "Christopher Haworth - Hồ sơ, thứ hạng và tin tức",
       "description": "Khám phá hồ sơ pickleball của Christopher Haworth, bao gồm thứ hạng WPR, chỉ số DUPR nội dung đơn, các cột mốc sự nghiệp và danh hiệu Orange County Cup năm 2024."
     }
   },
