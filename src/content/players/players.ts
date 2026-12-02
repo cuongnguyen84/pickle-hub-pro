@@ -1695,6 +1695,12 @@ export const CATHERINE_PARENTEAU: PlayerProfile = {
     "en": "Miami, Florida",
     "vi": "Miami, Florida"
   },
+  "heroImage": "/images/players/catherine-parenteau-hero.webp",
+  "heroImage768": "/images/players/catherine-parenteau-hero-768.webp",
+  "heroAlt": {
+    "en": "Catherine Parenteau crouches at the kitchen line, reaching for a low ball with a Selkirk net banner behind her.",
+    "vi": "Catherine Parenteau hạ thấp người tại vạch bếp để đón bóng thấp, phía sau là băng rôn Selkirk trên lưới."
+  },
   "meta": {
     "en": {
       "title": "Catherine Parenteau - Profile, Rankings, Titles and News",
@@ -1969,6 +1975,12 @@ export const JACK_WONG: PlayerProfile = {
     "en": "Hong Kong",
     "vi": "Hồng Kông"
   },
+  "heroImage": "/images/players/jack-wong-hero.webp",
+  "heroImage768": "/images/players/jack-wong-hero-768.webp",
+  "heroAlt": {
+    "en": "Jack Wong wears a pink shirt and raises one finger in celebration on court at the Hong Kong Slam.",
+    "vi": "Jack Wong mặc áo hồng, giơ một ngón tay ăn mừng trên sân tại Hong Kong Slam."
+  },
   "meta": {
     "en": {
       "title": "Jack Wong - Profile, Rankings, Titles and News",
@@ -2128,6 +2140,12 @@ export const ALIX_TRUONG: PlayerProfile = {
     "en": "Delray Beach, Florida",
     "vi": "Delray Beach, Florida"
   },
+  "heroImage": "/images/players/alix-truong-hero.webp",
+  "heroImage768": "/images/players/alix-truong-hero-768.webp",
+  "heroAlt": {
+    "en": "Alix Truong holds her Kamito paddle in a ready stance, wearing white against a dark studio background.",
+    "vi": "Alix Truong mặc trang phục trắng, cầm vợt Kamito trong tư thế sẵn sàng trước phông nền tối trong phòng chụp."
+  },
   "meta": {
     "en": {
       "title": "Alix Truong - Profile, Rankings, Titles and News",
@@ -2269,6 +2287,12 @@ export const JONATHAN_TRUONG: PlayerProfile = {
   "residence": {
     "en": "Boca Raton, Florida",
     "vi": "Boca Raton, Florida"
+  },
+  "heroImage": "/images/players/jonathan-truong-hero.webp",
+  "heroImage768": "/images/players/jonathan-truong-hero-768.webp",
+  "heroAlt": {
+    "en": "Jonathan Truong appears in profile on court at the World Championships, wearing reflective sunglasses and a navy Joola shirt.",
+    "vi": "Jonathan Truong được chụp nghiêng trên sân tại World Championships, đeo kính râm phản quang và mặc áo Joola xanh hải quân."
   },
   "meta": {
     "en": {
@@ -2538,6 +2562,12 @@ export const ZANE_NAVRATIL: PlayerProfile = {
   "residence": {
     "en": "Austin, Texas",
     "vi": "Austin, Texas"
+  },
+  "heroImage": "/images/players/zane-navratil-hero.webp",
+  "heroImage768": "/images/players/zane-navratil-hero-768.webp",
+  "heroAlt": {
+    "en": "Zane Navratil smiles beside the stone plaque for the pickleball courts named in his honor at Pritchard Park in Racine.",
+    "vi": "Zane Navratil mỉm cười bên bia đá tại cụm sân pickleball mang tên anh ở Công viên Pritchard, Racine."
   },
   "meta": {
     "en": {
@@ -2967,6 +2997,12 @@ export const DAN_LINH_HUONG: PlayerProfile = {
   "residence": {
     "en": "Da Nang",
     "vi": "Đà Nẵng"
+  },
+  "heroImage": "/images/players/dan-linh-huong-hero.webp",
+  "heroImage768": "/images/players/dan-linh-huong-hero-768.webp",
+  "heroAlt": {
+    "en": "Dan Linh Huong holds up her three gold medals from the 2026 World Championships while wearing a white Bestmix shirt.",
+    "vi": "Đan Linh Hương mặc áo Bestmix trắng, giơ cao ba huy chương vàng giành được tại World Championships 2026."
   },
   "meta": {
     "en": {
