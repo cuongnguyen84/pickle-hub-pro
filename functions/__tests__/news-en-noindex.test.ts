@@ -6,53 +6,58 @@ const root = resolve(import.meta.dirname, "../..");
 const source = (p: string) => readFileSync(resolve(root, p), "utf8");
 
 /**
- * C3 (2026-08-25) — the EN news feed is noindex, the VI feed stays indexed.
+ * C3 (2026-08-25) - EN news was noindex; VI news stayed indexed.
+ * Third-party EN articles compete with their original publishers using the
+ * same content, published later with less authority. VI translations offer
+ * a distinct Vietnamese rendering of English-only material.
  *
- * Every row in news_items originates from a third-party article, so the EN
- * page competes head-on with the publisher it came from: same content,
- * published later, less authority. The VI page is a different proposition —
- * a Vietnamese rendering of something that exists only in English.
+ * GSC (2026-05-23..2026-08-22, domain property): /news/ earned 48 clicks
+ * and 447 impressions from 12 of 1,551 pages, or 3.0% of site clicks and
+ * 0.8% of impressions. /san/ earned 50% of clicks and 75% of impressions;
+ * every attributable news page was a /vi/ URL.
  *
- * The measurement that decided it (GSC, 2026-05-23..08-22, domain property):
- * the whole /news/ segment earned 48 clicks and 447 impressions from 12 pages
- * out of 1,551 — 3.0% of site clicks and 0.8% of impressions — while /san/
- * alone took 50% of clicks and 75% of impressions. Every attributable page in
- * that news set was a /vi/ one.
+ * Amendment (2026-12-02): EN news remains noindex except full-length,
+ * recent articles with published_at >= 2026-12-01 and at least 300 words
+ * in content_html after stripping tags. Content length excludes thin
+ * articles, while recency limits the trial to new coverage. Measure the
+ * trial in GSC after 2-4 weeks. IndexNow deliberately remains VI only;
+ * the useNoindex hook and robots.txt are unchanged.
  *
- * These are source assertions. The behaviour they guard spans a Pages
- * Function, a sitemap, an SPA route and a pg_cron job, and the failure mode is
- * silent (a page quietly becomes indexable again), so pin each surface.
+ * These source assertions pin the Pages Function, shared rules, sitemap,
+ * SPA route and pg_cron job because an indexing-policy regression can be
+ * silent.
  */
-describe("EN news is noindex on every surface", () => {
-  it("the SSR renderer emits noindex,follow for EN and nothing for VI", () => {
+describe("EN news indexing policy (C3 as amended 2026-12-02)", () => {
+  it("the SSR renderer noindexes only non-qualifying EN articles", () => {
     const ssr = source("functions/_lib/render/news.ts");
-    expect(ssr).toContain(
-      'language === "en" ? `<meta name="robots" content="noindex, follow"/>` : ""',
-    );
+    expect(ssr).toContain('language === "en" && !enIndexable');
+    expect(ssr).toContain('`<meta name="robots" content="noindex, follow"/>`');
+    expect(ssr).toContain('from "../news-indexing"');
     // follow, not nofollow: the related-news strip and the /news hub should
     // still pass equity through these pages.
     expect(ssr).not.toContain('content="noindex, nofollow"');
   });
 
-  it("the SSR renderer keeps the noindexed EN URL out of hreflang", () => {
+  it("the SSR renderer supports bilingual pairs and non-qualifying VI self-references", () => {
     const ssr = source("functions/_lib/render/news.ts");
-    // Google mishandles or drops a whole hreflang cluster when one member is
-    // unindexable, so the VI page self-references and EN emits none.
+    expect(ssr).toContain("bilingualHreflang(");
+    // Qualifying pairs are bilingual; non-qualifying VI pages self-reference
+    // without including their noindexed EN counterpart in the cluster.
     expect(ssr).toMatch(/hreflang="vi" href="\$\{siteUrl\}\$\{canonicalPath\}"/);
     expect(ssr).toMatch(
       /hreflang="x-default" href="\$\{siteUrl\}\$\{canonicalPath\}"/,
     );
-    expect(ssr).not.toContain('hreflang="en"');
   });
 
-  it("the SPA route noindexes only its EN half", () => {
+  it("the SPA route noindexes only non-qualifying EN articles", () => {
     const page = source("src/pages/NewsArticle.tsx");
     // Covers JS-rendering crawlers that see the SPA rather than the prerender.
     expect(page).toContain(
-      'useNoindex({ enabled: language === "en", content: "noindex, follow" })',
+      'useNoindex({ enabled: language === "en" && !pairIndexable, content: "noindex, follow" })',
     );
-    // enPath is what would put the EN URL into the hreflang cluster.
-    expect(page).toContain("const enPath = undefined");
+    expect(page).toContain('from "@/lib/news-indexing"');
+    // Qualifying pairs can supply an EN URL to the hreflang cluster.
+    expect(page).not.toContain("const enPath = undefined");
   });
 
   it("useNoindex can be disabled and can emit a follow directive", () => {
@@ -64,12 +69,26 @@ describe("EN news is noindex on every surface", () => {
     expect(hook).toContain('options?.content ?? "noindex, nofollow"');
   });
 
-  it("sitemap-news emits VI URLs only", () => {
+  it("sitemap-news includes qualifying EN URLs and hreflang entries", () => {
     const sitemap = source("functions/sitemap-news.xml.ts");
-    // A sitemap must not advertise URLs carrying a noindex.
-    expect(sitemap).toContain('if (vi.language !== "vi" || !vi.slug) continue;');
-    expect(sitemap).not.toContain("${siteUrl}/news/${en.slug}");
-    expect(sitemap).not.toContain('lang: "en"');
+    // EN URLs must pass the shared rule before the sitemap advertises them.
+    expect(sitemap).toContain('from "./_lib/news-indexing"');
+    expect(sitemap).toContain("${siteUrl}/news/${en.slug}");
+    expect(sitemap).toContain('lang: "en"');
+    expect(sitemap).toContain("isIndexableEnNews(");
+  });
+
+  it("the shared rules keep the trial cutoff and minimum word count in sync", () => {
+    for (const path of [
+      "functions/_lib/news-indexing.ts",
+      "src/lib/news-indexing.ts",
+    ]) {
+      const rule = source(path);
+      expect(rule).toContain(
+        'EN_NEWS_INDEX_CUTOFF_ISO = "2026-12-01T00:00:00.000Z"',
+      );
+      expect(rule).toContain("EN_NEWS_MIN_WORDS = 300");
+    }
   });
 
   it("the IndexNow cron announces VI URLs only", () => {

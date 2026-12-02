@@ -46,12 +46,17 @@ export function useNewsItemBySlug(slug: string | undefined, language: "en" | "vi
 }
 
 /**
- * Given an EN row id, find the VI sibling slug (or vice versa).
+ * Given an EN row id, find the VI sibling row, or vice versa.
  *
- * Used for hreflang tags on the article page: EN page needs the VI slug
- * to emit `<link rel="alternate" hreflang="vi" ...>`. We look up by
- * parent_news_id (EN→VI) or by id == parent_news_id (VI→EN).
+ * Callers need the sibling's published_at and content_html to judge the pair's
+ * indexability. The EN half decides for both.
  */
+export type SiblingRow = {
+  slug: string;
+  published_at: string;
+  content_html: string | null;
+};
+
 export function useNewsItemSibling(
   currentId: string | undefined,
   currentLanguage: "en" | "vi",
@@ -60,30 +65,30 @@ export function useNewsItemSibling(
   return useQuery({
     queryKey: ["news-item-sibling", currentLanguage, currentId, parentNewsId],
     enabled: !!currentId,
-    queryFn: async (): Promise<string | null> => {
+    queryFn: async (): Promise<SiblingRow | null> => {
       if (currentLanguage === "en") {
-        // I am the EN row → find VI child
+        // I am the EN row, find the VI child
         const { data, error } = await supabase
           .from("news_items")
-          .select("slug")
+          .select("slug, published_at, content_html")
           .eq("parent_news_id", currentId!)
           .eq("language", "vi")
           .eq("status", "published")
           .maybeSingle();
         if (error) throw error;
-        return data?.slug ?? null;
+        return data as SiblingRow | null;
       }
-      // I am the VI row → find EN parent
+      // I am the VI row, find the EN parent
       if (!parentNewsId) return null;
       const { data, error } = await supabase
         .from("news_items")
-        .select("slug")
+        .select("slug, published_at, content_html")
         .eq("id", parentNewsId)
         .eq("language", "en")
         .eq("status", "published")
         .maybeSingle();
       if (error) throw error;
-      return data?.slug ?? null;
+      return data as SiblingRow | null;
     },
   });
 }
