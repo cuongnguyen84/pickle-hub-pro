@@ -45,6 +45,14 @@ import { gzipSync } from "node:zlib";
 import { join, dirname, resolve } from "node:path";
 
 const BUDGETS = {
+  // 2055 -> 2075 (2026-12-03): the player profiles round 6 -
+  // 10 more bilingual profiles (Meghan Dizon, Len Yang, Brooke
+  // Buckner, Augustus Ge, Riley Newman, Ting Chieh Wei, Judit
+  // Castillo, Armaan Bhatia, Eunggwon Kim and Danni-Elle
+  // Townsend) grow the hub from 50 to 60 profiles. Measured
+  // CODE gz at 2062.9/2055 KB on a pristine tree (main at the
+  // round-5 merge plus this change), so the budget moves with
+  // the data. INITIAL remains inside its budget.
   // 2035 -> 2055 (2026-12-02): the player profiles round 5 -
   // 10 more bilingual profiles (Sofia Sewing, Roscoe Bellamy,
   // Chao Yi Wang, Sahra Dennehy, CJ Klinger, Noe Khlif,
@@ -133,7 +141,7 @@ const BUDGETS = {
   // batch (2 posts) needed +1.3 KB of metadata headroom.
   // 1800 -> 1900 (2026-10-01, DEBT-09, owner-approved): the blog metadata chunk grows
   // with every post and held CODE at 1799.7/1800. Paid back when /blog stops shipping it whole.
-  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 2055),
+  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 2075),
   initial: Number(process.env.BUNDLE_INITIAL_BUDGET_KB || 280),
   contentChunk: Number(process.env.BUNDLE_CONTENT_CHUNK_KB || 20),
 };

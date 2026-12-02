@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:50:35.902Z",
+  "generatedAt": "2026-12-02T21:12:22.049Z",
   "players": [
     {
       "slug": "anna-leigh-waters",
@@ -7917,6 +7917,1621 @@
           {
             "q": "Jaume Martinez Vich đang có thứ hạng ra sao?",
             "a": "Theo dữ liệu ngày 25 tháng 11 năm 2026, anh xếp hạng 17 trên bảng World Pickleball Ranking tổng hợp nam với 3,333.75 điểm. Chỉ số DUPR của anh là 6.468 ở nội dung đơn và 6.454 ở nội dung đôi."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "meghan-dizon",
+      "name": "Meghan Dizon",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / MLP",
+      "wprRank": 18,
+      "wprPoints": "3,665",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "doubles": "6.030",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "Career PPA Tour titles",
+            "vi": "Danh hiệu PPA Tour trong sự nghiệp"
+          },
+          "value": {
+            "en": "2",
+            "vi": "2"
+          },
+          "sub": {
+            "en": "Both in women's doubles",
+            "vi": "Đều ở nội dung đôi nữ"
+          }
+        }
+      ],
+      "turnedPro": 2021,
+      "heightCm": 172,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Midvale, Utah",
+        "vi": "Midvale, Utah"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/meghan-dizon-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/meghan-dizon-hero-768.webp",
+      "heroAlt": {
+        "en": "Meghan Dizon stands alone on a blue indoor court in a light blue dress, holding her paddle up in a two-handed ready stance.",
+        "vi": "Meghan Dizon đứng một mình trên sân trong nhà màu xanh dương, mặc váy xanh dương nhạt và giơ vợt bằng hai tay trong tư thế sẵn sàng."
+      },
+      "bio": {
+        "en": [
+          "Meghan Dizon is a professional pickleball player from the United States who competes on the PPA Tour and in MLP. The November 25, 2026 snapshot places her at No. 18 in the women's composite World Pickleball Ranking (WPR) with 3,665 points. Her DUPR doubles rating is 6.030.",
+          "Dizon took up pickleball in 2019 and turned professional in 2021. She has won 2 PPA Tour titles, both in women's doubles: her first in 2023 and the 2025 MB Vietnam Open on PPA Tour Asia with Alix Truong in Ho Chi Minh City. Dizon and Truong beat Lauren Mercado and Xiao Yi Wang-Beckvall 11-3, 11-0 in the final.",
+          "A native of Murrieta, California, Dizon played Division I tennis at BYU and now lives in Midvale, Utah. She is 172 cm tall and plays right-handed. In 2026, she continues to compete across all three PPA Tour disciplines and represents the New Jersey 5s in MLP."
+        ],
+        "vi": [
+          "Meghan Dizon là tay vợt pickleball chuyên nghiệp của Hoa Kỳ, thi đấu tại PPA Tour và MLP. Theo dữ liệu ngày 25 tháng 11 năm 2026, cô xếp hạng 18 trên bảng xếp hạng tổng hợp World Pickleball Ranking (WPR) dành cho nữ với 3,665 điểm. Chỉ số DUPR đôi của cô là 6.030.",
+          "Dizon bắt đầu chơi pickleball năm 2019 và chuyển sang thi đấu chuyên nghiệp năm 2021. Cô đã giành 2 danh hiệu PPA Tour, đều ở nội dung đôi nữ: danh hiệu đầu tiên năm 2023 và chức vô địch MB Vietnam Open 2025 thuộc PPA Tour Asia tại Thành phố Hồ Chí Minh cùng Alix Truong. Trong trận chung kết, Dizon và Truong đánh bại Lauren Mercado và Xiao Yi Wang-Beckvall với tỷ số 11-3, 11-0.",
+          "Quê ở Murrieta, California, Dizon từng thi đấu quần vợt Division I tại BYU và hiện sống ở Midvale, Utah. Cô cao 172 cm và thuận tay phải. Trong năm 2026, cô tiếp tục thi đấu ở cả ba nội dung của PPA Tour và khoác áo New Jersey 5s tại MLP."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2025,
+          "title": {
+            "en": "MB Vietnam Open women's doubles title",
+            "vi": "Vô địch đôi nữ MB Vietnam Open"
+          },
+          "detail": {
+            "en": "Won women's doubles alongside Alix Truong at the PPA Tour Asia event in Ho Chi Minh City, defeating Lauren Mercado and Xiao Yi Wang-Beckvall 11-3, 11-0 in the final.",
+            "vi": "Cùng Alix Truong vô địch đôi nữ tại giải đấu thuộc PPA Tour Asia ở Thành phố Hồ Chí Minh, đánh bại Lauren Mercado và Xiao Yi Wang-Beckvall 11-3, 11-0 trong trận chung kết."
+          }
+        },
+        {
+          "year": 2023,
+          "title": {
+            "en": "First PPA Tour women's doubles gold",
+            "vi": "Huy chương vàng đôi nữ PPA Tour đầu tiên"
+          },
+          "detail": {
+            "en": "Won her first PPA Tour gold medal in women's doubles and was included in the PPA Tour's roundup of first-time women's gold medalists that year.",
+            "vi": "Giành huy chương vàng PPA Tour đầu tiên ở nội dung đôi nữ và được PPA Tour đưa vào danh sách các tay vợt nữ lần đầu giành huy chương vàng trong năm."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "MLP moves to the New Jersey 5s",
+            "vi": "Chuyển đến New Jersey 5s tại MLP"
+          },
+          "detail": {
+            "en": "Moved from the Utah Black Diamonds to the Orlando Squeeze, then to the Phoenix Flames alongside Tyson McGuffin, before joining the New Jersey 5s and playing with Anna Leigh Waters at MLP Dallas.",
+            "vi": "Chuyển từ Utah Black Diamonds sang Orlando Squeeze, rồi cùng Tyson McGuffin đến Phoenix Flames, trước khi gia nhập New Jersey 5s và thi đấu cùng Anna Leigh Waters tại MLP Dallas."
+          }
+        },
+        {
+          "year": 2019,
+          "title": {
+            "en": "From tennis to pickleball",
+            "vi": "Từ quần vợt đến pickleball"
+          },
+          "detail": {
+            "en": "Took up pickleball after a high school and college tennis career that included Division I tennis at BYU.",
+            "vi": "Bắt đầu chơi pickleball sau thời gian thi đấu quần vợt ở bậc trung học và đại học, trong đó có quần vợt Division I tại BYU."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Meghan Dizon from?",
+            "a": "Meghan Dizon is a native of Murrieta, California, and lives in Midvale, Utah. She played Division I tennis at BYU."
+          },
+          {
+            "q": "When did Meghan Dizon turn professional?",
+            "a": "Meghan Dizon turned professional in 2021 after taking up pickleball in 2019."
+          },
+          {
+            "q": "Has Meghan Dizon won a PPA Tour title?",
+            "a": "Yes - she has 2 PPA Tour titles, both in women's doubles. Her first came in 2023, followed by the 2025 MB Vietnam Open title on PPA Tour Asia with Alix Truong."
+          },
+          {
+            "q": "Which MLP team does Meghan Dizon play for?",
+            "a": "Meghan Dizon plays for the New Jersey 5s after earlier stints with the Utah Black Diamonds, Orlando Squeeze and Phoenix Flames."
+          },
+          {
+            "q": "How is Meghan Dizon ranked?",
+            "a": "Meghan Dizon is No. 18 in the women's composite World Pickleball Ranking (WPR) with 3,665 points in the November 25, 2026 snapshot. Her DUPR doubles rating is 6.030."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Meghan Dizon đến từ đâu?",
+            "a": "Meghan Dizon quê ở Murrieta, California, và hiện sống tại Midvale, Utah. Cô từng thi đấu quần vợt Division I tại BYU."
+          },
+          {
+            "q": "Meghan Dizon chuyển sang thi đấu chuyên nghiệp khi nào?",
+            "a": "Meghan Dizon chuyển sang thi đấu chuyên nghiệp năm 2021 sau khi bắt đầu chơi pickleball năm 2019."
+          },
+          {
+            "q": "Meghan Dizon đã giành danh hiệu PPA Tour nào chưa?",
+            "a": "Có - cô có 2 danh hiệu PPA Tour, đều ở nội dung đôi nữ. Cô giành danh hiệu đầu tiên năm 2023, sau đó vô địch đôi nữ MB Vietnam Open 2025 thuộc PPA Tour Asia cùng Alix Truong."
+          },
+          {
+            "q": "Meghan Dizon thi đấu cho đội MLP nào?",
+            "a": "Meghan Dizon thi đấu cho New Jersey 5s sau khi từng khoác áo Utah Black Diamonds, Orlando Squeeze và Phoenix Flames."
+          },
+          {
+            "q": "Meghan Dizon đang có thứ hạng như thế nào?",
+            "a": "Meghan Dizon xếp hạng 18 trên bảng xếp hạng tổng hợp World Pickleball Ranking (WPR) dành cho nữ với 3,665 điểm theo dữ liệu ngày 25 tháng 11 năm 2026. Chỉ số DUPR đôi của cô là 6.030."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "len-yang",
+      "name": "Len Yang",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / PPA Tour Asia / MLP",
+      "wprRank": 15,
+      "wprPoints": "3,388.75",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "PPA Tour Asia titles",
+            "vi": "Danh hiệu PPA Tour Asia"
+          },
+          "value": {
+            "en": "2",
+            "vi": "2"
+          },
+          "sub": {
+            "en": "Men's doubles with Collin Johns, 2026",
+            "vi": "Đôi nam cùng Collin Johns, 2026"
+          }
+        }
+      ],
+      "turnedPro": 2025,
+      "heightCm": 185,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "New York, New York",
+        "vi": "New York, New York"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/len-yang-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/len-yang-hero-768.webp",
+      "heroAlt": {
+        "en": "Len Yang poses alone for a studio portrait in a white JOOLA shirt, arms crossed and holding his paddle, against a plain background.",
+        "vi": "Len Yang tạo dáng chụp ảnh chân dung một mình trong phòng chụp, mặc áo JOOLA màu trắng, khoanh tay và cầm vợt trước phông nền trơn."
+      },
+      "bio": {
+        "en": [
+          "Len Yang is a professional pickleball player representing the United States on the PPA Tour and PPA Tour Asia. In the composite World Pickleball Ranking (WPR) snapshot dated November 25, 2026, he is ranked #15 among men with 3,388.75 points.",
+          "Yang turned pro in 2025 and won two PPA Tour Asia men's doubles golds in 2026, partnering Collin Johns at the MB Hanoi Cup and the Panas Kuala Lumpur Open. He also earned mixed doubles silver at the Panas Kuala Lumpur Open with Chao Yi Wang and men's doubles silver at the PPA Tour Asia 1000 Leapmotor Kuala Lumpur Cup with Augustus Ge.",
+          "Based in New York, New York, Yang stands 185 cm tall and plays right-handed. His professional path also includes an MLP team affiliation: the Bay Area Breakers selected him 18th in the 2026 draft."
+        ],
+        "vi": [
+          "Len Yang là tay vợt pickleball chuyên nghiệp đại diện Hoa Kỳ, thi đấu trên PPA Tour và PPA Tour Asia. Theo dữ liệu World Pickleball Ranking (WPR) tổng hợp ngày 25 tháng 11 năm 2026, anh xếp thứ 15 ở bảng nam với 3,388.75 điểm.",
+          "Yang bắt đầu thi đấu chuyên nghiệp năm 2025 và giành hai huy chương vàng đôi nam trên PPA Tour Asia năm 2026, cùng Collin Johns đăng quang tại MB Hanoi Cup và Panas Kuala Lumpur Open. Anh cũng giành huy chương bạc đôi nam nữ tại Panas Kuala Lumpur Open cùng Chao Yi Wang và huy chương bạc đôi nam tại PPA Tour Asia 1000 Leapmotor Kuala Lumpur Cup cùng Augustus Ge.",
+          "Yang sinh sống tại New York, New York, cao 185 cm và thuận tay phải. Sự nghiệp thi đấu chuyên nghiệp của anh còn gắn với một đội MLP: Bay Area Breakers chọn anh ở lượt thứ 18 trong kỳ tuyển chọn năm 2026."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Panas Kuala Lumpur Open men's doubles gold",
+            "vi": "Huy chương vàng đôi nam tại Panas Kuala Lumpur Open"
+          },
+          "detail": {
+            "en": "Won the PPA Tour Asia men's doubles title with Collin Johns, defeating Armaan Bhatia and Tama Shimabukuro 11-3, 11-6 in the final.",
+            "vi": "Cùng Collin Johns giành danh hiệu đôi nam trên PPA Tour Asia, đánh bại Armaan Bhatia và Tama Shimabukuro với tỷ số 11-3, 11-6 trong trận chung kết."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "MB Hanoi Cup men's doubles gold",
+            "vi": "Huy chương vàng đôi nam tại MB Hanoi Cup"
+          },
+          "detail": {
+            "en": "Partnered Collin Johns to win men's doubles gold on PPA Tour Asia.",
+            "vi": "Cùng Collin Johns giành huy chương vàng đôi nam trên PPA Tour Asia."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Leapmotor Kuala Lumpur Cup men's doubles silver",
+            "vi": "Huy chương bạc đôi nam tại Leapmotor Kuala Lumpur Cup"
+          },
+          "detail": {
+            "en": "Reached the men's doubles final of the PPA Tour Asia 1000 Leapmotor Kuala Lumpur Cup with Augustus Ge, finishing runner-up to Gabriel Tardio and Noe Khlif.",
+            "vi": "Cùng Augustus Ge vào chung kết đôi nam tại PPA Tour Asia 1000 Leapmotor Kuala Lumpur Cup và giành ngôi á quân sau khi thua Gabriel Tardio và Noe Khlif."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Bay Area Breakers draft selection",
+            "vi": "Được Bay Area Breakers tuyển chọn"
+          },
+          "detail": {
+            "en": "Selected 18th by the Bay Area Breakers in the 2026 MLP draft.",
+            "vi": "Được Bay Area Breakers chọn ở lượt thứ 18 trong kỳ tuyển chọn MLP năm 2026."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "US Open Pickleball Championships mixed doubles win",
+            "vi": "Chiến thắng đôi nam nữ tại US Open Pickleball Championships"
+          },
+          "detail": {
+            "en": "According to a secondary report, Yang and Trang Huynh-McClain defeated Andre Agassi and Anna Leigh Waters in a mixed pro doubles match.",
+            "vi": "Theo một nguồn tin thứ cấp, Yang và Trang Huynh-McClain đánh bại Andre Agassi và Anna Leigh Waters trong một trận đôi nam nữ chuyên nghiệp."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Who is Len Yang?",
+            "a": "Len Yang is a professional pickleball player from the United States who turned pro in 2025. He won PPA Tour Asia men's doubles titles in 2026."
+          },
+          {
+            "q": "What has Len Yang won?",
+            "a": "He won 2 PPA Tour Asia men's doubles golds in 2026, at the MB Hanoi Cup and the Panas Kuala Lumpur Open, both with Collin Johns. He also earned men's doubles silver at the PPA Tour Asia 1000 Leapmotor Kuala Lumpur Cup with Augustus Ge."
+          },
+          {
+            "q": "Which MLP team does Len Yang play for?",
+            "a": "The Bay Area Breakers selected Yang 18th in the 2026 MLP draft."
+          },
+          {
+            "q": "Did Len Yang really beat Andre Agassi?",
+            "a": "Yes, according to a secondary report: Yang and Trang Huynh-McClain defeated Andre Agassi and Anna Leigh Waters in mixed pro doubles at the 2025 US Open Pickleball Championships."
+          },
+          {
+            "q": "How is Len Yang ranked?",
+            "a": "He is ranked #15 in the men's composite World Pickleball Ranking (WPR), with 3,388.75 points in the November 25, 2026 snapshot."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Len Yang là ai?",
+            "a": "Len Yang là tay vợt pickleball chuyên nghiệp của Hoa Kỳ, bắt đầu thi đấu chuyên nghiệp năm 2025. Anh giành các danh hiệu đôi nam trên PPA Tour Asia năm 2026."
+          },
+          {
+            "q": "Len Yang đã giành được những danh hiệu nào?",
+            "a": "Anh giành 2 huy chương vàng đôi nam trên PPA Tour Asia năm 2026, tại MB Hanoi Cup và Panas Kuala Lumpur Open, đều cùng Collin Johns. Anh cũng giành huy chương bạc đôi nam tại PPA Tour Asia 1000 Leapmotor Kuala Lumpur Cup cùng Augustus Ge."
+          },
+          {
+            "q": "Len Yang thi đấu cho đội MLP nào?",
+            "a": "Bay Area Breakers chọn Yang ở lượt thứ 18 trong kỳ tuyển chọn MLP năm 2026."
+          },
+          {
+            "q": "Len Yang có thực sự đánh bại Andre Agassi không?",
+            "a": "Có, theo một nguồn tin thứ cấp: Yang và Trang Huynh-McClain đánh bại Andre Agassi và Anna Leigh Waters ở nội dung đôi nam nữ chuyên nghiệp tại US Open Pickleball Championships năm 2025."
+          },
+          {
+            "q": "Len Yang đang có thứ hạng nào?",
+            "a": "Theo dữ liệu ngày 25 tháng 11 năm 2026, anh xếp thứ 15 ở bảng nam của World Pickleball Ranking (WPR) tổng hợp, với 3,388.75 điểm."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "brooke-buckner",
+      "name": "Brooke Buckner",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour",
+      "wprRank": 17,
+      "wprPoints": "3,737.5",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "5.827",
+        "doubles": "5.890",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2022,
+      "heightCm": 162,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Concord, North Carolina",
+        "vi": "Concord, North Carolina"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/brooke-buckner-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/brooke-buckner-hero-768.webp",
+      "heroAlt": {
+        "en": "Brooke Buckner reaches for a low forehand in a full lunge on a blue court in Kansas City, wearing a pink top and white skirt, with the ball just off her paddle and no other player in frame.",
+        "vi": "Brooke Buckner mặc áo hồng và váy trắng, chùng chân và rướn người hết cỡ để đánh thuận tay thấp trên sân xanh dương ở Kansas City, với bóng ở sát mặt vợt và không có tay vợt nào khác trong khung hình."
+      },
+      "bio": {
+        "en": [
+          "Brooke Buckner is a United States professional pickleball player on the PPA Tour. The November 25, 2026 snapshot places her at No. 17 in the women's composite World Pickleball Ranking (WPR) with 3,737.5 points. She is No. 4 in the PPA singles standings with 10550 points, while her DUPR ratings are 5.827 in singles and 5.890 in doubles.",
+          "Buckner began playing pickleball in October 2020 and turned pro in 2022. Her breakthrough came in 2024 with a run of PPA women's singles titles, including her first gold after a final win over Dominique Stratman and back-to-back titles in Kansas City and Bristol. She won the MLP Challenger title with the Las Vegas Night Owls in 2025, then took women's singles silver at the 2026 PPA Finals and the 2026 Leapmotor Kuala Lumpur Cup on PPA Tour Asia.",
+          "Originally from Cleveland, Ohio, Buckner grew up mostly in Delray Beach, Florida, and lives in Concord, North Carolina. The 162 cm right-hander was one of the University of Michigan's most decorated tennis players before coaching at Western Michigan, Yale and UNC Charlotte. She continues on the PPA Tour while representing Dallas Flash in MLP."
+        ],
+        "vi": [
+          "Brooke Buckner là tay vợt pickleball chuyên nghiệp Hoa Kỳ thi đấu trên PPA Tour. Theo bản cập nhật ngày 25 tháng 11 năm 2026, cô đứng thứ 17 trên bảng xếp hạng tổng hợp World Pickleball Ranking (WPR) dành cho nữ với 3,737.5 điểm. Cô đứng thứ 4 trên bảng xếp hạng đơn PPA với 10550 điểm, còn chỉ số DUPR là 5.827 ở nội dung đơn và 5.890 ở nội dung đôi.",
+          "Buckner bắt đầu chơi pickleball vào tháng 10 năm 2020 và chuyển sang thi đấu chuyên nghiệp năm 2022. Cô bứt phá trong năm 2024 với một loạt danh hiệu đơn nữ PPA, trong đó có tấm huy chương vàng đầu tiên sau chiến thắng trước Dominique Stratman ở chung kết và các danh hiệu liên tiếp tại Kansas City và Bristol. Cô giành chức vô địch MLP Challenger cùng Las Vegas Night Owls năm 2025, rồi đoạt huy chương bạc đơn nữ tại PPA Finals năm 2026 và Leapmotor Kuala Lumpur Cup năm 2026 trên PPA Tour Asia.",
+          "Xuất thân từ Cleveland, Ohio, Buckner lớn lên chủ yếu ở Delray Beach, Florida và hiện sống tại Concord, North Carolina. Cao 162 cm và thuận tay phải, cô từng là một trong những gương mặt giàu thành tích nhất của đội quần vợt University of Michigan trước khi làm huấn luyện viên tại Western Michigan, Yale và UNC Charlotte. Cô tiếp tục thi đấu trên PPA Tour, đồng thời khoác áo Dallas Flash tại MLP."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2024,
+          "title": {
+            "en": "PPA Tour women's singles breakthrough",
+            "vi": "Bước đột phá ở nội dung đơn nữ PPA Tour"
+          },
+          "detail": {
+            "en": "Her breakthrough included her first PPA Tour gold with a final win over Dominique Stratman and back-to-back women's singles titles in Kansas City and Bristol.",
+            "vi": "Dấu ấn đột phá gồm tấm huy chương vàng PPA Tour đầu tiên sau chiến thắng trước Dominique Stratman ở chung kết và các danh hiệu đơn nữ liên tiếp tại Kansas City và Bristol."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Women's singles silver at the PPA Finals",
+            "vi": "Huy chương bạc đơn nữ tại PPA Finals"
+          },
+          "detail": {
+            "en": "Reached the final in San Clemente, where Kate Fahey won 11-0, 11-9.",
+            "vi": "Vào chung kết tại San Clemente, nơi Kate Fahey giành chiến thắng 11-0, 11-9."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Women's singles silver at the Leapmotor Kuala Lumpur Cup",
+            "vi": "Huy chương bạc đơn nữ tại Leapmotor Kuala Lumpur Cup"
+          },
+          "detail": {
+            "en": "Took silver on PPA Tour Asia after Kaitlyn Christian won the final 9-11, 11-4, 11-5.",
+            "vi": "Giành huy chương bạc trên PPA Tour Asia sau khi Kaitlyn Christian thắng trận chung kết 9-11, 11-4, 11-5."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "MLP Challenger champion with the Las Vegas Night Owls",
+            "vi": "Vô địch MLP Challenger cùng Las Vegas Night Owls"
+          },
+          "detail": {
+            "en": "Won the title with the Las Vegas Night Owls at the finals in New York, beating the Nashville Chefs in a DreamBreaker.",
+            "vi": "Giành chức vô địch cùng Las Vegas Night Owls tại vòng chung kết ở New York, sau khi đánh bại Nashville Chefs ở loạt DreamBreaker."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Women's singles silver at Mesa",
+            "vi": "Huy chương bạc đơn nữ tại Mesa"
+          },
+          "detail": {
+            "en": "Won the opening game 11-4 and led 9-4 in the second before Anna Leigh Waters came back to win the final.",
+            "vi": "Thắng ván đầu 11-4 và dẫn 9-4 ở ván tiếp theo trước khi Anna Leigh Waters lội ngược dòng để thắng trận chung kết."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Brooke Buckner from?",
+            "a": "She is originally from Cleveland, Ohio, grew up mostly in Delray Beach, Florida, and now lives in Concord, North Carolina."
+          },
+          {
+            "q": "What is Brooke Buckner's tennis background?",
+            "a": "She was a top junior tennis player and became one of the most decorated players in University of Michigan history. She then coached college tennis, including at UNC Charlotte, before starting pickleball in 2020."
+          },
+          {
+            "q": "Is Brooke Buckner a singles or doubles specialist?",
+            "a": "Her main strength is singles: she is No. 4 in the PPA singles standings with 10550 points, and her PPA Tour titles have come in women's singles."
+          },
+          {
+            "q": "Has Brooke Buckner beaten Anna Leigh Waters?",
+            "a": "Not in a final: at Mesa in 2025, she won the first game 11-4 and led 9-4 in the second before Waters rallied to win. Waters finished that season unbeaten in singles."
+          },
+          {
+            "q": "How is Brooke Buckner ranked?",
+            "a": "In the November 25, 2026 snapshot, she is No. 17 in the women's composite WPR with 3,737.5 points, and she is No. 4 in the PPA singles standings. Her DUPR ratings are 5.827 in singles and 5.890 in doubles."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Brooke Buckner đến từ đâu?",
+            "a": "Cô xuất thân từ Cleveland, Ohio, lớn lên chủ yếu ở Delray Beach, Florida và hiện sống tại Concord, North Carolina."
+          },
+          {
+            "q": "Brooke Buckner có nền tảng quần vợt như thế nào?",
+            "a": "Cô từng là tay vợt trẻ hàng đầu và trở thành một trong những tay vợt giàu thành tích nhất trong lịch sử University of Michigan. Sau đó, cô làm huấn luyện viên quần vợt đại học, trong đó có UNC Charlotte, trước khi bắt đầu chơi pickleball vào năm 2020."
+          },
+          {
+            "q": "Brooke Buckner chuyên đánh đơn hay đánh đôi?",
+            "a": "Sở trường của cô là đánh đơn: cô đứng thứ 4 trên bảng xếp hạng đơn PPA với 10550 điểm, và các danh hiệu PPA Tour của cô đều ở nội dung đơn nữ."
+          },
+          {
+            "q": "Brooke Buckner đã từng đánh bại Anna Leigh Waters chưa?",
+            "a": "Cô chưa thắng Waters trong một trận chung kết; tại Mesa năm 2025, cô thắng ván đầu 11-4 và dẫn 9-4 ở ván tiếp theo trước khi Waters lội ngược dòng giành chiến thắng. Waters kết thúc mùa giải đó bất bại ở nội dung đơn."
+          },
+          {
+            "q": "Brooke Buckner hiện có thứ hạng như thế nào?",
+            "a": "Theo bản cập nhật ngày 25 tháng 11 năm 2026, cô đứng thứ 17 trên bảng xếp hạng tổng hợp WPR nữ với 3,737.5 điểm và đứng thứ 4 trên bảng xếp hạng đơn PPA. Chỉ số DUPR của cô là 5.827 ở nội dung đơn và 5.890 ở nội dung đôi."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "augustus-ge",
+      "name": "Augustus Ge",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / MLP",
+      "wprRank": 19,
+      "wprPoints": "3,145",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "6.075",
+        "doubles": "6.277",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "Career PPA Tour titles",
+            "vi": "Danh hiệu PPA Tour trong sự nghiệp"
+          },
+          "value": {
+            "en": "2",
+            "vi": "2"
+          },
+          "sub": {
+            "en": "Men's doubles with JW Johnson, Daytona Beach",
+            "vi": "Đôi nam cùng JW Johnson, Daytona Beach"
+          }
+        }
+      ],
+      "turnedPro": 2023,
+      "heightCm": 185,
+      "plays": {
+        "en": "Left-handed",
+        "vi": "Tay trái"
+      },
+      "residence": {
+        "en": "Phoenix, Arizona",
+        "vi": "Phoenix, Arizona"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/augustus-ge-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/augustus-ge-hero-768.webp",
+      "heroAlt": {
+        "en": "Augustus Ge stands alone in a wide defensive stance during a singles match, wearing a gray long-sleeve shirt and a Dallas Flash cap, with the ball in mid-air beside him.",
+        "vi": "Augustus Ge đứng một mình trong tư thế phòng thủ chân dang rộng ở một trận đấu đơn, mặc áo dài tay màu xám và đội mũ Dallas Flash, với quả bóng đang bay bên cạnh."
+      },
+      "bio": {
+        "en": [
+          "Augustus Ge, known as \"Augie,\" is a professional pickleball player from the United States who lives in Phoenix, Arizona. The 185 cm left-hander is No. 19 in the men's composite World Pickleball Ranking (WPR) with 3,145 points in the November 25, 2026 snapshot. His DUPR ratings are 6.075 in singles and 6.277 in doubles.",
+          "Ge turned pro in 2023 and moved into pickleball full-time in 2024. His 2 PPA Tour titles both came in men's doubles with JW Johnson at Daytona Beach: the Florida Dairy Farmers Daytona Beach Open in December 2025 and the Proton Daytona Beach Open in November 2026. He also earned men's doubles silver with Len Yang on his Asian tour debut at the PPA Tour Asia 1000 Leapmotor Kuala Lumpur Cup in September 2026.",
+          "Born and raised in Phoenix, Ge played collegiate tennis at the University of New Mexico and the University of Arizona while earning a bachelor's degree in mathematics. He later completed a master's in biostatistics at Brown University, where he also played collegiate table tennis. Before pickleball, he worked in data science and biostatistics. He continues to compete on the PPA Tour and represents Dallas Flash in MLP."
+        ],
+        "vi": [
+          "Augustus Ge, được biết đến với biệt danh \"Augie\", là tay vợt pickleball chuyên nghiệp của Hoa Kỳ, hiện sống tại Phoenix, Arizona. Anh cao 185 cm và thuận tay trái. Theo dữ liệu ngày 25 tháng 11 năm 2026, anh đứng thứ 19 trên bảng xếp hạng tổng hợp nam World Pickleball Ranking (WPR) với 3,145 điểm. Chỉ số DUPR của anh là 6.075 ở nội dung đơn và 6.277 ở nội dung đôi.",
+          "Ge trở thành vận động viên chuyên nghiệp năm 2023 và chuyển sang thi đấu pickleball toàn thời gian năm 2024. Anh giành 2 danh hiệu đôi nam PPA Tour cùng JW Johnson tại Daytona Beach: Florida Dairy Farmers Daytona Beach Open vào tháng 12 năm 2025 và Proton Daytona Beach Open vào tháng 11 năm 2026. Anh còn giành huy chương bạc đôi nam cùng Len Yang tại PPA Tour Asia 1000 Leapmotor Kuala Lumpur Cup vào tháng 9 năm 2026, trong lần đầu tham dự hệ thống giải châu Á.",
+          "Sinh ra và lớn lên tại Phoenix, Ge từng thi đấu quần vợt ở cấp đại học tại University of New Mexico và University of Arizona trong thời gian theo học cử nhân toán học. Sau đó, anh hoàn thành bằng thạc sĩ thống kê sinh học tại Brown University, nơi anh cũng thi đấu bóng bàn ở cấp đại học. Trước khi chơi pickleball, anh làm việc trong lĩnh vực khoa học dữ liệu và thống kê sinh học. Anh tiếp tục thi đấu trên PPA Tour và khoác áo Dallas Flash tại MLP."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Proton Daytona Beach Open men's doubles title",
+            "vi": "Vô địch đôi nam tại Proton Daytona Beach Open"
+          },
+          "detail": {
+            "en": "Won his second PPA Tour title with JW Johnson in November 2026, defeating Andrei Daescu and Christian Alshon in the final.",
+            "vi": "Cùng JW Johnson giành danh hiệu PPA Tour thứ 2 vào tháng 11 năm 2026, đánh bại Andrei Daescu và Christian Alshon trong trận chung kết."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Florida Dairy Farmers Daytona Beach Open men's doubles title",
+            "vi": "Vô địch đôi nam tại Florida Dairy Farmers Daytona Beach Open"
+          },
+          "detail": {
+            "en": "Claimed his first PPA Tour title with JW Johnson in December 2025, beating Riley Newman and Noe Khlif in the final.",
+            "vi": "Giành danh hiệu PPA Tour đầu tiên cùng JW Johnson vào tháng 12 năm 2025, đánh bại Riley Newman và Noe Khlif trong trận chung kết."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "PPA Tour Asia 1000 Leapmotor Kuala Lumpur Cup men's doubles silver",
+            "vi": "Huy chương bạc đôi nam tại PPA Tour Asia 1000 Leapmotor Kuala Lumpur Cup"
+          },
+          "detail": {
+            "en": "Took silver with Len Yang on his Asian tour debut in September 2026, losing 11-9, 11-4 to Gabriel Tardio and Noe Khlif in the final.",
+            "vi": "Giành huy chương bạc cùng Len Yang trong lần đầu tham dự hệ thống giải châu Á vào tháng 9 năm 2026, thua Gabriel Tardio và Noe Khlif 11-9, 11-4 ở chung kết."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Sacramento Vintage Open men's doubles final",
+            "vi": "Chung kết đôi nam tại Sacramento Vintage Open"
+          },
+          "detail": {
+            "en": "Reached the final with James Ignatowich in September 2025, finishing runner-up to Dylan Frazier and JW Johnson.",
+            "vi": "Cùng James Ignatowich vào chung kết tháng 9 năm 2025, sau đó thua Dylan Frazier và JW Johnson."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "North Carolina Cup men's doubles final",
+            "vi": "Chung kết đôi nam tại North Carolina Cup"
+          },
+          "detail": {
+            "en": "Reached the final with Jaume Martinez Vich, losing to Ben and Collin Johns.",
+            "vi": "Cùng Jaume Martinez Vich vào chung kết, sau đó thua Ben và Collin Johns."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Augustus Ge from?",
+            "a": "He was born and raised in Phoenix, Arizona, and still lives there."
+          },
+          {
+            "q": "What did Augustus Ge do before pickleball?",
+            "a": "He played collegiate tennis at the University of New Mexico and the University of Arizona while earning a bachelor's degree in mathematics, then completed a master's in biostatistics at Brown University, where he also played collegiate table tennis. He worked in data science and biostatistics before pickleball."
+          },
+          {
+            "q": "Is Augustus Ge left-handed?",
+            "a": "Yes, Ge plays left-handed."
+          },
+          {
+            "q": "Has Augustus Ge won a PPA Tour title?",
+            "a": "Yes, he has won 2 PPA Tour men's doubles titles, both with JW Johnson at Daytona Beach, in December 2025 and November 2026."
+          },
+          {
+            "q": "How is Augustus Ge ranked?",
+            "a": "In the November 25, 2026 snapshot, he is No. 19 in the men's composite World Pickleball Ranking with 3,145 points. His DUPR ratings are 6.075 in singles and 6.277 in doubles."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Augustus Ge đến từ đâu?",
+            "a": "Anh sinh ra và lớn lên tại Phoenix, Arizona và hiện vẫn sống ở đây."
+          },
+          {
+            "q": "Trước khi chơi pickleball, Augustus Ge đã làm gì?",
+            "a": "Anh từng thi đấu quần vợt ở cấp đại học tại University of New Mexico và University of Arizona trong thời gian theo học cử nhân toán học, sau đó hoàn thành bằng thạc sĩ thống kê sinh học tại Brown University, nơi anh cũng thi đấu bóng bàn ở cấp đại học. Trước khi chơi pickleball, anh làm việc trong lĩnh vực khoa học dữ liệu và thống kê sinh học."
+          },
+          {
+            "q": "Augustus Ge có thuận tay trái không?",
+            "a": "Có, Ge là tay vợt thuận tay trái."
+          },
+          {
+            "q": "Augustus Ge đã từng giành danh hiệu PPA Tour chưa?",
+            "a": "Có, anh đã giành 2 danh hiệu đôi nam PPA Tour, đều cùng JW Johnson tại Daytona Beach, vào tháng 12 năm 2025 và tháng 11 năm 2026."
+          },
+          {
+            "q": "Augustus Ge được xếp hạng như thế nào?",
+            "a": "Theo dữ liệu ngày 25 tháng 11 năm 2026, anh đứng thứ 19 trên bảng xếp hạng tổng hợp nam World Pickleball Ranking với 3,145 điểm. Chỉ số DUPR của anh là 6.075 ở nội dung đơn và 6.277 ở nội dung đôi."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "riley-newman",
+      "name": "Riley Newman",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / MLP",
+      "wprRank": 23,
+      "wprPoints": "2,806.25",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "doubles": "6.651",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "Career PPA Tour gold medals",
+            "vi": "Huy chương vàng PPA Tour trong sự nghiệp"
+          },
+          "value": {
+            "en": "20+",
+            "vi": "20+"
+          },
+          "sub": {
+            "en": "One of the winningest men's doubles players on tour",
+            "vi": "Một trong những tay vợt đôi nam giành nhiều chiến thắng nhất trong hệ thống giải đấu"
+          }
+        }
+      ],
+      "turnedPro": 2018,
+      "heightCm": 187,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "New York, New York",
+        "vi": "New York, New York"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/riley-newman-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/riley-newman-hero-768.webp",
+      "heroAlt": {
+        "en": "Riley Newman celebrates at the net with his arms spread, wearing a white shirt, as the only player in frame.",
+        "vi": "Riley Newman mặc áo trắng, dang rộng hai tay ăn mừng bên lưới và là tay vợt duy nhất trong khung hình."
+      },
+      "bio": {
+        "en": [
+          "Riley Newman is a professional pickleball player from the United States who specializes in men's and mixed doubles. In the November 25, 2026 snapshot, he ranked No. 23 in the men's composite World Pickleball Ranking with 2,806.25 points. His DUPR doubles rating is 6.651.",
+          "Newman turned pro in 2018 and has earned 20+ career PPA gold medals, placing him among the most decorated men's doubles players in PPA history. With Matt Wright, he medaled in 27 of 27 events and won 8 titles from January 2022 to June 2023. In November 2024, he won the Lapiplasty Pickleball World Championships men's doubles title with Hayden Patriquin.",
+          "Originally from Whidbey Island, Washington, Newman grew up in a family of seven children and played Division I tennis on scholarship in Seattle. He took up pickleball with Lindsey Newman, and they won mixed doubles gold at their first 5.0 tournament. The 187 cm right-hander now lives in New York, New York. The Brooklyn Pickleball Team kept him for the 2026 MLP season, continuing his involvement in team competition."
+        ],
+        "vi": [
+          "Riley Newman là tay vợt pickleball chuyên nghiệp của Hoa Kỳ, chuyên thi đấu đôi nam và đôi nam nữ. Theo dữ liệu ghi nhận ngày 25 tháng 11 năm 2026, anh đứng thứ 23 trên bảng xếp hạng tổng hợp World Pickleball Ranking dành cho nam với 2,806.25 điểm. Chỉ số DUPR đôi của anh là 6.651.",
+          "Newman chuyển sang thi đấu chuyên nghiệp năm 2018 và đã giành 20+ huy chương vàng PPA trong sự nghiệp, thuộc nhóm tay vợt đôi nam giàu thành tích nhất lịch sử PPA. Từ tháng 1 năm 2022 đến tháng 6 năm 2023, anh cùng Matt Wright giành huy chương ở 27 trên 27 giải và đoạt 8 danh hiệu. Tháng 11 năm 2024, anh vô địch đôi nam tại Lapiplasty Pickleball World Championships cùng Hayden Patriquin.",
+          "Xuất thân từ Whidbey Island, Washington, Newman lớn lên trong gia đình có bảy anh chị em và từng chơi quần vợt Division I theo diện học bổng tại Seattle. Anh bắt đầu chơi pickleball cùng Lindsey Newman, và cả hai giành huy chương vàng đôi nam nữ tại giải 5.0 đầu tiên họ tham dự. Tay vợt thuận tay phải cao 187 cm hiện sống tại New York, New York. Brooklyn Pickleball Team giữ anh trong đội hình cho mùa giải MLP 2026, tiếp nối hành trình thi đấu đồng đội của anh."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2024,
+          "title": {
+            "en": "Lapiplasty Pickleball World Championships men's doubles title",
+            "vi": "Vô địch đôi nam tại Lapiplasty Pickleball World Championships"
+          },
+          "detail": {
+            "en": "Won men's doubles with Hayden Patriquin in November 2024, defeating Pablo Tellez and Dekel Bar in the final.",
+            "vi": "Vô địch đôi nam cùng Hayden Patriquin vào tháng 11 năm 2024, đánh bại Pablo Tellez và Dekel Bar trong trận chung kết."
+          }
+        },
+        {
+          "year": 2022,
+          "title": {
+            "en": "8 titles with Matt Wright",
+            "vi": "8 danh hiệu cùng Matt Wright"
+          },
+          "detail": {
+            "en": "From January 2022 to June 2023, Newman and Matt Wright medaled in 27 of 27 events and won 8 titles together.",
+            "vi": "Từ tháng 1 năm 2022 đến tháng 6 năm 2023, Newman và Matt Wright giành huy chương ở 27 trên 27 giải và cùng đoạt 8 danh hiệu."
+          }
+        },
+        {
+          "year": 2021,
+          "title": {
+            "en": "USA Pickleball National Championships titles",
+            "vi": "Các danh hiệu tại USA Pickleball National Championships"
+          },
+          "detail": {
+            "en": "Won men's doubles at the USA Pickleball National Championships and partnered Lindsey Newman to win mixed doubles at the same event.",
+            "vi": "Vô địch đôi nam tại USA Pickleball National Championships, đồng thời giành danh hiệu đôi nam nữ cùng Lindsey Newman tại giải đấu này."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Virginia Beach Open men's doubles runner-up",
+            "vi": "Á quân đôi nam tại Virginia Beach Open"
+          },
+          "detail": {
+            "en": "Reached the men's doubles final with Noe Khlif in October 2026, finishing runner-up to Elliott Schupp and Jaume Martinez Vich.",
+            "vi": "Vào chung kết đôi nam cùng Noe Khlif vào tháng 10 năm 2026, giành ngôi á quân sau khi thua Elliott Schupp và Jaume Martinez Vich."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Florida Dairy Farmers Daytona Beach Open men's doubles silver",
+            "vi": "Huy chương bạc đôi nam tại Florida Dairy Farmers Daytona Beach Open"
+          },
+          "detail": {
+            "en": "Won men's doubles silver with Noe Khlif in December 2025, losing the final to Augustus Ge and JW Johnson.",
+            "vi": "Giành huy chương bạc đôi nam cùng Noe Khlif vào tháng 12 năm 2025, thua Augustus Ge và JW Johnson trong trận chung kết."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Riley Newman from?",
+            "a": "He is originally from Whidbey Island, Washington, and now lives in New York, New York."
+          },
+          {
+            "q": "How many PPA titles has Riley Newman won?",
+            "a": "He has won 20+ career PPA gold medals."
+          },
+          {
+            "q": "Who is Riley Newman's most famous partner?",
+            "a": "Matt Wright was his partner from January 2022 to June 2023, when they medaled in 27 of 27 events and won 8 titles together."
+          },
+          {
+            "q": "Which MLP team does Riley Newman play for?",
+            "a": "He plays for the Brooklyn Pickleball Team, which kept him for the 2026 MLP season."
+          },
+          {
+            "q": "How is Riley Newman ranked?",
+            "a": "He ranked No. 23 in the men's composite World Pickleball Ranking with 2,806.25 points in the November 25, 2026 snapshot. His DUPR doubles rating is 6.651."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Riley Newman đến từ đâu?",
+            "a": "Anh xuất thân từ Whidbey Island, Washington, và hiện sống tại New York, New York."
+          },
+          {
+            "q": "Riley Newman đã giành bao nhiêu danh hiệu PPA?",
+            "a": "Anh đã giành 20+ huy chương vàng PPA trong sự nghiệp."
+          },
+          {
+            "q": "Ai là người đánh cặp nổi tiếng nhất của Riley Newman?",
+            "a": "Matt Wright là người đánh cặp với anh từ tháng 1 năm 2022 đến tháng 6 năm 2023; họ giành huy chương ở 27 trên 27 giải và cùng đoạt 8 danh hiệu."
+          },
+          {
+            "q": "Riley Newman thi đấu cho đội MLP nào?",
+            "a": "Anh thi đấu cho Brooklyn Pickleball Team, đội đã giữ anh trong đội hình cho mùa giải MLP 2026."
+          },
+          {
+            "q": "Riley Newman được xếp hạng như thế nào?",
+            "a": "Theo dữ liệu ghi nhận ngày 25 tháng 11 năm 2026, anh đứng thứ 23 trên bảng xếp hạng tổng hợp World Pickleball Ranking dành cho nam với 2,806.25 điểm. Chỉ số DUPR đôi của anh là 6.651."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ting-chieh-wei",
+      "name": "Ting Chieh Wei",
+      "hasVi": true,
+      "country": {
+        "en": "Chinese Taipei",
+        "vi": "Đài Bắc Trung Hoa"
+      },
+      "countryCode": "tw",
+      "tourLabel": "PPA Tour / PPA Tour Asia / MLP Asia",
+      "wprRank": 22,
+      "wprPoints": "3,155",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "5.042",
+        "doubles": "5.753",
+        "note": {
+          "en": "DUPR ratings shown on the player's official pickleball.com profile, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo hồ sơ chính thức của VĐV trên pickleball.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2026,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Taipei",
+        "vi": "Đài Bắc"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/ting-chieh-wei-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/ting-chieh-wei-hero-768.webp",
+      "heroAlt": {
+        "en": "Ting Chieh Wei is the only player in frame, setting up a two-handed backhand in a black Chicago Slice tank and white visor, with her braid and arm tattoos visible.",
+        "vi": "Ting Chieh Wei là vận động viên duy nhất trong khung hình, đang chuẩn bị đánh trái tay bằng hai tay trong áo ba lỗ Chicago Slice màu đen và mũ lưỡi trai hở chóp màu trắng, với bím tóc và hình xăm trên cánh tay hiện rõ."
+      },
+      "bio": {
+        "en": [
+          "Ting Chieh Wei is a right-handed professional pickleball player based in Taipei who represents Chinese Taipei. She ranks No. 22 in the women's composite World Pickleball Ranking, with 3,155 points in the November 25, 2026 snapshot; her official pickleball.com profile lists DUPR ratings of 5.042 in singles and 5.753 in doubles.",
+          "Wei's breakthrough came on PPA Tour Asia in 2025, when she won three straight women's doubles titles with three different partners: Xiao Yi Wang-Beckvall at the Panas Malaysia Open, Roos van Reek at the Hong Kong Open and Yufei Long at the Sansan Fukuoka Open. She ended the inaugural season as the women's doubles No. 1 with 4,700 points.",
+          "Selected for the inaugural UPA Asia Trailblazers class in 2025, Wei turned professional in 2026. Her career now extends to the PPA Tour in the United States, where she partners Lacy Schneemann in women's doubles, and MLP with the Chicago Slice; she also holds a roster place with the Dragon Warriors in MLP Asia."
+        ],
+        "vi": [
+          "Ting Chieh Wei là vận động viên pickleball chuyên nghiệp thuận tay phải, sinh sống tại Taipei và đại diện Chinese Taipei. Cô xếp hạng 22 trên bảng xếp hạng tổng hợp World Pickleball Ranking dành cho nữ, với 3,155 điểm trong dữ liệu ngày 25 tháng 11 năm 2026; hồ sơ chính thức trên pickleball.com ghi chỉ số DUPR của cô là 5.042 ở nội dung đơn và 5.753 ở nội dung đôi.",
+          "Wei có bước đột phá trên PPA Tour Asia vào năm 2025 khi giành ba chức vô địch đôi nữ liên tiếp cùng ba người đánh cặp khác nhau: Xiao Yi Wang-Beckvall tại Panas Malaysia Open, Roos van Reek tại Hong Kong Open và Yufei Long tại Sansan Fukuoka Open. Cô kết thúc mùa giải đầu tiên ở vị trí số 1 đôi nữ với 4,700 điểm.",
+          "Wei được chọn vào nhóm UPA Asia Trailblazers đầu tiên năm 2025 và chuyển sang thi đấu chuyên nghiệp vào năm 2026. Hiện cô thi đấu trên PPA Tour tại Hoa Kỳ, đánh đôi nữ cùng Lacy Schneemann, góp mặt ở MLP trong màu áo Chicago Slice và có tên trong danh sách đội Dragon Warriors tại MLP Asia."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2025,
+          "title": {
+            "en": "PPA Tour Asia year-end women's doubles No. 1",
+            "vi": "Số 1 đôi nữ cuối mùa PPA Tour Asia"
+          },
+          "detail": {
+            "en": "Wei finished the inaugural PPA Tour Asia season as the women's doubles No. 1 with 4,700 points, after three golds, two silvers and a bronze.",
+            "vi": "Wei kết thúc mùa giải PPA Tour Asia đầu tiên ở vị trí số 1 đôi nữ với 4,700 điểm, sau ba huy chương vàng, hai huy chương bạc và một huy chương đồng."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Sansan Fukuoka Open women's doubles title",
+            "vi": "Vô địch đôi nữ tại Sansan Fukuoka Open"
+          },
+          "detail": {
+            "en": "With Yufei Long, Wei beat Danni-Elle Townsend and Nicola Schoeman 6-11, 11-6, 11-4 for her third straight women's doubles title, each with a different partner. She also took women's singles bronze and mixed doubles silver with Len Yang.",
+            "vi": "Đánh cặp cùng Yufei Long, Wei thắng Danni-Elle Townsend và Nicola Schoeman 6-11, 11-6, 11-4 để giành chức vô địch đôi nữ thứ ba liên tiếp, mỗi lần cùng một người đánh cặp khác nhau. Cô còn giành huy chương đồng đơn nữ và huy chương bạc đôi nam nữ cùng Len Yang."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Hong Kong Open women's doubles title",
+            "vi": "Vô địch đôi nữ tại Hong Kong Open"
+          },
+          "detail": {
+            "en": "Partnering Roos van Reek, Wei beat Xiao Yi Wang-Beckvall and Yufei Long 11-4, 11-3 to win her second straight PPA Tour Asia women's doubles gold.",
+            "vi": "Đánh cặp cùng Roos van Reek, Wei thắng Xiao Yi Wang-Beckvall và Yufei Long 11-4, 11-3 để giành huy chương vàng đôi nữ PPA Tour Asia thứ hai liên tiếp."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Panas Malaysia Open women's doubles title",
+            "vi": "Vô địch đôi nữ tại Panas Malaysia Open"
+          },
+          "detail": {
+            "en": "Wei and Xiao Yi Wang-Beckvall beat Mihae Kwon and Yufei Long 11-5, 10-12, 11-4 in the women's doubles final at the inaugural PPA Tour Asia stop.",
+            "vi": "Wei và Xiao Yi Wang-Beckvall thắng Mihae Kwon và Yufei Long 11-5, 10-12, 11-4 trong trận chung kết đôi nữ ở chặng đấu đầu tiên của PPA Tour Asia."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Ting Chieh Wei from?",
+            "a": "She represents Chinese Taipei and is based in Taipei."
+          },
+          {
+            "q": "What is Ting Chieh Wei known for on PPA Tour Asia?",
+            "a": "She won three straight women's doubles golds with three different partners in the inaugural PPA Tour Asia season. She finished 2025 as the tour's women's doubles No. 1."
+          },
+          {
+            "q": "When did Ting Chieh Wei turn professional?",
+            "a": "Her official pickleball.com profile lists 2026 as the year she turned professional."
+          },
+          {
+            "q": "Which MLP teams does Ting Chieh Wei play for?",
+            "a": "She plays for the Chicago Slice in Major League Pickleball in the United States and is listed on the Dragon Warriors roster in MLP Asia as Jamie Wei."
+          },
+          {
+            "q": "How is Ting Chieh Wei ranked?",
+            "a": "She was No. 22 in the women's composite World Pickleball Ranking snapshot on November 25, 2026, with 3,155 points. Her official pickleball.com profile lists DUPR ratings of 5.042 in singles and 5.753 in doubles."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Ting Chieh Wei đến từ đâu?",
+            "a": "Cô đại diện Chinese Taipei và sinh sống tại Taipei."
+          },
+          {
+            "q": "Ting Chieh Wei được biết đến với thành tích nào trên PPA Tour Asia?",
+            "a": "Cô giành ba huy chương vàng đôi nữ liên tiếp cùng ba người đánh cặp khác nhau trong mùa giải đầu tiên của PPA Tour Asia. Cô kết thúc năm 2025 ở vị trí số 1 đôi nữ của PPA Tour Asia."
+          },
+          {
+            "q": "Ting Chieh Wei chuyển sang thi đấu chuyên nghiệp khi nào?",
+            "a": "Theo hồ sơ chính thức trên pickleball.com, cô chuyển sang thi đấu chuyên nghiệp vào năm 2026."
+          },
+          {
+            "q": "Ting Chieh Wei thi đấu cho những đội MLP nào?",
+            "a": "Cô thi đấu cho Chicago Slice ở Major League Pickleball tại Hoa Kỳ và có tên trong danh sách đội Dragon Warriors tại MLP Asia dưới tên Jamie Wei."
+          },
+          {
+            "q": "Ting Chieh Wei có thứ hạng như thế nào?",
+            "a": "Trong dữ liệu ngày 25 tháng 11 năm 2026, cô xếp hạng 22 trên bảng xếp hạng tổng hợp World Pickleball Ranking dành cho nữ với 3,155 điểm. Hồ sơ chính thức của cô trên pickleball.com ghi chỉ số DUPR là 5.042 ở nội dung đơn và 5.753 ở nội dung đôi."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "judit-castillo",
+      "name": "Judit Castillo",
+      "hasVi": true,
+      "country": {
+        "en": "Spain",
+        "vi": "Tây Ban Nha"
+      },
+      "countryCode": "es",
+      "tourLabel": "PPA Tour",
+      "wprRank": 21,
+      "wprPoints": "3,328.75",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "5.793",
+        "doubles": "5.818",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "Career PPA Tour titles",
+            "vi": "Danh hiệu PPA Tour trong sự nghiệp"
+          },
+          "value": {
+            "en": "2",
+            "vi": "2"
+          },
+          "sub": {
+            "en": "Austin 2024 and Daytona Beach 2026",
+            "vi": "Austin 2024 và Daytona Beach 2026"
+          }
+        }
+      ],
+      "turnedPro": 2025,
+      "heightCm": 165,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Dallas, Texas",
+        "vi": "Dallas, Texas"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/judit-castillo-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/judit-castillo-hero-768.webp",
+      "heroAlt": {
+        "en": "Judit Castillo, the only player in frame, walks on a green court in Virginia Beach after a point, wearing a dark purple kit with her paddle down and fist clenched.",
+        "vi": "Judit Castillo, tay vợt duy nhất trong khung hình, đi bộ trên sân màu xanh lá tại Virginia Beach sau một pha bóng, trong bộ trang phục tím đậm, với vợt buông thấp và bàn tay nắm chặt."
+      },
+      "bio": {
+        "en": [
+          "Judit Castillo Gargallo, who competes as Judit Castillo, represents Spain on the PPA Tour and is based in Dallas, Texas. In the women's composite World Pickleball Ranking (WPR) snapshot dated November 25, 2026, she is No. 21 with 3,328.75 points. Listed under her full name on the DUPR tables, she has ratings of 5.793 in singles and 5.818 in doubles.",
+          "Castillo made her professional pickleball debut at the 2022 Texas Open and left her jobs as a tennis pro and personal trainer to play full-time in February 2023; the PPA Tour and pickleball.com list 2025 as her turned-pro year. Her 2 career PPA Tour titles came in women's singles at the Veolia Austin Open in 2024 and the Proton Daytona Beach Open in November 2026. At Daytona Beach, she beat top seed Brooke Buckner in the semifinals and Kiora Kunimoto 12-10, 11-2 in the final. She also completed a triple crown at the PPA Tour Europe Barcelona 250 in September 2026.",
+          "Before pickleball, Castillo played NCAA Division I tennis at Northwestern State University of Louisiana on a full scholarship. Nicknamed \"Sparky,\" she is right-handed and stands 165 cm. After earlier appearances on the APP Tour, she now competes on the PPA Tour; the available profile information does not specify her next tournament."
+        ],
+        "vi": [
+          "Judit Castillo Gargallo thi đấu với tên Judit Castillo, đại diện Tây Ban Nha trên PPA Tour và sống tại Dallas, Texas. Trong bản cập nhật bảng xếp hạng tổng hợp World Pickleball Ranking (WPR) nữ ngày 25 tháng 11 năm 2026, cô đứng thứ 21 với 3,328.75 điểm. DUPR liệt kê cô dưới tên đầy đủ, với mức điểm 5.793 ở nội dung đơn và 5.818 ở nội dung đôi.",
+          "Castillo dự giải pickleball chuyên nghiệp đầu tiên tại Texas Open năm 2022 rồi thôi làm huấn luyện viên quần vợt và huấn luyện viên cá nhân để thi đấu toàn thời gian từ tháng 2 năm 2023; PPA Tour và pickleball.com ghi năm 2025 là năm cô chuyển sang chuyên nghiệp. Cả 2 danh hiệu PPA Tour trong sự nghiệp của cô đều ở nội dung đơn nữ, tại Veolia Austin Open năm 2024 và Proton Daytona Beach Open vào tháng 11 năm 2026. Tại Daytona Beach, cô thắng hạt giống hàng đầu Brooke Buckner ở bán kết và Kiora Kunimoto với tỷ số 12-10, 11-2 ở chung kết. Cô cũng giành cú ăn ba tại PPA Tour Europe Barcelona 250 vào tháng 9 năm 2026.",
+          "Trước khi chuyển sang pickleball, Castillo chơi quần vợt NCAA Division I tại Northwestern State University of Louisiana với học bổng toàn phần. Có biệt danh \"Sparky\", cô thuận tay phải và cao 165 cm. Sau giai đoạn từng thi đấu trên APP Tour, cô hiện tranh tài trên PPA Tour; thông tin hồ sơ hiện có chưa nêu giải đấu tiếp theo của cô."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Proton Daytona Beach Open - women's singles gold",
+            "vi": "Proton Daytona Beach Open - huy chương vàng đơn nữ"
+          },
+          "detail": {
+            "en": "Won her second career PPA Tour title in November 2026, beating top seed Brooke Buckner in the semifinals and Kiora Kunimoto 12-10, 11-2 in the final.",
+            "vi": "Giành danh hiệu PPA Tour thứ 2 trong sự nghiệp vào tháng 11 năm 2026, thắng hạt giống hàng đầu Brooke Buckner ở bán kết và Kiora Kunimoto với tỷ số 12-10, 11-2 ở chung kết."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "Veolia Austin Open - women's singles gold",
+            "vi": "Veolia Austin Open - huy chương vàng đơn nữ"
+          },
+          "detail": {
+            "en": "Won her first career PPA Tour title with women's singles gold at the Veolia Austin Open.",
+            "vi": "Giành danh hiệu PPA Tour đầu tiên trong sự nghiệp với huy chương vàng đơn nữ tại Veolia Austin Open."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "PPA Tour Europe Barcelona 250 - triple crown",
+            "vi": "PPA Tour Europe Barcelona 250 - cú ăn ba"
+          },
+          "detail": {
+            "en": "Won women's singles, women's doubles and mixed doubles in September 2026.",
+            "vi": "Giành chức vô địch đơn nữ, đôi nữ và đôi nam nữ vào tháng 9 năm 2026."
+          }
+        },
+        {
+          "year": 2023,
+          "title": {
+            "en": "APP Sunmed Sacramento Open - women's pro singles gold",
+            "vi": "APP Sunmed Sacramento Open - huy chương vàng đơn nữ chuyên nghiệp"
+          },
+          "detail": {
+            "en": "Won gold in women's professional singles at the APP Sunmed Sacramento Open.",
+            "vi": "Giành huy chương vàng nội dung đơn nữ chuyên nghiệp tại APP Sunmed Sacramento Open."
+          }
+        },
+        {
+          "year": 2023,
+          "title": {
+            "en": "Biofreeze USA Pickleball National Championships - bronze",
+            "vi": "Biofreeze USA Pickleball National Championships - huy chương đồng"
+          },
+          "detail": {
+            "en": "Earned bronze at the Biofreeze USA Pickleball National Championships.",
+            "vi": "Giành huy chương đồng tại Biofreeze USA Pickleball National Championships."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Judit Castillo from?",
+            "a": "She is from Spain and is based in Dallas, Texas. Her full name is Judit Castillo Gargallo, and she played college tennis at Northwestern State University of Louisiana before switching to pickleball."
+          },
+          {
+            "q": "What is Judit Castillo's nickname?",
+            "a": "Her nickname is \"Sparky,\" as listed on her pickleball.com profile."
+          },
+          {
+            "q": "Has Judit Castillo won a PPA Tour title?",
+            "a": "Yes, she has 2 PPA Tour women's singles titles: the 2024 Veolia Austin Open and the Proton Daytona Beach Open in November 2026. At Daytona Beach, she beat top seed Brooke Buckner in the semifinals and Kiora Kunimoto in the final."
+          },
+          {
+            "q": "When did Judit Castillo turn professional?",
+            "a": "The PPA Tour and pickleball.com list 2025 as her turned-pro year. She had already played her first professional event at the 2022 Texas Open and begun playing full-time in February 2023."
+          },
+          {
+            "q": "How is Judit Castillo ranked?",
+            "a": "She is No. 21 in the women's composite World Pickleball Ranking snapshot dated November 25, 2026, with 3,328.75 points. Her DUPR ratings are 5.793 in singles and 5.818 in doubles."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Judit Castillo đến từ đâu?",
+            "a": "Cô đến từ Tây Ban Nha và sống tại Dallas, Texas. Tên đầy đủ của cô là Judit Castillo Gargallo, và cô từng chơi quần vợt đại học tại Northwestern State University of Louisiana trước khi chuyển sang pickleball."
+          },
+          {
+            "q": "Biệt danh của Judit Castillo là gì?",
+            "a": "Biệt danh của cô là \"Sparky\", được ghi trên hồ sơ pickleball.com."
+          },
+          {
+            "q": "Judit Castillo đã từng giành danh hiệu PPA Tour chưa?",
+            "a": "Có, cô đã giành 2 danh hiệu đơn nữ PPA Tour: Veolia Austin Open năm 2024 và Proton Daytona Beach Open vào tháng 11 năm 2026. Tại Daytona Beach, cô thắng hạt giống hàng đầu Brooke Buckner ở bán kết và Kiora Kunimoto ở chung kết."
+          },
+          {
+            "q": "Judit Castillo chuyển sang thi đấu chuyên nghiệp khi nào?",
+            "a": "PPA Tour và pickleball.com ghi năm 2025 là năm cô chuyển sang thi đấu chuyên nghiệp. Trước đó, cô đã dự giải chuyên nghiệp đầu tiên tại Texas Open năm 2022 và bắt đầu thi đấu toàn thời gian từ tháng 2 năm 2023."
+          },
+          {
+            "q": "Judit Castillo có thứ hạng như thế nào?",
+            "a": "Cô đứng thứ 21 trên bảng xếp hạng tổng hợp World Pickleball Ranking nữ trong bản cập nhật ngày 25 tháng 11 năm 2026, với 3,328.75 điểm. Điểm DUPR của cô là 5.793 ở nội dung đơn và 5.818 ở nội dung đôi."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "armaan-bhatia",
+      "name": "Armaan Bhatia",
+      "hasVi": true,
+      "country": {
+        "en": "India",
+        "vi": "Ấn Độ"
+      },
+      "countryCode": "in",
+      "tourLabel": "PPA Tour / PPA Tour Asia",
+      "wprRank": 21,
+      "wprPoints": "2,943.75",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "5.498",
+        "doubles": "6.212",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings and the player's official pickleball.com profile, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com và hồ sơ chính thức của VĐV trên pickleball.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2025,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Mumbai, Maharashtra",
+        "vi": "Mumbai, Maharashtra"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/armaan-bhatia-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/armaan-bhatia-hero-768.webp",
+      "heroAlt": {
+        "en": "Armaan Bhatia celebrates with a raised fist and a paddle in his other hand at the APP New York City Open, the only player in frame.",
+        "vi": "Armaan Bhatia là tay vợt duy nhất trong khung hình tại APP New York City Open, giơ nắm tay ăn mừng và cầm vợt ở tay còn lại."
+      },
+      "bio": {
+        "en": [
+          "Armaan Bhatia is a right-handed professional pickleball player based in Mumbai, Maharashtra, representing India. He is India's leading men's pro on the PPA Tour and PPA Tour Asia. In the November 25, 2026 snapshot of the men's composite World Pickleball Ranking, he was No. 21 with 2,943.75 points. His DUPR doubles rating is 6.212 in the public rankings table, while his official profile lists a singles rating of 5.498.",
+          "Bhatia's first professional pickleball tournament was the Bainbridge Cup in Mumbai in 2022. He went full-time in November 2023, and his official profile lists 2025 as the year he turned pro. In October 2024, he swept the PWR DUPR India Masters triple crown, winning singles, men's doubles with Harsh Mehta and mixed doubles with Roos van Reek. Back-to-back APP Tour men's singles golds followed in 2025 at the New York City Open and the Zimmer Biomet APP Newport Beach Open.",
+          "Bhatia's background is in tennis: he played at Mumbai's Khar Gymkhana, won the Indian Open Nationals and continued in the sport until 2019. His grandfather Abdul Ismail was a noted Indian cricketer, and his uncle Asif Ismail played Davis Cup tennis. His latest career chapter spans team leagues: in 2026, he played MLP in the United States with the SoCal Hard Eights and joined the Hong Kong Cannons as the No. 3 pick in the inaugural MLP Asia draft."
+        ],
+        "vi": [
+          "Armaan Bhatia là tay vợt pickleball chuyên nghiệp thuận tay phải, sống tại Mumbai, Maharashtra và đại diện cho Ấn Độ. Anh là tay vợt nam chuyên nghiệp hàng đầu của Ấn Độ trên PPA Tour và PPA Tour Asia. Theo dữ liệu ghi nhận ngày 25 tháng 11 năm 2026, anh đứng thứ 21 trên bảng World Pickleball Ranking tổng hợp nam với 2,943.75 điểm. Chỉ số DUPR đôi của anh là 6.212 trên bảng xếp hạng công khai, còn hồ sơ chính thức ghi chỉ số đơn là 5.498.",
+          "Bhatia dự giải pickleball chuyên nghiệp đầu tiên tại Bainbridge Cup ở Mumbai năm 2022. Anh chuyển sang tập trung toàn thời gian cho pickleball vào tháng 11 năm 2023; hồ sơ chính thức ghi nhận anh chuyển sang chuyên nghiệp năm 2025. Tháng 10 năm 2024, anh giành cú ăn ba tại PWR DUPR India Masters với danh hiệu đơn nam, đôi nam cùng Harsh Mehta và đôi nam nữ cùng Roos van Reek. Năm 2025, anh liên tiếp giành HCV đơn nam trên APP Tour tại New York City Open và Zimmer Biomet APP Newport Beach Open.",
+          "Bhatia có nền tảng quần vợt: anh từng chơi tại Khar Gymkhana ở Mumbai, vô địch Indian Open Nationals và theo môn này đến năm 2019. Ông của anh, Abdul Ismail, là vận động viên cricket có tiếng của Ấn Độ, còn người chú Asif Ismail từng thi đấu quần vợt tại Davis Cup. Chặng đường mới của anh gắn với các giải đồng đội: năm 2026, anh thi đấu MLP tại Hoa Kỳ cho SoCal Hard Eights và gia nhập Hong Kong Cannons sau khi được chọn ở vị trí số 3 trong đợt tuyển quân đầu tiên của MLP Asia."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2025,
+          "title": {
+            "en": "Back-to-back APP Tour men's singles golds",
+            "vi": "Liên tiếp giành HCV đơn nam tại APP Tour"
+          },
+          "detail": {
+            "en": "Won the New York City Open and the Zimmer Biomet APP Newport Beach Open, beating Patrick Kawka in the Newport Beach final after defeating top seed Chris Haworth in the semifinals.",
+            "vi": "Vô địch đơn nam tại New York City Open và Zimmer Biomet APP Newport Beach Open; ở Newport Beach, anh hạ hạt giống hàng đầu Chris Haworth tại bán kết rồi thắng Patrick Kawka trong trận chung kết."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "Triple crown at the PWR DUPR India Masters",
+            "vi": "Cú ăn ba tại PWR DUPR India Masters"
+          },
+          "detail": {
+            "en": "Won singles over Dusty Boyer, men's doubles with Harsh Mehta and mixed doubles with Roos van Reek in October 2024.",
+            "vi": "Tháng 10 năm 2024, anh thắng Dusty Boyer để vô địch đơn nam, đồng thời giành danh hiệu đôi nam cùng Harsh Mehta và đôi nam nữ cùng Roos van Reek."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "PPA Tour Australia Brisbane Championships singles gold",
+            "vi": "HCV đơn nam tại PPA Tour Australia Brisbane Championships"
+          },
+          "detail": {
+            "en": "Won men's singles gold at the PPA Tour Australia Brisbane Championships.",
+            "vi": "Giành HCV đơn nam tại PPA Tour Australia Brisbane Championships."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "MLP Australia Season 1 champion",
+            "vi": "Vô địch MLP Australia Season 1"
+          },
+          "detail": {
+            "en": "Won the MLP Australia Season 1 championship with the Northern Crocs.",
+            "vi": "Giành chức vô địch MLP Australia Season 1 cùng Northern Crocs."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "Global Sports India Open singles gold",
+            "vi": "HCV đơn nam tại Global Sports India Open"
+          },
+          "detail": {
+            "en": "Won men's singles gold and men's doubles silver with Harsh Mehta in February 2024.",
+            "vi": "Giành HCV đơn nam và HCB đôi nam cùng Harsh Mehta vào tháng 2 năm 2024."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Armaan Bhatia from?",
+            "a": "He is from Mumbai, Maharashtra, and represents India. He is the country's leading men's pro on the PPA Tour and PPA Tour Asia."
+          },
+          {
+            "q": "What is Armaan Bhatia's sports background?",
+            "a": "He played tennis at Mumbai's Khar Gymkhana, won the Indian Open Nationals and continued in tennis until 2019. His grandfather Abdul Ismail was an Indian cricketer, and his uncle Asif Ismail played Davis Cup tennis."
+          },
+          {
+            "q": "What is Armaan Bhatia's biggest result in India?",
+            "a": "He won a triple crown at the PWR DUPR India Masters in October 2024, taking singles, men's doubles with Harsh Mehta and mixed doubles with Roos van Reek."
+          },
+          {
+            "q": "Has Armaan Bhatia won on the APP Tour?",
+            "a": "Yes. He won back-to-back men's singles golds in 2025 at the New York City Open and the Zimmer Biomet APP Newport Beach Open."
+          },
+          {
+            "q": "How is Armaan Bhatia ranked?",
+            "a": "He was No. 21 in the men's composite World Pickleball Ranking with 2,943.75 points in the November 25, 2026 snapshot. His DUPR ratings are 5.498 in singles on his official profile and 6.212 in doubles in the public rankings table."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Armaan Bhatia đến từ đâu?",
+            "a": "Anh đến từ Mumbai, Maharashtra và đại diện cho Ấn Độ. Anh là tay vợt nam chuyên nghiệp hàng đầu của Ấn Độ trên PPA Tour và PPA Tour Asia."
+          },
+          {
+            "q": "Armaan Bhatia có nền tảng thể thao như thế nào?",
+            "a": "Anh từng chơi quần vợt tại Khar Gymkhana ở Mumbai, vô địch Indian Open Nationals và theo môn này đến năm 2019. Ông của anh, Abdul Ismail, là vận động viên cricket người Ấn Độ, còn người chú Asif Ismail từng thi đấu quần vợt tại Davis Cup."
+          },
+          {
+            "q": "Thành tích lớn nhất của Armaan Bhatia tại Ấn Độ là gì?",
+            "a": "Anh giành cú ăn ba tại PWR DUPR India Masters vào tháng 10 năm 2024, với chức vô địch đơn nam, đôi nam cùng Harsh Mehta và đôi nam nữ cùng Roos van Reek."
+          },
+          {
+            "q": "Armaan Bhatia đã từng vô địch tại APP Tour chưa?",
+            "a": "Có. Anh giành HCV đơn nam liên tiếp trong năm 2025 tại New York City Open và Zimmer Biomet APP Newport Beach Open."
+          },
+          {
+            "q": "Armaan Bhatia đang có thứ hạng như thế nào?",
+            "a": "Theo dữ liệu ghi nhận ngày 25 tháng 11 năm 2026, anh đứng thứ 21 trên bảng World Pickleball Ranking tổng hợp nam với 2,943.75 điểm. Chỉ số DUPR của anh là 5.498 ở nội dung đơn theo hồ sơ chính thức và 6.212 ở nội dung đôi theo bảng xếp hạng công khai."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "eunggwon-kim",
+      "name": "Eunggwon Kim",
+      "hasVi": true,
+      "country": {
+        "en": "South Korea",
+        "vi": "Hàn Quốc"
+      },
+      "countryCode": "kr",
+      "tourLabel": "PPA Tour Asia",
+      "wprRank": 22,
+      "wprPoints": "2,922.5",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "5.510",
+        "doubles": "5.805",
+        "note": {
+          "en": "DUPR ratings shown on the player's official pickleball.com profile, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo hồ sơ chính thức của VĐV trên pickleball.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Seoul, South Korea",
+        "vi": "Seoul, Hàn Quốc"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/eunggwon-kim-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/eunggwon-kim-hero-768.webp",
+      "heroAlt": {
+        "en": "Eunggwon Kim is the only player in frame, wearing a white shirt and gray shorts as he plays a forehand at an indoor PPA Tour Asia event.",
+        "vi": "Eunggwon Kim là tay vợt duy nhất trong khung hình, mặc áo trắng và quần soóc xám khi thực hiện cú thuận tay tại một sự kiện PPA Tour Asia trong nhà."
+      },
+      "bio": {
+        "en": [
+          "Eunggwon Kim is a right-handed professional pickleball player from Seoul who represents South Korea on PPA Tour Asia. In the November 25, 2026 snapshot of the men's composite World Pickleball Ranking (WPR), he was No. 22 with 2,922.5 points. His official pickleball.com profile lists DUPR ratings of 5.510 in singles and 5.805 in doubles.",
+          "Named to the inaugural UPA Asia Trailblazers class in 2025, Kim finished that PPA Tour Asia season sharing the men's doubles No. 1 ranking with Hong Kit Wong, profiled on ThePickleHub as Jack Wong. Their season included silver at the Hong Kong Open and two bronze medals. The Malayan Stripes also selected Kim with the No. 2 overall pick in the inaugural MLP Asia draft in November 2025.",
+          "Before switching sports, Kim played professional table tennis in South Korea for 15 years, according to Pickle Times. The outlet reports that he discovered pickleball in a university physical education class and won the first tournament he entered. His partnership with Wong continued into 2026 on PPA Tour Asia, and the pair also played the Opendoor Pickleball World Championships in Dallas."
+        ],
+        "vi": [
+          "Eunggwon Kim là tay vợt pickleball chuyên nghiệp thuận tay phải đến từ Seoul, đại diện Hàn Quốc trên PPA Tour Asia. Trong bản cập nhật bảng xếp hạng tổng hợp World Pickleball Ranking (WPR) dành cho nam ngày 25 tháng 11 năm 2026, anh đứng thứ 22 với 2,922.5 điểm. Hồ sơ chính thức của anh trên pickleball.com ghi nhận chỉ số DUPR 5.510 ở nội dung đơn và 5.805 ở nội dung đôi.",
+          "Được chọn vào nhóm UPA Asia Trailblazers đầu tiên năm 2025, Kim kết thúc mùa giải PPA Tour Asia năm đó ở vị trí đồng hạng nhất nội dung đôi nam cùng Hong Kit Wong, người có hồ sơ trên ThePickleHub dưới tên Jack Wong. Thành tích trong mùa của họ gồm huy chương bạc tại Hong Kong Open và hai huy chương đồng. Malayan Stripes cũng chọn Kim ở lượt chọn số 2 trong kỳ tuyển quân MLP Asia đầu tiên vào tháng 11 năm 2025.",
+          "Trước khi chuyển môn, Kim đã chơi bóng bàn chuyên nghiệp tại Hàn Quốc trong 15 năm, theo Pickle Times. Trang này cho biết anh biết đến pickleball qua một lớp giáo dục thể chất ở đại học và vô địch ngay giải đầu tiên tham dự. Anh tiếp tục đánh cặp với Wong trên PPA Tour Asia trong năm 2026, đồng thời cùng người đồng đội này thi đấu tại Opendoor Pickleball World Championships ở Dallas."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2025,
+          "title": {
+            "en": "PPA Tour Asia men's doubles No. 1",
+            "vi": "Số 1 đôi nam PPA Tour Asia"
+          },
+          "detail": {
+            "en": "Shared the season-ending men's doubles No. 1 ranking with Hong Kit Wong after a Hong Kong Open silver and two bronze medals across the season.",
+            "vi": "Cùng Hong Kit Wong chia sẻ vị trí số 1 đôi nam cuối mùa, với huy chương bạc tại Hong Kong Open và hai huy chương đồng trong mùa giải."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Hong Kong Open men's doubles silver",
+            "vi": "Huy chương bạc đôi nam Hong Kong Open"
+          },
+          "detail": {
+            "en": "Reached the men's doubles final at the PPA Tour Asia Hong Kong Open with Hong Kit Wong, losing to Thomas Yu and Len Yang 11-6, 9-11, 12-10.",
+            "vi": "Cùng Hong Kit Wong vào chung kết đôi nam tại PPA Tour Asia Hong Kong Open, thua Thomas Yu và Len Yang với tỷ số 11-6, 9-11, 12-10."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "No. 2 pick in the inaugural MLP Asia draft",
+            "vi": "Lượt chọn số 2 ở kỳ tuyển quân MLP Asia đầu tiên"
+          },
+          "detail": {
+            "en": "Selected by the Malayan Stripes with the No. 2 overall pick in the league's inaugural draft in November 2025.",
+            "vi": "Được Malayan Stripes chọn ở lượt chọn số 2 trong kỳ tuyển quân đầu tiên của giải vào tháng 11 năm 2025."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Opendoor Pickleball World Championships appearance",
+            "vi": "Tham dự Opendoor Pickleball World Championships"
+          },
+          "detail": {
+            "en": "Played in Dallas with Hong Kit Wong; pickleball.com's preview highlighted their round-of-32 meeting with Tyson McGuffin and Casey Diamond.",
+            "vi": "Thi đấu tại Dallas cùng Hong Kit Wong; bài giới thiệu giải của pickleball.com nhấn mạnh cuộc đối đầu của họ với Tyson McGuffin và Casey Diamond ở vòng 32 đội."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "UPA Asia Trailblazers selection",
+            "vi": "Được chọn vào UPA Asia Trailblazers"
+          },
+          "detail": {
+            "en": "Named to the inaugural UPA Asia Trailblazers class.",
+            "vi": "Được chọn vào nhóm UPA Asia Trailblazers đầu tiên."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Eunggwon Kim from?",
+            "a": "He is from Seoul, South Korea. His name also appears as Kim Eung-gwon in Korean name order."
+          },
+          {
+            "q": "What did Eunggwon Kim play before pickleball?",
+            "a": "He played professional table tennis in South Korea for 15 years, according to Pickle Times. His game draws on the quick hands and wrist work from that sport."
+          },
+          {
+            "q": "Who is Eunggwon Kim's regular doubles partner?",
+            "a": "His regular partner is Hong Kit Wong of Hong Kong, who competes in the United States as Jack Wong. Together they shared the PPA Tour Asia men's doubles No. 1 ranking for the 2025 season."
+          },
+          {
+            "q": "Which MLP Asia team does Eunggwon Kim play for?",
+            "a": "He plays for the Malayan Stripes, who selected him with the No. 2 overall pick in the inaugural MLP Asia draft."
+          },
+          {
+            "q": "How is Eunggwon Kim ranked?",
+            "a": "He was No. 22 in the men's composite World Pickleball Ranking snapshot of November 25, 2026, with 2,922.5 points. His official pickleball.com profile lists DUPR ratings of 5.510 in singles and 5.805 in doubles."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Eunggwon Kim đến từ đâu?",
+            "a": "Anh đến từ Seoul, Hàn Quốc. Tên anh cũng được viết là Kim Eung-gwon theo thứ tự họ trước, tên sau của người Hàn Quốc."
+          },
+          {
+            "q": "Eunggwon Kim chơi môn gì trước pickleball?",
+            "a": "Anh từng chơi bóng bàn chuyên nghiệp tại Hàn Quốc trong 15 năm, theo Pickle Times. Lối chơi của anh tận dụng sự nhanh nhạy của đôi tay và khả năng xử lý bằng cổ tay từ môn thể thao này."
+          },
+          {
+            "q": "Đối tác đánh đôi thường xuyên của Eunggwon Kim là ai?",
+            "a": "Đối tác thường xuyên của anh là Hong Kit Wong đến từ Hong Kong, người thi đấu tại Hoa Kỳ dưới tên Jack Wong. Họ cùng giữ vị trí số 1 đôi nam PPA Tour Asia trong mùa giải 2025."
+          },
+          {
+            "q": "Eunggwon Kim thi đấu cho đội nào tại MLP Asia?",
+            "a": "Anh thi đấu cho Malayan Stripes, đội đã chọn anh ở lượt chọn số 2 trong kỳ tuyển quân đầu tiên của MLP Asia."
+          },
+          {
+            "q": "Eunggwon Kim có thứ hạng như thế nào?",
+            "a": "Trong bản cập nhật ngày 25 tháng 11 năm 2026, anh đứng thứ 22 trên bảng xếp hạng tổng hợp World Pickleball Ranking dành cho nam, với 2,922.5 điểm. Hồ sơ chính thức của anh trên pickleball.com ghi nhận chỉ số DUPR 5.510 ở nội dung đơn và 5.805 ở nội dung đôi."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "danni-elle-townsend",
+      "name": "Danni-Elle Townsend",
+      "hasVi": true,
+      "country": {
+        "en": "Australia",
+        "vi": "Úc"
+      },
+      "countryCode": "au",
+      "tourLabel": "PPA Tour / PPA Tour Asia",
+      "wprRank": 23,
+      "wprPoints": "3,146.25",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "5.287",
+        "doubles": "6.000",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings and the player's official pickleball.com profile, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com và hồ sơ chính thức của VĐV trên pickleball.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "Career PPA Tour titles",
+            "vi": "Danh hiệu PPA Tour trong sự nghiệp"
+          },
+          "value": {
+            "en": "1",
+            "vi": "1"
+          },
+          "sub": {
+            "en": "Women's doubles, PPA 500 San Clemente 2026, with Sahra Dennehy",
+            "vi": "Đôi nữ, PPA 500 San Clemente 2026, cùng Sahra Dennehy"
+          }
+        }
+      ],
+      "turnedPro": 2026,
+      "heightCm": 177,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Gold Coast, Queensland",
+        "vi": "Gold Coast, Queensland"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/danni-elle-townsend-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/danni-elle-townsend-hero-768.webp",
+      "heroAlt": {
+        "en": "Danni-Elle Townsend is the only player in frame, following through on a two-handed backhand at the Atlanta Slam while wearing a black cap and shirt, with her long blonde hair in a ponytail.",
+        "vi": "Danni-Elle Townsend là tay vợt duy nhất trong khung hình, ở tư thế kết thúc cú trái tay bằng hai tay tại Atlanta Slam, đội mũ đen, mặc áo đen và có mái tóc vàng dài buộc đuôi ngựa."
+      },
+      "bio": {
+        "en": [
+          "Danni-Elle Townsend is an Australian professional pickleball player from the Gold Coast, Queensland, who turned pro in 2026. In the women's composite World Pickleball Ranking snapshot of November 25, 2026, she was No. 23 with 3,146.25 points. Her DUPR ratings are 6.000 in doubles and 5.287 in singles.",
+          "Townsend competed in table tennis until 2025 before switching to pickleball. In September 2025, she reached the Panas Malaysia Cup women's doubles final with Nicola Schoeman after upsetting Anna Bright and Roos van Reek in the quarterfinals. Her first PPA Tour title came with Sahra Dennehy at the PPA 500 in San Clemente in May 2026, an event played during PPA Finals week rather than the invite-only Finals itself. Townsend and Dennehy also won the women's doubles title at the Sansan Tokyo Open on PPA Tour Asia in July 2026.",
+          "Townsend grew up in a table tennis family on the Gold Coast: her mother is a coach and her older brothers played. She is right-handed and 177 cm tall. She moves into the next stage of her career with Sahra Dennehy as her regular women's doubles partner, following a 2026 MLP season in which she moved from the Columbus Sliders to the Dallas Flash and posted a 19-6 mixed doubles record alongside Augustus Ge, the best mark by any MLP rookie."
+        ],
+        "vi": [
+          "Danni-Elle Townsend là tay vợt pickleball chuyên nghiệp người Australia đến từ Gold Coast, Queensland, chuyển sang thi đấu chuyên nghiệp năm 2026. Trên bảng xếp hạng tổng hợp World Pickleball Ranking dành cho nữ theo dữ liệu ngày 25 tháng 11 năm 2026, cô đứng thứ 23 với 3,146.25 điểm. Điểm DUPR của cô là 6.000 ở nội dung đôi và 5.287 ở nội dung đơn.",
+          "Townsend thi đấu bóng bàn đến năm 2025 trước khi chuyển sang pickleball. Tháng 9 năm 2025, cô cùng Nicola Schoeman vào chung kết đôi nữ tại Panas Malaysia Cup sau khi bất ngờ đánh bại Anna Bright và Roos van Reek ở tứ kết. Cô giành danh hiệu PPA Tour đầu tiên khi đánh cặp cùng Sahra Dennehy tại PPA 500 ở San Clemente vào tháng 5 năm 2026, một giải đấu diễn ra trong tuần lễ PPA Finals chứ không phải chính giải Finals chỉ dành cho các tay vợt được mời. Townsend và Dennehy cũng vô địch đôi nữ tại Sansan Tokyo Open thuộc PPA Tour Asia vào tháng 7 năm 2026.",
+          "Townsend lớn lên trong một gia đình gắn bó với bóng bàn tại Gold Coast: mẹ cô là huấn luyện viên, còn các anh trai từng chơi môn này. Cô thuận tay phải và cao 177 cm. Cô bước sang chặng tiếp theo của sự nghiệp với Sahra Dennehy là người thường xuyên đánh cặp cùng cô ở nội dung đôi nữ, sau mùa giải MLP 2026, trong đó cô chuyển từ Columbus Sliders sang Dallas Flash và đạt thành tích đôi nam nữ 19-6 cùng Augustus Ge, tốt nhất trong số các tân binh MLP."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "First PPA Tour title at PPA 500 San Clemente",
+            "vi": "Danh hiệu PPA Tour đầu tiên tại PPA 500 ở San Clemente"
+          },
+          "detail": {
+            "en": "Won women's doubles with Sahra Dennehy in May 2026, defeating Genie Erokhina and Lingwei Kong in the final. The PPA 500 was played during PPA Finals week, not as part of the invite-only Finals event itself.",
+            "vi": "Vô địch đôi nữ cùng Sahra Dennehy vào tháng 5 năm 2026, đánh bại Genie Erokhina và Lingwei Kong trong trận chung kết. PPA 500 diễn ra trong tuần lễ PPA Finals, không phải một nội dung của chính giải Finals chỉ dành cho các tay vợt được mời."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Sansan Tokyo Open women's doubles champion",
+            "vi": "Vô địch đôi nữ tại Sansan Tokyo Open"
+          },
+          "detail": {
+            "en": "Won the PPA Tour Asia title with Sahra Dennehy in July 2026, defeating Rika Fujiwara and Kei Sawaki 11-4, 11-5 in the final. Also earned mixed doubles bronze with Joseph Wild.",
+            "vi": "Giành danh hiệu thuộc PPA Tour Asia cùng Sahra Dennehy vào tháng 7 năm 2026, đánh bại Rika Fujiwara và Kei Sawaki 11-4, 11-5 trong trận chung kết. Cô cũng giành huy chương đồng đôi nam nữ cùng Joseph Wild."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Double gold at PPA 125 Sydney",
+            "vi": "Hai huy chương vàng tại PPA 125 Sydney"
+          },
+          "detail": {
+            "en": "Won women's doubles with Sahra Dennehy and mixed doubles with Joseph Wild at the PPA 125 Sydney event in March 2026.",
+            "vi": "Giành huy chương vàng đôi nữ cùng Sahra Dennehy và đôi nam nữ cùng Joseph Wild tại PPA 125 Sydney vào tháng 3 năm 2026."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Panas Malaysia Cup women's doubles finalist",
+            "vi": "Vào chung kết đôi nữ tại Panas Malaysia Cup"
+          },
+          "detail": {
+            "en": "Reached the final with Nicola Schoeman in September 2025 after upsetting Anna Bright and Roos van Reek in the quarterfinals. They lost the final to Chao Yi Wang and Kaitlyn Christian.",
+            "vi": "Vào chung kết cùng Nicola Schoeman vào tháng 9 năm 2025 sau khi bất ngờ đánh bại Anna Bright và Roos van Reek ở tứ kết. Họ thua Chao Yi Wang và Kaitlyn Christian trong trận chung kết."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Danni-Elle Townsend from?",
+            "a": "She is from the Gold Coast, Queensland, Australia, and grew up in a table tennis family. She competed in table tennis until 2025 before switching to pickleball."
+          },
+          {
+            "q": "Who is Danni-Elle Townsend's regular doubles partner?",
+            "a": "Her regular women's doubles partner is fellow Australian Sahra Dennehy. Together they won the PPA 500 title in San Clemente in May 2026 and the 2026 Sansan Tokyo Open women's doubles title on PPA Tour Asia."
+          },
+          {
+            "q": "Has Danni-Elle Townsend won a PPA Tour title?",
+            "a": "Yes - her one PPA Tour title came in women's doubles at the PPA 500 in San Clemente in May 2026 with Sahra Dennehy. That tournament was played during PPA Finals week and was not the invite-only Finals event itself."
+          },
+          {
+            "q": "Why did Danni-Elle Townsend make headlines at the 2026 MLP Draft?",
+            "a": "The Columbus Sliders selected her No. 3 overall for $180,000, making her the highest-picked international player that year. She was traded to the Dallas Flash during the season."
+          },
+          {
+            "q": "How is Danni-Elle Townsend ranked?",
+            "a": "She was No. 23 in the women's composite World Pickleball Ranking snapshot dated November 25, 2026, with 3,146.25 points. Her DUPR ratings are 6.000 in doubles and 5.287 in singles."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Danni-Elle Townsend đến từ đâu?",
+            "a": "Cô đến từ Gold Coast, Queensland, Australia và lớn lên trong một gia đình gắn bó với bóng bàn. Cô thi đấu bóng bàn đến năm 2025 trước khi chuyển sang pickleball."
+          },
+          {
+            "q": "Bạn đánh đôi thường xuyên của Danni-Elle Townsend là ai?",
+            "a": "Bạn đánh đôi nữ thường xuyên của cô là tay vợt đồng hương Australia Sahra Dennehy. Họ cùng giành danh hiệu PPA 500 tại San Clemente vào tháng 5 năm 2026 và chức vô địch đôi nữ tại Sansan Tokyo Open năm 2026 thuộc PPA Tour Asia."
+          },
+          {
+            "q": "Danni-Elle Townsend đã giành danh hiệu PPA Tour chưa?",
+            "a": "Có - danh hiệu PPA Tour duy nhất của cô là chức vô địch đôi nữ tại PPA 500 ở San Clemente vào tháng 5 năm 2026 cùng Sahra Dennehy. Giải đấu này diễn ra trong tuần lễ PPA Finals, không phải chính giải Finals chỉ dành cho các tay vợt được mời."
+          },
+          {
+            "q": "Vì sao Danni-Elle Townsend được chú ý tại kỳ MLP Draft năm 2026?",
+            "a": "Columbus Sliders chọn cô ở vị trí thứ 3 xét trên toàn bộ kỳ tuyển chọn với mức giá $180,000, khiến cô trở thành tay vợt quốc tế được chọn sớm nhất năm đó. Cô được chuyển sang Dallas Flash thông qua một thương vụ trao đổi trong mùa giải."
+          },
+          {
+            "q": "Danni-Elle Townsend được xếp hạng như thế nào?",
+            "a": "Cô đứng thứ 23 trên bảng xếp hạng tổng hợp World Pickleball Ranking dành cho nữ theo dữ liệu ngày 25 tháng 11 năm 2026, với 3,146.25 điểm. Điểm DUPR của cô là 6.000 ở nội dung đôi và 5.287 ở nội dung đơn."
           }
         ]
       }
