@@ -3125,6 +3125,1881 @@ export const DAN_LINH_HUONG: PlayerProfile = {
   "newsTitleToken": "Dan Linh Huong"
 };
 
+export const JORJA_JOHNSON: PlayerProfile = {
+  "slug": "jorja-johnson",
+  "name": "Jorja Johnson",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "wprRank": 4,
+  "wprPoints": "10,883.75",
+  "wprAsOf": {
+    "en": "November 25, 2026",
+    "vi": "Ngày 25 tháng 11 năm 2026"
+  },
+  "dupr": {
+    "doubles": "6.322",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "First APP Triple Crown",
+        "vi": "Cú ăn ba đầu tiên tại APP"
+      },
+      "value": {
+        "en": "Age 17",
+        "vi": "17 tuổi"
+      },
+      "sub": {
+        "en": "Sacramento, March 2024 - youngest ever",
+        "vi": "Sacramento, tháng 3 năm 2024 - trẻ nhất lịch sử"
+      }
+    },
+    {
+      "label": {
+        "en": "MLP Premier Level MVP",
+        "vi": "MVP MLP Premier Level"
+      },
+      "value": {
+        "en": "2025",
+        "vi": "2025"
+      }
+    }
+  ],
+  "turnedPro": 2020,
+  "heightCm": 175,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Boynton Beach, Florida",
+    "vi": "Boynton Beach, Florida"
+  },
+  "heroImage": "/images/players/jorja-johnson-hero.webp",
+  "heroImage768": "/images/players/jorja-johnson-hero-768.webp",
+  "heroAlt": {
+    "en": "Jorja Johnson is seen from behind sitting courtside at The Finals, wearing a red cap and a white top marked JOHNSON, with a blue court visible.",
+    "vi": "Ảnh chụp từ phía sau cho thấy Jorja Johnson đang ngồi bên sân tại The Finals, đội mũ lưỡi trai đỏ và mặc áo trắng có chữ JOHNSON; trong khung hình có sân màu xanh lam."
+  },
+  "meta": {
+    "en": {
+      "title": "Jorja Johnson - Profile, Rankings, Titles and News",
+      "description": "Jorja Johnson is an American PPA Tour professional ranked #4 in the women's World Pickleball Rankings as of November 25, 2026."
+    },
+    "vi": {
+      "title": "Jorja Johnson - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Jorja Johnson là vận động viên chuyên nghiệp người Hoa Kỳ thi đấu tại PPA Tour, xếp hạng #4 trên bảng xếp hạng pickleball thế giới dành cho nữ tính đến ngày 25 tháng 11 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jorja Johnson is an American professional pickleball player ranked #4 in the women's World Pickleball Rankings, with 10,883.75 points in the November 25, 2026 snapshot. Her DUPR women's doubles rating is 6.322.",
+      "Johnson turned professional in 2020 and won a Triple Crown at the APP Sacramento Open in March 2024, taking singles, women's doubles with Lea Jansen and mixed doubles with JW Johnson. She also won the 2024 MLP Premier Level championship with the Dallas Flash and was named the fan-voted 2025 MLP Premier Level MVP. In 2026, she won the Australia Pickleball Cup women's doubles title with Tyra Hurricane Black and reached the World Championships mixed doubles final with JW Johnson.",
+      "Based in Boynton Beach, FL, Johnson plays right-handed and stands 175 cm. Her older brother, JW Johnson, is her mixed doubles partner. She continues to compete on the PPA Tour and for the Dallas Flash in MLP."
+    ],
+    "vi": [
+      "Jorja Johnson là vận động viên pickleball chuyên nghiệp người Hoa Kỳ, xếp hạng #4 trên bảng xếp hạng pickleball thế giới dành cho nữ, với 10,883.75 điểm trong bản cập nhật ngày 25 tháng 11 năm 2026. Điểm DUPR đôi nữ của cô là 6.322.",
+      "Johnson chuyển sang thi đấu chuyên nghiệp vào năm 2020 và giành cú ăn ba tại APP Sacramento Open vào tháng 3 năm 2024, vô địch nội dung đơn, đôi nữ cùng Lea Jansen và đôi nam nữ cùng JW Johnson. Cô cũng giành chức vô địch MLP Premier Level năm 2024 cùng Dallas Flash và được người hâm mộ bình chọn là MVP MLP Premier Level năm 2025. Năm 2026, cô giành chức vô địch đôi nữ Australia Pickleball Cup cùng Tyra Hurricane Black và vào chung kết đôi nam nữ Giải vô địch thế giới cùng JW Johnson.",
+      "Sinh sống tại Boynton Beach, FL, Johnson thuận tay phải và cao 175 cm. Anh trai cô, JW Johnson, là đồng đội của cô ở nội dung đôi nam nữ. Cô tiếp tục thi đấu tại PPA Tour và khoác áo Dallas Flash tại MLP."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "APP Sacramento Open Triple Crown",
+        "vi": "Cú ăn ba tại APP Sacramento Open"
+      },
+      "detail": {
+        "en": "Won singles, women's doubles with Lea Jansen and mixed doubles with JW Johnson in March 2024.",
+        "vi": "Vô địch nội dung đơn, đôi nữ cùng Lea Jansen và đôi nam nữ cùng JW Johnson vào tháng 3 năm 2024."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "MLP Premier Level champion",
+        "vi": "Nhà vô địch MLP Premier Level"
+      },
+      "detail": {
+        "en": "Won the MLP Premier Level championship with the Dallas Flash.",
+        "vi": "Giành chức vô địch MLP Premier Level cùng Dallas Flash."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "MLP Premier Level MVP",
+        "vi": "MVP MLP Premier Level"
+      },
+      "detail": {
+        "en": "Named the fan-voted MLP Premier Level Most Valuable Player in August 2025.",
+        "vi": "Được người hâm mộ bình chọn là Vận động viên xuất sắc nhất MLP Premier Level vào tháng 8 năm 2025."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Australia Pickleball Cup women's doubles champion",
+        "vi": "Nhà vô địch đôi nữ Australia Pickleball Cup"
+      },
+      "detail": {
+        "en": "Won the PPA Brisbane title with Tyra Hurricane Black, defeating Parris Todd and Danni-Elle Townsend 11-5, 11-6 in the final.",
+        "vi": "Giành danh hiệu PPA Brisbane cùng Tyra Hurricane Black, đánh bại Parris Todd và Danni-Elle Townsend với tỷ số 11-5, 11-6 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "World Championships mixed doubles finalist",
+        "vi": "Á quân đôi nam nữ Giải vô địch thế giới"
+      },
+      "detail": {
+        "en": "Reached the final with JW Johnson, losing a five-game final to Ben Johns and Anna Leigh Waters.",
+        "vi": "Vào chung kết cùng JW Johnson, để thua Ben Johns và Anna Leigh Waters trong trận chung kết kéo dài năm ván."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Hong Kong Slam women's doubles finalist",
+        "vi": "Á quân đôi nữ Hong Kong Slam"
+      },
+      "detail": {
+        "en": "Reached the final with Tyra Hurricane Black, finishing runner-up to Anna Leigh Waters and Anna Bright.",
+        "vi": "Vào chung kết cùng Tyra Hurricane Black, giành ngôi á quân sau Anna Leigh Waters và Anna Bright."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jorja Johnson's mixed doubles partner?",
+        "a": "Her mixed doubles partner is her older brother, JW Johnson. They reached the 2026 World Championships final together."
+      },
+      {
+        "q": "What did Jorja Johnson win at the APP Sacramento Open?",
+        "a": "She won a Triple Crown in March 2024, sweeping singles, women's doubles and mixed doubles."
+      },
+      {
+        "q": "What is Jorja Johnson's world ranking?",
+        "a": "She is #4 in the women's World Pickleball Rankings with 10,883.75 points in the 2026-11-25 snapshot."
+      },
+      {
+        "q": "What is Jorja Johnson's DUPR rating?",
+        "a": "Her DUPR women's doubles rating is 6.322."
+      },
+      {
+        "q": "Which MLP team does Jorja Johnson play for, and did she win an award?",
+        "a": "She plays for the Dallas Flash and was voted the 2025 MLP Premier Level MVP. She also won the 2024 Premier Level championship with the team."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Đồng đội của Jorja Johnson ở nội dung đôi nam nữ là ai?",
+        "a": "Đồng đội của cô ở nội dung đôi nam nữ là anh trai cô, JW Johnson. Họ cùng nhau vào chung kết Giải vô địch thế giới năm 2026."
+      },
+      {
+        "q": "Jorja Johnson đã giành được gì tại APP Sacramento Open?",
+        "a": "Cô giành cú ăn ba vào tháng 3 năm 2024, vô địch cả ba nội dung đơn, đôi nữ và đôi nam nữ."
+      },
+      {
+        "q": "Jorja Johnson xếp hạng bao nhiêu trên thế giới?",
+        "a": "Cô xếp hạng #4 trên bảng xếp hạng pickleball thế giới dành cho nữ với 10,883.75 điểm trong bản cập nhật ngày 25 tháng 11 năm 2026."
+      },
+      {
+        "q": "Điểm DUPR của Jorja Johnson là bao nhiêu?",
+        "a": "Điểm DUPR đôi nữ của cô là 6.322."
+      },
+      {
+        "q": "Jorja Johnson thi đấu cho đội MLP nào và cô có giành được giải thưởng nào không?",
+        "a": "Cô thi đấu cho Dallas Flash và được bình chọn là MVP MLP Premier Level năm 2025. Cô cũng giành chức vô địch Premier Level năm 2024 cùng đội."
+      }
+    ]
+  },
+  "newsSlugToken": "jorja-johnson",
+  "newsTitleToken": "Jorja Johnson"
+};
+
+export const COLLIN_JOHNS: PlayerProfile = {
+  "slug": "collin-johns",
+  "name": "Collin Johns",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career PPA men's doubles titles",
+        "vi": "Danh hiệu đôi nam PPA trong sự nghiệp"
+      },
+      "value": {
+        "en": "35",
+        "vi": "35"
+      }
+    },
+    {
+      "label": {
+        "en": "World No. 1 doubles team",
+        "vi": "Cặp đôi số 1 thế giới"
+      },
+      "value": {
+        "en": "2022-2024",
+        "vi": "2022-2024"
+      },
+      "sub": {
+        "en": "With his brother Ben Johns",
+        "vi": "Cùng em trai Ben Johns"
+      }
+    }
+  ],
+  "turnedPro": 2018,
+  "heightCm": 180,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Austin, Texas",
+    "vi": "Austin, Texas"
+  },
+  "born": {
+    "en": "June 15, 1993",
+    "vi": "Ngày 15 tháng 6 năm 1993"
+  },
+  "birthDateISO": "1993-06-15",
+  "heroImage": "/images/players/collin-johns-hero.webp",
+  "heroImage768": "/images/players/collin-johns-hero-768.webp",
+  "heroAlt": {
+    "en": "Collin Johns stands ready at the kitchen line in a white JOOLA kit and cap, wearing sunglasses and holding his paddle low.",
+    "vi": "Collin Johns đứng trong tư thế sẵn sàng tại vạch giới hạn khu vực cấm vô lê, mặc trang phục JOOLA màu trắng, đội mũ trắng, đeo kính râm và giữ vợt ở vị trí thấp."
+  },
+  "meta": {
+    "en": {
+      "title": "Collin Johns - Profile, Rankings, Titles and News",
+      "description": "Collin Johns is a PPA Tour professional from the United States with 35 career PPA men's doubles titles."
+    },
+    "vi": {
+      "title": "Collin Johns - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Collin Johns là tay vợt PPA Tour người Hoa Kỳ với 35 danh hiệu đôi nam PPA trong sự nghiệp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Collin Johns is a professional pickleball player from the United States who competes on the PPA Tour. Born June 15, 1993, he is right-handed, stands 180 cm and lives in Austin, Texas. He and his younger brother Ben Johns finished the 2022-2024 seasons as the world's No. 1 men's doubles team.",
+      "Johns turned professional in 2018 after a professional tennis career and reached the Men's Pro Singles semifinals at the 2019 US Open. With Ben, he won the US Open men's doubles title in 2021 and USAP National Championships gold in 2022. Their partnership concluded with a title at the 2025 PPA Masters in January 2025. Johns has 35 career PPA men's doubles titles.",
+      "His reset blocks and forehand dink draw on professional tennis and high-level table tennis, and he is also a coach. The chapter since his partnership with Ben has included PPA Tour Asia men's doubles titles with Len Yang at the Kuala Lumpur Open, Singapore Open and Shenzhen Open in 2026. He also earned men's doubles silver with Vietnam's Ly Hoang Nam at the PPA Asia 500 HCMC Open."
+    ],
+    "vi": [
+      "Collin Johns là tay vợt pickleball chuyên nghiệp người Hoa Kỳ thi đấu trên PPA Tour. Sinh ngày 15 tháng 6 năm 1993, anh thuận tay phải, cao 180 cm và sống tại Austin, Texas. Anh cùng em trai Ben Johns kết thúc các mùa giải 2022-2024 với tư cách là cặp đôi nam số 1 thế giới.",
+      "Johns chuyển sang thi đấu chuyên nghiệp vào năm 2018 sau sự nghiệp quần vợt chuyên nghiệp và vào bán kết đơn nam chuyên nghiệp tại US Open năm 2019. Đánh cặp cùng Ben, anh vô địch đôi nam US Open năm 2021 và giành huy chương vàng tại USAP National Championships năm 2022. Hành trình đánh đôi của họ khép lại bằng chức vô địch tại 2025 PPA Masters vào tháng 1 năm 2025. Johns có 35 danh hiệu đôi nam PPA trong sự nghiệp.",
+      "Các cú chặn bóng nhằm đưa pha bóng về thế cân bằng và các cú bỏ nhỏ thuận tay của Johns được phát triển từ nền tảng quần vợt chuyên nghiệp và bóng bàn trình độ cao; anh cũng là huấn luyện viên. Ở chặng đường sau thời gian đánh đôi cùng Ben, anh giành các danh hiệu đôi nam PPA Tour Asia với Len Yang tại Kuala Lumpur Open, Singapore Open và Shenzhen Open trong năm 2026. Anh cũng giành huy chương bạc đôi nam cùng Ly Hoang Nam của Việt Nam tại PPA Asia 500 HCMC Open."
+    ]
+  },
+  "titles": [
+    {
+      "year": "2022-2024",
+      "title": {
+        "en": "World No. 1 men's doubles team",
+        "vi": "Cặp đôi nam số 1 thế giới"
+      },
+      "detail": {
+        "en": "Finished the 2022-2024 seasons as the world's No. 1 men's doubles team alongside younger brother Ben Johns.",
+        "vi": "Kết thúc các mùa giải 2022-2024 với tư cách là cặp đôi nam số 1 thế giới cùng em trai Ben Johns."
+      }
+    },
+    {
+      "year": "2021",
+      "title": {
+        "en": "US Open men's doubles champion",
+        "vi": "Vô địch đôi nam US Open"
+      },
+      "detail": {
+        "en": "Won the US Open men's doubles title with Ben Johns.",
+        "vi": "Giành chức vô địch đôi nam US Open cùng Ben Johns."
+      }
+    },
+    {
+      "year": "2022",
+      "title": {
+        "en": "USAP National Championships gold",
+        "vi": "Huy chương vàng USAP National Championships"
+      },
+      "detail": {
+        "en": "Won gold at the USAP National Championships alongside Ben Johns.",
+        "vi": "Giành huy chương vàng tại USAP National Championships cùng Ben Johns."
+      }
+    },
+    {
+      "year": "2025",
+      "title": {
+        "en": "Final title with Ben Johns at the 2025 PPA Masters",
+        "vi": "Danh hiệu cuối cùng với Ben Johns tại 2025 PPA Masters"
+      },
+      "detail": {
+        "en": "Won their final title together in January 2025, concluding a partnership that earned 43 medals.",
+        "vi": "Giành danh hiệu cuối cùng cùng nhau vào tháng 1 năm 2025, khép lại hành trình đánh đôi mang về 43 huy chương."
+      }
+    },
+    {
+      "year": "2026",
+      "title": {
+        "en": "Kuala Lumpur Open and Singapore Open men's doubles titles",
+        "vi": "Vô địch đôi nam Kuala Lumpur Open và Singapore Open"
+      },
+      "detail": {
+        "en": "Won both PPA Tour Asia events with Len Yang, defeating Truong Vinh Hien / Kenta Miyoshi in the Singapore Open final.",
+        "vi": "Vô địch cả hai giải thuộc PPA Tour Asia cùng Len Yang, đánh bại Truong Vinh Hien / Kenta Miyoshi trong trận chung kết Singapore Open."
+      }
+    },
+    {
+      "year": "2026",
+      "title": {
+        "en": "Shenzhen Open men's doubles title",
+        "vi": "Vô địch đôi nam Shenzhen Open"
+      },
+      "detail": {
+        "en": "Won with Len Yang in August 2026, defeating Eunggwon Kim / Hong Kit Wong 11-7, 11-8 in the final.",
+        "vi": "Vô địch cùng Len Yang vào tháng 8 năm 2026, đánh bại Eunggwon Kim / Hong Kit Wong với tỷ số 11-7, 11-8 trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Is Collin Johns related to Ben Johns?",
+        "a": "Yes, Collin is Ben Johns's older brother. Together they were the world's No. 1 men's doubles team for the 2022-2024 seasons."
+      },
+      {
+        "q": "How many PPA titles has Collin Johns won?",
+        "a": "Collin Johns has won 35 PPA men's doubles titles, most alongside Ben Johns."
+      },
+      {
+        "q": "When and why did Collin and Ben Johns stop playing together?",
+        "a": "Their partnership concluded at the 2025 PPA Masters in January 2025 after 43 medals together. Both brothers described the split as mutual."
+      },
+      {
+        "q": "What is Collin Johns known for on court?",
+        "a": "He is known for his reset blocks and forehand dink, adapted from professional tennis and high-level table tennis. He is also a respected coach."
+      },
+      {
+        "q": "Where does Collin Johns live and train?",
+        "a": "He lives in Austin, Texas, where he moved in 2022 to train full-time at the Austin Pickle Ranch."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Collin Johns có quan hệ gia đình với Ben Johns không?",
+        "a": "Có, Collin là anh trai của Ben Johns. Họ là cặp đôi nam số 1 thế giới trong các mùa giải 2022-2024."
+      },
+      {
+        "q": "Collin Johns đã giành bao nhiêu danh hiệu PPA?",
+        "a": "Collin Johns đã giành 35 danh hiệu đôi nam PPA, phần lớn khi đánh cặp cùng Ben Johns."
+      },
+      {
+        "q": "Collin và Ben Johns ngừng đánh đôi cùng nhau khi nào và vì sao?",
+        "a": "Hành trình đánh đôi của họ khép lại tại 2025 PPA Masters vào tháng 1 năm 2025, sau 43 huy chương cùng nhau. Cả hai anh em đều cho biết đây là quyết định chung."
+      },
+      {
+        "q": "Collin Johns được biết đến nhờ điều gì trên sân?",
+        "a": "Anh được biết đến với các cú chặn bóng nhằm đưa pha bóng về thế cân bằng và các cú bỏ nhỏ thuận tay, được điều chỉnh từ các kỹ thuật trong quần vợt chuyên nghiệp và bóng bàn trình độ cao. Anh cũng là một huấn luyện viên được đánh giá cao."
+      },
+      {
+        "q": "Collin Johns sống và tập luyện ở đâu?",
+        "a": "Anh sống tại Austin, Texas, nơi anh chuyển đến vào năm 2022 để tập luyện toàn thời gian tại Austin Pickle Ranch."
+      }
+    ]
+  },
+  "newsSlugToken": "collin-johns",
+  "newsTitleToken": "Collin Johns"
+};
+
+export const CHRISTIAN_ALSHON: PlayerProfile = {
+  "slug": "christian-alshon",
+  "name": "Christian Alshon",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "wprRank": 4,
+  "wprPoints": "12,547.5",
+  "wprAsOf": {
+    "en": "November 25, 2026",
+    "vi": "Ngày 25 tháng 11 năm 2026"
+  },
+  "dupr": {
+    "singles": "6.568",
+    "doubles": "6.827",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career PPA titles",
+        "vi": "Danh hiệu PPA trong sự nghiệp"
+      },
+      "value": {
+        "en": "11",
+        "vi": "11"
+      }
+    }
+  ],
+  "heightCm": 187,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Boca Raton, Florida",
+    "vi": "Boca Raton, Florida"
+  },
+  "born": {
+    "en": "July 8, 2000",
+    "vi": "Ngày 8 tháng 7 năm 2000"
+  },
+  "birthDateISO": "2000-07-08",
+  "heroImage": "/images/players/christian-alshon-hero.webp",
+  "heroImage768": "/images/players/christian-alshon-hero-768.webp",
+  "heroAlt": {
+    "en": "A player celebrates with a fist pump, wearing a navy and red Mizuno shirt and holding a red paddle in his left hand.",
+    "vi": "Một vận động viên giơ nắm đấm ăn mừng, mặc áo Mizuno màu xanh hải quân và đỏ, tay trái cầm vợt đỏ."
+  },
+  "meta": {
+    "en": {
+      "title": "Christian Alshon - Profile, Rankings, Titles and News",
+      "description": "Christian Alshon is ranked #4 in the World Pickleball Rankings with 12,547.5 points and has 11 career PPA titles."
+    },
+    "vi": {
+      "title": "Christian Alshon - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Christian Alshon đứng hạng #4 trên World Pickleball Rankings với 12,547.5 điểm và có 11 danh hiệu PPA trong sự nghiệp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Christian Alshon is a professional pickleball player from the United States who competes on the PPA Tour and in MLP. Born July 8, 2000, he is based in Boca Raton, Florida. In the snapshot dated November 25, 2026, he ranks #4 in the World Pickleball Rankings with 12,547.5 points; his DUPR ratings are 6.568 in singles and 6.827 in doubles.",
+      "Before pickleball, Alshon won the NCAA Division III tennis championship with the University of Chicago, going 18-0 in singles that season. He was MVP of the 2023 MLP Dallas team championship and became the first player in MLP history to win championships at both the Challenger and Premier levels. His first PPA Tour men's doubles title came with Quang Duong at the 2024 IHG Hotels Bristol Open. In 2026, he won back-to-back PPA men's doubles titles with Andrei Daescu in Mesa and Las Vegas, then reached the World Championships men's doubles final.",
+      "Alshon's signature between-the-legs trick shots earned him the nickname “Tweener King.” He is 187 cm (6 ft 2) and right-handed. Alongside his PPA Tour play, he was part of Brooklyn Pickleball Team in MLP during the 2026 season."
+    ],
+    "vi": [
+      "Christian Alshon là vận động viên pickleball chuyên nghiệp người Hoa Kỳ, thi đấu ở PPA Tour và MLP. Sinh ngày 8 tháng 7 năm 2000, anh hiện sống tại Boca Raton, Florida. Theo dữ liệu chốt ngày 25 tháng 11 năm 2026, anh đứng hạng #4 trên World Pickleball Rankings với 12,547.5 điểm; DUPR của anh là 6.568 ở nội dung đơn và 6.827 ở nội dung đôi.",
+      "Trước khi chơi pickleball, Alshon giành chức vô địch quần vợt NCAA Division III cùng University of Chicago, với thành tích đơn 18-0 trong mùa giải đó. Anh là MVP tại giải vô địch đồng đội MLP Dallas năm 2023 và trở thành người đầu tiên trong lịch sử MLP vô địch ở cả cấp Challenger lẫn Premier. Anh giành danh hiệu đôi nam PPA Tour đầu tiên cùng Quang Duong tại IHG Hotels Bristol Open năm 2024. Năm 2026, anh giành hai danh hiệu đôi nam PPA liên tiếp cùng Andrei Daescu ở Mesa và Las Vegas, rồi vào chung kết đôi nam World Championships.",
+      "Những cú đánh qua hai chân đặc trưng giúp Alshon có biệt danh “Tweener King”. Anh cao 187 cm (6 ft 2) và thuận tay phải. Bên cạnh thi đấu ở PPA Tour, anh còn là thành viên Brooklyn Pickleball Team tại MLP trong mùa giải 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": "2026",
+      "title": {
+        "en": "Las Vegas Open men's doubles champion",
+        "vi": "Vô địch đôi nam Las Vegas Open"
+      },
+      "detail": {
+        "en": "Alshon and Andrei Daescu beat Ben Johns and Gabriel Tardio 11-6, 11-8 in the final on October 4, 2026.",
+        "vi": "Alshon và Andrei Daescu đánh bại Ben Johns và Gabriel Tardio với tỷ số 11-6, 11-8 ở trận chung kết ngày 4 tháng 10 năm 2026."
+      }
+    },
+    {
+      "year": "2026",
+      "title": {
+        "en": "PPA men's doubles title in Mesa",
+        "vi": "Danh hiệu đôi nam PPA tại Mesa"
+      },
+      "detail": {
+        "en": "Alshon won the title with Andrei Daescu as part of their back-to-back PPA men's doubles championships in 2026.",
+        "vi": "Alshon giành danh hiệu này cùng Andrei Daescu; đây là một trong hai chức vô địch đôi nam PPA liên tiếp của họ trong năm 2026."
+      }
+    },
+    {
+      "year": "2023-2024",
+      "title": {
+        "en": "MLP championships at Challenger and Premier levels",
+        "vi": "Vô địch MLP ở cả cấp Challenger và Premier"
+      },
+      "detail": {
+        "en": "He became the first player in MLP history to win championships at both levels.",
+        "vi": "Anh trở thành người đầu tiên trong lịch sử MLP giành chức vô địch ở cả hai cấp độ."
+      }
+    },
+    {
+      "year": "2023",
+      "title": {
+        "en": "MLP Dallas team champion and MVP",
+        "vi": "Vô địch đồng đội MLP Dallas và MVP"
+      },
+      "detail": {
+        "en": "Alshon won the MLP Dallas team championship and was named the event's MVP.",
+        "vi": "Alshon giành chức vô địch đồng đội MLP Dallas và được trao danh hiệu MVP của sự kiện."
+      }
+    },
+    {
+      "year": "2024",
+      "title": {
+        "en": "First PPA Tour men's doubles title at IHG Hotels Bristol Open",
+        "vi": "Danh hiệu đôi nam PPA Tour đầu tiên tại IHG Hotels Bristol Open"
+      },
+      "detail": {
+        "en": "He won the title with Quang Duong.",
+        "vi": "Anh giành danh hiệu này cùng Quang Duong."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What is Christian Alshon's nickname?",
+        "a": "His nickname is “Tweener King,” referring to the between-the-legs trick shots that are his signature on court."
+      },
+      {
+        "q": "What did Christian Alshon do before pickleball?",
+        "a": "He was a college tennis player who won the NCAA Division III championship with the University of Chicago, going 18-0 in singles in his final season."
+      },
+      {
+        "q": "What is Christian Alshon's world ranking?",
+        "a": "He was #4 in the World Pickleball Rankings with 12,547.5 points in the snapshot dated November 25, 2026, and has 11 career PPA titles."
+      },
+      {
+        "q": "What are Christian Alshon's DUPR ratings?",
+        "a": "His DUPR ratings are 6.568 in singles and 6.827 in doubles."
+      },
+      {
+        "q": "What MLP record does Christian Alshon hold?",
+        "a": "He is the first player in MLP history to win championships at both the Challenger and Premier levels. He was also MVP of MLP Dallas in 2023."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Biệt danh của Christian Alshon là gì?",
+        "a": "Biệt danh của anh là “Tweener King”, gắn với những cú đánh qua hai chân đặc trưng trên sân."
+      },
+      {
+        "q": "Christian Alshon làm gì trước khi chơi pickleball?",
+        "a": "Anh từng là vận động viên quần vợt đại học và vô địch NCAA Division III cùng University of Chicago, với thành tích đơn 18-0 trong mùa giải cuối."
+      },
+      {
+        "q": "Thứ hạng thế giới của Christian Alshon là bao nhiêu?",
+        "a": "Trong dữ liệu chốt ngày 25 tháng 11 năm 2026, anh đứng hạng #4 trên World Pickleball Rankings với 12,547.5 điểm và có 11 danh hiệu PPA trong sự nghiệp."
+      },
+      {
+        "q": "Điểm DUPR của Christian Alshon là bao nhiêu?",
+        "a": "DUPR của anh là 6.568 ở nội dung đơn và 6.827 ở nội dung đôi."
+      },
+      {
+        "q": "Christian Alshon nắm giữ thành tích nào trong MLP?",
+        "a": "Anh là người đầu tiên trong lịch sử MLP vô địch ở cả cấp Challenger và Premier. Anh cũng là MVP của MLP Dallas năm 2023."
+      }
+    ]
+  },
+  "newsSlugToken": "christian-alshon",
+  "newsTitleToken": "Christian Alshon"
+};
+
+export const TYSON_MCGUFFIN: PlayerProfile = {
+  "slug": "tyson-mcguffin",
+  "name": "Tyson McGuffin",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "wprRank": 36,
+  "wprPoints": "1,997.5",
+  "wprAsOf": {
+    "en": "December 1, 2026",
+    "vi": "Ngày 1 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "6.097",
+    "doubles": "6.263",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career titles",
+        "vi": "Danh hiệu trong sự nghiệp"
+      },
+      "value": {
+        "en": "13",
+        "vi": "13"
+      }
+    }
+  ],
+  "turnedPro": 2016,
+  "heightCm": 177,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Coeur d'Alene, Idaho",
+    "vi": "Coeur d'Alene, Idaho"
+  },
+  "born": {
+    "en": "December 16, 1989",
+    "vi": "Ngày 16 tháng 12 năm 1989"
+  },
+  "birthDateISO": "1989-12-16",
+  "heroImage": "/images/players/tyson-mcguffin-hero.webp",
+  "heroImage768": "/images/players/tyson-mcguffin-hero-768.webp",
+  "heroAlt": {
+    "en": "Tyson McGuffin wears a black Skechers cap in a tight close-up portrait, with the PPA Tour Australia logo in the top corner of the image.",
+    "vi": "Tyson McGuffin đội mũ Skechers màu đen trong ảnh chân dung cận mặt, với logo PPA Tour Australia ở góc trên của ảnh."
+  },
+  "meta": {
+    "en": {
+      "title": "Tyson McGuffin - Profile, Rankings, Titles and News",
+      "description": "Tyson McGuffin is a United States pickleball professional who turned pro in 2016 and has 13 career titles."
+    },
+    "vi": {
+      "title": "Tyson McGuffin - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Tyson McGuffin là vận động viên pickleball Hoa Kỳ, thi đấu chuyên nghiệp từ năm 2016 và có 13 danh hiệu trong sự nghiệp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Tyson McGuffin is a right-handed professional pickleball player from the United States who competes on the PPA Tour. His PPA Tour athlete page, read in December 2026, lists him at World No. 36 in the men's rankings with 1,997.5 WPR points and 13 career titles. His DUPR ratings are 6.097 in singles and 6.263 in doubles.",
+      "A former tennis professional, McGuffin discovered pickleball in 2015 while working as Head Tennis Pro at the Yakima Tennis Club. He turned professional in pickleball in 2016, just six months after first playing, and won his first major title by beating Ben Johns at the 2017 USA Pickleball National Championships. US Open singles and doubles titles followed in 2019, before a Triple Crown at the 2023 Tournament of Champions and a PPA Tour Australia men's doubles title with Gabe Tardio in February 2025.",
+      "Born on December 16, 1989, in Lake Chelan, Washington, McGuffin is 177 cm tall and lives in Coeur d'Alene, Idaho, with his wife Megan and their four children. His career now includes a place with the Palm Beach Royals, the MLP expansion team that drafted him 12th overall in 2026, alongside his continued singles and doubles play on the PPA Tour."
+    ],
+    "vi": [
+      "Tyson McGuffin là vận động viên pickleball chuyên nghiệp thuận tay phải đến từ Hoa Kỳ, thi đấu trên PPA Tour. Theo thông tin ghi nhận từ trang vận động viên PPA Tour vào tháng 12 năm 2026, anh đứng thứ 36 trên bảng xếp hạng WPR nam thế giới với 1,997.5 điểm và có 13 danh hiệu trong sự nghiệp. Điểm DUPR của anh là 6.097 ở nội dung đơn và 6.263 ở nội dung đôi.",
+      "Từng thi đấu quần vợt chuyên nghiệp, McGuffin biết đến pickleball vào năm 2015 khi đang làm huấn luyện viên trưởng quần vợt tại Yakima Tennis Club. Anh chuyển sang thi đấu pickleball chuyên nghiệp vào năm 2016, chỉ sáu tháng sau khi bắt đầu chơi, rồi giành danh hiệu lớn đầu tiên khi đánh bại Ben Johns tại USA Pickleball National Championships năm 2017. Anh tiếp tục vô địch đơn và đôi tại US Open năm 2019, giành cú ăn ba tại Tournament of Champions năm 2023 và vô địch đôi nam PPA Tour Australia cùng Gabe Tardio vào tháng 2 năm 2025.",
+      "Sinh ngày 16 tháng 12 năm 1989 tại Lake Chelan, Washington, McGuffin cao 177 cm và sống ở Coeur d'Alene, Idaho, cùng vợ là Megan và bốn người con. Anh hiện còn khoác áo Palm Beach Royals, đội mới gia nhập MLP trong đợt mở rộng giải. Đội đã chọn anh ở vị trí thứ 12 trong kỳ tuyển quân năm 2026; anh đồng thời tiếp tục thi đấu đơn và đôi trên PPA Tour."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Tournament of Champions Triple Crown",
+        "vi": "Cú ăn ba tại Tournament of Champions"
+      },
+      "detail": {
+        "en": "Won singles, men's doubles and mixed doubles at the Tournament of Champions.",
+        "vi": "Vô địch đơn, đôi nam và đôi nam nữ tại Tournament of Champions."
+      }
+    },
+    {
+      "year": 2019,
+      "title": {
+        "en": "US Open singles and doubles champion",
+        "vi": "Vô địch đơn và đôi tại US Open"
+      },
+      "detail": {
+        "en": "Won both the singles and doubles titles at the US Open.",
+        "vi": "Giành danh hiệu vô địch ở cả nội dung đơn và đôi tại US Open."
+      }
+    },
+    {
+      "year": 2017,
+      "title": {
+        "en": "USA Pickleball National Championships men's singles champion",
+        "vi": "Vô địch đơn nam tại USA Pickleball National Championships"
+      },
+      "detail": {
+        "en": "Beat Ben Johns 11-7, 12-10 in the men's singles final to win his first major title.",
+        "vi": "Đánh bại Ben Johns với tỷ số 11-7, 12-10 trong trận chung kết đơn nam để giành danh hiệu lớn đầu tiên."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Australia men's doubles champion",
+        "vi": "Vô địch đôi nam tại PPA Tour Australia"
+      },
+      "detail": {
+        "en": "Partnered with Gabe Tardio to beat CJ Klinger / Quang Duong 4-11, 12-10, 6-11, 11-8, 11-9 in the final.",
+        "vi": "Cùng Gabe Tardio đánh bại CJ Klinger / Quang Duong với tỷ số 4-11, 12-10, 6-11, 11-8, 11-9 trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What did Tyson McGuffin do before pickleball?",
+        "a": "He played professional tennis, reaching the ATP top 1500, and later worked as Head Tennis Pro at the Yakima Tennis Club. He discovered pickleball in 2015."
+      },
+      {
+        "q": "How many PPA Tour titles has Tyson McGuffin won?",
+        "a": "His PPA Tour athlete page lists 13 career titles: 6 in singles, 5 in men's doubles and 2 in mixed doubles."
+      },
+      {
+        "q": "Has Tyson McGuffin won a Triple Crown?",
+        "a": "Yes. He won singles, men's doubles and mixed doubles at the 2023 Tournament of Champions."
+      },
+      {
+        "q": "What are Tyson McGuffin's DUPR ratings?",
+        "a": "His DUPR ratings are 6.097 in singles and 6.263 in doubles."
+      },
+      {
+        "q": "Where does Tyson McGuffin live, and what is his family life like?",
+        "a": "He lives in Coeur d'Alene, Idaho, with his wife Megan and their four children."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Trước khi chơi pickleball, Tyson McGuffin làm gì?",
+        "a": "Anh từng thi đấu quần vợt chuyên nghiệp, lọt vào nhóm 1.500 tay vợt hàng đầu trên bảng xếp hạng ATP, rồi làm huấn luyện viên trưởng quần vợt tại Yakima Tennis Club. Anh biết đến pickleball vào năm 2015."
+      },
+      {
+        "q": "Tyson McGuffin đã giành bao nhiêu danh hiệu PPA Tour?",
+        "a": "Trang vận động viên PPA Tour của anh ghi nhận 13 danh hiệu trong sự nghiệp: 6 ở nội dung đơn, 5 ở đôi nam và 2 ở đôi nam nữ."
+      },
+      {
+        "q": "Tyson McGuffin đã từng lập cú ăn ba chưa?",
+        "a": "Có. Anh vô địch nội dung đơn, đôi nam và đôi nam nữ tại Tournament of Champions năm 2023."
+      },
+      {
+        "q": "Điểm DUPR của Tyson McGuffin là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 6.097 ở nội dung đơn và 6.263 ở nội dung đôi."
+      },
+      {
+        "q": "Tyson McGuffin sống ở đâu và cuộc sống gia đình của anh như thế nào?",
+        "a": "Anh sống tại Coeur d'Alene, Idaho, cùng vợ là Megan và bốn người con."
+      }
+    ]
+  },
+  "newsSlugToken": "tyson-mcguffin",
+  "newsTitleToken": "Tyson McGuffin"
+};
+
+export const KAITLYN_CHRISTIAN: PlayerProfile = {
+  "slug": "kaitlyn-christian",
+  "name": "Kaitlyn Christian",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP Asia",
+  "wprRank": 10,
+  "wprPoints": "4,867.5",
+  "wprAsOf": {
+    "en": "November 25, 2026",
+    "vi": "Ngày 25 tháng 11 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.890",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP Asia draft",
+        "vi": "Kỳ tuyển quân MLP Asia"
+      },
+      "value": {
+        "en": "No. 8 pick",
+        "vi": "Lượt chọn số 8"
+      },
+      "sub": {
+        "en": "Viet Panthers",
+        "vi": "Viet Panthers"
+      }
+    },
+    {
+      "label": {
+        "en": "WTA doubles career high",
+        "vi": "Thứ hạng đôi WTA cao nhất sự nghiệp"
+      },
+      "value": {
+        "en": "No. 38",
+        "vi": "Số 38"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Los Angeles, California",
+    "vi": "Los Angeles, California"
+  },
+  "born": {
+    "en": "January 13, 1992, in Orange, California",
+    "vi": "Ngày 13 tháng 1 năm 1992 tại Orange, California"
+  },
+  "birthDateISO": "1992-01-13",
+  "heroImage": "/images/players/kaitlyn-christian-hero.webp",
+  "heroImage768": "/images/players/kaitlyn-christian-hero-768.webp",
+  "heroAlt": {
+    "en": "Kaitlyn Christian plays a two-handed backhand at the net, wearing a white kit and cap on a blue court.",
+    "vi": "Kaitlyn Christian thực hiện cú trái tay hai tay sát lưới trên sân xanh dương, trong trang phục thi đấu và mũ màu trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Kaitlyn Christian - Profile, Rankings, Titles and News",
+      "description": "Kaitlyn Christian is a United States pickleball pro ranked No. 10 in WPR with 4,867.5 points in the November 25, 2026 snapshot."
+    },
+    "vi": {
+      "title": "Kaitlyn Christian - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Kaitlyn Christian là tay vợt pickleball chuyên nghiệp Hoa Kỳ, hạng 10 WPR với 4,867.5 điểm theo dữ liệu ngày 25 tháng 11 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Kaitlyn Christian is a United States pickleball professional on the PPA Tour, based in Los Angeles, California. She holds No. 10 in the composite World Pickleball Ranking (WPR), with 4,867.5 points in the November 25, 2026 snapshot. She is also No. 3 in PPA women's singles points and has a DUPR singles rating of 5.890.",
+      "A former WTA tennis professional, Christian won the NCAA women's doubles title at USC with Sabrina Santamaria in 2013 and reached a WTA doubles career-high of No. 38 in February 2019. She turned pro in pickleball in 2023 and switched to the sport full-time in January 2024. In February 2026, she defeated Eugenie Bouchard at the Zimmer Biomet Cape Coral Open to earn her fifth career PPA women's singles gold. Her September 2026 victory at the Leapmotor Kuala Lumpur Cup was her third straight PPA Tour Asia singles title.",
+      "Born on January 13, 1992, in Orange, California, Christian plays right-handed. She represents the Viet Panthers in MLP Asia, having been selected at pick No. 8, and partners with Tama Shimabukuro in mixed doubles. Her next event is the MLP Asia Finals semi-final between the Viet Panthers and Dragon Warriors on December 11, 2026, at Tomaz Kuala Lumpur."
+    ],
+    "vi": [
+      "Kaitlyn Christian là tay vợt pickleball chuyên nghiệp Hoa Kỳ thi đấu trên PPA Tour, hiện sống tại Los Angeles, California. Cô xếp hạng 10 trên bảng xếp hạng tổng hợp World Pickleball Ranking (WPR), với 4,867.5 điểm theo dữ liệu ngày 25 tháng 11 năm 2026. Cô cũng đứng hạng 3 về điểm đơn nữ PPA và có chỉ số DUPR đơn là 5.890.",
+      "Từng là tay vợt quần vợt chuyên nghiệp WTA, Christian giành chức vô địch đôi nữ NCAA cùng Sabrina Santamaria khi thi đấu cho USC năm 2013 và đạt thứ hạng đôi WTA cao nhất sự nghiệp là hạng 38 vào tháng 2 năm 2019. Cô trở thành vận động viên pickleball chuyên nghiệp năm 2023 và chuyển sang thi đấu toàn thời gian từ tháng 1 năm 2024. Tháng 2 năm 2026, cô đánh bại Eugenie Bouchard tại Zimmer Biomet Cape Coral Open để giành huy chương vàng đơn nữ PPA thứ năm trong sự nghiệp. Chiến thắng tại Leapmotor Kuala Lumpur Cup vào tháng 9 năm 2026 là danh hiệu đơn thứ ba liên tiếp của cô trên PPA Tour Asia.",
+      "Christian sinh ngày 13 tháng 1 năm 1992 tại Orange, California và thuận tay phải. Cô thi đấu cho Viet Panthers tại MLP Asia sau khi được chọn ở lượt số 8, đồng thời đánh cặp cùng Tama Shimabukuro ở nội dung đôi nam nữ. Sự kiện tiếp theo của cô là trận bán kết MLP Asia Finals giữa Viet Panthers và Dragon Warriors vào ngày 11 tháng 12 năm 2026 tại Tomaz Kuala Lumpur."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Zimmer Biomet Cape Coral Open women's singles champion",
+        "vi": "Vô địch đơn nữ Zimmer Biomet Cape Coral Open"
+      },
+      "detail": {
+        "en": "Defeated Eugenie Bouchard 13-15, 11-6, 11-2 in the final to claim her fifth career PPA women's singles gold.",
+        "vi": "Đánh bại Eugenie Bouchard 13-15, 11-6, 11-2 ở chung kết để giành huy chương vàng đơn nữ PPA thứ năm trong sự nghiệp."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Leapmotor Kuala Lumpur Cup women's singles champion",
+        "vi": "Vô địch đơn nữ Leapmotor Kuala Lumpur Cup"
+      },
+      "detail": {
+        "en": "Won her third straight PPA Tour Asia singles title at the September event.",
+        "vi": "Giành danh hiệu đơn thứ ba liên tiếp trên PPA Tour Asia tại giải đấu diễn ra vào tháng 9 năm 2026."
+      }
+    },
+    {
+      "year": 2021,
+      "title": {
+        "en": "Open de Santo-Malo doubles champion",
+        "vi": "Vô địch nội dung đôi Open de Santo-Malo"
+      },
+      "detail": {
+        "en": "Won the WTA Tour doubles title in France with Sabrina Santamaria in May 2021.",
+        "vi": "Cùng Sabrina Santamaria giành danh hiệu đôi WTA Tour tại Pháp vào tháng 5 năm 2021."
+      }
+    },
+    {
+      "year": 2013,
+      "title": {
+        "en": "NCAA women's doubles champion",
+        "vi": "Vô địch đôi nữ NCAA"
+      },
+      "detail": {
+        "en": "Won the NCAA women's doubles title with Sabrina Santamaria while representing USC.",
+        "vi": "Cùng Sabrina Santamaria giành chức vô địch đôi nữ NCAA khi thi đấu cho USC."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What did Kaitlyn Christian do before pickleball?",
+        "a": "Christian was a professional tennis player and an NCAA doubles champion at USC. She reached WTA doubles world No. 38 in February 2019 and won a WTA Tour doubles title in 2021."
+      },
+      {
+        "q": "When did Kaitlyn Christian turn to pickleball full-time?",
+        "a": "She signed with the PPA Tour in August 2023 and switched to pickleball full-time in January 2024. She had previously made a one-off professional pickleball debut in 2018."
+      },
+      {
+        "q": "Which MLP Asia team does Kaitlyn Christian play for?",
+        "a": "She plays for the Viet Panthers of Vietnam, who selected her at pick No. 8 in the MLP Asia 2026 International Draft."
+      },
+      {
+        "q": "What is Kaitlyn Christian's biggest pickleball title so far?",
+        "a": "She earned her fifth career PPA women's singles gold at the 2026 Zimmer Biomet Cape Coral Open, defeating Eugenie Bouchard in the final. She was also named PPA Player of the Month for February 2026."
+      },
+      {
+        "q": "How is Kaitlyn Christian ranked?",
+        "a": "Christian is No. 10 in the composite WPR with 4,867.5 points in the November 25, 2026 snapshot. She is also No. 3 in PPA women's singles points and has a DUPR singles rating of 5.890."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Kaitlyn Christian làm gì trước khi thi đấu pickleball?",
+        "a": "Christian từng là tay vợt quần vợt chuyên nghiệp và vô địch đôi NCAA khi thi đấu cho USC. Cô đạt hạng 38 thế giới ở nội dung đôi WTA vào tháng 2 năm 2019 và giành một danh hiệu đôi WTA Tour năm 2021."
+      },
+      {
+        "q": "Kaitlyn Christian chuyển sang thi đấu pickleball toàn thời gian khi nào?",
+        "a": "Cô ký hợp đồng với PPA Tour vào tháng 8 năm 2023 và chuyển sang thi đấu pickleball toàn thời gian vào tháng 1 năm 2024. Trước đó, cô đã có lần đầu thi đấu pickleball chuyên nghiệp vào năm 2018, nhưng lúc ấy chỉ tham dự một giải duy nhất."
+      },
+      {
+        "q": "Kaitlyn Christian thi đấu cho đội nào tại MLP Asia?",
+        "a": "Cô thi đấu cho Viet Panthers của Việt Nam, đội đã chọn cô ở lượt số 8 tại MLP Asia 2026 International Draft."
+      },
+      {
+        "q": "Danh hiệu pickleball lớn nhất của Kaitlyn Christian tính đến nay là gì?",
+        "a": "Cô giành huy chương vàng đơn nữ PPA thứ năm trong sự nghiệp tại Zimmer Biomet Cape Coral Open năm 2026, sau khi đánh bại Eugenie Bouchard ở chung kết. Cô cũng được PPA vinh danh là tay vợt xuất sắc nhất tháng 2 năm 2026."
+      },
+      {
+        "q": "Kaitlyn Christian hiện có thứ hạng như thế nào?",
+        "a": "Christian xếp hạng 10 trên bảng xếp hạng WPR tổng hợp với 4,867.5 điểm theo dữ liệu ngày 25 tháng 11 năm 2026. Cô cũng xếp hạng 3 về điểm đơn nữ PPA và có chỉ số DUPR đơn là 5.890."
+      }
+    ]
+  },
+  "nextEvent": {
+    "dates": {
+      "en": "December 11, 2026",
+      "vi": "Ngày 11 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "Tomaz Pickleball Club, Kuala Lumpur",
+      "vi": "Tomaz Pickleball Club, Kuala Lumpur"
+    },
+    "name": "MLP Asia Finals - semi-final, Viet Panthers vs Dragon Warriors"
+  },
+  "newsSlugToken": "kaitlyn-christian",
+  "newsTitleToken": "Kaitlyn Christian"
+};
+
+export const CONNOR_GARNETT: PlayerProfile = {
+  "slug": "connor-garnett",
+  "name": "Connor Garnett",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "wprRank": 14,
+  "wprPoints": "4,237.5",
+  "wprAsOf": {
+    "en": "November 25, 2026",
+    "vi": "Ngày 25 tháng 11 năm 2026"
+  },
+  "dupr": {
+    "singles": "6.165",
+    "doubles": "6.542",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Asia Triple Crown",
+        "vi": "Cú ăn ba tại PPA Tour Asia"
+      },
+      "value": {
+        "en": "Sansan Fukuoka Open",
+        "vi": "Sansan Fukuoka Open"
+      },
+      "sub": {
+        "en": "August 31, 2025 - first in PPA Asia history",
+        "vi": "Ngày 31 tháng 8 năm 2025 - đầu tiên trong lịch sử PPA Asia"
+      }
+    }
+  ],
+  "turnedPro": 2022,
+  "heightCm": 180,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Bellevue, Washington",
+    "vi": "Bellevue, Washington"
+  },
+  "heroImage": "/images/players/connor-garnett-hero.webp",
+  "heroImage768": "/images/players/connor-garnett-hero-768.webp",
+  "heroAlt": {
+    "en": "Connor Garnett poses indoors wearing a black Paddletek shirt and a TWOEY NATION cap, holding a paddle and a ball.",
+    "vi": "Connor Garnett chụp ảnh trong nhà, mặc áo Paddletek màu đen và đội mũ TWOEY NATION, cầm một cây vợt và một quả bóng."
+  },
+  "meta": {
+    "en": {
+      "title": "Connor Garnett - Profile, Rankings, Titles and News",
+      "description": "Connor Garnett is a United States pro pickleball player, creator of the Twoey and winner of the first Triple Crown in PPA Asia history."
+    },
+    "vi": {
+      "title": "Connor Garnett - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Connor Garnett là tay vợt pickleball chuyên nghiệp người Hoa Kỳ, người tạo ra Twoey và giành cú ăn ba đầu tiên trong lịch sử PPA Asia."
+    }
+  },
+  "bio": {
+    "en": [
+      "Connor Garnett is a professional pickleball player from the United States who competes on the PPA Tour. The November 25, 2026 composite World Pickleball Ranking snapshot places him at No. 14 with 4,237.5 points. His DUPR ratings are 6.165 in singles and 6.542 in doubles.",
+      "Garnett turned professional in 2022, taking silver in both singles and doubles at his first pro tournament. He left investment banking in January 2023 to play pickleball full-time. On August 31, 2025, he won singles, doubles and mixed at the Sansan Fukuoka Open, completing the first Triple Crown in PPA Asia history. His career tally includes 5 PPA gold medals and 20+ PPA medals.",
+      "Before pickleball, Garnett played Division I tennis at Santa Clara University, spent time as a hitting partner for Novak Djokovic and earned a master's degree at the University of Nottingham. Based in Bellevue, WA, the 180 cm right-hander created the Twoey, the two-handed backhand attack behind his Twoey Nation brand. Alongside his PPA Tour career, his official site lists him with the LA Mad Drops in MLP, alongside Ben Johns and Catherine Parenteau."
+    ],
+    "vi": [
+      "Connor Garnett là tay vợt pickleball chuyên nghiệp người Hoa Kỳ thi đấu trên PPA Tour. Theo dữ liệu bảng xếp hạng tổng hợp World Pickleball Ranking ngày 25 tháng 11 năm 2026, anh đứng thứ 14 với 4,237.5 điểm. Điểm DUPR của anh là 6.165 ở nội dung đơn và 6.542 ở nội dung đôi.",
+      "Garnett chuyển sang thi đấu chuyên nghiệp năm 2022 và giành huy chương bạc ở cả nội dung đơn lẫn đôi ngay tại giải chuyên nghiệp đầu tiên. Anh rời công việc trong lĩnh vực ngân hàng đầu tư vào tháng 1 năm 2023 để thi đấu pickleball toàn thời gian. Ngày 31 tháng 8 năm 2025, anh vô địch các nội dung đơn, đôi và đôi nam nữ tại Sansan Fukuoka Open, hoàn thành cú ăn ba đầu tiên trong lịch sử PPA Asia. Thành tích sự nghiệp của anh gồm 5 huy chương vàng PPA và 20+ huy chương PPA.",
+      "Trước khi theo đuổi pickleball, Garnett chơi quần vợt Division I tại Santa Clara University, từng làm bạn tập cho Novak Djokovic và lấy bằng thạc sĩ tại University of Nottingham. Sống tại Bellevue, WA, tay vợt thuận tay phải cao 180 cm này là người tạo ra Twoey, cú đánh tấn công trái tay bằng hai tay làm nền tảng cho thương hiệu Twoey Nation của anh. Bên cạnh sự nghiệp trên PPA Tour, trang web chính thức của anh còn ghi nhận anh thuộc đội LA Mad Drops tại MLP, cùng Ben Johns và Catherine Parenteau."
+    ]
+  },
+  "titles": [
+    {
+      "year": "2025",
+      "title": {
+        "en": "First Triple Crown in PPA Asia history",
+        "vi": "Cú ăn ba đầu tiên trong lịch sử PPA Asia"
+      },
+      "detail": {
+        "en": "Won singles, doubles and mixed at the Sansan Fukuoka Open on August 31, 2025.",
+        "vi": "Vô địch các nội dung đơn, đôi và đôi nam nữ tại Sansan Fukuoka Open ngày 31 tháng 8 năm 2025."
+      }
+    },
+    {
+      "year": "2025-2026",
+      "title": {
+        "en": "Career PPA medal milestones",
+        "vi": "Các cột mốc huy chương PPA trong sự nghiệp"
+      },
+      "detail": {
+        "en": "Reached 5 career PPA gold medals and 20+ career PPA medals across singles, doubles and mixed.",
+        "vi": "Đạt 5 huy chương vàng PPA và 20+ huy chương PPA trong sự nghiệp ở các nội dung đơn, đôi và đôi nam nữ."
+      }
+    },
+    {
+      "year": "2022",
+      "title": {
+        "en": "Silver in singles and doubles on pro debut",
+        "vi": "Huy chương bạc đơn và đôi tại giải chuyên nghiệp đầu tiên"
+      },
+      "detail": {
+        "en": "Took silver in both singles and doubles at his very first professional tournament.",
+        "vi": "Giành huy chương bạc ở cả nội dung đơn lẫn đôi ngay tại giải chuyên nghiệp đầu tiên."
+      }
+    },
+    {
+      "year": "2023",
+      "title": {
+        "en": "Move to full-time pickleball",
+        "vi": "Chuyển sang thi đấu pickleball toàn thời gian"
+      },
+      "detail": {
+        "en": "Left investment banking in January 2023 to play pickleball full-time.",
+        "vi": "Rời công việc trong lĩnh vực ngân hàng đầu tư vào tháng 1 năm 2023 để thi đấu pickleball toàn thời gian."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What did Connor Garnett do before pickleball?",
+        "a": "He played Division I tennis at Santa Clara University, was a hitting partner for Novak Djokovic and earned a master's degree at the University of Nottingham. He also worked two years as an investment banker before moving to pickleball full-time in January 2023."
+      },
+      {
+        "q": "What is the \"Twoey\"?",
+        "a": "The Twoey is the signature two-handed backhand attack Garnett created. It is the shot his Twoey Nation brand is built around."
+      },
+      {
+        "q": "What is Connor Garnett's biggest achievement?",
+        "a": "He completed the first Triple Crown in PPA Asia history at the 2025 Sansan Fukuoka Open, winning singles, doubles and mixed at the same event. His career tally includes 5 PPA gold medals and 20+ PPA medals."
+      },
+      {
+        "q": "How did Garnett start his pro career?",
+        "a": "He turned professional in 2022 and took silver in both singles and doubles at his first pro tournament."
+      },
+      {
+        "q": "How is Connor Garnett ranked?",
+        "a": "He was No. 14 in the composite World Pickleball Ranking with 4,237.5 points in the November 25, 2026 snapshot. His DUPR ratings are 6.165 in singles and 6.542 in doubles."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Connor Garnett làm gì trước khi theo đuổi pickleball?",
+        "a": "Anh chơi quần vợt Division I tại Santa Clara University, từng làm bạn tập cho Novak Djokovic và lấy bằng thạc sĩ tại University of Nottingham. Anh cũng từng làm chuyên viên ngân hàng đầu tư trong hai năm trước khi chuyển sang thi đấu pickleball toàn thời gian vào tháng 1 năm 2023."
+      },
+      {
+        "q": "\"Twoey\" là gì?",
+        "a": "Twoey là cú đánh tấn công trái tay bằng hai tay đặc trưng do Garnett tạo ra. Đây là cú đánh làm nền tảng cho thương hiệu Twoey Nation của anh."
+      },
+      {
+        "q": "Thành tích lớn nhất của Connor Garnett là gì?",
+        "a": "Anh hoàn thành cú ăn ba đầu tiên trong lịch sử PPA Asia tại Sansan Fukuoka Open năm 2025, vô địch các nội dung đơn, đôi và đôi nam nữ trong cùng một giải. Thành tích sự nghiệp của anh gồm 5 huy chương vàng PPA và 20+ huy chương PPA."
+      },
+      {
+        "q": "Garnett bắt đầu sự nghiệp chuyên nghiệp như thế nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp năm 2022 và giành huy chương bạc ở cả nội dung đơn lẫn đôi tại giải chuyên nghiệp đầu tiên."
+      },
+      {
+        "q": "Connor Garnett đang có thứ hạng như thế nào?",
+        "a": "Anh đứng thứ 14 trên bảng xếp hạng tổng hợp World Pickleball Ranking với 4,237.5 điểm theo dữ liệu ngày 25 tháng 11 năm 2026. Điểm DUPR của anh là 6.165 ở nội dung đơn và 6.542 ở nội dung đôi."
+      }
+    ]
+  },
+  "newsSlugToken": "connor-garnett",
+  "newsTitleToken": "Connor Garnett"
+};
+
+export const TRINH_LINH_GIANG: PlayerProfile = {
+  "slug": "trinh-linh-giang",
+  "name": "Trinh Linh Giang",
+  "nameVi": "Trịnh Linh Giang",
+  "hasVi": true,
+  "country": {
+    "en": "Vietnam",
+    "vi": "Việt Nam"
+  },
+  "countryCode": "vn",
+  "tourLabel": "PPA Tour Asia",
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Asia men's singles ranking",
+        "vi": "Thứ hạng đơn nam PPA Tour Asia"
+      },
+      "value": {
+        "en": "No. 1",
+        "vi": "Số 1"
+      },
+      "sub": {
+        "en": "July 2025, after the Malaysia Open title",
+        "vi": "Tháng 7 năm 2025, sau chức vô địch Malaysia Open"
+      }
+    }
+  ],
+  "heightCm": 183,
+  "plays": {
+    "en": "Right-handed, two-handed backhand",
+    "vi": "Thuận tay phải, đánh trái tay bằng hai tay"
+  },
+  "residence": {
+    "en": "Tay Ninh, Vietnam",
+    "vi": "Tây Ninh, Việt Nam"
+  },
+  "born": {
+    "en": "August 3, 1997, in Hanoi",
+    "vi": "Ngày 3 tháng 8 năm 1997 tại Hà Nội"
+  },
+  "birthDateISO": "1997-08-03",
+  "heroImage": "/images/players/trinh-linh-giang-hero.webp",
+  "heroImage768": "/images/players/trinh-linh-giang-hero-768.webp",
+  "heroAlt": {
+    "en": "Trinh Linh Giang stands ready on court in a red Vietnam team shirt and black shorts, holding a paddle with a pink edge, with an arena crowd behind him.",
+    "vi": "Trịnh Linh Giang đứng trong tư thế sẵn sàng trên sân, mặc áo đội tuyển Việt Nam màu đỏ và quần đùi đen, cầm vợt có viền hồng, phía sau là khán giả trong nhà thi đấu."
+  },
+  "meta": {
+    "en": {
+      "title": "Trịnh Linh Giang - Profile, Rankings, Titles and News",
+      "description": "Trịnh Linh Giang is a former No. 1 in Vietnamese men's tennis and the first Vietnamese man to win a PPA Tour Asia singles title."
+    },
+    "vi": {
+      "title": "Trịnh Linh Giang - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Trịnh Linh Giang là cựu số 1 quần vợt nam Việt Nam và tay vợt nam Việt Nam đầu tiên giành danh hiệu đơn PPA Tour Asia."
+    }
+  },
+  "bio": {
+    "en": [
+      "Trịnh Linh Giang is a Vietnamese pickleball player competing on PPA Tour Asia and in domestic tournaments. He reached No. 1 on the PPA Tour Asia men's singles rankings in July 2025 after winning the Panas Malaysia Open men's singles title.",
+      "Before switching to pickleball, Giang was Vietnam's men's tennis No. 1 and represented his country in the Davis Cup. He won men's singles silver and men's doubles bronze at the 2021 SEA Games. His pickleball results include the 2025 national men's doubles title with Lý Hoàng Nam and the Panas Malaysia Open victory that made him the first Vietnamese man to win a PPA Tour Asia singles title.",
+      "Born on August 3, 1997, in Hanoi, Giang lives in Tây Ninh, Vietnam. He is 183 cm tall and plays right-handed with a two-handed backhand. His next event is the 10th Vietnam National Games, scheduled for December 5-9, 2026, at NSC The Global City in Ho Chi Minh City, where he will represent the People's Public Security delegation."
+    ],
+    "vi": [
+      "Trịnh Linh Giang là tay vợt pickleball Việt Nam, thi đấu trên PPA Tour Asia và tại các giải trong nước. Anh vươn lên số 1 bảng xếp hạng đơn nam PPA Tour Asia vào tháng 7 năm 2025 sau khi giành chức vô địch đơn nam Panas Malaysia Open.",
+      "Trước khi chuyển sang pickleball, Giang từng đứng số 1 quần vợt nam Việt Nam và đại diện Việt Nam thi đấu tại Davis Cup. Anh giành huy chương bạc đơn nam và huy chương đồng đôi nam tại SEA Games 2021. Trong pickleball, anh vô địch đôi nam quốc gia năm 2025 cùng Lý Hoàng Nam và trở thành tay vợt nam Việt Nam đầu tiên giành danh hiệu đơn trên PPA Tour Asia nhờ chiến thắng tại Panas Malaysia Open.",
+      "Giang sinh ngày 3 tháng 8 năm 1997 tại Hà Nội và hiện sống ở Tây Ninh, Việt Nam. Anh cao 183 cm, thuận tay phải và đánh trái tay bằng hai tay. Giải đấu tiếp theo của anh là Đại hội TDTT toàn quốc lần thứ X, diễn ra từ ngày 5 tháng 12 năm 2026 đến ngày 9 tháng 12 năm 2026 tại NSC The Global City, Thành phố Hồ Chí Minh, nơi anh sẽ thi đấu cho đoàn Công an nhân dân."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open men's singles champion",
+        "vi": "Vô địch đơn nam Panas Malaysia Open"
+      },
+      "detail": {
+        "en": "Defeated Vanshik Kapadia in the final in Kuala Lumpur on July 6, 2025, becoming the first Vietnamese man to win a PPA Tour Asia singles title.",
+        "vi": "Thắng Vanshik Kapadia ở chung kết tại Kuala Lumpur ngày 6 tháng 7 năm 2025, trở thành tay vợt nam Việt Nam đầu tiên giành danh hiệu đơn trên PPA Tour Asia."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "National Pickleball Championships men's doubles gold",
+        "vi": "Huy chương vàng đôi nam tại National Pickleball Championships"
+      },
+      "detail": {
+        "en": "Won the national men's doubles title with Lý Hoàng Nam.",
+        "vi": "Giành chức vô địch đôi nam quốc gia cùng Lý Hoàng Nam."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "National Pickleball Clubs Championship men's singles and men's doubles gold",
+        "vi": "Huy chương vàng đơn nam và đôi nam tại National Pickleball Clubs Championship"
+      },
+      "detail": {
+        "en": "Representing D-Joy in Thái Bình, won men's pro singles gold and men's pro doubles U35 gold with Trương Vinh Hiển.",
+        "vi": "Thi đấu cho D-Joy tại Thái Bình, giành huy chương vàng đơn nam chuyên nghiệp và huy chương vàng đôi nam chuyên nghiệp U35 cùng Trương Vinh Hiển."
+      }
+    },
+    {
+      "year": 2021,
+      "title": {
+        "en": "SEA Games tennis silver and bronze",
+        "vi": "Huy chương bạc và huy chương đồng quần vợt SEA Games"
+      },
+      "detail": {
+        "en": "Represented Vietnam in tennis, earning silver in men's singles and bronze in men's doubles.",
+        "vi": "Đại diện Việt Nam thi đấu quần vợt, giành huy chương bạc đơn nam và huy chương đồng đôi nam."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What sport did Trịnh Linh Giang play before pickleball?",
+        "a": "He played tennis, reaching Vietnam's men's No. 1 ranking and representing Vietnam in the Davis Cup. He also won men's singles silver and men's doubles bronze at the 2021 SEA Games."
+      },
+      {
+        "q": "What is Trịnh Linh Giang's biggest pickleball title?",
+        "a": "His biggest pickleball title is the men's singles championship at the 2025 Panas Malaysia Open, the opening stop of PPA Tour Asia. The victory made him the first Vietnamese man to win a PPA Tour Asia singles title and took him to No. 1 on its men's singles rankings."
+      },
+      {
+        "q": "Which team does Trịnh Linh Giang play for?",
+        "a": "He competes with the Jogarbola team."
+      },
+      {
+        "q": "Who does Trịnh Linh Giang partner in doubles?",
+        "a": "He won the 2025 national men's doubles title with Lý Hoàng Nam and the 2024 national clubs men's doubles title with Trương Vinh Hiển."
+      },
+      {
+        "q": "Which delegation will Trịnh Linh Giang represent at the 10th Vietnam National Games in 2026?",
+        "a": "He will represent the CAND (People's Public Security) delegation."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Trịnh Linh Giang chơi môn thể thao nào trước khi chuyển sang pickleball?",
+        "a": "Anh từng chơi quần vợt, đứng số 1 quần vợt nam Việt Nam và đại diện Việt Nam thi đấu tại Davis Cup. Anh cũng giành huy chương bạc đơn nam và huy chương đồng đôi nam tại SEA Games 2021."
+      },
+      {
+        "q": "Danh hiệu pickleball lớn nhất của Trịnh Linh Giang là gì?",
+        "a": "Danh hiệu pickleball lớn nhất của anh là chức vô địch đơn nam Panas Malaysia Open 2025, chặng mở màn của PPA Tour Asia. Chiến thắng giúp anh trở thành tay vợt nam Việt Nam đầu tiên giành danh hiệu đơn trên PPA Tour Asia và vươn lên số 1 bảng xếp hạng đơn nam của hệ thống này."
+      },
+      {
+        "q": "Trịnh Linh Giang thi đấu cho đội nào?",
+        "a": "Anh thi đấu cho đội Jogarbola."
+      },
+      {
+        "q": "Trịnh Linh Giang đánh cặp với ai ở nội dung đôi?",
+        "a": "Anh vô địch đôi nam quốc gia năm 2025 cùng Lý Hoàng Nam và vô địch đôi nam các câu lạc bộ quốc gia năm 2024 cùng Trương Vinh Hiển."
+      },
+      {
+        "q": "Trịnh Linh Giang sẽ đại diện đoàn nào tại Đại hội TDTT toàn quốc lần thứ X năm 2026?",
+        "a": "Anh sẽ thi đấu cho đoàn Công an nhân dân (CAND)."
+      }
+    ]
+  },
+  "nextEvent": {
+    "dates": {
+      "en": "December 5-9, 2026",
+      "vi": "Ngày 5-9 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "NSC The Global City, Ho Chi Minh City",
+      "vi": "NSC The Global City, TP. Hồ Chí Minh"
+    },
+    "name": "Vietnam National Games X - pickleball"
+  },
+  "newsSlugToken": "trinh-linh-giang",
+  "newsTitleToken": "Trinh Linh Giang"
+};
+
+export const SOPHIA_PHUONG_ANH: PlayerProfile = {
+  "slug": "sophia-phuong-anh",
+  "name": "Sophia Phuong Anh",
+  "nameVi": "Sophia Phương Anh",
+  "hasVi": true,
+  "country": {
+    "en": "Vietnam",
+    "vi": "Việt Nam"
+  },
+  "countryCode": "vn",
+  "tourLabel": "PPA Tour Asia",
+  "wprRank": 70,
+  "wprPoints": "946",
+  "wprAsOf": {
+    "en": "December 2, 2026",
+    "vi": "Ngày 2 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.032",
+    "doubles": "4.998",
+    "note": {
+      "en": "DUPR ratings from the dupr.com junior rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng trẻ của dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "WPR women's singles rank",
+        "vi": "Thứ hạng đơn nữ WPR"
+      },
+      "value": {
+        "en": "No. 36",
+        "vi": "Hạng 36"
+      }
+    },
+    {
+      "label": {
+        "en": "Vietnam Pickleball Awards",
+        "vi": "Vietnam Pickleball Awards"
+      },
+      "value": {
+        "en": "Female Athlete of the Year 2025",
+        "vi": "Nữ vận động viên xuất sắc nhất năm 2025"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Ho Chi Minh City",
+    "vi": "TP. Hồ Chí Minh"
+  },
+  "born": {
+    "en": "2008",
+    "vi": "Năm 2008"
+  },
+  "heroImage": "/images/players/sophia-phuong-anh-hero.webp",
+  "heroImage768": "/images/players/sophia-phuong-anh-hero-768.webp",
+  "heroAlt": {
+    "en": "Sophia Phuong Anh stands ready for a two-handed backhand at the net in a mint-green kit and grey arm sleeves, with a blue court banner behind her.",
+    "vi": "Sophia Phương Anh đứng ở lưới trong tư thế sẵn sàng đánh trái tay bằng hai tay, mặc trang phục màu xanh bạc hà và ống tay màu xám, phía sau là biểu ngữ màu xanh dương bên sân."
+  },
+  "meta": {
+    "en": {
+      "title": "Sophia Phương Anh - Profile, Rankings, Titles and News",
+      "description": "Sophia Phương Anh is a Vietnamese pickleball player ranked No. 70 overall and No. 36 in women's singles in the November 2026 WPR."
+    },
+    "vi": {
+      "title": "Sophia Phương Anh - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Sophia Phương Anh là tay vợt pickleball Việt Nam, xếp hạng 70 trên bảng xếp hạng tổng hợp và hạng 36 đơn nữ của WPR tháng 11 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Sophia Phương Anh, whose real name is Trần Phương Anh, is an 18-year-old Vietnamese pickleball player born in 2008. Based in Ho Chi Minh City, she plays for Team Pickleball Jogarbola. In the November 2026 WPR, she is world No. 70 overall with 946 points and No. 36 in women's singles.",
+      "A labrum injury in her right shoulder prompted her move from tennis to pickleball, which she largely taught herself when Vietnam had almost no courts. During the 2026 season, she won women's singles Pro and women's doubles Pro titles at PPA 1250 level and reached the top 4 in women's singles at PPA 1500 level. She also played in Vietnam's run to the Pickleball World Cup team final, where the team finished runners-up to the United States. She was named Female Athlete of the Year 2025 at the Vietnam Pickleball Awards.",
+      "The daughter of actress Thu Phương, she is a first-year university student in Business Administration. Her next event is the Vietnam National Games, scheduled for December 5-9, 2026, at NSC The Global City, where she will compete for the People's Public Security delegation."
+    ],
+    "vi": [
+      "Sophia Phương Anh, tên thật là Trần Phương Anh, là tay vợt pickleball Việt Nam sinh năm 2008, hiện 18 tuổi. Cô sống tại Thành phố Hồ Chí Minh và thi đấu cho Team Pickleball Jogarbola. Theo WPR tháng 11 năm 2026, cô xếp hạng 70 thế giới trên bảng tổng hợp với 946 điểm và hạng 36 ở nội dung đơn nữ.",
+      "Chấn thương sụn viền ở vai phải khiến cô chuyển từ quần vợt sang pickleball; cô chủ yếu tự học khi Việt Nam gần như chưa có sân chơi môn này. Trong mùa giải 2026, cô giành chức vô địch đơn nữ chuyên nghiệp và đôi nữ chuyên nghiệp ở cấp độ PPA 1250, đồng thời lọt vào nhóm 4 tay vợt dẫn đầu nội dung đơn nữ ở cấp độ PPA 1500. Cô cũng góp mặt trong hành trình vào chung kết đồng đội của Việt Nam tại Pickleball World Cup, nơi đội giành ngôi á quân sau Hoa Kỳ. Cô được vinh danh là Nữ vận động viên xuất sắc nhất năm 2025 tại Vietnam Pickleball Awards.",
+      "Là con gái của diễn viên Thu Phương, cô hiện là sinh viên năm nhất ngành Quản trị kinh doanh. Giải đấu tiếp theo của cô là Đại hội Thể thao toàn quốc, diễn ra từ ngày 5 tháng 12 năm 2026 đến ngày 9 tháng 12 năm 2026 tại NSC The Global City, nơi cô sẽ thi đấu cho đoàn Công an nhân dân."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Pickleball World Cup team runners-up",
+        "vi": "Á quân đồng đội Pickleball World Cup"
+      },
+      "detail": {
+        "en": "Played in Vietnam's run to the team final against the United States, where Vietnam finished runners-up.",
+        "vi": "Góp mặt cùng Việt Nam trên hành trình vào chung kết đồng đội gặp Hoa Kỳ; đội kết thúc giải với ngôi á quân."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA 1250 women's singles and doubles titles",
+        "vi": "Vô địch đơn nữ và đôi nữ ở cấp độ PPA 1250"
+      },
+      "detail": {
+        "en": "Won women's singles Pro and women's doubles Pro titles at PPA 1250 level during the 2026 season.",
+        "vi": "Giành chức vô địch đơn nữ chuyên nghiệp và đôi nữ chuyên nghiệp ở cấp độ PPA 1250 trong mùa giải 2026."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Vietnam Pickleball Awards Female Athlete of the Year",
+        "vi": "Nữ vận động viên xuất sắc nhất năm tại Vietnam Pickleball Awards"
+      },
+      "detail": {
+        "en": "Named Female Athlete of the Year 2025 at the Vietnam Pickleball Awards.",
+        "vi": "Được vinh danh là Nữ vận động viên xuất sắc nhất năm 2025 tại Vietnam Pickleball Awards."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA 1500 women's singles top 4",
+        "vi": "Lọt vào nhóm 4 tay vợt dẫn đầu nội dung đơn nữ ở cấp độ PPA 1500"
+      },
+      "detail": {
+        "en": "Reached the top 4 in women's singles at PPA 1500 level during the 2026 season.",
+        "vi": "Lọt vào nhóm 4 tay vợt dẫn đầu nội dung đơn nữ ở cấp độ PPA 1500 trong mùa giải 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Sophia Phương Anh?",
+        "a": "Sophia Phương Anh, whose real name is Trần Phương Anh, is an 18-year-old Vietnamese pickleball player who came from tennis. She plays for Team Pickleball Jogarbola and will represent the People's Public Security delegation at the 2026 Vietnam National Games."
+      },
+      {
+        "q": "Is Sophia Phương Anh in the world top 60?",
+        "a": "In the November 2026 WPR, she is No. 70 overall with 946 points and No. 36 in women's singles. Her singles position places her inside the top 60 in that discipline."
+      },
+      {
+        "q": "What award did Sophia Phương Anh win in 2025?",
+        "a": "She was named Female Athlete of the Year 2025 at the Vietnam Pickleball Awards. She was also voted \"Hoa khôi pickleball\" at the VTV Cup 2025."
+      },
+      {
+        "q": "Is Sophia Phương Anh on the Viet Panthers?",
+        "a": "No. The Viet Panthers' Sophia is Sophia Nhi Huỳnh; Sophia Phương Anh plays for Team Pickleball Jogarbola and will represent the People's Public Security delegation at the 2026 Vietnam National Games."
+      },
+      {
+        "q": "What is Sophia Phương Anh's DUPR rating?",
+        "a": "In DUPR's public junior tables, she has a singles rating of 5.032 and a doubles rating of 4.998 as of December 2, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Sophia Phương Anh là ai?",
+        "a": "Sophia Phương Anh, tên thật là Trần Phương Anh, là tay vợt pickleball Việt Nam 18 tuổi, xuất thân từ quần vợt. Cô thi đấu cho Team Pickleball Jogarbola và sẽ đại diện đoàn Công an nhân dân tại Đại hội Thể thao toàn quốc 2026."
+      },
+      {
+        "q": "Sophia Phương Anh có nằm trong nhóm 60 tay vợt hàng đầu thế giới không?",
+        "a": "Theo WPR tháng 11 năm 2026, cô xếp hạng 70 trên bảng xếp hạng tổng hợp với 946 điểm và hạng 36 đơn nữ. Thứ hạng đơn nữ đưa cô vào nhóm 60 tay vợt hàng đầu của nội dung này."
+      },
+      {
+        "q": "Sophia Phương Anh giành giải thưởng nào trong năm 2025?",
+        "a": "Cô được vinh danh là Nữ vận động viên xuất sắc nhất năm 2025 tại Vietnam Pickleball Awards. Cô cũng được bình chọn là \"Hoa khôi pickleball\" tại VTV Cup 2025."
+      },
+      {
+        "q": "Sophia Phương Anh có thuộc Viet Panthers không?",
+        "a": "Không. Sophia của Viet Panthers là Sophia Nhi Huỳnh; Sophia Phương Anh thi đấu cho Team Pickleball Jogarbola và sẽ đại diện đoàn Công an nhân dân tại Đại hội Thể thao toàn quốc 2026."
+      },
+      {
+        "q": "Điểm DUPR của Sophia Phương Anh là bao nhiêu?",
+        "a": "Tính đến ngày 2 tháng 12 năm 2026, cô có điểm DUPR 5.032 ở nội dung đơn và 4.998 ở nội dung đôi trong các bảng xếp hạng trẻ công khai."
+      }
+    ]
+  },
+  "nextEvent": {
+    "dates": {
+      "en": "December 5-9, 2026",
+      "vi": "Ngày 5-9 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "NSC The Global City, Ho Chi Minh City",
+      "vi": "NSC The Global City, TP. Hồ Chí Minh"
+    },
+    "name": "Vietnam National Games X - pickleball"
+  },
+  "newsSlugToken": "sophia-phuong-anh",
+  "newsTitleToken": "Sophia Phuong Anh"
+};
+
+export const SOPHIA_NHI_HUYNH: PlayerProfile = {
+  "slug": "sophia-nhi-huynh",
+  "name": "Sophia Nhi Huynh",
+  "nameVi": "Sophia Nhi Huỳnh",
+  "hasVi": true,
+  "country": {
+    "en": "Vietnam",
+    "vi": "Việt Nam"
+  },
+  "countryCode": "vn",
+  "tourLabel": "MLP Asia / PPA Tour Asia",
+  "dupr": {
+    "singles": "5.243",
+    "doubles": "5.407",
+    "note": {
+      "en": "DUPR ratings from the dupr.com Asia continental rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng châu Á của dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2026,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Ho Chi Minh City",
+    "vi": "TP. Hồ Chí Minh"
+  },
+  "heroImage": "/images/players/sophia-nhi-huynh-hero.webp",
+  "heroImage768": "/images/players/sophia-nhi-huynh-hero-768.webp",
+  "heroAlt": {
+    "en": "Sophia Nhi Huynh plays a two-handed backhand at the net in a white team shirt, with a Hong Kong Slam 2026 badge in the top corner.",
+    "vi": "Sophia Nhi Huynh đánh trái tay bằng hai tay ở vị trí sát lưới, mặc áo đấu màu trắng của đội, với huy hiệu Hong Kong Slam 2026 ở góc trên của ảnh."
+  },
+  "meta": {
+    "en": {
+      "title": "Sophia Nhi Huynh - Profile, Rankings, Titles and News",
+      "description": "Sophia Nhi Huynh is a Vietnamese pickleball player for Viet Panthers and a Skechers Shenzhen Open 2026 women's doubles champion."
+    },
+    "vi": {
+      "title": "Sophia Nhi Huynh - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Sophia Nhi Huynh là tay vợt pickleball Việt Nam thuộc Viet Panthers, vô địch đôi nữ tại Skechers Shenzhen Open 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Sophia Huynh Tran Ngoc Nhi, known on tour as Sophia Nhi Huynh, is a right-handed Vietnamese professional pickleball player living in Ho Chi Minh City. She turned pro in 2026 and plays for Viet Panthers in MLP Asia. As of December 2, 2026, DUPR's public Asia continental tables list her singles rating at 5.243 and her doubles rating at 5.407, placing her No. 14 in Asia women's singles and No. 16 in Asia women's doubles.",
+      "She won mixed doubles gold with Trương Vinh Hiển at the Asian Pickleball Championship in 2024, followed by a national mixed doubles title with him in 2025. On August 23, 2026, she and Ken Tam won women's doubles at the Skechers Shenzhen Open 2026, securing the first women's doubles gold won by Vietnamese women on PPA Tour Asia. She also earned mixed doubles silver with Trương Vinh Hiển at the same event. On November 26, 2026, she won women's doubles alongside Kaitlyn Christian against the Hong Kong Cannons for Viet Panthers.",
+      "She comes from a four-generation Vietnamese tennis family, and her father is coach Huynh Phu Qui. Before switching to pickleball, she won a USTA junior title and represented Vietnam in tennis at the SEA Games. Her next event is the Vietnam National Games, scheduled for December 5-9, 2026, at NSC The Global City, where she is entered with the People's Public Security delegation."
+    ],
+    "vi": [
+      "Sophia Huynh Tran Ngoc Nhi, được biết đến tại các giải đấu với tên Sophia Nhi Huynh, là tay vợt pickleball chuyên nghiệp Việt Nam thuận tay phải, sinh sống tại Thành phố Hồ Chí Minh. Cô chuyển sang thi đấu chuyên nghiệp năm 2026 và khoác áo Viet Panthers tại MLP Asia. Theo các bảng xếp hạng châu Á công khai của DUPR được tra cứu ngày 2 tháng 12 năm 2026, cô có điểm đơn 5.243 và điểm đôi 5.407, đứng thứ 14 ở nội dung đơn nữ châu Á và thứ 16 ở nội dung đôi nữ châu Á.",
+      "Cô giành huy chương vàng đôi nam nữ cùng Trương Vinh Hiển tại Asian Pickleball Championship năm 2024, sau đó cùng anh vô địch quốc gia nội dung đôi nam nữ năm 2025. Ngày 23 tháng 8 năm 2026, cô và Ken Tam vô địch đôi nữ tại Skechers Shenzhen Open 2026, mang về huy chương vàng đôi nữ đầu tiên của các tay vợt nữ Việt Nam trên PPA Tour Asia. Cô cũng giành huy chương bạc đôi nam nữ cùng Trương Vinh Hiển tại giải này. Ngày 26 tháng 11 năm 2026, cô cùng Kaitlyn Christian thắng trận đôi nữ trước Hong Kong Cannons trong màu áo Viet Panthers.",
+      "Cô xuất thân từ gia đình có bốn thế hệ theo quần vợt tại Việt Nam, với cha là huấn luyện viên Huynh Phu Qui. Trước khi chuyển sang pickleball, cô từng vô địch một giải trẻ của USTA và đại diện Việt Nam thi đấu quần vợt tại SEA Games. Giải đấu tiếp theo của cô là Đại hội Thể thao toàn quốc, diễn ra từ ngày 5 tháng 12 năm 2026 đến ngày 9 tháng 12 năm 2026 tại NSC The Global City, nơi cô đăng ký thi đấu cho đoàn Công an nhân dân."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Skechers Shenzhen Open 2026 - Women's doubles gold",
+        "vi": "Skechers Shenzhen Open 2026 - Huy chương vàng đôi nữ"
+      },
+      "detail": {
+        "en": "Won with Ken Tam on August 23, 2026, defeating Kong/Turulja 11-9, 3-11, 11-6 in the final for the first women's doubles gold won by Vietnamese women on PPA Tour Asia.",
+        "vi": "Giành huy chương vàng cùng Ken Tam ngày 23 tháng 8 năm 2026, thắng Kong/Turulja 11-9, 3-11, 11-6 trong trận chung kết để mang về huy chương vàng đôi nữ đầu tiên của các tay vợt nữ Việt Nam trên PPA Tour Asia."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Asian Pickleball Championship - Mixed doubles gold",
+        "vi": "Asian Pickleball Championship - Huy chương vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won mixed doubles gold with Trương Vinh Hiển at the event held in Vietnam in April 2024.",
+        "vi": "Giành huy chương vàng đôi nam nữ cùng Trương Vinh Hiển tại giải tổ chức ở Việt Nam vào tháng 4 năm 2024."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "National mixed doubles title (19+)",
+        "vi": "Vô địch quốc gia đôi nam nữ (19+)"
+      },
+      "detail": {
+        "en": "Won the 19+ mixed doubles national title with Trương Vinh Hiển.",
+        "vi": "Giành chức vô địch quốc gia đôi nam nữ 19+ cùng Trương Vinh Hiển."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Vietnam National Club Championship 2026 - Women's singles title",
+        "vi": "Vietnam National Club Championship 2026 - Vô địch đơn nữ"
+      },
+      "detail": {
+        "en": "Won the women's singles title early in the 2026 season.",
+        "vi": "Giành chức vô địch đơn nữ vào đầu mùa giải 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Asia 1500 Hang Seng Bank Hong Kong Slam 2026 - Pro mixed doubles bronze",
+        "vi": "PPA Asia 1500 Hang Seng Bank Hong Kong Slam 2026 - Huy chương đồng đôi nam nữ chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Won bronze in pro mixed doubles in October 2026.",
+        "vi": "Giành huy chương đồng đôi nam nữ chuyên nghiệp vào tháng 10 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Asia Tokyo Open - Women's doubles bronze",
+        "vi": "PPA Tour Asia Tokyo Open - Huy chương đồng đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles bronze with Yu-Chieh Hsieh in July 2026.",
+        "vi": "Giành huy chương đồng đôi nữ cùng Yu-Chieh Hsieh vào tháng 7 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What is Sophia Nhi Huynh's full name?",
+        "a": "Her full name is Sophia Huynh Tran Ngoc Nhi."
+      },
+      {
+        "q": "Which team does Sophia Nhi Huynh play for in MLP Asia?",
+        "a": "She plays for Viet Panthers, Vietnam's MLP Asia franchise."
+      },
+      {
+        "q": "What is Sophia Nhi Huynh's DUPR rating?",
+        "a": "Her DUPR ratings are 5.407 in doubles and 5.243 in singles on the public Asia continental tables, read on December 2, 2026. She is No. 16 in Asia women's doubles and No. 14 in Asia women's singles on those tables."
+      },
+      {
+        "q": "What was Sophia Nhi Huynh's breakthrough result?",
+        "a": "She won women's doubles with Ken Tam at the Skechers Shenzhen Open 2026 on August 23, 2026. It was the first women's doubles gold won by Vietnamese women on PPA Tour Asia."
+      },
+      {
+        "q": "Did Sophia Nhi Huynh come from tennis?",
+        "a": "Yes. She comes from a four-generation Vietnamese tennis family, won a USTA junior title and represented Vietnam in tennis at the SEA Games before switching to pickleball."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Tên đầy đủ của Sophia Nhi Huynh là gì?",
+        "a": "Tên đầy đủ của cô là Sophia Huynh Tran Ngoc Nhi."
+      },
+      {
+        "q": "Sophia Nhi Huynh thi đấu cho đội nào tại MLP Asia?",
+        "a": "Cô thi đấu cho Viet Panthers, đội đại diện Việt Nam tại MLP Asia."
+      },
+      {
+        "q": "Điểm DUPR của Sophia Nhi Huynh là bao nhiêu?",
+        "a": "Theo các bảng xếp hạng châu Á công khai của DUPR được tra cứu ngày 2 tháng 12 năm 2026, điểm đôi của cô là 5.407 và điểm đơn là 5.243. Cô đứng thứ 16 ở nội dung đôi nữ châu Á và thứ 14 ở nội dung đơn nữ châu Á trên các bảng này."
+      },
+      {
+        "q": "Thành tích đột phá của Sophia Nhi Huynh là gì?",
+        "a": "Cô cùng Ken Tam giành huy chương vàng đôi nữ tại Skechers Shenzhen Open 2026 vào ngày 23 tháng 8 năm 2026. Đây là huy chương vàng đôi nữ đầu tiên của các tay vợt nữ Việt Nam trên PPA Tour Asia."
+      },
+      {
+        "q": "Sophia Nhi Huynh có xuất thân từ quần vợt không?",
+        "a": "Có. Cô xuất thân từ gia đình có bốn thế hệ theo quần vợt tại Việt Nam, từng vô địch một giải trẻ của USTA và đại diện Việt Nam thi đấu quần vợt tại SEA Games trước khi chuyển sang pickleball."
+      }
+    ]
+  },
+  "nextEvent": {
+    "dates": {
+      "en": "December 5-9, 2026",
+      "vi": "Ngày 5-9 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "NSC The Global City, Ho Chi Minh City",
+      "vi": "NSC The Global City, TP. Hồ Chí Minh"
+    },
+    "name": "Vietnam National Games X - pickleball"
+  },
+  "newsSlugToken": "sophia-nhi-huynh",
+  "newsTitleToken": "Sophia Nhi Huynh"
+};
+
+export const DO_MINH_QUAN: PlayerProfile = {
+  "slug": "do-minh-quan",
+  "name": "Do Minh Quan",
+  "nameVi": "Đỗ Minh Quân",
+  "hasVi": true,
+  "country": {
+    "en": "Vietnam",
+    "vi": "Việt Nam"
+  },
+  "countryCode": "vn",
+  "tourLabel": "MLP Asia",
+  "dupr": {
+    "doubles": "6.001",
+    "note": {
+      "en": "DUPR ratings from the dupr.com Asia continental rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng châu Á của dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Viet Panthers role",
+        "vi": "Vai trò tại Viet Panthers"
+      },
+      "value": {
+        "en": "Team captain",
+        "vi": "Đội trưởng"
+      }
+    },
+    {
+      "label": {
+        "en": "DUPR Asia men's doubles rank",
+        "vi": "Thứ hạng đôi nam DUPR châu Á"
+      },
+      "value": {
+        "en": "No. 9",
+        "vi": "Hạng 9"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heroImage": "/images/players/do-minh-quan-hero.webp",
+  "heroImage768": "/images/players/do-minh-quan-hero-768.webp",
+  "heroAlt": {
+    "en": "Quan Do is at the net in a white SYPIK shirt and black cap, ready to play a forehand with the ball in front of him.",
+    "vi": "Đỗ Minh Quân đứng sát lưới trong áo SYPIK trắng và mũ đen, sẵn sàng đánh thuận tay với bóng ở phía trước."
+  },
+  "meta": {
+    "en": {
+      "title": "Quan Do - Profile, Rankings, Titles and News",
+      "description": "Quan Do is a Vietnamese men's doubles specialist, Viet Panthers captain and three-time PPA Tour Asia gold medallist."
+    },
+    "vi": {
+      "title": "Đỗ Minh Quân - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Đỗ Minh Quân là tay vợt pickleball Việt Nam chuyên đôi nam, đội trưởng Viet Panthers và chủ nhân ba HCV PPA Tour Asia."
+    }
+  },
+  "bio": {
+    "en": [
+      "Quan Do, whose full name is Đỗ Minh Quân, is a Vietnamese professional pickleball player specializing in men's doubles on PPA Tour Asia. As of 2 December 2026, his DUPR doubles rating is 6.001, placing him No. 9 on DUPR's public Asia men's doubles table.",
+      "His partnership with Truong Vinh Hien produced Vietnam's first-ever PPA Tour Asia men's doubles title at Vibrant Linping Hangzhou Open 2025. They added gold at Capital Securities Beijing Open 2026 and MB Ho Chi Minh City Open 2026, taking their total to three PPA Tour Asia titles. The pair also reached the Hong Kong Slam quarter-finals.",
+      "The right-handed player captains Viet Panthers in MLP Asia and led Vietnam's Open squad at the Heineken Pickleball World Cup 2026 in Da Nang. He is also a Team Pickleball Jogarbola roster member. He will next represent the People's Public Security delegation at the Vietnam National Games, scheduled for 5-9 December 2026 at NSC The Global City."
+    ],
+    "vi": [
+      "Quan Do, tên đầy đủ là Đỗ Minh Quân, là tay vợt pickleball chuyên nghiệp Việt Nam chuyên nội dung đôi nam trên PPA Tour Asia. Tính đến ngày 2 tháng 12 năm 2026, điểm DUPR đôi của anh là 6.001, xếp thứ 9 trên bảng xếp hạng đôi nam châu Á công khai của DUPR.",
+      "Cùng Trương Vinh Hiển, anh giành danh hiệu đôi nam PPA Tour Asia đầu tiên cho Việt Nam tại Vibrant Linping Hangzhou Open 2025. Cặp đôi tiếp tục giành HCV tại Capital Securities Beijing Open 2026 và MB Ho Chi Minh City Open 2026, nâng tổng số danh hiệu PPA Tour Asia lên ba. Cả hai cũng vào tứ kết Hong Kong Slam.",
+      "Tay vợt thuận tay phải này là đội trưởng Viet Panthers tại MLP Asia và từng dẫn dắt đội tuyển Việt Nam ở hạng mở rộng tại Heineken Pickleball World Cup 2026 ở Đà Nẵng. Anh cũng có tên trong đội hình Team Pickleball Jogarbola. Giải đấu tiếp theo của anh là Đại hội Thể thao toàn quốc, diễn ra từ ngày 5 tháng 12 năm 2026 đến ngày 9 tháng 12 năm 2026 tại NSC The Global City, nơi anh sẽ đại diện đoàn Công an nhân dân."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Men's doubles gold - Vibrant Linping Hangzhou Open 2025",
+        "vi": "HCV đôi nam - Vibrant Linping Hangzhou Open 2025"
+      },
+      "detail": {
+        "en": "He won Vietnam's first-ever PPA Tour Asia men's doubles title with Truong Vinh Hien on 6 December 2025, beating top seeds Federico Staksrud / Akshay Bhatia 10-12, 11-6, 11-5.",
+        "vi": "Ngày 6 tháng 12 năm 2025, anh cùng Trương Vinh Hiển giành danh hiệu đôi nam PPA Tour Asia đầu tiên cho Việt Nam, thắng cặp hạt giống hàng đầu Federico Staksrud / Akshay Bhatia 10-12, 11-6, 11-5."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Men's doubles gold - MB Ho Chi Minh City Open 2026",
+        "vi": "HCV đôi nam - MB Ho Chi Minh City Open 2026"
+      },
+      "detail": {
+        "en": "He and Truong Vinh Hien won their third PPA Tour Asia gold on 9 August 2026, beating Lý Hoàng Nam / Collin Johns 11-13, 11-6, 11-4 in the home final.",
+        "vi": "Ngày 9 tháng 8 năm 2026, anh cùng Trương Vinh Hiển giành HCV PPA Tour Asia thứ ba của cặp đôi, thắng Lý Hoàng Nam / Collin Johns 11-13, 11-6, 11-4 trong trận chung kết trên sân nhà."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Men's doubles gold - Capital Securities Beijing Open 2026",
+        "vi": "HCV đôi nam - Capital Securities Beijing Open 2026"
+      },
+      "detail": {
+        "en": "He won men's doubles gold with Truong Vinh Hien on 21 June 2026, beating Kenta Miyoshi / Robert Stirling 11-9, 11-7 for the pair's second PPA Asia title in China.",
+        "vi": "Ngày 21 tháng 6 năm 2026, anh cùng Trương Vinh Hiển thắng Kenta Miyoshi / Robert Stirling 11-9, 11-7 để giành HCV đôi nam và danh hiệu PPA Asia thứ hai của cặp đôi trên đất Trung Quốc."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Vietnam captain - Heineken Pickleball World Cup 2026",
+        "vi": "Đội trưởng Việt Nam - Heineken Pickleball World Cup 2026"
+      },
+      "detail": {
+        "en": "The national coaching staff named him captain of Vietnam's 10-player Open squad on 17 August 2026 for the home World Cup in Da Nang.",
+        "vi": "Ngày 17 tháng 8 năm 2026, ban huấn luyện quốc gia bổ nhiệm anh làm đội trưởng đội tuyển Việt Nam ở hạng mở rộng gồm 10 vận động viên dự World Cup trên sân nhà tại Đà Nẵng."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Viet Panthers captain - MLP Asia home debut",
+        "vi": "Đội trưởng Viet Panthers - Ra mắt sân nhà tại MLP Asia"
+      },
+      "detail": {
+        "en": "On 21 November 2026, he captained Viet Panthers to home wins over Malayan Stripes (3-2) and THE DOTS TOKYO (4-0) at AP Sports Club 2. He and Tama Shimabukuro won their men's doubles match against Malayan Stripes 11-4.",
+        "vi": "Ngày 21 tháng 11 năm 2026, anh dẫn dắt Viet Panthers thắng Malayan Stripes 3-2 và THE DOTS TOKYO 4-0 trên sân nhà tại AP Sports Club 2. Anh cùng Tama Shimabukuro thắng trận đôi nam trước Malayan Stripes với tỷ số 11-4."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Quan Do?",
+        "a": "Quan Do, whose full name is Đỗ Minh Quân, is a Vietnamese professional pickleball player specializing in men's doubles. He captains Viet Panthers in MLP Asia and captained Vietnam's Open squad at the Heineken Pickleball World Cup 2026 in Da Nang."
+      },
+      {
+        "q": "How many PPA Tour Asia titles has Quan Do won?",
+        "a": "He has won 3 men's doubles golds on PPA Tour Asia, all with Truong Vinh Hien: Vibrant Linping Hangzhou Open 2025, Capital Securities Beijing Open 2026 and MB Ho Chi Minh City Open 2026."
+      },
+      {
+        "q": "What is Quan Do's DUPR rating?",
+        "a": "As of 2 December 2026, his DUPR doubles rating is 6.001, placing him No. 9 on DUPR's public Asia men's doubles table."
+      },
+      {
+        "q": "Was Quan Do Vietnam's captain at the 2026 World Cup?",
+        "a": "Yes. The national coaching staff named him captain of Vietnam's 10-player Open squad on 17 August 2026 for the Heineken Pickleball World Cup 2026 in Da Nang."
+      },
+      {
+        "q": "Who is Quan Do's doubles partner?",
+        "a": "His men's doubles partner is Truong Vinh Hien, with whom he has won 3 PPA Tour Asia men's doubles golds."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Đỗ Minh Quân là ai?",
+        "a": "Quan Do, tên đầy đủ là Đỗ Minh Quân, là vận động viên pickleball chuyên nghiệp Việt Nam chuyên nội dung đôi nam. Anh là đội trưởng Viet Panthers tại MLP Asia và từng làm đội trưởng đội tuyển Việt Nam ở hạng mở rộng tại Heineken Pickleball World Cup 2026 ở Đà Nẵng."
+      },
+      {
+        "q": "Đỗ Minh Quân đã giành bao nhiêu danh hiệu PPA Tour Asia?",
+        "a": "Anh đã giành 3 HCV đôi nam PPA Tour Asia, đều cùng Trương Vinh Hiển: Vibrant Linping Hangzhou Open 2025, Capital Securities Beijing Open 2026 và MB Ho Chi Minh City Open 2026."
+      },
+      {
+        "q": "Điểm DUPR của Đỗ Minh Quân là bao nhiêu?",
+        "a": "Theo bảng đôi nam châu Á công khai của DUPR được kiểm tra ngày 2 tháng 12 năm 2026, anh có điểm DUPR đôi 6.001 và xếp thứ 9."
+      },
+      {
+        "q": "Đỗ Minh Quân có phải đội trưởng Việt Nam tại World Cup 2026 không?",
+        "a": "Có. Ban huấn luyện quốc gia bổ nhiệm anh làm đội trưởng đội tuyển Việt Nam ở hạng mở rộng gồm 10 vận động viên vào ngày 17 tháng 8 năm 2026 để dự Heineken Pickleball World Cup 2026 tại Đà Nẵng."
+      },
+      {
+        "q": "Bạn đánh đôi của Đỗ Minh Quân là ai?",
+        "a": "Bạn đánh đôi nam của anh là Trương Vinh Hiển, người cùng anh giành 3 HCV đôi nam PPA Tour Asia."
+      }
+    ]
+  },
+  "nextEvent": {
+    "dates": {
+      "en": "December 5-9, 2026",
+      "vi": "Ngày 5-9 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "NSC The Global City, Ho Chi Minh City",
+      "vi": "NSC The Global City, TP. Hồ Chí Minh"
+    },
+    "name": "Vietnam National Games X - pickleball"
+  },
+  "newsSlugToken": "do-minh-quan",
+  "newsTitleToken": "Do Minh Quan"
+};
+
 export interface PlayerIndexEntry {
   slug: string;
   name: string;
@@ -3155,6 +5030,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "john-lucian-goins", name: "John Lucian Goins", countryCode: "us", status: "live", hasVi: true },
   { slug: "tama-shimabukuro", name: "Tama Shimabukuro", countryCode: "us", status: "live", hasVi: true },
   { slug: "dan-linh-huong", name: "Dan Linh Huong", nameVi: "Đan Linh Hương", countryCode: "vn", status: "live", hasVi: true },
+  { slug: "jorja-johnson", name: "Jorja Johnson", countryCode: "us", status: "live", hasVi: true },
+  { slug: "collin-johns", name: "Collin Johns", countryCode: "us", status: "live", hasVi: true },
+  { slug: "christian-alshon", name: "Christian Alshon", countryCode: "us", status: "live", hasVi: true },
+  { slug: "tyson-mcguffin", name: "Tyson McGuffin", countryCode: "us", status: "live", hasVi: true },
+  { slug: "kaitlyn-christian", name: "Kaitlyn Christian", countryCode: "us", status: "live", hasVi: true },
+  { slug: "connor-garnett", name: "Connor Garnett", countryCode: "us", status: "live", hasVi: true },
+  { slug: "trinh-linh-giang", name: "Trinh Linh Giang", nameVi: "Trịnh Linh Giang", countryCode: "vn", status: "live", hasVi: true },
+  { slug: "sophia-phuong-anh", name: "Sophia Phuong Anh", nameVi: "Sophia Phương Anh", countryCode: "vn", status: "live", hasVi: true },
+  { slug: "sophia-nhi-huynh", name: "Sophia Nhi Huynh", nameVi: "Sophia Nhi Huỳnh", countryCode: "vn", status: "live", hasVi: true },
+  { slug: "do-minh-quan", name: "Do Minh Quan", nameVi: "Đỗ Minh Quân", countryCode: "vn", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -3178,6 +5063,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [JOHN_LUCIAN_GOINS.slug]: JOHN_LUCIAN_GOINS,
   [TAMA_SHIMABUKURO.slug]: TAMA_SHIMABUKURO,
   [DAN_LINH_HUONG.slug]: DAN_LINH_HUONG,
+  [JORJA_JOHNSON.slug]: JORJA_JOHNSON,
+  [COLLIN_JOHNS.slug]: COLLIN_JOHNS,
+  [CHRISTIAN_ALSHON.slug]: CHRISTIAN_ALSHON,
+  [TYSON_MCGUFFIN.slug]: TYSON_MCGUFFIN,
+  [KAITLYN_CHRISTIAN.slug]: KAITLYN_CHRISTIAN,
+  [CONNOR_GARNETT.slug]: CONNOR_GARNETT,
+  [TRINH_LINH_GIANG.slug]: TRINH_LINH_GIANG,
+  [SOPHIA_PHUONG_ANH.slug]: SOPHIA_PHUONG_ANH,
+  [SOPHIA_NHI_HUYNH.slug]: SOPHIA_NHI_HUYNH,
+  [DO_MINH_QUAN.slug]: DO_MINH_QUAN,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
