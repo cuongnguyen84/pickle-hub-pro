@@ -1,3 +1,4 @@
+// v184 - 2026-12-02: player-profiles round 5 - 10 new bilingual profiles (Sofia Sewing, Roscoe Bellamy, Chao Yi Wang, Sahra Dennehy, CJ Klinger, Noe Khlif, Dylan Frazier, Lacy Schneemann, Jessie Irvine, Jaume Martinez Vich), all with solo heroes; hub now lists 50 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v183 shell.
 // v183 - 2026-12-02: selective EN news indexing trial - full-length EN news articles published from 2026-12-01 with at least 300 words lose noindex and gain a bilingual hreflang cluster mirrored in sitemap-news - bump prerender cache key so news SSR re-renders with new meta instead of the v182 shell
 // v182 - 2026-12-02: player-profiles round 4 - 10 new bilingual profiles (Jack Sock, Andrei Daescu, Parris Todd, Rachel Rohrabacher, Lea Jansen, Tina Pisnik, Tyra Black, Kate Fahey, Eric Oncins, Mari Humberg), all with solo heroes; hub now lists 40 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v181 shell.
 // v181 - 2026-12-02: player-profiles round 3 - 10 new bilingual profiles (Jorja Johnson, Collin Johns, Christian Alshon, Tyson McGuffin, Kaitlyn Christian, Connor Garnett, Trinh Linh Giang, Sophia Phuong Anh, Sophia Nhi Huynh, Do Minh Quan), all with solo heroes; hub now lists 30 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v180 shell.
@@ -19,5 +20,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v183:${human ? "human:" : ""}${pathname}`;
+  return `pr:v184:${human ? "human:" : ""}${pathname}`;
 }

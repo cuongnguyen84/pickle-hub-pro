@@ -45,6 +45,14 @@ import { gzipSync } from "node:zlib";
 import { join, dirname, resolve } from "node:path";
 
 const BUDGETS = {
+  // 2035 -> 2055 (2026-12-02): the player profiles round 5 -
+  // 10 more bilingual profiles (Sofia Sewing, Roscoe Bellamy,
+  // Chao Yi Wang, Sahra Dennehy, CJ Klinger, Noe Khlif,
+  // Dylan Frazier, Lacy Schneemann, Jessie Irvine,
+  // Jaume Martinez Vich) grow the shared players data module
+  // from 40 to 50 profiles. Measured CODE gz at 2046.5/2035 KB
+  // on a pristine build with every other quality step green.
+  // +20 KB restores about 8.5 KB of headroom.
   // 2015 -> 2035 (2026-12-02): the player profiles round 4 -
   // 10 more bilingual profiles (Jack Sock, Andrei Daescu, Parris
   // Todd, Rachel Rohrabacher, Lea Jansen, Tina Pisnik, Tyra Black,
@@ -125,7 +133,7 @@ const BUDGETS = {
   // batch (2 posts) needed +1.3 KB of metadata headroom.
   // 1800 -> 1900 (2026-10-01, DEBT-09, owner-approved): the blog metadata chunk grows
   // with every post and held CODE at 1799.7/1800. Paid back when /blog stops shipping it whole.
-  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 2035),
+  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 2055),
   initial: Number(process.env.BUNDLE_INITIAL_BUDGET_KB || 280),
   contentChunk: Number(process.env.BUNDLE_CONTENT_CHUNK_KB || 20),
 };
