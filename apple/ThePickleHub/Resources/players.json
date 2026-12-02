@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:12:22.049Z",
+  "generatedAt": "2026-12-02T22:29:20.438Z",
   "players": [
     {
       "slug": "anna-leigh-waters",
@@ -9532,6 +9532,1540 @@
           {
             "q": "Danni-Elle Townsend được xếp hạng như thế nào?",
             "a": "Cô đứng thứ 23 trên bảng xếp hạng tổng hợp World Pickleball Ranking dành cho nữ theo dữ liệu ngày 25 tháng 11 năm 2026, với 3,146.25 điểm. Điểm DUPR của cô là 6.000 ở nội dung đôi và 5.287 ở nội dung đơn."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "layne-sleeth",
+      "name": "Layne Sleeth",
+      "hasVi": true,
+      "country": {
+        "en": "Canada",
+        "vi": "Canada"
+      },
+      "countryCode": "ca",
+      "tourLabel": "PPA Tour / MLP",
+      "dupr": {
+        "doubles": "5.852",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2024,
+      "heightCm": 175,
+      "residence": {
+        "en": "Boca Raton, Florida",
+        "vi": "Boca Raton, Florida"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/layne-sleeth-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/layne-sleeth-hero-768.webp",
+      "heroAlt": {
+        "en": "Layne Sleeth stands alone at the net in a two-handed ready stance, wearing a leopard-print dress at the Las Vegas Open.",
+        "vi": "Layne Sleeth đứng một mình sát lưới, hai tay cầm vợt trong tư thế sẵn sàng, mặc váy họa tiết da báo tại Las Vegas Open."
+      },
+      "bio": {
+        "en": [
+          "Layne Sleeth is a professional pickleball player who represents Canada and competes on the PPA Tour and in MLP. She is 175 cm tall and has a DUPR doubles rating of 5.852.",
+          "Sleeth turned pro in 2024 after playing college tennis at the University of Oklahoma, where she earned Big 12 First Team honors, and spending 8 months in professional tennis. Her biggest pickleball results include women's doubles silver with Alix Truong at the Mojo Energy Pouches Virginia Beach Open 2026, plus mixed doubles silver with Tyler Loong and women's doubles bronze with Isabella Dunlap at the PPA 500 at the 2026 PPA Finals. She has 0 PPA Tour titles.",
+          "She grew up in Toronto playing hockey, soccer, golf, track and field and tennis, and later earned a sociology degree at the University of Oklahoma. She is based in Boca Raton, Florida. Her latest career chapter includes a 2026 move to the Texas Ranchers and a place on Team Canada for the MLP Nations Cup 2026."
+        ],
+        "vi": [
+          "Layne Sleeth là tay vợt pickleball chuyên nghiệp đại diện Canada, thi đấu trên PPA Tour và tại MLP. Cô cao 175 cm và có điểm DUPR đôi 5.852.",
+          "Sleeth chuyển sang pickleball chuyên nghiệp năm 2024 sau khi chơi quần vợt đại học tại University of Oklahoma, được chọn vào đội hình tiêu biểu thứ nhất của Big 12 và trải qua 8 tháng thi đấu quần vợt chuyên nghiệp. Những kết quả nổi bật nhất của cô ở môn pickleball gồm huy chương bạc đôi nữ cùng Alix Truong tại Mojo Energy Pouches Virginia Beach Open 2026, cùng huy chương bạc đôi nam nữ với Tyler Loong và huy chương đồng đôi nữ với Isabella Dunlap tại PPA 500 thuộc 2026 PPA Finals. Cô có 0 danh hiệu PPA Tour.",
+          "Cô lớn lên ở Toronto, chơi khúc côn cầu, bóng đá, golf, điền kinh và quần vợt, sau đó lấy bằng xã hội học tại University of Oklahoma. Hiện cô sinh sống tại Boca Raton, Florida. Chặng đường gần đây của cô gồm việc chuyển sang Texas Ranchers năm 2026 và góp mặt trong đội hình Team Canada tại MLP Nations Cup 2026."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Women's doubles silver - Mojo Energy Pouches Virginia Beach Open 2026",
+            "vi": "Huy chương bạc đôi nữ - Mojo Energy Pouches Virginia Beach Open 2026"
+          },
+          "detail": {
+            "en": "Sleeth and Alix Truong finished runners-up to Catherine Parenteau and Sofia Sewing in the women's doubles final.",
+            "vi": "Sleeth cùng Alix Truong giành huy chương bạc sau khi thua Catherine Parenteau và Sofia Sewing trong trận chung kết đôi nữ."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Mixed doubles silver and women's doubles bronze - PPA 500",
+            "vi": "Huy chương bạc đôi nam nữ và đồng đôi nữ - PPA 500"
+          },
+          "detail": {
+            "en": "At the PPA 500 at the 2026 PPA Finals, she won mixed doubles silver with Tyler Loong and women's doubles bronze with Isabella Dunlap.",
+            "vi": "Tại PPA 500 thuộc 2026 PPA Finals, cô giành huy chương bạc đôi nam nữ cùng Tyler Loong và huy chương đồng đôi nữ cùng Isabella Dunlap."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Team Canada selection - MLP Nations Cup 2026",
+            "vi": "Được chọn vào Team Canada - MLP Nations Cup 2026"
+          },
+          "detail": {
+            "en": "She was named to Team Canada, captained by Steve Deakin, for the MLP Nations Cup 2026 in Dallas.",
+            "vi": "Cô được chọn vào đội hình Team Canada do Steve Deakin làm đội trưởng, tham dự MLP Nations Cup 2026 tại Dallas."
+          }
+        },
+        {
+          "year": 2023,
+          "title": {
+            "en": "NCAA singles runner-up - tennis",
+            "vi": "Á quân đơn NCAA - quần vợt"
+          },
+          "detail": {
+            "en": "Representing the University of Oklahoma, she became the first Sooner to reach the NCAA singles title match.",
+            "vi": "Trong màu áo University of Oklahoma, cô trở thành tay vợt đầu tiên của trường vào chung kết đơn NCAA."
+          }
+        },
+        {
+          "year": 2019,
+          "title": {
+            "en": "First professional tennis title - ITF $15k Cancun Tennis Cup",
+            "vi": "Danh hiệu quần vợt chuyên nghiệp đầu tiên - ITF $15k Cancun Tennis Cup"
+          },
+          "detail": {
+            "en": "She won her first professional tennis title at the ITF $15k Cancun Tennis Cup, before her transition to pickleball.",
+            "vi": "Cô giành danh hiệu quần vợt chuyên nghiệp đầu tiên tại ITF $15k Cancun Tennis Cup, trước khi chuyển sang pickleball."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Layne Sleeth from and which country does she represent?",
+            "a": "She is originally from Toronto, Canada, and represents Canada. She was named to Team Canada for the MLP Nations Cup 2026."
+          },
+          {
+            "q": "Has Layne Sleeth won a PPA Tour title?",
+            "a": "No - she has 0 PPA Tour titles, with 1 women's doubles final and 1 mixed doubles final."
+          },
+          {
+            "q": "What is Layne Sleeth's DUPR rating?",
+            "a": "Her DUPR doubles rating is 5.852."
+          },
+          {
+            "q": "What did Layne Sleeth do before pickleball?",
+            "a": "She was a Canadian U12 and U18 singles national champion in tennis and played college tennis at Florida and the University of Oklahoma, where she earned Big 12 First Team honors and reached the 2023 NCAA singles final. After 8 months of professional tennis, she switched to pickleball and signed in 2024."
+          },
+          {
+            "q": "Which MLP teams has Layne Sleeth played for?",
+            "a": "The Brooklyn Aces drafted her in 2024 with Challenger Level pick 37. She was traded to the California Black Bears in 2025 and to the Texas Ranchers in 2026."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Layne Sleeth đến từ đâu và đại diện cho quốc gia nào?",
+            "a": "Cô đến từ Toronto, Canada và đại diện cho Canada. Cô được chọn vào đội hình Team Canada tại MLP Nations Cup 2026."
+          },
+          {
+            "q": "Layne Sleeth đã giành danh hiệu PPA Tour nào chưa?",
+            "a": "Chưa - cô có 0 danh hiệu PPA Tour, với 1 lần vào chung kết đôi nữ và 1 lần vào chung kết đôi nam nữ."
+          },
+          {
+            "q": "Điểm DUPR của Layne Sleeth là bao nhiêu?",
+            "a": "Điểm DUPR đôi của cô là 5.852."
+          },
+          {
+            "q": "Layne Sleeth làm gì trước khi chơi pickleball?",
+            "a": "Cô từng vô địch đơn quần vợt quốc gia Canada ở các nhóm U12 và U18, rồi chơi quần vợt đại học tại Florida và University of Oklahoma, nơi cô được chọn vào đội hình tiêu biểu thứ nhất của Big 12 và vào chung kết đơn NCAA năm 2023. Sau 8 tháng thi đấu quần vợt chuyên nghiệp, cô chuyển sang pickleball và ký hợp đồng năm 2024."
+          },
+          {
+            "q": "Layne Sleeth đã chơi cho những đội MLP nào?",
+            "a": "Brooklyn Aces chọn cô ở lượt thứ 37 của hạng Challenger trong kỳ tuyển chọn năm 2024. Cô được chuyển nhượng sang California Black Bears năm 2025, rồi sang Texas Ranchers năm 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "milan-rane",
+      "name": "Milan Rane",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / APP Tour",
+      "wprRank": 24,
+      "wprPoints": "3,121.875",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "5.467",
+        "doubles": "5.823",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2022,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Boca Raton, Florida",
+        "vi": "Boca Raton, Florida"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/milan-rane-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/milan-rane-hero-768.webp",
+      "heroAlt": {
+        "en": "Milan Rane is shown alone in a studio portrait, wearing a white JOOLA long-sleeve top against a plain background.",
+        "vi": "Milan Rane xuất hiện một mình trong ảnh chân dung tại phòng chụp ảnh, mặc áo dài tay JOOLA màu trắng trước phông nền trơn."
+      },
+      "bio": {
+        "en": [
+          "Milan Rane is a right-handed pickleball professional representing the United States and based in Boca Raton, Florida. She competes on the PPA Tour and in MLP, and is ranked No. 24 in the women's World Pickleball Rankings (WPR), with 3,121.875 points in the November 25, 2026 snapshot. Her DUPR ratings are 5.467 in women's singles and 5.823 in women's doubles.",
+          "Introduced to pickleball in 2020, Rane began competing in 2021 and turned pro in 2022. Her two APP Tour titles came in women's doubles with Jorja Johnson at the APP World Pickleball Open in 2022 and the 2024 Chase APP Miami Pickleball Open. She has no PPA Tour titles; her first PPA semifinal came at the PPA Vulcan Kansas City Open 2023 in mixed doubles with Gabe Tardio, with the pair seeded No. 30.",
+          "Rane played tennis through high school, attended boarding school in Rome, Georgia, and studied at Florida Atlantic University. Her brother introduced her to pickleball, and she calls the APP World Pickleball Open win with Johnson her favorite memory. Following a women's doubles semifinal with Mari Humberg at the Proton Daytona Beach Open 2026, she continues to compete in women's singles, women's doubles and mixed doubles on the PPA Tour."
+        ],
+        "vi": [
+          "Milan Rane là tay vợt pickleball chuyên nghiệp thuận tay phải, đại diện cho Hoa Kỳ và sinh sống tại Boca Raton, Florida. Cô thi đấu ở PPA Tour và MLP, đứng thứ 24 trên bảng xếp hạng World Pickleball Rankings (WPR) dành cho nữ với 3,121.875 điểm theo dữ liệu ngày 25 tháng 11 năm 2026. Chỉ số DUPR của cô là 5.467 ở nội dung đơn nữ và 5.823 ở nội dung đôi nữ.",
+          "Được giới thiệu về pickleball năm 2020, Rane bắt đầu thi đấu năm 2021 và chuyển sang chuyên nghiệp năm 2022. Hai danh hiệu APP Tour của cô đều đến ở nội dung đôi nữ cùng Jorja Johnson, tại APP World Pickleball Open năm 2022 và 2024 Chase APP Miami Pickleball Open. Cô chưa có danh hiệu PPA Tour; lần đầu vào bán kết PPA là tại PPA Vulcan Kansas City Open 2023 ở nội dung đôi nam nữ cùng Gabe Tardio, khi họ là cặp hạt giống số 30.",
+          "Rane chơi quần vợt đến hết trung học phổ thông, từng học nội trú tại Rome, Georgia và theo học Florida Atlantic University. Anh/em trai của cô là người giới thiệu môn pickleball cho cô, và cô xem chiến thắng tại APP World Pickleball Open cùng Johnson là kỷ niệm yêu thích nhất của mình. Sau khi vào bán kết đôi nữ cùng Mari Humberg tại Proton Daytona Beach Open 2026, cô tiếp tục thi đấu các nội dung đơn nữ, đôi nữ và đôi nam nữ trên PPA Tour."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2024,
+          "title": {
+            "en": "2024 Chase APP Miami Pickleball Open - Women's doubles gold",
+            "vi": "2024 Chase APP Miami Pickleball Open - Huy chương vàng đôi nữ"
+          },
+          "detail": {
+            "en": "Won women's doubles gold with Jorja Johnson, beating Susannah Barr and Megan Fudge 11-8, 11-1 in the final.",
+            "vi": "Giành huy chương vàng đôi nữ cùng Jorja Johnson sau khi thắng Susannah Barr và Megan Fudge 11-8, 11-1 ở trận chung kết."
+          }
+        },
+        {
+          "year": 2022,
+          "title": {
+            "en": "APP World Pickleball Open - Women's doubles gold",
+            "vi": "APP World Pickleball Open - Huy chương vàng đôi nữ"
+          },
+          "detail": {
+            "en": "Won women's doubles with Jorja Johnson, a victory Rane calls her favorite memory.",
+            "vi": "Giành chức vô địch đôi nữ cùng Jorja Johnson, chiến thắng mà Rane xem là kỷ niệm yêu thích nhất của mình."
+          }
+        },
+        {
+          "year": 2023,
+          "title": {
+            "en": "PPA Vulcan Kansas City Open 2023 - First PPA semifinal",
+            "vi": "PPA Vulcan Kansas City Open 2023 - Lần đầu vào bán kết PPA"
+          },
+          "detail": {
+            "en": "Reached her first PPA semifinal in August 2023 with Gabe Tardio as the No. 30 seeds, finishing 4th in mixed doubles.",
+            "vi": "Lần đầu vào bán kết PPA vào tháng 8 năm 2023 cùng Gabe Tardio với tư cách cặp hạt giống số 30, rồi kết thúc ở vị trí thứ 4 nội dung đôi nam nữ."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Proton Daytona Beach Open 2026 - Women's doubles semifinal",
+            "vi": "Proton Daytona Beach Open 2026 - Bán kết đôi nữ"
+          },
+          "detail": {
+            "en": "Reached the semifinal with Mari Humberg as the No. 6 seeds, defeating No. 4 seeds Sofia Sewing and Catherine Parenteau 5-11, 11-8, 11-9 in the quarterfinals.",
+            "vi": "Vào bán kết cùng Mari Humberg với tư cách cặp hạt giống số 6, sau khi thắng cặp hạt giống số 4 Sofia Sewing và Catherine Parenteau 5-11, 11-8, 11-9 ở tứ kết."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "Select Medical Orange County Cup - Women's singles win over Parris Todd",
+            "vi": "Select Medical Orange County Cup - Thắng Parris Todd ở nội dung đơn nữ"
+          },
+          "detail": {
+            "en": "Defeated No. 7 seed Parris Todd 11-7, 11-5 in the women's singles round of 32 on June 26, 2024.",
+            "vi": "Đánh bại hạt giống số 7 Parris Todd 11-7, 11-5 ở vòng 32 nội dung đơn nữ ngày 26 tháng 6 năm 2024."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "What is Milan Rane's world ranking?",
+            "a": "She is No. 24 in the women's World Pickleball Rankings with 3,121.875 points in the November 25, 2026 snapshot."
+          },
+          {
+            "q": "What are Milan Rane's DUPR ratings?",
+            "a": "Her DUPR ratings are 5.823 in women's doubles and 5.467 in women's singles on the public DUPR North America rankings tables."
+          },
+          {
+            "q": "Which tours does Milan Rane play?",
+            "a": "She competes on the PPA Tour in women's singles, women's doubles and mixed doubles, and also plays in MLP. Her MLP experience includes Miami Pickleball Club and a loan spell at Orlando Squeeze in 2024."
+          },
+          {
+            "q": "What is Milan Rane's biggest title?",
+            "a": "She won women's doubles gold at the 2024 Chase APP Miami Pickleball Open with Jorja Johnson and also won women's doubles at the APP World Pickleball Open in 2022 with Johnson. Both are APP Tour titles, not PPA Tour titles."
+          },
+          {
+            "q": "Where does Milan Rane live and when did she turn pro?",
+            "a": "She lives in Boca Raton, Florida, and turned pro in 2022 after being introduced to pickleball in 2020."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Milan Rane đang đứng thứ mấy trên bảng xếp hạng thế giới?",
+            "a": "Cô đứng thứ 24 trên bảng xếp hạng World Pickleball Rankings dành cho nữ với 3,121.875 điểm theo dữ liệu ngày 25 tháng 11 năm 2026."
+          },
+          {
+            "q": "Chỉ số DUPR của Milan Rane là bao nhiêu?",
+            "a": "Theo các bảng xếp hạng DUPR North America công khai, chỉ số của cô là 5.823 ở nội dung đôi nữ và 5.467 ở nội dung đơn nữ."
+          },
+          {
+            "q": "Milan Rane thi đấu ở những hệ thống giải nào?",
+            "a": "Cô thi đấu đơn nữ, đôi nữ và đôi nam nữ trên PPA Tour, đồng thời góp mặt ở MLP. Tại MLP, cô từng chơi cho Miami Pickleball Club và khoác áo Orlando Squeeze theo dạng cho mượn năm 2024."
+          },
+          {
+            "q": "Danh hiệu lớn nhất của Milan Rane là gì?",
+            "a": "Cô giành huy chương vàng đôi nữ tại 2024 Chase APP Miami Pickleball Open cùng Jorja Johnson, sau chức vô địch đôi nữ tại APP World Pickleball Open năm 2022 cũng với Johnson. Cả hai đều là danh hiệu APP Tour, không phải PPA Tour."
+          },
+          {
+            "q": "Milan Rane sống ở đâu và chuyển sang thi đấu chuyên nghiệp khi nào?",
+            "a": "Cô sống tại Boca Raton, Florida và chuyển sang thi đấu chuyên nghiệp năm 2022, sau khi được giới thiệu về pickleball năm 2020."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "truong-vinh-hien",
+      "name": "Truong Vinh Hien",
+      "hasVi": true,
+      "country": {
+        "en": "Vietnam",
+        "vi": "Việt Nam"
+      },
+      "countryCode": "vn",
+      "tourLabel": "PPA Tour Asia / MLP Asia",
+      "wprRank": 30,
+      "wprPoints": "2,291.25",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "6.050",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "PPA Tour Asia men's doubles titles",
+            "vi": "Danh hiệu đôi nam PPA Tour Asia"
+          },
+          "value": {
+            "en": "3",
+            "vi": "3"
+          },
+          "sub": {
+            "en": "All with Quan Do (Do Minh Quan), 2025-2026",
+            "vi": "Đều cùng Quan Do (Do Minh Quan), 2025-2026"
+          }
+        }
+      ],
+      "heroImage": "https://www.thepicklehub.net/images/players/truong-vinh-hien-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/truong-vinh-hien-hero-768.webp",
+      "heroAlt": {
+        "en": "Truong Vinh Hien, the only player in frame, wears a white team shirt while hitting a forehand volley at the net at the Panas Kuala Lumpur Open 2026.",
+        "vi": "Truong Vinh Hien là tay vợt duy nhất trong khung hình, mặc áo đấu trắng của đội và thực hiện cú vô lê thuận tay sát lưới tại Panas Kuala Lumpur Open 2026."
+      },
+      "bio": {
+        "en": [
+          "Truong Vinh Hien represents Vietnam in professional pickleball and competes internationally as Hien Truong. In the November 25, 2026 snapshot, he ranks No. 30 in the men's World Pickleball Ranking (WPR) with 2,291.25 points. His DUPR singles rating is 6.050.",
+          "His partnership with Quan Do, also known as Do Minh Quan, has produced three PPA Tour Asia men's doubles golds, in Hangzhou 2025, Beijing 2026 and Ho Chi Minh City 2026. He won his first PPA Tour Asia men's singles title at the Panas Kuala Lumpur Open 2026 without dropping a game. At the Skechers Shenzhen Open 2026, he took silver in singles and in mixed doubles with Sophia Nhi Huynh. He also earned men's doubles silver with Kenta Miyoshi and singles bronze at the Leapmotor Singapore Open 2026.",
+          "Alongside PPA Tour Asia, he plays for the Viet Panthers in MLP Asia, where his fellow Vietnamese players include Quan Do, Sophia Nhi Huynh and Ho Tam. During the Panthers' Ho Chi Minh City home night in November 2026, he partnered Tama Shimabukuro in men's doubles and Sophia Nhi Huynh in mixed doubles in a 4-0 sweep of THE DOTS TOKYO. His competitive commitments span both the individual tour and team competition."
+        ],
+        "vi": [
+          "Truong Vinh Hien đại diện Việt Nam thi đấu pickleball chuyên nghiệp và tranh tài quốc tế với tên Hien Truong. Theo dữ liệu ghi nhận ngày 25 tháng 11 năm 2026, anh đứng thứ 30 trên bảng xếp hạng World Pickleball Ranking (WPR) nam với 2,291.25 điểm. Điểm DUPR đơn của anh là 6.050.",
+          "Anh đã cùng Quan Do, còn được biết đến với tên Do Minh Quan, giành ba huy chương vàng đôi nam PPA Tour Asia tại Hàng Châu năm 2025, Bắc Kinh năm 2026 và Thành phố Hồ Chí Minh năm 2026. Anh giành danh hiệu đơn nam PPA Tour Asia đầu tiên tại Panas Kuala Lumpur Open 2026 mà không thua ván nào trong suốt giải đấu. Tại Skechers Shenzhen Open 2026, anh đoạt huy chương bạc đơn nam và huy chương bạc đôi nam nữ cùng Sophia Nhi Huynh. Anh cũng giành huy chương bạc đôi nam cùng Kenta Miyoshi và huy chương đồng đơn nam tại Leapmotor Singapore Open 2026.",
+          "Bên cạnh PPA Tour Asia, anh thi đấu cho Viet Panthers tại MLP Asia, cùng các tay vợt Việt Nam Quan Do, Sophia Nhi Huynh và Ho Tam. Trong đêm thi đấu sân nhà của Panthers tại Thành phố Hồ Chí Minh vào tháng 11 năm 2026, anh đánh đôi nam cùng Tama Shimabukuro và đôi nam nữ cùng Sophia Nhi Huynh khi đội thắng THE DOTS TOKYO 4-0. Hoạt động thi đấu của anh hiện trải rộng từ hệ thống giải cá nhân đến sân chơi đồng đội."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Panas Kuala Lumpur Open 2026 - Men's singles gold",
+            "vi": "Panas Kuala Lumpur Open 2026 - Huy chương vàng đơn nam"
+          },
+          "detail": {
+            "en": "Won his first PPA Tour Asia men's singles title, beating Nasa Hatakeyama 11-2, 11-3 in the final without dropping a game all tournament.",
+            "vi": "Giành danh hiệu đơn nam PPA Tour Asia đầu tiên sau khi thắng Nasa Hatakeyama 11-2, 11-3 trong trận chung kết, không thua ván nào trong suốt giải đấu."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "MB Ho Chi Minh City Open 2026 - Men's doubles gold",
+            "vi": "MB Ho Chi Minh City Open 2026 - Huy chương vàng đôi nam"
+          },
+          "detail": {
+            "en": "Won men's doubles gold with Quan Do, defeating Hoang Nam Ly and Collin Johns in the final for their third PPA Tour Asia men's doubles title together. Also earned men's singles bronze.",
+            "vi": "Giành huy chương vàng đôi nam cùng Quan Do sau khi thắng Hoang Nam Ly và Collin Johns trong trận chung kết, đánh dấu danh hiệu đôi nam PPA Tour Asia thứ ba của cặp đấu. Anh cũng giành huy chương đồng đơn nam."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Vibrant Linping Hangzhou Open 2025 - Men's doubles gold",
+            "vi": "Vibrant Linping Hangzhou Open 2025 - Huy chương vàng đôi nam"
+          },
+          "detail": {
+            "en": "Won men's doubles gold with Quan Do, beating Federico Staksrud and Armaan Bhatia 10-12, 11-6, 11-5 in the final.",
+            "vi": "Giành huy chương vàng đôi nam cùng Quan Do sau khi thắng Federico Staksrud và Armaan Bhatia 10-12, 11-6, 11-5 trong trận chung kết."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Capital Securities Beijing Open 2026 - Men's doubles gold",
+            "vi": "Capital Securities Beijing Open 2026 - Huy chương vàng đôi nam"
+          },
+          "detail": {
+            "en": "Won men's doubles gold with Quan Do, beating Kenta Miyoshi and Robert Stirling 11-9, 11-7 in the final. Also earned men's singles bronze.",
+            "vi": "Giành huy chương vàng đôi nam cùng Quan Do sau khi thắng Kenta Miyoshi và Robert Stirling 11-9, 11-7 trong trận chung kết. Anh cũng giành huy chương đồng đơn nam."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Skechers Shenzhen Open 2026 - Singles and mixed doubles silver",
+            "vi": "Skechers Shenzhen Open 2026 - Huy chương bạc đơn nam và đôi nam nữ"
+          },
+          "detail": {
+            "en": "Reached the men's singles final and the mixed doubles final with Sophia Nhi Huynh, taking silver in both events.",
+            "vi": "Vào chung kết đơn nam và chung kết đôi nam nữ cùng Sophia Nhi Huynh, giành huy chương bạc ở cả hai nội dung."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Leapmotor Singapore Open 2026 - Doubles silver and singles bronze",
+            "vi": "Leapmotor Singapore Open 2026 - Huy chương bạc đôi nam và đồng đơn nam"
+          },
+          "detail": {
+            "en": "Won men's doubles silver with Kenta Miyoshi and men's singles bronze, beating Marco Leung 11-2, 11-2 in the singles bronze match.",
+            "vi": "Giành huy chương bạc đôi nam cùng Kenta Miyoshi và huy chương đồng đơn nam sau khi thắng Marco Leung 11-2, 11-2 trong trận tranh huy chương đồng đơn nam."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Who is Truong Vinh Hien?",
+            "a": "Truong Vinh Hien is a Vietnamese professional pickleball player who competes on PPA Tour Asia and plays for the Viet Panthers in MLP Asia."
+          },
+          {
+            "q": "How many PPA Tour Asia men's doubles titles has Truong Vinh Hien won with Quan Do?",
+            "a": "Three - at the Vibrant Linping Hangzhou Open 2025, Capital Securities Beijing Open 2026 and MB Ho Chi Minh City Open 2026."
+          },
+          {
+            "q": "Has Truong Vinh Hien won a PPA Tour Asia singles title?",
+            "a": "Yes - he won men's singles gold at the Panas Kuala Lumpur Open 2026, beating Nasa Hatakeyama 11-2, 11-3 in the final."
+          },
+          {
+            "q": "Which MLP Asia team does Truong Vinh Hien play for?",
+            "a": "He plays for the Viet Panthers, Vietnam's MLP Asia franchise."
+          },
+          {
+            "q": "How is Truong Vinh Hien ranked?",
+            "a": "He is No. 30 in the men's WPR with 2,291.25 points in the November 25, 2026 snapshot. His DUPR singles rating is 6.050."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Truong Vinh Hien là ai?",
+            "a": "Truong Vinh Hien là tay vợt pickleball chuyên nghiệp Việt Nam, thi đấu trên hệ thống PPA Tour Asia và khoác áo Viet Panthers tại MLP Asia."
+          },
+          {
+            "q": "Truong Vinh Hien đã giành bao nhiêu danh hiệu đôi nam PPA Tour Asia cùng Quan Do?",
+            "a": "Ba danh hiệu - tại Vibrant Linping Hangzhou Open 2025, Capital Securities Beijing Open 2026 và MB Ho Chi Minh City Open 2026."
+          },
+          {
+            "q": "Truong Vinh Hien đã giành danh hiệu đơn PPA Tour Asia chưa?",
+            "a": "Có - anh giành huy chương vàng đơn nam tại Panas Kuala Lumpur Open 2026 sau khi thắng Nasa Hatakeyama 11-2, 11-3 trong trận chung kết."
+          },
+          {
+            "q": "Truong Vinh Hien thi đấu cho đội nào tại MLP Asia?",
+            "a": "Anh thi đấu cho Viet Panthers, đội nhượng quyền của Việt Nam tại MLP Asia."
+          },
+          {
+            "q": "Thứ hạng của Truong Vinh Hien như thế nào?",
+            "a": "Theo dữ liệu ghi nhận ngày 25 tháng 11 năm 2026, anh đứng thứ 30 trên bảng xếp hạng WPR nam với 2,291.25 điểm. Điểm DUPR đơn của anh là 6.050."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "yufei-long",
+      "name": "Yufei Long",
+      "hasVi": true,
+      "country": {
+        "en": "China",
+        "vi": "Trung Quốc"
+      },
+      "countryCode": "cn",
+      "tourLabel": "PPA Tour Asia",
+      "dupr": {
+        "note": {
+          "en": "No DUPR rating was available from the public dupr.com rankings as of Dec 2, 2026.",
+          "vi": "Chưa có điểm DUPR trên bảng xếp hạng công khai của dupr.com tính đến ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "PPA Tour Asia medals, 2025 season",
+            "vi": "Huy chương PPA Tour Asia, mùa 2025"
+          },
+          "value": {
+            "en": "10",
+            "vi": "10"
+          },
+          "sub": {
+            "en": "4 gold, 2 silver, 4 bronze - the most of any player that season",
+            "vi": "4 vàng, 2 bạc, 4 đồng - nhiều nhất trong số các VĐV mùa đó"
+          }
+        }
+      ],
+      "heroImage": "https://www.thepicklehub.net/images/players/yufei-long-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/yufei-long-hero-768.webp",
+      "heroAlt": {
+        "en": "Yufei Long is pictured alone in a headshot portrait against a plain white background.",
+        "vi": "Yufei Long xuất hiện một mình trong ảnh chân dung cận mặt trên nền trắng trơn."
+      },
+      "bio": {
+        "en": [
+          "Yufei Long represents China on PPA Tour Asia. She finished the 2025 season as the PPA Tour Asia women's singles No. 1 and was the season's most decorated player, with 10 medals: 4 gold, 2 silver and 4 bronze.",
+          "At the Panas Malaysia Open, Long won the first women's singles title in PPA Tour Asia history, saving two championship points before beating Nicola Schoeman in the final. She added singles titles at the Sansan Fukuoka Open and the MB Vietnam Open in Ho Chi Minh City, and also won women's doubles at the Sansan Fukuoka Open with Ting Chieh Wei.",
+          "A former Division I tennis player at Boston College and Vanderbilt University, Long holds a bachelor's degree in Biology from Boston College and a master's degree in public health from Vanderbilt University. She deferred PhD studies in biomedical informatics to join the inaugural UPA Asia Trailblazers Program in 2025. Her 2026 results include the women's singles title and a women's doubles title with Kara Wheatley at the Leapmotor Singapore Open, plus the MB Ho Chi Minh City Open women's doubles title with Andie Dikosavljevic."
+        ],
+        "vi": [
+          "Yufei Long đại diện Trung Quốc thi đấu tại PPA Tour Asia. Cô kết thúc mùa giải PPA Tour Asia 2025 ở vị trí số 1 đơn nữ và là tay vợt giành nhiều huy chương nhất mùa giải, với 10 huy chương gồm 4 huy chương vàng, 2 huy chương bạc và 4 huy chương đồng.",
+          "Tại Panas Malaysia Open, Long giành danh hiệu đơn nữ đầu tiên trong lịch sử PPA Tour Asia, cứu hai điểm thua trận trước khi đánh bại Nicola Schoeman ở chung kết. Cô giành thêm các danh hiệu đơn nữ tại Sansan Fukuoka Open và MB Vietnam Open ở Thành phố Hồ Chí Minh, đồng thời vô địch đôi nữ tại Sansan Fukuoka Open cùng Ting Chieh Wei.",
+          "Long từng chơi quần vợt Division I tại Boston College và Vanderbilt University; cô có bằng cử nhân sinh học của Boston College và bằng thạc sĩ y tế công cộng của Vanderbilt University. Cô hoãn việc học tiến sĩ ngành tin học y sinh để tham gia UPA Asia Trailblazers Program khi chương trình ra mắt năm 2025. Trong năm 2026, cô giành danh hiệu đơn nữ và vô địch đôi nữ cùng Kara Wheatley tại Leapmotor Singapore Open, đồng thời vô địch đôi nữ tại MB Ho Chi Minh City Open cùng Andie Dikosavljevic."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2025,
+          "title": {
+            "en": "PPA Tour Asia - Most decorated player",
+            "vi": "PPA Tour Asia - Tay vợt giành nhiều huy chương nhất mùa giải"
+          },
+          "detail": {
+            "en": "Long finished the 2025 season as the PPA Tour Asia women's singles No. 1 and was the season's most decorated player, with 10 medals: 4 gold, 2 silver and 4 bronze.",
+            "vi": "Long kết thúc mùa giải PPA Tour Asia 2025 ở vị trí số 1 đơn nữ và là tay vợt giành nhiều huy chương nhất mùa giải, với 10 huy chương gồm 4 huy chương vàng, 2 huy chương bạc và 4 huy chương đồng."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Leapmotor Singapore Open - Women's singles and doubles titles",
+            "vi": "Leapmotor Singapore Open - Vô địch đơn nữ và đôi nữ"
+          },
+          "detail": {
+            "en": "Long beat Anni Xie 11-4, 11-0 in the women's singles final. She also won women's doubles with Kara Wheatley, beating Jamie Haas and Lingwei Kong 11-7, 12-10.",
+            "vi": "Long đánh bại Anni Xie 11-4, 11-0 trong trận chung kết đơn nữ. Cô cũng vô địch đôi nữ cùng Kara Wheatley sau khi thắng Jamie Haas và Lingwei Kong 11-7, 12-10."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Panas Malaysia Open - Women's singles champion",
+            "vi": "Panas Malaysia Open - Vô địch đơn nữ"
+          },
+          "detail": {
+            "en": "Long won the first women's singles title in PPA Tour Asia history, beating Nicola Schoeman 3-11, 12-10, 11-5 after saving two championship points.",
+            "vi": "Long giành danh hiệu đơn nữ đầu tiên trong lịch sử PPA Tour Asia, đánh bại Nicola Schoeman 3-11, 12-10, 11-5 sau khi cứu hai điểm thua trận."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Sansan Fukuoka Open - Women's singles and doubles titles",
+            "vi": "Sansan Fukuoka Open - Vô địch đơn nữ và đôi nữ"
+          },
+          "detail": {
+            "en": "Long beat Yu-Chieh Hsieh 11-1, 11-7 in the women's singles final. She also won women's doubles with Ting Chieh Wei, defeating Danni-Elle Townsend and Nicola Schoeman 6-11, 11-6, 11-4.",
+            "vi": "Long đánh bại Yu-Chieh Hsieh 11-1, 11-7 trong trận chung kết đơn nữ. Cô cũng vô địch đôi nữ cùng Ting Chieh Wei sau khi thắng Danni-Elle Townsend và Nicola Schoeman 6-11, 11-6, 11-4."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "MB Vietnam Open - Women's singles champion",
+            "vi": "MB Vietnam Open - Vô địch đơn nữ"
+          },
+          "detail": {
+            "en": "Long secured her third women's singles title of the 2025 season in Ho Chi Minh City, beating Sahra Dennehy 10-12, 11-6, 11-9.",
+            "vi": "Long giành danh hiệu đơn nữ thứ ba trong mùa giải 2025 tại Thành phố Hồ Chí Minh, đánh bại Sahra Dennehy 10-12, 11-6, 11-9."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "MB Ho Chi Minh City Open - Women's doubles champion",
+            "vi": "MB Ho Chi Minh City Open - Vô địch đôi nữ"
+          },
+          "detail": {
+            "en": "Long and Andie Dikosavljevic won the women's doubles title by beating Xiao Yi Wang-Beckvall and Nok Yiu Tang 12-10, 11-5.",
+            "vi": "Long và Andie Dikosavljevic giành danh hiệu đôi nữ sau khi đánh bại Xiao Yi Wang-Beckvall và Nok Yiu Tang 12-10, 11-5."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Yufei Long from?",
+            "a": "She represents China on PPA Tour Asia, where results list her as Yufei Long (CHN)."
+          },
+          {
+            "q": "What is Yufei Long's biggest achievement so far?",
+            "a": "She finished the 2025 season as the PPA Tour Asia women's singles No. 1 and was the season's most decorated player, with 4 gold medals and 10 medals in total."
+          },
+          {
+            "q": "Which singles titles did Yufei Long win in 2025?",
+            "a": "She won women's singles titles at the Panas Malaysia Open, the Sansan Fukuoka Open and the MB Vietnam Open in Ho Chi Minh City."
+          },
+          {
+            "q": "What did Yufei Long do before professional pickleball?",
+            "a": "She played Division I tennis at Boston College and Vanderbilt University and earned a master's degree in public health at Vanderbilt University. She deferred PhD studies in biomedical informatics to join the UPA Asia Trailblazers Program."
+          },
+          {
+            "q": "Who has Yufei Long won doubles titles with on PPA Tour Asia?",
+            "a": "She won with Ting Chieh Wei at the Sansan Fukuoka Open in 2025, Kara Wheatley at the Leapmotor Singapore Open in 2026 and Andie Dikosavljevic at the MB Ho Chi Minh City Open in 2026."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Yufei Long đến từ đâu?",
+            "a": "Cô đại diện Trung Quốc thi đấu tại PPA Tour Asia, nơi bảng kết quả ghi tên cô là Yufei Long (CHN)."
+          },
+          {
+            "q": "Thành tích lớn nhất của Yufei Long tính đến nay là gì?",
+            "a": "Cô kết thúc mùa giải PPA Tour Asia 2025 ở vị trí số 1 đơn nữ và là tay vợt giành nhiều huy chương nhất mùa giải, với 4 huy chương vàng và tổng cộng 10 huy chương."
+          },
+          {
+            "q": "Yufei Long đã giành những danh hiệu đơn nữ nào trong năm 2025?",
+            "a": "Cô giành danh hiệu đơn nữ tại Panas Malaysia Open, Sansan Fukuoka Open và MB Vietnam Open ở Thành phố Hồ Chí Minh."
+          },
+          {
+            "q": "Yufei Long làm gì trước khi thi đấu pickleball chuyên nghiệp?",
+            "a": "Cô từng chơi quần vợt Division I tại Boston College và Vanderbilt University, đồng thời lấy bằng thạc sĩ y tế công cộng tại Vanderbilt University. Cô hoãn việc học tiến sĩ ngành tin học y sinh để tham gia UPA Asia Trailblazers Program."
+          },
+          {
+            "q": "Yufei Long đã giành danh hiệu đôi cùng những ai tại PPA Tour Asia?",
+            "a": "Cô giành danh hiệu cùng Ting Chieh Wei tại Sansan Fukuoka Open năm 2025, Kara Wheatley tại Leapmotor Singapore Open năm 2026 và Andie Dikosavljevic tại MB Ho Chi Minh City Open năm 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "andie-dikosavljevic",
+      "name": "Andie Dikosavljevic",
+      "hasVi": true,
+      "country": {
+        "en": "Australia",
+        "vi": "Úc"
+      },
+      "countryCode": "au",
+      "tourLabel": "PPA Tour / PPA Tour Asia",
+      "dupr": {
+        "singles": "5.949",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2025,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Brisbane, Queensland",
+        "vi": "Brisbane, Queensland"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/andie-dikosavljevic-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/andie-dikosavljevic-hero-768.webp",
+      "heroAlt": {
+        "en": "Andie Dikosavljevic, the only player in frame, hits a forehand at the Hang Seng Bank Hong Kong Slam 2026, wearing a white kit with her hair in a braided ponytail.",
+        "vi": "Andie Dikosavljevic, tay vợt duy nhất trong khung hình, đánh cú thuận tay tại Hang Seng Bank Hong Kong Slam 2026 trong trang phục trắng với mái tóc tết bím buộc đuôi ngựa."
+      },
+      "bio": {
+        "en": [
+          "Andie Dikosavljevic represents Australia on the PPA Tour and is based in Brisbane, Queensland. She plays right-handed, turned professional in pickleball in 2025 and has a DUPR singles rating of 5.949.",
+          "She discovered pickleball in early 2024 and earned women's singles bronze at the PPA Tour Australia Pickleball Open in January 2025. In 2026, she won women's singles at both PPA 1500 events - the 2026 Walker Australia Pickleball Cup in Brisbane and the Hang Seng Bank Hong Kong Slam season finale - beating Judit Castillo in both finals. At the MB Ho Chi Minh City Open 2026, she beat Trang Huynh for the women's singles title and won women's doubles with Yufei Long.",
+          "Before pickleball, Dikosavljevic played college tennis at Auburn University, where she was ranked No. 13 in singles and earned All-American honors. She later played professional tennis before the COVID-19 pandemic halted that career. Her singles and doubles titles in 2026 provide a benchmark for the next stage of her pickleball career."
+        ],
+        "vi": [
+          "Andie Dikosavljevic đại diện cho Úc trên PPA Tour và sinh sống tại Brisbane, Queensland. Cô thuận tay phải, bắt đầu thi đấu pickleball chuyên nghiệp năm 2025 và có điểm DUPR đơn là 5.949.",
+          "Cô biết đến pickleball vào đầu năm 2024 và giành huy chương đồng đơn nữ tại PPA Tour Australia Pickleball Open vào tháng 1 năm 2025. Trong năm 2026, cô vô địch đơn nữ tại cả hai sự kiện PPA 1500 là 2026 Walker Australia Pickleball Cup ở Brisbane và Hang Seng Bank Hong Kong Slam, chặng khép lại mùa giải. Cô đánh bại Judit Castillo trong cả hai trận chung kết. Tại MB Ho Chi Minh City Open 2026, cô thắng Trang Huynh để giành chức vô địch đơn nữ và đăng quang đôi nữ cùng Yufei Long.",
+          "Trước khi chơi pickleball, Dikosavljevic từng thi đấu quần vợt ở bậc đại học tại Auburn University, nơi cô từng được xếp hạng 13 ở nội dung đơn và được vinh danh All-American. Sau đó, cô thi đấu quần vợt chuyên nghiệp trước khi sự nghiệp này bị gián đoạn bởi đại dịch COVID-19. Các danh hiệu đơn và đôi trong năm 2026 là thước đo cho chặng tiếp theo trong sự nghiệp pickleball của cô."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Hang Seng Bank Hong Kong Slam - Women's singles",
+            "vi": "Hang Seng Bank Hong Kong Slam - Đơn nữ"
+          },
+          "detail": {
+            "en": "Won women's singles at the PPA Tour Asia season finale, a PPA 1500 event at Kai Tak Arena. She beat Judit Castillo 11-1, 11-5 in the final and won all 12 games during the event.",
+            "vi": "Vô địch đơn nữ tại chặng khép lại mùa giải PPA Tour Asia, một sự kiện PPA 1500 ở Kai Tak Arena. Cô thắng Judit Castillo 11-1, 11-5 trong trận chung kết và toàn thắng 12 ván tại giải."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "2026 Walker Australia Pickleball Cup - Women's singles",
+            "vi": "2026 Walker Australia Pickleball Cup - Đơn nữ"
+          },
+          "detail": {
+            "en": "Beat Judit Castillo 11-6, 11-6 in the women's singles final at the PPA 1500 event held at Queensland Tennis Centre in Brisbane.",
+            "vi": "Đánh bại Judit Castillo 11-6, 11-6 trong trận chung kết đơn nữ tại sự kiện PPA 1500 diễn ra ở Queensland Tennis Centre, Brisbane."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "MB Ho Chi Minh City Open 2026 - Women's singles",
+            "vi": "MB Ho Chi Minh City Open 2026 - Đơn nữ"
+          },
+          "detail": {
+            "en": "Defeated Trang Huynh 11-2, 9-11, 11-7 in the women's singles final at the PPA Tour Asia 500 event in Vietnam.",
+            "vi": "Đánh bại Trang Huynh 11-2, 9-11, 11-7 trong trận chung kết đơn nữ tại sự kiện PPA Tour Asia 500 ở Việt Nam."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "MB Ho Chi Minh City Open 2026 - Women's doubles",
+            "vi": "MB Ho Chi Minh City Open 2026 - Đôi nữ"
+          },
+          "detail": {
+            "en": "Partnered with Yufei Long to beat Xiao Yi Wang-Beckvall and Nok Yiu Tang 12-10, 11-5 in the women's doubles final.",
+            "vi": "Vô địch đôi nữ cùng Yufei Long sau chiến thắng 12-10, 11-5 trước Xiao Yi Wang-Beckvall và Nok Yiu Tang trong trận chung kết."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Andie Dikosavljevic from?",
+            "a": "She represents Australia and lives in Brisbane, Queensland."
+          },
+          {
+            "q": "What is Andie Dikosavljevic's background before pickleball?",
+            "a": "She played college tennis at Auburn University, where she was ranked No. 13 in singles and earned All-American honors. She then played professional tennis before discovering pickleball in early 2024."
+          },
+          {
+            "q": "What were Andie Dikosavljevic's biggest titles in 2026?",
+            "a": "She won women's singles at the 2026 Walker Australia Pickleball Cup in Brisbane and the Hang Seng Bank Hong Kong Slam, both PPA 1500 events. She beat Judit Castillo in both finals."
+          },
+          {
+            "q": "Has Andie Dikosavljevic won a PPA Tour Asia title outside Australia?",
+            "a": "Yes. At the MB Ho Chi Minh City Open 2026, she won women's singles and partnered with Yufei Long to win women's doubles."
+          },
+          {
+            "q": "How is Andie Dikosavljevic rated in DUPR?",
+            "a": "Her DUPR singles rating is 5.949 on the public DUPR rankings tables, and her DUPR ID is V7N4R7."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Andie Dikosavljevic đến từ đâu?",
+            "a": "Cô đại diện cho Úc và sinh sống tại Brisbane, Queensland."
+          },
+          {
+            "q": "Andie Dikosavljevic có nền tảng thể thao như thế nào trước khi chơi pickleball?",
+            "a": "Cô từng chơi quần vợt đại học tại Auburn University, được xếp hạng 13 ở nội dung đơn và được vinh danh All-American. Sau đó, cô thi đấu quần vợt chuyên nghiệp trước khi biết đến pickleball vào đầu năm 2024."
+          },
+          {
+            "q": "Những danh hiệu lớn nhất của Andie Dikosavljevic trong năm 2026 là gì?",
+            "a": "Cô vô địch đơn nữ tại 2026 Walker Australia Pickleball Cup ở Brisbane và Hang Seng Bank Hong Kong Slam, cả hai đều là sự kiện PPA 1500. Cô đánh bại Judit Castillo trong cả hai trận chung kết."
+          },
+          {
+            "q": "Andie Dikosavljevic đã giành danh hiệu PPA Tour Asia ngoài Úc chưa?",
+            "a": "Có. Tại MB Ho Chi Minh City Open 2026, cô vô địch đơn nữ và đăng quang đôi nữ cùng Yufei Long."
+          },
+          {
+            "q": "Điểm DUPR của Andie Dikosavljevic là bao nhiêu?",
+            "a": "Điểm DUPR đơn của cô là 5.949 theo bảng xếp hạng công khai của DUPR, và mã DUPR của cô là V7N4R7."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "yuta-funemizu",
+      "name": "Yuta Funemizu",
+      "hasVi": true,
+      "country": {
+        "en": "Japan",
+        "vi": "Nhật Bản"
+      },
+      "countryCode": "jp",
+      "tourLabel": "PPA Tour / PPA Tour Asia / MLP Asia",
+      "dupr": {
+        "doubles": "6.096",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "Before pickleball",
+            "vi": "Trước khi chơi pickleball"
+          },
+          "value": {
+            "en": "Soft tennis world champion",
+            "vi": "Nhà vô địch thế giới môn quần vợt mềm"
+          },
+          "sub": {
+            "en": "10 straight Japan Soft Tennis League titles with NTT West",
+            "vi": "10 chức vô địch Japan Soft Tennis League liên tiếp cùng NTT West"
+          }
+        }
+      ],
+      "turnedPro": 2024,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Koto City, Tokyo",
+        "vi": "Koto City, Tokyo"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/yuta-funemizu-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/yuta-funemizu-hero-768.webp",
+      "heroAlt": {
+        "en": "A studio portrait shows Yuta Funemizu alone with his arms crossed, wearing a light mauve shirt against a plain background.",
+        "vi": "Trong bức ảnh chân dung chụp tại phòng chụp ảnh, Yuta Funemizu xuất hiện một mình, khoanh tay và mặc áo màu tím hoa cà nhạt trên phông nền trơn."
+      },
+      "bio": {
+        "en": [
+          "Yuta Funemizu is a right-handed professional pickleball player who represents Japan and is based in Koto City, Tokyo. His doubles DUPR rating is 6.096, and he is No. 4 on the DUPR Asia continental table.",
+          "He turned pro in 2024 and became the first Japanese player to sign an exclusive contract with the United Pickleball Association (UPA). With Tama Shimabukuro, he won the men's doubles at PPA 500 San Clemente in May 2026, becoming the first Japanese player to win a PPA Tour title. They followed that with the men's doubles title at the Sansan Tokyo Open 2026, where Funemizu became the first Japanese man to win a PPA Tour Asia title.",
+          "Before switching sports, Funemizu was a soft tennis world champion and won 10 consecutive Japan Soft Tennis League titles with NTT West. He ended his soft tennis career and moved to the United States in January 2024 to pursue pickleball full-time. He now captains THE DOTS TOKYO in MLP Asia and plays for the Utah Black Diamonds in US Major League Pickleball, having moved from the Miami Pickleball Club in July 2026."
+        ],
+        "vi": [
+          "Yuta Funemizu là tay vợt pickleball chuyên nghiệp thuận tay phải, đại diện Nhật Bản và sinh sống tại Koto City, Tokyo. Anh có điểm DUPR đôi 6.096 và đứng thứ 4 trên bảng xếp hạng châu Á của DUPR.",
+          "Anh chuyển sang thi đấu chuyên nghiệp năm 2024 và trở thành tay vợt Nhật Bản đầu tiên ký hợp đồng độc quyền với United Pickleball Association (UPA). Cùng Tama Shimabukuro, anh vô địch đôi nam tại PPA 500 San Clemente vào tháng 5 năm 2026, trở thành tay vợt Nhật Bản đầu tiên giành danh hiệu PPA Tour. Sau đó, cả hai vô địch đôi nam tại Sansan Tokyo Open 2026, qua đó đưa Funemizu trở thành tay vợt nam Nhật Bản đầu tiên giành danh hiệu PPA Tour Asia.",
+          "Trước khi chuyển môn, Funemizu là nhà vô địch thế giới môn quần vợt mềm và giành 10 chức vô địch Japan Soft Tennis League liên tiếp cùng NTT West. Anh kết thúc sự nghiệp quần vợt mềm và chuyển đến Hoa Kỳ vào tháng 1 năm 2024 để theo đuổi pickleball toàn thời gian. Hiện anh là đội trưởng THE DOTS TOKYO tại MLP Asia và thi đấu cho Utah Black Diamonds tại Major League Pickleball ở Hoa Kỳ, sau khi chuyển từ Miami Pickleball Club vào tháng 7 năm 2026."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "PPA 500 San Clemente men's doubles champion",
+            "vi": "Vô địch đôi nam PPA 500 San Clemente"
+          },
+          "detail": {
+            "en": "On May 10, 2026, he and Tama Shimabukuro beat Nicolas Acevedo and Clayton Powell 11-9, 11-4 in the final, earning the first PPA Tour title won by a Japanese player.",
+            "vi": "Ngày 10 tháng 5 năm 2026, anh cùng Tama Shimabukuro đánh bại Nicolas Acevedo và Clayton Powell 11-9, 11-4 ở chung kết, giành danh hiệu PPA Tour đầu tiên của một tay vợt Nhật Bản."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Sansan Tokyo Open 2026 men's doubles champion",
+            "vi": "Vô địch đôi nam Sansan Tokyo Open 2026"
+          },
+          "detail": {
+            "en": "On July 4, 2026, he and Tama Shimabukuro beat Collin Johns and Len Yang 8-11, 11-2, 11-7 in the final, making Funemizu the first Japanese man to win a PPA Tour Asia title.",
+            "vi": "Ngày 4 tháng 7 năm 2026, anh cùng Tama Shimabukuro đánh bại Collin Johns và Len Yang 8-11, 11-2, 11-7 ở chung kết, đưa Funemizu trở thành tay vợt nam Nhật Bản đầu tiên giành danh hiệu PPA Tour Asia."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "Asia Pickleball Games men's singles silver",
+            "vi": "Huy chương bạc đơn nam tại Asia Pickleball Games"
+          },
+          "detail": {
+            "en": "He won men's singles silver with the Japanese national team at the Asia Pickleball Games in 2024.",
+            "vi": "Anh giành huy chương bạc đơn nam trong màu áo đội tuyển Nhật Bản tại Asia Pickleball Games năm 2024."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "First Japanese player with an exclusive UPA contract",
+            "vi": "Tay vợt Nhật Bản đầu tiên ký hợp đồng độc quyền với UPA"
+          },
+          "detail": {
+            "en": "In 2024, he signed an exclusive United Pickleball Association (UPA) contract to play the PPA Tour and be eligible for Major League Pickleball.",
+            "vi": "Năm 2024, anh ký hợp đồng độc quyền với United Pickleball Association (UPA) để thi đấu tại PPA Tour và đủ điều kiện tham gia Major League Pickleball."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "First Japanese player drafted into US Major League Pickleball",
+            "vi": "Tay vợt Nhật Bản đầu tiên được tuyển chọn vào Major League Pickleball tại Hoa Kỳ"
+          },
+          "detail": {
+            "en": "The Miami Pickleball Club drafted him in March 2025.",
+            "vi": "Miami Pickleball Club chọn anh tại kỳ tuyển quân tháng 3 năm 2025."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Which country does Yuta Funemizu represent?",
+            "a": "Yuta Funemizu represents Japan."
+          },
+          {
+            "q": "What did Yuta Funemizu win at the Sansan Tokyo Open 2026?",
+            "a": "He won the men's doubles title with Tama Shimabukuro, beating Collin Johns and Len Yang 8-11, 11-2, 11-7 in the final."
+          },
+          {
+            "q": "Was Yuta Funemizu the first Japanese player to win a PPA Tour title?",
+            "a": "Yes. He won the PPA 500 San Clemente men's doubles title with Tama Shimabukuro in May 2026."
+          },
+          {
+            "q": "What sport did Yuta Funemizu play before pickleball?",
+            "a": "He played soft tennis, becoming a world champion and winning 10 consecutive Japan Soft Tennis League titles with NTT West."
+          },
+          {
+            "q": "Which teams does Yuta Funemizu play for in league pickleball?",
+            "a": "He captains THE DOTS TOKYO in MLP Asia. In US Major League Pickleball, he was drafted by the Miami Pickleball Club and moved to the Utah Black Diamonds in July 2026."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Yuta Funemizu đại diện cho quốc gia nào?",
+            "a": "Yuta Funemizu đại diện cho Nhật Bản."
+          },
+          {
+            "q": "Yuta Funemizu giành danh hiệu gì tại Sansan Tokyo Open 2026?",
+            "a": "Anh giành chức vô địch đôi nam cùng Tama Shimabukuro, đánh bại Collin Johns và Len Yang 8-11, 11-2, 11-7 ở trận chung kết."
+          },
+          {
+            "q": "Yuta Funemizu có phải là tay vợt Nhật Bản đầu tiên giành danh hiệu PPA Tour không?",
+            "a": "Có. Anh giành chức vô địch đôi nam tại PPA 500 San Clemente cùng Tama Shimabukuro vào tháng 5 năm 2026."
+          },
+          {
+            "q": "Trước khi chơi pickleball, Yuta Funemizu thi đấu môn thể thao nào?",
+            "a": "Anh từng thi đấu quần vợt mềm, trở thành nhà vô địch thế giới và giành 10 chức vô địch Japan Soft Tennis League liên tiếp cùng NTT West."
+          },
+          {
+            "q": "Yuta Funemizu thi đấu cho những đội nào ở các giải pickleball đồng đội?",
+            "a": "Anh là đội trưởng THE DOTS TOKYO tại MLP Asia. Tại Major League Pickleball ở Hoa Kỳ, anh được Miami Pickleball Club tuyển chọn và chuyển sang Utah Black Diamonds vào tháng 7 năm 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "roos-van-reek",
+      "name": "Roos van Reek",
+      "hasVi": true,
+      "country": {
+        "en": "Netherlands",
+        "vi": "Hà Lan"
+      },
+      "countryCode": "nl",
+      "tourLabel": "PPA Tour Asia / APP Tour",
+      "dupr": {
+        "singles": "5.639",
+        "doubles": "6.111",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/roos-van-reek-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/roos-van-reek-hero-768.webp",
+      "heroAlt": {
+        "en": "Roos van Reek kneels beside her three APP Asia Penang Open trophies, wearing three gold medals and holding her paddle, with no one else in frame.",
+        "vi": "Roos van Reek quỳ cạnh ba chiếc cúp APP Asia Penang Open, đeo ba huy chương vàng và cầm vợt, là người duy nhất trong khung hình."
+      },
+      "bio": {
+        "en": [
+          "Roos van Reek is a right-handed professional pickleball player representing the Netherlands. Her DUPR ratings are 5.639 in singles and 6.111 in doubles, placing her No. 5 in singles and No. 3 in doubles on the DUPR Europe continental table.",
+          "She won women's doubles at the PWR DUPR India Masters with Kaitlynn Hart in 2024. At the Hong Kong Open 2025 on PPA Tour Asia, she took women's singles gold and women's doubles gold with Ting Chieh Wei. In 2026, she completed Triple Crowns at the D-Joy Tour event in Vietnam and the Leapmotor APP Asia Penang Open. At the Proflex English Open 2026, she won women's doubles gold with Shelby Bates, mixed doubles gold with Jack Munro and women's singles silver.",
+          "Before switching to pickleball, van Reek was a tennis standout at the University of Nevada-Reno. Her signing with the APP Tour in 2026 marked a new chapter; her results on that circuit include women's doubles gold with Vivian Glozman at the APP Chicago event and mixed doubles gold with Jack Munro at the Humana APP Louisville Open 2026."
+        ],
+        "vi": [
+          "Roos van Reek là tay vợt pickleball chuyên nghiệp đại diện Hà Lan và thi đấu bằng tay phải. Cô có điểm DUPR đơn 5.639 và đôi 6.111, lần lượt đứng thứ 5 ở nội dung đơn và thứ 3 ở nội dung đôi trên bảng xếp hạng DUPR châu Âu.",
+          "Cô vô địch đôi nữ tại PWR DUPR India Masters cùng Kaitlynn Hart năm 2024. Tại Hong Kong Open 2025 thuộc PPA Tour Asia, cô giành huy chương vàng đơn nữ và huy chương vàng đôi nữ cùng Ting Chieh Wei. Năm 2026, cô lập cú ăn ba tại cả sự kiện D-Joy Tour ở Việt Nam lẫn Leapmotor APP Asia Penang Open. Tại Proflex English Open 2026, cô giành huy chương vàng đôi nữ cùng Shelby Bates, huy chương vàng đôi nam nữ cùng Jack Munro và huy chương bạc đơn nữ.",
+          "Trước khi chuyển sang pickleball, van Reek từng là vận động viên quần vợt nổi bật tại University of Nevada-Reno. Việc ký hợp đồng với APP Tour năm 2026 mở ra một chặng đường mới; các kết quả của cô tại hệ thống này gồm huy chương vàng đôi nữ cùng Vivian Glozman ở sự kiện APP Chicago và huy chương vàng đôi nam nữ cùng Jack Munro tại Humana APP Louisville Open 2026."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Triple Crown at the Leapmotor APP Asia Penang Open",
+            "vi": "Cú ăn ba tại Leapmotor APP Asia Penang Open"
+          },
+          "detail": {
+            "en": "Won gold in singles, women's doubles and mixed doubles in July 2026.",
+            "vi": "Giành huy chương vàng đơn nữ, đôi nữ và đôi nam nữ vào tháng 7 năm 2026."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Triple Crown at the D-Joy Tour event in Vietnam",
+            "vi": "Cú ăn ba tại sự kiện D-Joy Tour ở Việt Nam"
+          },
+          "detail": {
+            "en": "Won singles, women's doubles and mixed doubles gold in June 2026.",
+            "vi": "Giành huy chương vàng đơn nữ, đôi nữ và đôi nam nữ vào tháng 6 năm 2026."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Two golds and a silver at the Proflex English Open 2026",
+            "vi": "Hai huy chương vàng và một huy chương bạc tại Proflex English Open 2026"
+          },
+          "detail": {
+            "en": "Won women's doubles gold with Shelby Bates, mixed doubles gold with Jack Munro and women's singles silver.",
+            "vi": "Giành huy chương vàng đôi nữ cùng Shelby Bates, huy chương vàng đôi nam nữ cùng Jack Munro và huy chương bạc đơn nữ."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Double gold at the Hong Kong Open 2025",
+            "vi": "Hai huy chương vàng tại Hong Kong Open 2025"
+          },
+          "detail": {
+            "en": "Won women's singles and partnered Ting Chieh Wei for the women's doubles title at the PPA Tour Asia event.",
+            "vi": "Vô địch đơn nữ và cùng Ting Chieh Wei giành danh hiệu đôi nữ tại giải đấu thuộc PPA Tour Asia."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Women's doubles title at the APP Chicago event",
+            "vi": "Vô địch đôi nữ tại sự kiện APP Chicago"
+          },
+          "detail": {
+            "en": "Partnered Vivian Glozman to beat Amanda Hendry and Emilia Schmidt, winning the deciding game 11-9.",
+            "vi": "Cùng Vivian Glozman đánh bại Amanda Hendry và Emilia Schmidt, thắng ván quyết định với tỷ số 11-9."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Mixed doubles gold at the Humana APP Louisville Open 2026",
+            "vi": "Huy chương vàng đôi nam nữ tại Humana APP Louisville Open 2026"
+          },
+          "detail": {
+            "en": "Won with Jack Munro in October 2026, her second APP Tour gold of the US season after Chicago.",
+            "vi": "Cùng Jack Munro giành huy chương vàng vào tháng 10 năm 2026, là tấm huy chương vàng APP Tour thứ hai của cô trong mùa giải tại Hoa Kỳ sau Chicago."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Which country does Roos van Reek represent?",
+            "a": "She represents the Netherlands and is described by the APP as the country's No. 1 ranked pickleball player."
+          },
+          {
+            "q": "What did Roos van Reek win at the Hong Kong Open 2025?",
+            "a": "She won women's singles gold and women's doubles gold with Ting Chieh Wei at the PPA Tour Asia event."
+          },
+          {
+            "q": "How many Triple Crowns has Roos van Reek won in 2026?",
+            "a": "She completed two Triple Crowns in 2026, at the D-Joy Tour event in Vietnam and the Leapmotor APP Asia Penang Open."
+          },
+          {
+            "q": "What did Roos van Reek win at the English Open 2026?",
+            "a": "At the Proflex English Open 2026, she won women's doubles gold with Shelby Bates, mixed doubles gold with Jack Munro and women's singles silver."
+          },
+          {
+            "q": "What is Roos van Reek's sporting background?",
+            "a": "She was a tennis standout at the University of Nevada-Reno before switching to pickleball."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Roos van Reek đại diện quốc gia nào?",
+            "a": "Cô đại diện Hà Lan và được APP giới thiệu là tay vợt pickleball số 1 của nước này."
+          },
+          {
+            "q": "Roos van Reek giành những danh hiệu nào tại Hong Kong Open 2025?",
+            "a": "Cô giành huy chương vàng đơn nữ và huy chương vàng đôi nữ cùng Ting Chieh Wei tại giải đấu thuộc PPA Tour Asia."
+          },
+          {
+            "q": "Roos van Reek đã lập bao nhiêu cú ăn ba trong năm 2026?",
+            "a": "Cô lập hai cú ăn ba trong năm 2026, tại sự kiện D-Joy Tour ở Việt Nam và Leapmotor APP Asia Penang Open."
+          },
+          {
+            "q": "Roos van Reek giành những danh hiệu nào tại English Open 2026?",
+            "a": "Tại Proflex English Open 2026, cô giành huy chương vàng đôi nữ cùng Shelby Bates, huy chương vàng đôi nam nữ cùng Jack Munro và huy chương bạc đơn nữ."
+          },
+          {
+            "q": "Roos van Reek có nền tảng thể thao như thế nào?",
+            "a": "Cô từng là vận động viên quần vợt nổi bật tại University of Nevada-Reno trước khi chuyển sang pickleball."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "grayson-goldin",
+      "name": "Grayson Goldin",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / PPA Tour Asia / MLP Asia",
+      "dupr": {
+        "singles": "6.092",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2025,
+      "heightCm": 185,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Delray Beach, Florida",
+        "vi": "Delray Beach, Florida"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/grayson-goldin-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/grayson-goldin-hero-768.webp",
+      "heroAlt": {
+        "en": "Grayson Goldin lunges for a two-handed backhand in a white tank and olive shorts, the only player in frame.",
+        "vi": "Grayson Goldin vươn người đánh trái tay hai tay trong áo ba lỗ trắng và quần short màu ô liu, là người duy nhất trong khung hình."
+      },
+      "bio": {
+        "en": [
+          "Grayson Goldin represents the United States and has a singles DUPR of 6.092. The 185 cm, right-handed player is based in Delray Beach, Florida.",
+          "After switching to pickleball in late 2023, Goldin turned pro in 2025, according to his official profile. A former No. 1 junior tennis player in the United States, he won the men's singles at the APP Cincinnati Open in 2024 and 2025. In February 2026, he suffered two strokes, temporarily lost his ability to speak and was diagnosed with reversible cerebral vasoconstriction syndrome. Six months later, he won his first PPA Tour title at the Skechers Shenzhen Open 2026, beating Hien Truong after saving a match point.",
+          "Goldin played Division I tennis at the University of Alabama and Florida State University and graduated from the University of South Florida. The Dragon Warriors selected him No. 6 in the MLP Asia International Draft for the league's inaugural season."
+        ],
+        "vi": [
+          "Grayson Goldin đại diện Hoa Kỳ và có DUPR đơn 6.092. Vận động viên thuận tay phải cao 185 cm này sống tại Delray Beach, Florida.",
+          "Sáu tháng sau, anh giành danh hiệu PPA Tour đầu tiên tại Skechers Shenzhen Open 2026, đánh bại Hien Truong sau khi cứu được một điểm thắng trận.",
+          "Goldin từng thi đấu quần vợt đại học hạng I tại University of Alabama và Florida State University, rồi tốt nghiệp University of South Florida."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Skechers Shenzhen Open 2026 men's singles",
+            "vi": "Đơn nam Skechers Shenzhen Open 2026"
+          },
+          "detail": {
+            "en": "Won his first PPA Tour title, beating Hien Truong in the final after saving a match point.",
+            "vi": "Giành danh hiệu PPA Tour đầu tiên, đánh bại Hien Truong ở chung kết sau khi cứu được một điểm thắng trận."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "APP Cincinnati Open men's singles",
+            "vi": "Đơn nam APP Cincinnati Open"
+          },
+          "detail": {
+            "en": "Won the men's singles title at the APP Cincinnati Open.",
+            "vi": "Vô địch nội dung đơn nam tại APP Cincinnati Open."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "APP Cincinnati Open men's singles",
+            "vi": "Đơn nam APP Cincinnati Open"
+          },
+          "detail": {
+            "en": "Won the men's singles title at the APP Cincinnati Open.",
+            "vi": "Vô địch nội dung đơn nam tại APP Cincinnati Open."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "MLP Asia International Draft",
+            "vi": "MLP Asia International Draft"
+          },
+          "detail": {
+            "en": "The Dragon Warriors selected him No. 6 for the league's inaugural season.",
+            "vi": "Dragon Warriors chọn anh ở lượt số 6 cho mùa giải đầu tiên của giải."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Which country does Grayson Goldin represent?",
+            "a": "He represents the United States."
+          },
+          {
+            "q": "What happened to Grayson Goldin in February 2026?",
+            "a": "He suffered two strokes, temporarily lost his ability to speak and was diagnosed with reversible cerebral vasoconstriction syndrome."
+          },
+          {
+            "q": "What did Grayson Goldin win at the Shenzhen Open 2026?",
+            "a": "He won his first PPA Tour title in men's singles, beating Hien Truong after saving a match point at 10-5 down in the deciding game."
+          },
+          {
+            "q": "Which MLP Asia team drafted Grayson Goldin?",
+            "a": "The Dragon Warriors selected him with international draft pick No. 6."
+          },
+          {
+            "q": "What is Grayson Goldin's tennis background?",
+            "a": "He was the No. 1 junior in the United States, played Division I tennis at the University of Alabama and Florida State University, and graduated from the University of South Florida."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Grayson Goldin đại diện cho quốc gia nào?",
+            "a": "Anh đại diện Hoa Kỳ."
+          },
+          {
+            "q": "Điều gì đã xảy ra với Grayson Goldin vào tháng 2 năm 2026?",
+            "a": "hội chứng co mạch não có hồi phục"
+          },
+          {
+            "q": "Grayson Goldin giành danh hiệu gì tại Shenzhen Open 2026?",
+            "a": "Anh giành danh hiệu PPA Tour đầu tiên ở nội dung đơn nam, đánh bại Hien Truong sau khi cứu được một điểm thắng trận lúc đang bị dẫn 10-5 trong ván quyết định."
+          },
+          {
+            "q": "Đội nào tại MLP Asia đã chọn Grayson Goldin?",
+            "a": "Dragon Warriors chọn anh ở lượt chọn quốc tế số 6."
+          },
+          {
+            "q": "Grayson Goldin có nền tảng quần vợt như thế nào?",
+            "a": "Anh từng là tay vợt trẻ số 1 Hoa Kỳ, thi đấu quần vợt đại học hạng I tại University of Alabama và Florida State University, rồi tốt nghiệp University of South Florida."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ho-tam",
+      "name": "Ho Tam",
+      "hasVi": true,
+      "country": {
+        "en": "Vietnam",
+        "vi": "Việt Nam"
+      },
+      "countryCode": "vn",
+      "tourLabel": "PPA Tour Asia / MLP Asia",
+      "wprRank": 65,
+      "wprPoints": "1,049.375",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "4.959",
+        "doubles": "5.336",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "plays": {
+        "en": "Left-handed",
+        "vi": "Tay trái"
+      },
+      "residence": {
+        "en": "Ho Chi Minh City",
+        "vi": "TP. Hồ Chí Minh"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/ho-tam-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/ho-tam-hero-768.webp",
+      "heroAlt": {
+        "en": "Ho Tam is alone on court in a black shirt and a backwards white cap, holding her paddle in her left hand and pointing at the logo on her chest.",
+        "vi": "Ho Tam xuất hiện một mình trên sân, mặc áo đen, đội ngược mũ lưỡi trai trắng, cầm vợt bằng tay trái và chỉ vào logo trên ngực áo."
+      },
+      "bio": {
+        "en": [
+          "Ho Tam, whose full name is Ho Thi Truc Tam, is a left-handed Vietnamese pickleball player competing on PPA Tour Asia. Based in Ho Chi Minh City, she plays for the Quan Khu 7 (Military Zone 7) club. In the November 25, 2026 snapshot, she ranked No. 65 in the women's World Pickleball Rankings (WPR) with 1,049.375 points. Her DUPR ratings are 4.959 in singles and 5.336 in doubles.",
+          "With Sophia Nhi Huynh, she won the amateur-tier Open 3.5+ women's doubles at the PPA Tour Australia - Vietnam Open in October 2024. She earned women's singles and women's doubles silver at the Macao Open 2026, partnering Mihae Kwon in doubles. At the Skechers Shenzhen Open 2026, she and Sophia Nhi Huynh won the first women's doubles gold for an all-Vietnamese pair on PPA Tour Asia. It was their first professional tournament together on the tour.",
+          "She came to pickleball from tennis in 2023 and taught herself through online videos. In 2025, she was selected for the UPA Asia Trailblazers development programme and moved to Arizona to train. The Viet Panthers selected her with pick No. 16 in the MLP Asia International Draft in November 2026; she is set to represent the Army delegation at the Vietnam National Games in December 2026."
+        ],
+        "vi": [
+          "Ho Tam, tên đầy đủ là Ho Thi Truc Tam, là tay vợt pickleball nữ thuận tay trái của Việt Nam, thi đấu trên PPA Tour Asia. Cô sinh sống tại Thành phố Hồ Chí Minh và thi đấu cho câu lạc bộ Quan Khu 7. Theo dữ liệu ngày 25 tháng 11 năm 2026, cô đứng thứ 65 trên bảng World Pickleball Rankings (WPR) nữ với 1,049.375 điểm. Chỉ số DUPR của cô là 4.959 ở nội dung đơn và 5.336 ở nội dung đôi.",
+          "Cùng Sophia Nhi Huynh, cô vô địch đôi nữ Open 3.5+ ở nhánh đấu nghiệp dư tại PPA Tour Australia - Vietnam Open vào tháng 10 năm 2024. Tại Macao Open 2026, cô giành huy chương bạc đơn nữ và đôi nữ, đánh cặp với Mihae Kwon ở nội dung đôi. Tại Skechers Shenzhen Open 2026, cô cùng Sophia Nhi Huynh trở thành cặp đôi thuần Việt đầu tiên giành huy chương vàng đôi nữ trên PPA Tour Asia. Đây là giải chuyên nghiệp đầu tiên họ cùng tham dự trên hệ thống này.",
+          "Xuất thân từ quần vợt, cô bắt đầu chơi pickleball vào năm 2023 và tự học qua các video trực tuyến. Năm 2025, cô được chọn vào chương trình phát triển UPA Asia Trailblazers và chuyển đến Arizona để tập luyện. Viet Panthers chọn cô ở lượt số 16 tại MLP Asia International Draft vào tháng 11 năm 2026; cô sẽ đại diện cho đoàn Quân đội tại Vietnam National Games vào tháng 12 năm 2026."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Skechers Shenzhen Open 2026 - Women's doubles gold",
+            "vi": "Skechers Shenzhen Open 2026 - Huy chương vàng đôi nữ"
+          },
+          "detail": {
+            "en": "She and Sophia Nhi Huynh beat Lingwei Kong and Selina Turulja 11-9, 3-11, 11-6 in the final, securing the first women's doubles gold for an all-Vietnamese pair on PPA Tour Asia.",
+            "vi": "Cô cùng Sophia Nhi Huynh thắng Lingwei Kong và Selina Turulja 11-9, 3-11, 11-6 ở chung kết, mang về tấm huy chương vàng đôi nữ đầu tiên cho một cặp đôi thuần Việt trên PPA Tour Asia."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Macao Open 2026 - Women's singles silver",
+            "vi": "Macao Open 2026 - Huy chương bạc đơn nữ"
+          },
+          "detail": {
+            "en": "She reached the women's singles final and finished runner-up to Rika Fujiwara, who won 11-4, 11-4.",
+            "vi": "Cô giành huy chương bạc đơn nữ; Rika Fujiwara thắng trận chung kết 11-4, 11-4."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Macao Open 2026 - Women's doubles silver",
+            "vi": "Macao Open 2026 - Huy chương bạc đôi nữ"
+          },
+          "detail": {
+            "en": "She and Mihae Kwon earned silver, losing the final to Jamie Haas and Pei-Chuan Kao, who won 11-6, 11-2.",
+            "vi": "Cô cùng Mihae Kwon giành huy chương bạc đôi nữ; Jamie Haas và Pei-Chuan Kao thắng trận chung kết 11-6, 11-2."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Baton Rouge PPA Challenger - Women's doubles bronze",
+            "vi": "Baton Rouge PPA Challenger - Huy chương đồng đôi nữ"
+          },
+          "detail": {
+            "en": "She won women's doubles bronze with Yufei Long.",
+            "vi": "Cô giành huy chương đồng đôi nữ cùng Yufei Long."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "PPA Tour Australia - Vietnam Open - Open 3.5+ women's doubles title",
+            "vi": "PPA Tour Australia - Vietnam Open - Vô địch đôi nữ Open 3.5+"
+          },
+          "detail": {
+            "en": "She won the amateur-tier bracket with Sophia Nhi Huynh in October 2024, their only title together before the Skechers Shenzhen Open 2026.",
+            "vi": "Cô cùng Sophia Nhi Huynh vô địch nhánh đấu nghiệp dư vào tháng 10 năm 2024. Đây là danh hiệu duy nhất họ giành cùng nhau trước Skechers Shenzhen Open 2026."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Is Ken Tam the same person as Ho Tam?",
+            "a": "Yes. Her full name is Ho Thi Truc Tam; she competes on PPA Tour Asia as Ho Tam and is widely known in Vietnam as Ken Tam, the name on her DUPR listings."
+          },
+          {
+            "q": "Which country does Ho Tam represent?",
+            "a": "She represents Vietnam."
+          },
+          {
+            "q": "What did Ho Tam win at the Shenzhen Open 2026?",
+            "a": "She won women's doubles gold with Sophia Nhi Huynh. It was the first women's doubles gold won by an all-Vietnamese pair on PPA Tour Asia."
+          },
+          {
+            "q": "Which MLP Asia team drafted Ho Tam?",
+            "a": "The Viet Panthers selected her with pick No. 16 in the MLP Asia International Draft."
+          },
+          {
+            "q": "Is Ho Tam left-handed or right-handed?",
+            "a": "She is left-handed."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Ken Tam và Ho Tam có phải là cùng một người không?",
+            "a": "Đúng vậy. Tên đầy đủ của cô là Ho Thi Truc Tam; cô thi đấu trên PPA Tour Asia dưới tên Ho Tam và được biết đến rộng rãi tại Việt Nam với tên Ken Tam, cũng là tên hiển thị của cô trên DUPR."
+          },
+          {
+            "q": "Ho Tam đại diện cho quốc gia nào?",
+            "a": "Cô đại diện cho Việt Nam."
+          },
+          {
+            "q": "Ho Tam đã giành được gì tại Shenzhen Open 2026?",
+            "a": "Cô giành huy chương vàng đôi nữ cùng Sophia Nhi Huynh. Đây là tấm huy chương vàng đôi nữ đầu tiên của một cặp đôi thuần Việt trên PPA Tour Asia."
+          },
+          {
+            "q": "Đội nào đã chọn Ho Tam tại kỳ tuyển chọn của MLP Asia?",
+            "a": "Viet Panthers chọn cô ở lượt số 16 tại MLP Asia International Draft."
+          },
+          {
+            "q": "Ho Tam thuận tay trái hay tay phải?",
+            "a": "Cô thuận tay trái."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lingwei-kong",
+      "name": "Lingwei Kong",
+      "hasVi": true,
+      "country": {
+        "en": "China",
+        "vi": "Trung Quốc"
+      },
+      "countryCode": "cn",
+      "tourLabel": "PPA Tour / PPA Tour Asia / MLP Asia",
+      "dupr": {
+        "singles": "5.345",
+        "doubles": "5.484",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "heightCm": 172,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Irvine, California",
+        "vi": "Irvine, California"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/lingwei-kong-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/lingwei-kong-hero-768.webp",
+      "heroAlt": {
+        "en": "Lingwei Kong poses alone in a studio portrait, wearing a white sleeveless top with her hair in a ponytail against a plain background.",
+        "vi": "Trong bức ảnh chân dung chụp tại phòng chụp ảnh, Lingwei Kong tạo dáng một mình trước phông nền trơn, mặc áo trắng không tay và buộc tóc đuôi ngựa."
+      },
+      "bio": {
+        "en": [
+          "Lingwei Kong represents China in professional pickleball and lives in Irvine, California, United States. Her DUPR ratings are 5.345 in singles and 5.484 in doubles; she ranks No. 9 in singles and No. 13 in doubles on the DUPR Asia continental table.",
+          "After playing the ITF Tour in Asia from 2016 to 2018, Kong moved to Wichita, Kansas, in 2019 and played No. 1 singles and doubles for Wichita State University. Her PPA Tour Asia results include the mixed doubles title at the MB Ho Chi Minh City Open 2026 with Hong Kit Wong, profiled on ThePickleHub as Jack Wong. She also won women's doubles silver at the Leapmotor Singapore Open 2026 with Jamie Haas and the Skechers Shenzhen Open 2026 with Selina Turulja, along with women's singles bronze in Singapore.",
+          "The right-hander stands 172 cm tall and studied Sport Management at Wichita State. She discovered pickleball in Wichita in late 2022 and now captains the Dragon Warriors, China's team in the inaugural MLP Asia season."
+        ],
+        "vi": [
+          "Lingwei Kong là tay vợt pickleball chuyên nghiệp đại diện cho Trung Quốc, hiện sống tại Irvine, California, Hoa Kỳ. Cô có điểm DUPR nội dung đơn là 5.345 và nội dung đôi là 5.484, lần lượt đứng thứ 9 và thứ 13 trên bảng xếp hạng DUPR châu Á.",
+          "Sau giai đoạn thi đấu ITF Tour tại châu Á từ năm 2016 đến năm 2018, Kong chuyển đến Wichita, Kansas vào năm 2019 và thi đấu ở vị trí số 1 cả đơn lẫn đôi cho Wichita State University. Thành tích của cô trên PPA Tour Asia gồm chức vô địch đôi nam nữ tại MB Ho Chi Minh City Open 2026 cùng Hong Kit Wong, người có hồ sơ trên ThePickleHub dưới tên Jack Wong. Cô còn giành huy chương bạc đôi nữ tại Leapmotor Singapore Open 2026 cùng Jamie Haas và Skechers Shenzhen Open 2026 cùng Selina Turulja, cùng huy chương đồng đơn nữ tại Singapore.",
+          "Kong thuận tay phải, cao 172 cm và từng học ngành quản lý thể thao tại Wichita State. Cô biết đến pickleball ở Wichita vào cuối năm 2022 và hiện là đội trưởng Dragon Warriors, đội của Trung Quốc trong mùa giải MLP Asia đầu tiên."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "MB Ho Chi Minh City Open 2026 mixed doubles title",
+            "vi": "Vô địch đôi nam nữ tại MB Ho Chi Minh City Open 2026"
+          },
+          "detail": {
+            "en": "Won mixed doubles with Hong Kit Wong, beating Nok Yiu Tang and Eunggwon Kim 11-4, 8-11, 11-9 in the final.",
+            "vi": "Vô địch đôi nam nữ cùng Hong Kit Wong sau khi thắng Nok Yiu Tang và Eunggwon Kim 11-4, 8-11, 11-9 ở chung kết."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Leapmotor Singapore Open 2026 women's doubles silver",
+            "vi": "Huy chương bạc đôi nữ tại Leapmotor Singapore Open 2026"
+          },
+          "detail": {
+            "en": "Won women's doubles silver with Jamie Haas; Kara Wheatley and Yufei Long won the final 11-7, 12-10.",
+            "vi": "Giành huy chương bạc đôi nữ cùng Jamie Haas; Kara Wheatley và Yufei Long thắng trận chung kết với tỷ số 11-7, 12-10."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Skechers Shenzhen Open 2026 women's doubles silver",
+            "vi": "Huy chương bạc đôi nữ tại Skechers Shenzhen Open 2026"
+          },
+          "detail": {
+            "en": "Won women's doubles silver with Selina Turulja; Sophia Nhi Huynh and Ho Tam won the final 11-9, 3-11, 11-6.",
+            "vi": "Giành huy chương bạc đôi nữ cùng Selina Turulja; Sophia Nhi Huynh và Ho Tam thắng trận chung kết với tỷ số 11-9, 3-11, 11-6."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Leapmotor Singapore Open 2026 women's singles bronze",
+            "vi": "Huy chương đồng đơn nữ tại Leapmotor Singapore Open 2026"
+          },
+          "detail": {
+            "en": "Won women's singles bronze at the PPA Tour Asia 500 event in Singapore, where she also took women's doubles silver.",
+            "vi": "Giành huy chương đồng đơn nữ tại giải PPA Tour Asia 500 ở Singapore, nơi cô cũng giành huy chương bạc đôi nữ."
+          }
+        },
+        {
+          "year": 2023,
+          "title": {
+            "en": "DUPR 20 division title",
+            "vi": "Vô địch hạng đấu DUPR 20"
+          },
+          "detail": {
+            "en": "Won the DUPR 20 division at a Dink Minor League Pickleball (MiLP) event.",
+            "vi": "Giành chức vô địch hạng đấu DUPR 20 tại một sự kiện Dink Minor League Pickleball (MiLP)."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Which country does Lingwei Kong represent?",
+            "a": "Lingwei Kong represents China and captains the Dragon Warriors, China's team in MLP Asia."
+          },
+          {
+            "q": "How many PPA Tour Asia women's doubles finals did Lingwei Kong reach in 2026?",
+            "a": "She reached two: the Leapmotor Singapore Open 2026 with Jamie Haas and the Skechers Shenzhen Open 2026 with Selina Turulja, taking silver at both events."
+          },
+          {
+            "q": "What title did Lingwei Kong win on PPA Tour Asia in 2026?",
+            "a": "She won the mixed doubles title at the MB Ho Chi Minh City Open 2026 with Hong Kit Wong, who is profiled on ThePickleHub as Jack Wong."
+          },
+          {
+            "q": "What is Lingwei Kong's tennis background?",
+            "a": "She played the ITF Tour in Asia from 2016 to 2018 and was Wichita State University's No. 1 in singles and doubles."
+          },
+          {
+            "q": "Which US Major League Pickleball team is Lingwei Kong associated with?",
+            "a": "She is associated with the New York Hustlers."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Lingwei Kong đại diện cho quốc gia nào?",
+            "a": "Lingwei Kong đại diện cho Trung Quốc và là đội trưởng Dragon Warriors, đội của Trung Quốc tại MLP Asia."
+          },
+          {
+            "q": "Lingwei Kong vào bao nhiêu trận chung kết đôi nữ PPA Tour Asia trong năm 2026?",
+            "a": "Cô vào hai trận chung kết: tại Leapmotor Singapore Open 2026 cùng Jamie Haas và tại Skechers Shenzhen Open 2026 cùng Selina Turulja, giành huy chương bạc ở cả hai giải."
+          },
+          {
+            "q": "Lingwei Kong giành danh hiệu nào trên PPA Tour Asia trong năm 2026?",
+            "a": "Cô vô địch đôi nam nữ tại MB Ho Chi Minh City Open 2026 cùng Hong Kit Wong, người có hồ sơ trên ThePickleHub dưới tên Jack Wong."
+          },
+          {
+            "q": "Lingwei Kong có nền tảng quần vợt như thế nào?",
+            "a": "Cô thi đấu ITF Tour tại châu Á từ năm 2016 đến năm 2018 và là tay vợt số 1 ở cả nội dung đơn lẫn đôi của Wichita State University."
+          },
+          {
+            "q": "Lingwei Kong có liên hệ với đội Major League Pickleball nào tại Hoa Kỳ?",
+            "a": "Cô có liên hệ với New York Hustlers."
           }
         ]
       }
