@@ -351,3 +351,9 @@ Lịch sử
 Duyệt bài cộng đồng
 # --- 30/11: "Để sau" = Later, một nghĩa ở cả hai chỗ (chip giờ bắt đầu QuickTableChatView / nút tắt banner cập nhật AppUpdateBannerView) ---
 Để sau
+# "Vận động viên" = Players (PlayersHubView navigationTitle qua players.title + AppTabView toolbar label) - một nghĩa.
+Vận động viên
+# "Không tìm thấy vận động viên" = No players found (ProTourEventView search empty + PlayersHubView empty-search state qua players.emptySearch.title) - một nghĩa.
+Không tìm thấy vận động viên
+# "Tổng quan" = Overview (TeamMatchDetailView tab + PlayerDetailView tab qua players.tab.overview) - một nghĩa.
+Tổng quan

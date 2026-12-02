@@ -332,6 +332,7 @@ enum HomeRoute: Hashable {
     case shop
     case tournaments
     case rankings
+    case players
     case notifications
     case search
     case profile
