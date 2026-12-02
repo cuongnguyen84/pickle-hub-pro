@@ -15,7 +15,7 @@ Owner for implementation/review: current Codex session. Physical-device operator
 | T09 | Accessibility | PARTIAL; authenticated tasks wait T04 | Both themes, keyboard/focus/names and documented incomplete nodes |
 | T10 | UI/UX journeys | WAIT T04 for full acceptance | Mobile/desktop task observations and loading/error/empty/retry evidence |
 | T11 | Analytics | OPEN | GA4/DB same-window reconciliation, dedupe, classification provenance, PII audit |
-| T12 | Boundaries | OPEN | Review scoring/payment coupling; scoped changes and regression only where demonstrated |
+| T12 | Boundaries | CLOSED SCOPED: score-save / payment-claim | Review scoring/payment coupling; scoped changes and regression only where demonstrated |
 | T13 | Restore | IN PROGRESS | Actual backup recovery, integrity, measured RTO/RPO; synthetic drill separate |
 | T14 | Release controls | OPEN | Strict quality/smoke and admin enforcement verified; corrected drift run passed; alert delivery and other deployment parity still open |
 | T15 | Field performance | OPEN: field data dependency | Numeric VN-mobile LCP/INP/CLS p75 with window/sample/attribution |
@@ -67,3 +67,9 @@ Build at 54c91c221c1453403c73858b14f0ec39d5f86f51 passed using an exactly matchi
 4. T13 real-backup, T15 numeric field evidence, T18 physical device, T19 valid 30-day cohort and T20 real buyer/seller pilot retain external/data dependencies.
 
 Task split and the local recovery subtask are complete. The overall roadmap remains incomplete and has not been rescored. No background agents or automatic completion jobs were configured by this execution.
+
+## Product and boundary evidence
+
+Fresh read-only product snapshot succeeded for the previous 30 full Vietnam calendar days. QuickTable: 32 tables / 21 creators / 6 scored / 1 completed; two creators had prior tables. This is not intent classification or 30-day retention. Social Events had no new registration sample in the window; all 27 legacy publication timestamps remain unknown. Current reports are under 2026-12-02-product-evidence/. T11 remains open for GA4 delivery/dedupe/PII reconciliation.
+
+T12 scoped save/claim module review and 19/19 targeted tests passed; no demonstrated defect justified a refactor. See scoring-payment-boundaries report. Authenticated UI/payment settlement acceptance remains separate.
