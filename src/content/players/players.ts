@@ -1988,7 +1988,7 @@ export const JACK_WONG: PlayerProfile = {
     "vi": [
       "Jack Wong là một tay vợt pickleball chuyên nghiệp người Hong Kong có tên đầy đủ là Hong Kit Wong. Được ghi tên là Hong Kit Wong trong bảng xếp hạng thế giới PPA, anh đứng hạng 18 với 3,257.1 điểm trong bảng xếp hạng cập nhật ngày 25 tháng 11 năm 2026.",
       "Năm 2026, Wong lọt vào tứ kết đơn nam tại World Championships và Hong Kong Slam. Tại World Championships ở Dallas, anh thua Hunter Johnson với các tỷ số 11-3, 11-6. Tại Hong Kong Slam, anh dẫn trước Federico Staksrud trong ván quyết định trước khi để thua ván đó với tỷ số 12-10.",
-      "Wong trở lại thi đấu vào tháng 11 năm 2026 sau một vụ tai nạn xe hơi nghiêm trọng. Anh thi đấu cho Hong Kong Cannons tại MLP Asia. Ngày 26 tháng 11 năm 2026, tại Kuala Lumpur, anh giành chiến thắng ở lượt đấu cuối cùng của DreamBreaker trước Truong Vinh Hien, qua đó giúp Cannons ấn định chiến thắng 3-2 trước Viet Panthers."
+      "Wong trở lại thi đấu vào tháng 11 năm 2026 sau một vụ tai nạn xe hơi nghiêm trọng. Anh thi đấu cho Hong Kong Cannons tại MLP Asia. Ngày 26 tháng 11 năm 2026, tại Kuala Lumpur, anh giành chiến thắng ở lượt đấu cuối cùng của DreamBreaker trước Trương Vinh Hiển, qua đó giúp Cannons ấn định chiến thắng 3-2 trước Viet Panthers."
     ]
   },
   "titles": [
@@ -2022,7 +2022,7 @@ export const JACK_WONG: PlayerProfile = {
       },
       "detail": {
         "en": "Won the final turn of the DreamBreaker against Truong Vinh Hien to seal the Cannons' 3-2 win over the Viet Panthers in Kuala Lumpur on November 26, 2026.",
-        "vi": "Giành chiến thắng ở lượt đấu cuối cùng của DreamBreaker trước Truong Vinh Hien để ấn định chiến thắng 3-2 của Cannons trước Viet Panthers tại Kuala Lumpur vào ngày 26 tháng 11 năm 2026."
+        "vi": "Giành chiến thắng ở lượt đấu cuối cùng của DreamBreaker trước Trương Vinh Hiển để ấn định chiến thắng 3-2 của Cannons trước Viet Panthers tại Kuala Lumpur vào ngày 26 tháng 11 năm 2026."
       }
     }
   ],
@@ -2986,8 +2986,8 @@ export const DAN_LINH_HUONG: PlayerProfile = {
     ],
     "vi": [
       "Đan Linh Hương là một tay vợt pickleball trẻ người Việt Nam đến từ Đà Nẵng. Trên bảng xếp hạng trẻ, cô có điểm DUPR là 5.059 ở nội dung đơn và 4.742 ở nội dung đôi. Năm 2025, cô cùng Trần Đức Khang giành huy chương bạc đôi nam nữ tại World Junior Championships ở Dallas, một tấm huy chương lịch sử cho pickleball trẻ Việt Nam.",
-      "Năm 2026, Huong giành chức vô địch đôi nam nữ chuyên nghiệp tại NTV-Bia Sao Vang Cup ở Việt Nam và đoạt chức vô địch đơn nữ U14 tại Empire NextGen Series với thành tích bất bại. Cô cũng giành ba huy chương vàng và hai huy chương bạc tại VPC Future Stars và thi đấu cho đội Vietnam Junior tại World Cup ở Đà Nẵng. Tại World Championships năm 2026, cô thua Sofia Sewing ở vòng 64 tay vợt nội dung đơn nữ.",
-      "Huong được huấn luyện bởi Trần Đình Đạt, người đã đồng hành cùng cô đến World Junior Championships tại Hoa Kỳ trong năm thứ hai liên tiếp cô tham dự giải đấu này. Ngày 1 tháng 11 năm 2026, Bestmix trao cho cô suất học bổng trị giá 250 triệu VND cho chuyến tham dự World Junior Championship."
+      "Năm 2026, Hương giành chức vô địch đôi nam nữ chuyên nghiệp tại NTV-Bia Sao Vang Cup ở Việt Nam và đoạt chức vô địch đơn nữ U14 tại Empire NextGen Series với thành tích bất bại. Cô cũng giành ba huy chương vàng và hai huy chương bạc tại VPC Future Stars và thi đấu cho đội Vietnam Junior tại World Cup ở Đà Nẵng. Tại World Championships năm 2026, cô thua Sofia Sewing ở vòng 64 tay vợt nội dung đơn nữ.",
+      "Hương được huấn luyện bởi Trần Đình Đạt, người đã đồng hành cùng cô đến World Junior Championships tại Hoa Kỳ trong năm thứ hai liên tiếp cô tham dự giải đấu này. Ngày 1 tháng 11 năm 2026, Bestmix trao cho cô suất học bổng trị giá 250 triệu VND cho chuyến tham dự World Junior Championship."
     ]
   },
   "titles": [
