@@ -181,7 +181,7 @@ export const blogMetadata: BlogPostMetadata[] = [
   {
     "slug": "7-beginner-pickleball-drills",
     "publishedDate": "2026-11-23",
-    "updatedDate": "2026-11-23",
+    "updatedDate": "2026-12-02",
     "author": "The PickleHub Team",
     "tags": [
       "pickleball",
@@ -201,10 +201,10 @@ export const blogMetadata: BlogPostMetadata[] = [
     },
     "titleEn": "7 Pickleball Drills for Beginners, From Easiest to Hardest",
     "titleVi": "7 bài tập pickleball cho người mới bắt đầu, xếp từ dễ tới khó",
-    "metaTitleEn": "7 Beginner Pickleball Drills | ThePickleHub",
-    "metaTitleVi": "7 bài tập pickleball cho người mới | ThePickleHub",
-    "metaDescriptionEn": "Seven beginner pickleball drills, easiest to hardest: wall volleys, deep serves and returns, cross-court dinks, third shot drops, resets and Dinkles.",
-    "metaDescriptionVi": "7 bài tập pickleball cho người mới xếp từ dễ tới khó, kèm cách tập từng bước và lỗi thường gặp."
+    "metaTitleEn": "7 Pickleball Drills for Beginners, Easiest to Hardest",
+    "metaTitleVi": "7 bài tập pickleball cho người mới, dễ tới khó",
+    "metaDescriptionEn": "Seven beginner pickleball drills for serves, dinks, volleys, third shot drops and resets, with steps, reps and common mistakes.",
+    "metaDescriptionVi": "7 bài tập pickleball cho người mới: dink, volley, drop cú thứ ba và reset, kèm cách tập, thời lượng và lỗi thường gặp."
   },
   {
     "slug": "pickleball-vietnam-national-games-2026-medal-debut",
