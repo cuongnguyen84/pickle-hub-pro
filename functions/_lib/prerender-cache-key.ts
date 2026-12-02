@@ -1,3 +1,4 @@
+// v181 - 2026-12-02: player-profiles round 3 - 10 new bilingual profiles (Jorja Johnson, Collin Johns, Christian Alshon, Tyson McGuffin, Kaitlyn Christian, Connor Garnett, Trinh Linh Giang, Sophia Phuong Anh, Sophia Nhi Huynh, Do Minh Quan), all with solo heroes; hub now lists 30 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v180 shell.
 // v180 - 2026-12-02: Round-robin VI landing at /vi/tools/round-robin with bilingual copy, canonical URLs, hreflang and localized navigation.
 // v179 (2026-12-01): player-profiles round 2 - 10 new bilingual profiles (Parenteau, JW Johnson, Jack Wong, Alix Truong, Jonathan Truong, Patriquin, Navratil, Goins, Shimabukuro, Dan Linh Huong), VI backfilled for the 5 round-1 EN-only profiles, Phuc Huynh hero added; hub now lists 20 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v178 shell.
 // v177 (2026-12-01): DUPR ratings (public dupr.com rankings values, read 2026-12-01) added to the Waters profile SSR facts; bump so the profile re-renders instead of serving the v176-cached shell.
@@ -16,5 +17,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v180:${human ? "human:" : ""}${pathname}`;
+  return `pr:v181:${human ? "human:" : ""}${pathname}`;
 }
