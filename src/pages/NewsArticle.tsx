@@ -16,6 +16,7 @@ import {
 } from "@/hooks/useNewsItemBySlug";
 import { formatRelative } from "@/lib/format-datetime";
 import { useNoindex } from "@/hooks/useNoindex";
+import { isIndexableEnNews } from "@/lib/news-indexing";
 import DOMPurify from "isomorphic-dompurify";
 import { useAssistantContext } from "@/lib/assistant-context";
 import { TargetCommentThread } from "@/components/social/comments/TargetCommentThread";
@@ -27,7 +28,7 @@ import { TargetCommentThread } from "@/components/social/comments/TargetCommentT
  *   - ThePickleHub-owned default/category image
  *   - Full sanitized editorial body (or summary for legacy briefs)
  *   - Plain-text source attribution without an external link
- *   - hreflang only on the VI half — the EN half is noindex (C3, 2026-08-25)
+ *   - hreflang includes the pair only when the EN article is published on or after 2026-12-01 with at least 300 words; otherwise EN is noindex
  *   - Schema.org NewsArticle JSON-LD
  *
  * Routes are wired in src/App.tsx:
@@ -47,18 +48,25 @@ const NewsArticle = ({ language }: Props) => {
     setLanguageFromUrl(language);
   }, [language, setLanguageFromUrl]);
 
-  // C3 (2026-08-25) — the EN feed is noindex; the VI feed stays indexed. This
-  // mirrors functions/_lib/render/news.ts, which handles the bot path; this
-  // covers JS-rendering crawlers that see the SPA rather than the prerender.
-  // "follow" so the related-news links still pass equity.
-  useNoindex({ enabled: language === "en", content: "noindex, follow" });
-
   const { data: article, isLoading } = useNewsItemBySlug(slug, language);
-  const { data: siblingSlug } = useNewsItemSibling(
+  const { data: sibling } = useNewsItemSibling(
     article?.id,
     language,
     article?.parent_news_id ?? null
   );
+
+  const pairIndexable =
+    language === "en"
+      ? isIndexableEnNews(article?.published_at, article?.content_html)
+      : isIndexableEnNews(sibling?.published_at, sibling?.content_html);
+
+  // The decision needs the loaded article, so this hook call follows the data
+  // hooks. It remains unconditional and runs before any early return.
+  // useNoindex reacts to enabled changes and removes the tag when a qualifying
+  // EN article loads. This is the C3 baseline updated for the 2026-12-02 trial
+  // and mirrors functions/_lib/render/news.ts for JS-rendering crawlers.
+  useNoindex({ enabled: language === "en" && !pairIndexable, content: "noindex, follow" });
+
   useAssistantContext(article ? {
     label: article.title,
     summary: (article.summary ?? "").slice(0, 600),
@@ -94,12 +102,28 @@ const NewsArticle = ({ language }: Props) => {
     language === "vi" ? `/vi/news/${article.slug}` : `/news/${article.slug}`;
   const canonicalUrl = `https://www.thepicklehub.net${canonicalPath}`;
 
-  // A noindexed URL must never appear in an hreflang cluster — Google drops
-  // or mishandles the whole cluster when one member is unindexable. With the
-  // EN half noindex, the VI page self-references and the EN page emits none.
-  const enPath = undefined;
-  const viPath = language === "vi" ? canonicalPath : undefined;
-
+  // A noindexed URL must never sit in a hreflang cluster. Only a qualifying
+  // pair joins. HreflangTags derives x-default from enPath when present,
+  // otherwise viPath, matching the SSR.
+  let enPath: string | undefined;
+  let viPath: string | undefined;
+  if (pairIndexable) {
+    enPath =
+      language === "en"
+        ? canonicalPath
+        : sibling
+          ? `/news/${sibling.slug}`
+          : undefined;
+    viPath =
+      language === "vi"
+        ? canonicalPath
+        : sibling
+          ? `/vi/news/${sibling.slug}`
+          : undefined;
+  } else {
+    enPath = undefined;
+    viPath = language === "vi" ? canonicalPath : undefined;
+  }
   const breadcrumbItems = [
     {
       name: language === "vi" ? "Tin tức" : "News",
@@ -108,10 +132,10 @@ const NewsArticle = ({ language }: Props) => {
     { name: article.title, url: canonicalUrl },
   ];
 
-  const alternatePaths = siblingSlug
+  const alternatePaths = sibling
     ? language === "en"
-      ? { vi: `/vi/news/${siblingSlug}` }
-      : { en: `/news/${siblingSlug}` }
+      ? { vi: `/vi/news/${sibling.slug}` }
+      : { en: `/news/${sibling.slug}` }
     : undefined;
 
   return (
@@ -212,12 +236,12 @@ const NewsArticle = ({ language }: Props) => {
                   ◆ {language === "vi" ? "Tin ngắn" : "Brief"}
                 </span>
               )}
-              {siblingSlug && (
+              {sibling && (
                 <Link
                   to={
                     language === "vi"
-                      ? `/news/${siblingSlug}`
-                      : `/vi/news/${siblingSlug}`
+                      ? `/news/${sibling.slug}`
+                      : `/vi/news/${sibling.slug}`
                   }
                   style={{
                     color: "var(--tl-green)",
