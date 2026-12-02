@@ -2,18 +2,19 @@ import { Fragment } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { TheLineLayout } from "@/components/layout/TheLineLayout";
-import { FAQSchema, SoftwareApplicationSchema } from "@/components/seo";
-import { ROUND_ROBIN_COPY as c } from "@/content/tools/round-robin-copy";
+import { FAQSchema, HreflangTags, SoftwareApplicationSchema } from "@/components/seo";
+import { ROUND_ROBIN_COPY } from "@/content/tools/round-robin-copy";
+import { useI18n } from "@/i18n";
 
 /**
- * Landing page for the round robin generator (/tools/round-robin, EN
- * only - literal route in App.tsx, no /vi twin). The generator itself
- * is Quick Tables; this page is the format-specific landing the SEO
- * expansion package B (2026-11-29) approved, modeled on the
- * /tools/doubles-elimination subpage pattern. Copy lives in
- * src/content/tools/round-robin-copy.ts and is shared with the bot SSR
- * renderer so the two surfaces cannot drift. Inline [text](/path)
- * markers in the copy render as links.
+ * Bilingual landing page for the round robin generator:
+ * /tools/round-robin (EN) and /vi/tools/round-robin (VI).
+ * The generator itself is Quick Tables; this page is the
+ * format-specific landing the SEO expansion package B (2026-11-29)
+ * approved, modeled on the /tools/doubles-elimination subpage pattern.
+ * Copy lives in src/content/tools/round-robin-copy.ts and is shared
+ * with the bot SSR renderer so the two surfaces cannot drift.
+ * Inline [text](/path) markers in the copy render as links.
  */
 function renderInline(text: string) {
   const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
@@ -31,17 +32,27 @@ function renderInline(text: string) {
 }
 
 export default function RoundRobin() {
+  const { language } = useI18n();
+  const vi = language === "vi";
+  const c = ROUND_ROBIN_COPY[vi ? "vi" : "en"];
+
   return (
-    <TheLineLayout title={c.metaTitle} description={c.metaDescription} active="lab">
+    <TheLineLayout
+      title={c.metaTitle}
+      description={c.metaDescription}
+      active="lab"
+      alternatePaths={{ en: "/tools/round-robin", vi: "/vi/tools/round-robin" }}
+    >
+      <HreflangTags enPath="/tools/round-robin" viPath="/vi/tools/round-robin" />
       <SoftwareApplicationSchema name={c.h1} description={c.metaDescription} />
       <FAQSchema items={c.faq.map(([question, answer]) => ({ question, answer }))} />
       <div className="tl-shell">
         <nav className="tl-breadcrumb">
-          <Link to="/">Home</Link>
+          <Link to={vi ? "/vi" : "/"}>{vi ? "Trang chủ" : "Home"}</Link>
           <span className="sep">/</span>
-          <Link to="/tools">Bracket Lab</Link>
+          <Link to={vi ? "/vi/tools" : "/tools"}>{vi ? "Công cụ" : "Bracket Lab"}</Link>
           <span className="sep">/</span>
-          <span className="current">Round Robin Generator</span>
+          <span className="current">{vi ? "Tạo lịch vòng tròn pickleball" : "Round Robin Generator"}</span>
         </nav>
 
         <header className="tl-page-head">
@@ -50,10 +61,10 @@ export default function RoundRobin() {
           <p>{c.lead}</p>
           <div style={{ display: "flex", gap: 10, marginTop: 28, flexWrap: "wrap" }}>
             <Button asChild variant="tl-primary">
-              <Link to="/tools/quick-tables">{c.ctaPrimary} →</Link>
+              <Link to={vi ? "/vi/tools/quick-tables" : "/tools/quick-tables"}>{c.ctaPrimary} →</Link>
             </Button>
             <Button asChild variant="outline">
-              <Link to="/tools/create-by-chat">{c.ctaSecondary}</Link>
+              <Link to={vi ? "/vi/tools/tao-giai-bang-chat" : "/tools/create-by-chat"}>{c.ctaSecondary}</Link>
             </Button>
           </div>
         </header>
@@ -168,7 +179,7 @@ export default function RoundRobin() {
             ))}
           </ul>
           <p style={{ marginTop: 24 }}>
-            <Link to="/tools">{c.backLabel}</Link>
+            <Link to={vi ? "/vi/tools" : "/tools"}>{c.backLabel}</Link>
           </p>
         </section>
       </div>

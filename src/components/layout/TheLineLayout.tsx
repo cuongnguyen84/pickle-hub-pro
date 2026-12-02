@@ -25,6 +25,8 @@ export interface TheLineLayoutProps {
   /** Optional — production homepage is indexed; pass true for noindex routes. */
   noindex?: boolean;
   active?: Active;
+  /** Exact twin path per language for pages with different slugs - overrides prefix logic. */
+  alternatePaths?: { en?: string; vi?: string };
   children: ReactNode;
 }
 
@@ -79,7 +81,7 @@ const sectionRootFor = (pathname: string): string => {
   return isVi ? `/vi${root}` : root;
 };
 
-export const TheLineLayout = ({ title, exactTitle, description, noindex = false, active, children }: TheLineLayoutProps) => {
+export const TheLineLayout = ({ title, exactTitle, description, noindex = false, active, alternatePaths, children }: TheLineLayoutProps) => {
   const navigate = useNavigate();
   const location = useLocation();
   usePresenceHeartbeat();
@@ -185,6 +187,11 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
       return;
     }
     setLanguage(next);
+    const twin = alternatePaths?.[next];
+    if (twin) {
+      if (twin !== cur) navigate(twin + location.search + location.hash);
+      return;
+    }
     if (!hasViTwin(cur)) return; // no localized twin - keep URL, flip state only
     // EN-canonical form of the current path (strip the "/vi" prefix).
     let en = cur === "/vi" || cur === "/vi/"

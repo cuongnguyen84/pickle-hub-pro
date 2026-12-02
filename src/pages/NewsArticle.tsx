@@ -108,11 +108,18 @@ const NewsArticle = ({ language }: Props) => {
     { name: article.title, url: canonicalUrl },
   ];
 
+  const alternatePaths = siblingSlug
+    ? language === "en"
+      ? { vi: `/vi/news/${siblingSlug}` }
+      : { en: `/news/${siblingSlug}` }
+    : undefined;
+
   return (
     <TheLineLayout
       title={article.title}
       description={article.summary}
       active="news"
+      alternatePaths={alternatePaths}
     >
       <DynamicMeta
         title={`${article.title} | ThePickleHub`}
