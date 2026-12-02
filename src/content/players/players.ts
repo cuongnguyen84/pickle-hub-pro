@@ -937,6 +937,10 @@ export const ANNA_BRIGHT: PlayerProfile = {
       {
         "q": "Anna Bright có nền tảng gì trước khi thi đấu pickleball chuyên nghiệp?",
         "a": "Anna Bright thi đấu tennis varsity tại UC Berkeley và đạt thứ hạng cao nhất trong sự nghiệp là No. 13 trên bảng xếp hạng đại học toàn quốc. Cô cũng từng làm quản lý khách hàng tại DUPR trước khi chuyển sang thi đấu chuyên nghiệp vào năm 2022."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Anna Bright là gì?",
+        "a": "Giải đấu tiếp theo của Anna Bright là PJ Tokyo Challenger, diễn ra từ ngày 7 đến ngày 9 tháng 12 năm 2026 tại Tokyo. Đây sẽ là giải đấu đầu tiên của cô tại Nhật Bản."
       }
     ]
   },
@@ -1079,6 +1083,10 @@ export const GABRIEL_TARDIO: PlayerProfile = {
       {
         "q": "Gabriel Tardio thi đấu đôi nam cùng ai?",
         "a": "Gabriel Tardio thi đấu đôi nam cùng Ben Johns. Họ đã cùng nhau giành chức vô địch đôi nam PPA Masters năm 2025 và lọt vào trận chung kết Hong Kong Slam năm 2026."
+      },
+      {
+        "q": "Gabriel Tardio chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Gabriel Tardio chuyển sang thi đấu chuyên nghiệp vào năm 2022."
       }
     ]
   },
@@ -1132,7 +1140,7 @@ export const FEDERICO_STAKSRUD: PlayerProfile = {
       "description": "Federico Staksrud's profile, WPR ranking, DUPR ratings and results, including his 2026 Hong Kong Slam doubles title and 2025 PPA Masters singles title."
     },
     "vi": {
-      "title": "Federico Staksrud - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "title": "Federico Staksrud - Hồ sơ, thứ hạng và tin tức",
       "description": "Hồ sơ của Federico Staksrud, thứ hạng WPR, điểm DUPR và kết quả thi đấu, bao gồm chức vô địch đôi Hong Kong Slam 2026 và chức vô địch đơn PPA Masters 2025."
     }
   },
@@ -1222,6 +1230,10 @@ export const FEDERICO_STAKSRUD: PlayerProfile = {
       {
         "q": "Danh hiệu lớn nhất gần đây của Federico Staksrud là gì?",
         "a": "Danh hiệu lớn nhất gần đây của anh là chức vô địch đôi nam Hong Kong Slam 2026 cùng Hayden Patriquin. Anh cũng giành chức vô địch đơn nam PPA Masters 2025."
+      },
+      {
+        "q": "Trước khi chơi pickleball, Federico Staksrud có nền tảng như thế nào?",
+        "a": "Staksrud từng thi đấu quần vợt ở bậc đại học tại Đại học New Orleans và Đại học Tennessee Wesleyan, cũng như từng làm huấn luyện viên quần vợt. Anh lấy bằng thạc sĩ ngành Hệ thống thông tin tại Đại học Florida Gulf Coast và làm việc tại một công ty phần mềm trước khi chuyển sang chơi pickleball toàn thời gian vào năm 2021."
       }
     ]
   },
@@ -1270,7 +1282,7 @@ export const HUNTER_JOHNSON: PlayerProfile = {
       "description": "Explore Hunter Johnson's pickleball profile, WPR No. 13 ranking, DUPR ratings, tennis background and 2026 Daytona Beach Open men's singles title."
     },
     "vi": {
-      "title": "Hunter Johnson - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "title": "Hunter Johnson - Hồ sơ, thứ hạng và tin tức",
       "description": "Khám phá hồ sơ pickleball của Hunter Johnson, vị trí số 13 trên bảng xếp hạng WPR, điểm DUPR, nền tảng quần vợt và chức vô địch đơn nam Daytona Beach Open 2026."
     }
   },
@@ -1349,6 +1361,10 @@ export const HUNTER_JOHNSON: PlayerProfile = {
       {
         "q": "Hunter Johnson có nền tảng quần vợt như thế nào?",
         "a": "Hunter Johnson thi đấu quần vợt ở Division I tại SMU cùng người anh em sinh đôi Yates. Sau đó, anh giành 14 danh hiệu chuyên nghiệp trên hệ thống quần vợt chuyên nghiệp và đạt thứ hạng đôi ATP cao nhất trong sự nghiệp là vị trí số 198."
+      },
+      {
+        "q": "Danh hiệu mới nhất của Hunter Johnson là gì?",
+        "a": "Danh hiệu mới nhất của Hunter Johnson là chức vô địch đơn nam tại Daytona Beach Open 2026. Anh đánh bại Federico Staksrud trong trận chung kết vào tháng 11 năm 2026."
       }
     ]
   },
@@ -1397,7 +1413,7 @@ export const CHRIS_HAWORTH: PlayerProfile = {
       "description": "Explore Christopher Haworth's pickleball profile, including his WPR ranking, DUPR singles rating, career milestones and 2024 Orange County Cup title."
     },
     "vi": {
-      "title": "Christopher Haworth - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "title": "Christopher Haworth - Hồ sơ, thứ hạng và tin tức",
       "description": "Khám phá hồ sơ pickleball của Christopher Haworth, bao gồm thứ hạng WPR, chỉ số DUPR nội dung đơn, các cột mốc sự nghiệp và danh hiệu Orange County Cup năm 2024."
     }
   },
@@ -1474,7 +1490,7 @@ export const CHRIS_HAWORTH: PlayerProfile = {
     "vi": [
       {
         "q": "Christopher Haworth đến từ đâu?",
-        "a": "Christopher Haworth đến từ Edmond, Oklahoma, United States."
+        "a": "Christopher Haworth đến từ Edmond, Oklahoma, Hoa Kỳ."
       },
       {
         "q": "Christopher Haworth xếp hạng bao nhiêu trên thế giới?",
@@ -1487,6 +1503,10 @@ export const CHRIS_HAWORTH: PlayerProfile = {
       {
         "q": "Christopher Haworth bắt đầu chơi pickleball khi nào?",
         "a": "Anh bắt đầu chơi pickleball vào năm 2022, chuyển sang thi đấu chuyên nghiệp vào năm 2023 và gia nhập PPA Tour vào năm 2025."
+      },
+      {
+        "q": "Danh hiệu lớn nhất của Christopher Haworth là gì?",
+        "a": "Danh hiệu lớn nhất của anh là huy chương vàng đơn nam tại Orange County Cup 2024 ở San Clemente."
       }
     ]
   },
@@ -1552,7 +1572,7 @@ export const PHUC_HUYNH: PlayerProfile = {
     ],
     "vi": [
       "Phúc Huỳnh là tay vợt pickleball của Thành phố Hồ Chí Minh, khép lại mùa giải D-Joy 2026 ở vị trí số 1 đơn nam với 3,625 điểm. Anh có điểm DUPR đơn là 6.070 và là gương mặt chủ lực của đoàn Thành phố Hồ Chí Minh tại Đại hội Thể thao toàn quốc 2026.",
-      "Bước vào tuần thi đấu Vietnam Masters với 2,025 điểm, anh giành quyền vào chung kết đơn nam Pro ngày 29 tháng 11 năm 2026. Ở bán kết, anh đánh bại Ammar Wazir với tỷ số 11-0, 4-11, 13-11, trước khi thua Ly Hoang Nam ở chung kết với tỷ số 11-2, 11-7. Thành tích Á quân mang về thêm 1,600 điểm, ấn định tổng điểm cuối mùa của anh là 3,625.",
+      "Bước vào tuần thi đấu Vietnam Masters với 2,025 điểm, anh giành quyền vào chung kết đơn nam Pro ngày 29 tháng 11 năm 2026. Ở bán kết, anh đánh bại Ammar Wazir với tỷ số 11-0, 4-11, 13-11, trước khi thua Lý Hoàng Nam ở chung kết với tỷ số 11-2, 11-7. Thành tích Á quân mang về thêm 1,600 điểm, ấn định tổng điểm cuối mùa của anh là 3,625.",
       "Tại Vietnam Masters, Phúc Huỳnh thi đấu đôi nam cùng Mackonner Dy. Tiếp theo, anh dẫn đầu đoàn Thành phố Hồ Chí Minh tham dự Đại hội Thể thao toàn quốc, diễn ra từ ngày 5 đến ngày 9 tháng 12 năm 2026 tại NSC The Global City."
     ]
   },
@@ -1576,7 +1596,7 @@ export const PHUC_HUYNH: PlayerProfile = {
       },
       "detail": {
         "en": "Beat Ammar Wazir in the semifinal, then lost the final to Ly Hoang Nam 11-2, 11-7 on November 29, 2026.",
-        "vi": "Đánh bại Ammar Wazir ở bán kết, sau đó thua Ly Hoang Nam ở chung kết với tỷ số 11-2, 11-7 ngày 29 tháng 11 năm 2026."
+        "vi": "Đánh bại Ammar Wazir ở bán kết, sau đó thua Lý Hoàng Nam ở chung kết với tỷ số 11-2, 11-7 ngày 29 tháng 11 năm 2026."
       }
     }
   ],
@@ -1618,7 +1638,7 @@ export const PHUC_HUYNH: PlayerProfile = {
       },
       {
         "q": "Phúc Huỳnh đạt kết quả gì tại Vietnam Masters?",
-        "a": "Anh giành ngôi Á quân đơn nam Pro sau khi thua Ly Hoang Nam với tỷ số 11-2, 11-7 ở chung kết ngày 29 tháng 11 năm 2026."
+        "a": "Anh giành ngôi Á quân đơn nam Pro sau khi thua Lý Hoàng Nam với tỷ số 11-2, 11-7 ở chung kết ngày 29 tháng 11 năm 2026."
       },
       {
         "q": "Giải đấu tiếp theo của Phúc Huỳnh là gì?",
@@ -1968,7 +1988,7 @@ export const JACK_WONG: PlayerProfile = {
     "vi": [
       "Jack Wong là một tay vợt pickleball chuyên nghiệp người Hong Kong có tên đầy đủ là Hong Kit Wong. Được ghi tên là Hong Kit Wong trong bảng xếp hạng thế giới PPA, anh đứng hạng 18 với 3,257.1 điểm trong bảng xếp hạng cập nhật ngày 25 tháng 11 năm 2026.",
       "Năm 2026, Wong lọt vào tứ kết đơn nam tại World Championships và Hong Kong Slam. Tại World Championships ở Dallas, anh thua Hunter Johnson với các tỷ số 11-3, 11-6. Tại Hong Kong Slam, anh dẫn trước Federico Staksrud trong ván quyết định trước khi để thua ván đó với tỷ số 12-10.",
-      "Wong trở lại thi đấu vào tháng 11 năm 2026 sau một vụ tai nạn xe hơi nghiêm trọng. Anh thi đấu cho Hong Kong Cannons tại MLP Asia. Ngày 26 tháng 11 năm 2026, tại Kuala Lumpur, anh giành lượt cuối của DreamBreaker trước Truong Vinh Hien, qua đó giúp Cannons ấn định chiến thắng 3-2 trước Viet Panthers."
+      "Wong trở lại thi đấu vào tháng 11 năm 2026 sau một vụ tai nạn xe hơi nghiêm trọng. Anh thi đấu cho Hong Kong Cannons tại MLP Asia. Ngày 26 tháng 11 năm 2026, tại Kuala Lumpur, anh giành chiến thắng ở lượt đấu cuối cùng của DreamBreaker trước Truong Vinh Hien, qua đó giúp Cannons ấn định chiến thắng 3-2 trước Viet Panthers."
     ]
   },
   "titles": [
@@ -2002,7 +2022,7 @@ export const JACK_WONG: PlayerProfile = {
       },
       "detail": {
         "en": "Won the final turn of the DreamBreaker against Truong Vinh Hien to seal the Cannons' 3-2 win over the Viet Panthers in Kuala Lumpur on November 26, 2026.",
-        "vi": "Giành lượt cuối của DreamBreaker trước Truong Vinh Hien để ấn định chiến thắng 3-2 của Cannons trước Viet Panthers tại Kuala Lumpur vào ngày 26 tháng 11 năm 2026."
+        "vi": "Giành chiến thắng ở lượt đấu cuối cùng của DreamBreaker trước Truong Vinh Hien để ấn định chiến thắng 3-2 của Cannons trước Viet Panthers tại Kuala Lumpur vào ngày 26 tháng 11 năm 2026."
       }
     }
   ],
@@ -2127,7 +2147,7 @@ export const ALIX_TRUONG: PlayerProfile = {
     "vi": [
       "Alix Truong là vận động viên pickleball chuyên nghiệp người Mỹ gốc Việt, chuyển sang thi đấu chuyên nghiệp vào năm 2022. Cô đã giành 23 huy chương trong sự nghiệp ở các nội dung open và pro. Trong bảng xếp hạng WPR ngày 25 tháng 11 năm 2026, cô xếp hạng No. 15 với 4,015 điểm. Điểm DUPR đôi của cô là 5.823.",
       "Năm 2026, Truong giành danh hiệu đôi nam nữ PPA Asia tại Kuala Lumpur cùng Tama Shimabukuro. Tại World Championships ở Dallas, cô được xếp hạt giống No. 7 ở nội dung đôi nữ cùng Jessie Irvine. Họ để thua Brooke Buckner và Kaitlyn Christian ở vòng 16 với tỷ số 6-11, 12-10, 11-6.",
-      "Truong hiện sống tại Florida và là em gái của Jonathan Truong. Cô dự kiến xuất hiện tại showcase IAM EXPERIENCE ở Manila vào ngày 9 tháng 12 năm 2026, cùng với Anna Leigh Waters và Tama Shimabukuro."
+      "Truong hiện sống tại Florida và là chị gái của Jonathan Truong. Cô dự kiến xuất hiện tại showcase IAM EXPERIENCE ở Manila vào ngày 9 tháng 12 năm 2026, cùng với Anna Leigh Waters và Tama Shimabukuro."
     ]
   },
   "titles": [
@@ -2184,7 +2204,7 @@ export const ALIX_TRUONG: PlayerProfile = {
       },
       {
         "q": "Alix Truong có xuất thân như thế nào?",
-        "a": "Alix Truong là vận động viên pickleball chuyên nghiệp người Mỹ gốc Việt, hiện sống tại Florida. Cô là em gái của Jonathan Truong."
+        "a": "Alix Truong là vận động viên pickleball chuyên nghiệp người Mỹ gốc Việt, hiện sống tại Florida. Cô là chị gái của Jonathan Truong."
       },
       {
         "q": "Có thể tìm tin tức và kết quả mới nhất của Alix Truong ở đâu?",
@@ -2882,7 +2902,7 @@ export const TAMA_SHIMABUKURO: PlayerProfile = {
       },
       {
         "q": "Tama Shimabukuro đến từ đâu?",
-        "a": "Shimabukuro đến từ Honolulu, Hawaii và đại diện cho United States. Anh từng chơi trượt ván và đã tự học pickleball trong một nhà để xe."
+        "a": "Shimabukuro đến từ Honolulu, Hawaii và đại diện cho Hoa Kỳ. Anh từng chơi trượt ván và đã tự học pickleball trong một nhà để xe."
       },
       {
         "q": "Người hâm mộ có thể theo dõi kết quả mới nhất của Tama Shimabukuro ở đâu?",
@@ -2955,7 +2975,7 @@ export const DAN_LINH_HUONG: PlayerProfile = {
     },
     "vi": {
       "title": "Đan Linh Hương - Hồ sơ, thứ hạng, danh hiệu và tin tức",
-      "description": "Dan Linh Huong có điểm DUPR đánh đơn là 5.059 và đã giành chức vô địch đôi nam nữ chuyên nghiệp tại NTV-Bia Sao Vang Cup năm 2026."
+      "description": "Đan Linh Hương có điểm DUPR đánh đơn là 5.059 và đã giành chức vô địch đôi nam nữ chuyên nghiệp tại NTV-Bia Sao Vang Cup năm 2026."
     }
   },
   "bio": {
@@ -2965,9 +2985,9 @@ export const DAN_LINH_HUONG: PlayerProfile = {
       "Huong is coached by Tran Dinh Dat, who accompanied her to the World Junior Championships in the United States for her second consecutive year at the event. On November 1, 2026, Bestmix awarded her a VND 250 million scholarship for her World Junior Championship trip."
     ],
     "vi": [
-      "Dan Linh Huong là một tay vợt pickleball trẻ người Việt Nam đến từ Da Nang. Trên bảng xếp hạng trẻ, cô có điểm DUPR là 5.059 ở nội dung đơn và 4.742 ở nội dung đôi. Năm 2025, cô cùng Tran Duc Khang giành huy chương bạc đôi nam nữ tại World Junior Championships ở Dallas, một tấm huy chương lịch sử cho pickleball trẻ Việt Nam.",
-      "Năm 2026, Huong giành chức vô địch đôi nam nữ chuyên nghiệp tại NTV-Bia Sao Vang Cup ở Vietnam và đoạt chức vô địch đơn nữ U14 tại Empire NextGen Series với thành tích bất bại. Cô cũng giành ba huy chương vàng và hai huy chương bạc tại VPC Future Stars và thi đấu cho đội Vietnam Junior tại World Cup ở Da Nang. Tại World Championships năm 2026, cô thua Sofia Sewing ở vòng 64 tay vợt nội dung đơn nữ.",
-      "Huong được huấn luyện bởi Tran Dinh Dat, người đã đồng hành cùng cô đến World Junior Championships tại United States trong năm thứ hai liên tiếp cô tham dự giải đấu này. Ngày 1 tháng 11 năm 2026, Bestmix trao cho cô suất học bổng trị giá 250 triệu VND cho chuyến tham dự World Junior Championship."
+      "Đan Linh Hương là một tay vợt pickleball trẻ người Việt Nam đến từ Đà Nẵng. Trên bảng xếp hạng trẻ, cô có điểm DUPR là 5.059 ở nội dung đơn và 4.742 ở nội dung đôi. Năm 2025, cô cùng Trần Đức Khang giành huy chương bạc đôi nam nữ tại World Junior Championships ở Dallas, một tấm huy chương lịch sử cho pickleball trẻ Việt Nam.",
+      "Năm 2026, Huong giành chức vô địch đôi nam nữ chuyên nghiệp tại NTV-Bia Sao Vang Cup ở Việt Nam và đoạt chức vô địch đơn nữ U14 tại Empire NextGen Series với thành tích bất bại. Cô cũng giành ba huy chương vàng và hai huy chương bạc tại VPC Future Stars và thi đấu cho đội Vietnam Junior tại World Cup ở Đà Nẵng. Tại World Championships năm 2026, cô thua Sofia Sewing ở vòng 64 tay vợt nội dung đơn nữ.",
+      "Huong được huấn luyện bởi Trần Đình Đạt, người đã đồng hành cùng cô đến World Junior Championships tại Hoa Kỳ trong năm thứ hai liên tiếp cô tham dự giải đấu này. Ngày 1 tháng 11 năm 2026, Bestmix trao cho cô suất học bổng trị giá 250 triệu VND cho chuyến tham dự World Junior Championship."
     ]
   },
   "titles": [
@@ -2979,7 +2999,7 @@ export const DAN_LINH_HUONG: PlayerProfile = {
       },
       "detail": {
         "en": "With Tran Duc Khang in Dallas - a historic silver medal for Vietnamese youth pickleball.",
-        "vi": "Cùng Tran Duc Khang tại Dallas - một tấm huy chương bạc lịch sử cho pickleball trẻ Việt Nam."
+        "vi": "Cùng Trần Đức Khang tại Dallas - một tấm huy chương bạc lịch sử cho pickleball trẻ Việt Nam."
       }
     },
     {
@@ -2990,7 +3010,7 @@ export const DAN_LINH_HUONG: PlayerProfile = {
       },
       "detail": {
         "en": "Won the professional mixed doubles title at the NTV-Bia Sao Vang Cup in Vietnam.",
-        "vi": "Giành chức vô địch đôi nam nữ chuyên nghiệp tại NTV-Bia Sao Vang Cup ở Vietnam."
+        "vi": "Giành chức vô địch đôi nam nữ chuyên nghiệp tại NTV-Bia Sao Vang Cup ở Việt Nam."
       }
     },
     {
@@ -3037,19 +3057,19 @@ export const DAN_LINH_HUONG: PlayerProfile = {
     ],
     "vi": [
       {
-        "q": "Điểm DUPR của Dan Linh Huong trên bảng xếp hạng trẻ là bao nhiêu?",
+        "q": "Điểm DUPR của Đan Linh Hương trên bảng xếp hạng trẻ là bao nhiêu?",
         "a": "Điểm DUPR của cô trên bảng xếp hạng trẻ là 5.059 ở nội dung đơn và 4.742 ở nội dung đôi."
       },
       {
-        "q": "Những danh hiệu và thành tích lớn nhất của Dan Linh Huong là gì?",
-        "a": "Cô đã giành tấm huy chương bạc đôi nam nữ lịch sử cùng Tran Duc Khang tại World Junior Championships năm 2025 ở Dallas. Năm 2026, cô giành chức vô địch đôi nam nữ chuyên nghiệp tại NTV-Bia Sao Vang Cup và chức vô địch đơn nữ U14 tại Empire NextGen Series."
+        "q": "Những danh hiệu và thành tích lớn nhất của Đan Linh Hương là gì?",
+        "a": "Cô đã giành tấm huy chương bạc đôi nam nữ lịch sử cùng Trần Đức Khang tại World Junior Championships năm 2025 ở Dallas. Năm 2026, cô giành chức vô địch đôi nam nữ chuyên nghiệp tại NTV-Bia Sao Vang Cup và chức vô địch đơn nữ U14 tại Empire NextGen Series."
       },
       {
-        "q": "Dan Linh Huong đến từ đâu và ai huấn luyện cô?",
-        "a": "Cô là một tay vợt trẻ người Việt Nam đến từ Da Nang và được huấn luyện bởi Tran Dinh Dat."
+        "q": "Đan Linh Hương đến từ đâu và ai huấn luyện cô?",
+        "a": "Cô là một tay vợt trẻ người Việt Nam đến từ Đà Nẵng và được huấn luyện bởi Trần Đình Đạt."
       },
       {
-        "q": "Có thể theo dõi các kết quả mới nhất của Dan Linh Huong ở đâu?",
+        "q": "Có thể theo dõi các kết quả mới nhất của Đan Linh Hương ở đâu?",
         "a": "Tin tức và kết quả mới nhất của cô được tổng hợp trên trang này và trên ThePickleHub."
       }
     ]
