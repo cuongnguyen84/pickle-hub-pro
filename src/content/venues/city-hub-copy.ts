@@ -410,7 +410,7 @@ export const CITY_HUB_COPY: Record<string, { vi: CityHubCopy; en: CityHubCopy }>
     ],
     },
     en: {
-    metaTitle: "Pickleball Courts in Ho Chi Minh City: List by District",
+    metaTitle: "Pickleball Courts in Ho Chi Minh City",
     metaDescription: "List of pickleball courts in Ho Chi Minh City by district, including Thu Duc City: court counts per area, featured courts and links to each court's detail page",
     intro: [
       "Ho Chi Minh City (Saigon) currently has 174 pickleball courts recorded on ThePickleHub (active courts only), spread across the districts, Thu Duc City and the suburban districts in the overview table right below. Courts are most concentrated in Thu Duc City (74 courts), followed by District 7 (18 courts), District 12 (11 courts) and District 8 (8 courts). Every court on this page has its own detail page with its address, contact information and verified details, so you can check carefully before deciding where to play.",

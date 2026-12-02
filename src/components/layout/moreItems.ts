@@ -35,7 +35,7 @@ export const MORE_ITEMS: NavLeaf[] = (() => {
  *  không ô nào sáng và thanh dưới trông như đang hỏng. */
 export const isMorePath = (pathname: string): boolean =>
   MORE_ITEMS.some((leaf) => {
-    const vi = `/vi${leaf.to}`;
+    const vi = leaf.toVi ?? `/vi${leaf.to}`;
     return (
       pathname === leaf.to ||
       pathname === vi ||

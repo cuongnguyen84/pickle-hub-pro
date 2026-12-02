@@ -6,6 +6,10 @@ import fs from "fs";
 import path from "path";
 import { VitePWA } from "vite-plugin-pwa";
 import { visualizer } from "rollup-plugin-visualizer";
+// Plain JS so the vitest script can import it without a TS project.
+// The transform is lossless — scripts/pack-dupr-rankings.test.mjs asserts that.
+// @ts-expect-error no declaration file for the .mjs helper
+import { packDuprRankingsSource } from "./scripts/pack-dupr-rankings.mjs";
 
 // Unique-per-build token appended to the ENTRY chunk filename only.
 // ----------------------------------------------------------------------------
@@ -77,6 +81,90 @@ return ({
   },
   plugins: [
     react(),
+    // Zod 4 classic hard-imports the JSON Schema emitter (toJSONSchema /
+    // fromJSONSchema / per-type processors) onto every schema. Nothing in
+    // this app calls it — parse, safeParse and zodResolver never touch it —
+    // and Rollup cannot tree-shake it because the methods live on the
+    // prototype. The 2026-11-20 budget note recorded that cost at ~12 KB gz.
+    // Replace those modules with empty stand-ins so the emitter leaves the
+    // client bundle. Introspection getters (minLength, minValue, …) are not
+    // read anywhere in src; calling z.toJSONSchema() throws.
+    {
+      name: "strip-unused-zod-json-schema",
+      enforce: "pre",
+      resolveId(source: string, importer: string | undefined) {
+        if (!importer || !importer.includes(`${path.sep}zod${path.sep}`)) return null;
+        const base = path.basename(source.split("?")[0]);
+        if (
+          base === "to-json-schema.js" ||
+          base === "json-schema-processors.js" ||
+          base === "json-schema-generator.js" ||
+          base === "from-json-schema.js"
+        ) {
+          return `\0zod-json-schema-stub:${base}`;
+        }
+        return null;
+      },
+      load(id: string) {
+        if (!id.startsWith("\0zod-json-schema-stub:")) return null;
+        const base = id.slice("\0zod-json-schema-stub:".length);
+        if (base === "to-json-schema.js") {
+          return [
+            "const unused = () => { throw new Error('zod JSON Schema emission is not shipped in the client bundle'); };",
+            "export function initializeContext() { return {}; }",
+            "export function handleUnrepresentable() {}",
+            "export function processSchema() { return {}; }",
+            "export { processSchema as process };",
+            "export function extractDefs() {}",
+            "export function finalize() {}",
+            "export const createToJSONSchemaMethod = () => unused;",
+            "export const createStandardJSONSchemaMethod = () => unused;",
+          ].join("\n");
+        }
+        if (base === "json-schema-processors.js") {
+          const processors = [
+            "stringProcessor", "numberProcessor", "booleanProcessor", "bigintProcessor",
+            "symbolProcessor", "nullProcessor", "undefinedProcessor", "voidProcessor",
+            "neverProcessor", "anyProcessor", "unknownProcessor", "dateProcessor",
+            "enumProcessor", "literalProcessor", "nanProcessor", "templateLiteralProcessor",
+            "fileProcessor", "successProcessor", "customProcessor", "functionProcessor",
+            "transformProcessor", "mapProcessor", "setProcessor", "arrayProcessor",
+            "objectProcessor", "unionProcessor", "intersectionProcessor", "tupleProcessor",
+            "recordProcessor", "nullableProcessor", "nonoptionalProcessor", "defaultProcessor",
+            "prefaultProcessor", "catchProcessor", "pipeProcessor", "readonlyProcessor",
+            "promiseProcessor", "optionalProcessor", "lazyProcessor",
+          ];
+          return [
+            ...processors.map((name) => `export const ${name} = () => {};`),
+            // minLength / minValue getters call this. Nothing in src reads
+            // them. An empty aggregate does not throw, and it does not
+            // reproduce check bounds — do not start reading those getters.
+            "export function aggregateChecks() { return {}; }",
+            "export function toJSONSchema() { throw new Error('zod toJSONSchema is not shipped in the client bundle'); }",
+            "export const allProcessors = {};",
+          ].join("\n");
+        }
+        if (base === "json-schema-generator.js") {
+          return "export class JSONSchemaGenerator { constructor() { throw new Error('zod JSONSchemaGenerator is not shipped in the client bundle'); } }\n";
+        }
+        return "export function fromJSONSchema() { throw new Error('zod fromJSONSchema is not shipped in the client bundle'); }\n";
+      },
+    },
+    // DUPR snapshot is 700 rows of {rank,name,age,rating}. Rank is the
+    // 1-based index, so the client chunk ships [name, age, rating] tuples
+    // and rebuilds the same objects at module init. Source file stays the
+    // pretty snapshot parse-dupr.py writes; only the production bundle changes.
+    {
+      name: "pack-dupr-rankings",
+      apply: "build",
+      enforce: "pre",
+      transform(code: string, id: string) {
+        if (!id.replace(/\\/g, "/").endsWith("/src/content/dupr-rankings.ts")) return null;
+        const packed = packDuprRankingsSource(code);
+        if (!packed) this.error("pack-dupr-rankings: DUPR_RANKINGS object not found");
+        return packed;
+      },
+    },
     {
       name: "guard-public-ide-metadata",
       apply: "build",

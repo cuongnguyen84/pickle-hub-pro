@@ -14,12 +14,14 @@
 export type Active =
   | "live" | "tournaments" | "lab" | "rankings" | "feed" | "stories" | "stats"
   | "home" | "events" | "clubs" | "social" | "venues" | "players" | "news"
-  | "tools" | "blog" | "videos" | "search" | "shop";
+  | "tools" | "blog" | "videos" | "search" | "shop" | "pro-players";
 
 export interface NavLeaf {
   label: string;
   labelVi?: string;
   to: string;
+  // Full Vietnamese path for routes whose VI twin is not just the /vi prefix of to.
+  toVi?: string;
   key: Active;
 }
 
@@ -59,6 +61,8 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "Shop", labelVi: "Chợ", to: "/shop", key: "shop" },
   { label: "Bracket Lab", labelVi: "Công cụ", to: "/tools", key: "lab" },
   { label: "Rankings", labelVi: "Xếp hạng", to: "/rankings", key: "rankings" },
+  // Player-profiles hub has a different VI segment - players <-> van-dong-vien.
+  { label: "Players", labelVi: "Vận động viên", to: "/players", toVi: "/vi/van-dong-vien", key: "pro-players" },
   { label: "Feed", labelVi: "Bảng tin", to: "/feed", key: "feed" },
   { label: "Stories", labelVi: "Bài viết", to: "/blog", key: "stories" },
 ];

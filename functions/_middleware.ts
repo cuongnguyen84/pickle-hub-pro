@@ -31,6 +31,7 @@ import {
   renderOrgDetail,
   renderQuickTable, renderTeamMatch, renderDoublesElimination, renderFlexTournament,
   renderTools, renderToolPage, renderToolNewPage, renderCreateByChatPage, renderRoundRobinPage,
+  renderPlayersHub, renderPlayerProfile,
   renderBlogPost, renderBlog,
   renderViBlogPost, renderViBlogIndex,
   renderLivestreamList, renderRankings, renderPpaRankings, renderPrivacy, renderTerms, renderAdvertise,
@@ -1815,6 +1816,19 @@ async function routeAndRender(pathname: string, env: Env, siteUrl: string, accep
   if (path === "/tools") return renderTools(siteUrl, rawPath, lang);
   if (path.startsWith("/tools/") && isKnownSpaPath(path)) {
     return renderTools(siteUrl, rawPath, lang);
+  }
+
+  // Pro player profiles (SEO expansion round 2 trial, 2026-12-01) - hub
+  // EN /players + VI /vi/van-dong-vien (lang prefix already stripped);
+  // profile pages render only for slugs with a verified live profile,
+  // other slugs fall through (SPA serves a coming-soon state to humans).
+  if (path === "/players" || path === "/van-dong-vien") {
+    return renderPlayersHub(siteUrl, rawPath, lang);
+  }
+  match = path.match(/^\/(?:players|van-dong-vien)\/([^/]+)$/);
+  if (match) {
+    const rendered = await renderPlayerProfile(supabase, siteUrl, rawPath, lang, match[1]);
+    if (rendered) return rendered;
   }
 
   // Blog post

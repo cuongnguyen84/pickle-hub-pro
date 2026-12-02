@@ -64,7 +64,17 @@ struct FeedView: View {
         case .failed(let message) where model.items.isEmpty:
             errorState(message)
         default:
-            LazyVStack(spacing: 14) {
+            // A plain VStack, deliberately NOT a LazyVStack: lazy stacks
+            // estimate row heights before measuring, and on a row several
+            // screens tall (a long community post - the only card kind
+            // whose text is not line-limited) the estimate error lands on
+            // the row's bottom edge, where the engagement bar sits, and
+            // taps there are routed to the next row instead (real-device
+            // reports 29/11 + 01/12; the 29/11 fix only shrank the embed
+            // card's tap area, masking the symptom). Exact measurement
+            // costs more up-front view creation; pagination therefore
+            // hangs off the bottom sentinel below, not per-row tasks.
+            VStack(spacing: 14) {
                 ForEach(model.items) { item in
                     FeedTimelineRow(
                         item: item,
@@ -72,8 +82,12 @@ struct FeedView: View {
                         isSignedIn: model.isSignedIn,
                         currentUserID: model.currentUserID
                     ) { openURL = IdentifiedURL(url: $0) }
-                        .task { await model.loadMoreIfNeeded(currentItem: item) }
                         .onAppear { model.markViewed(item) }
+                }
+                if !model.reachedEnd, !model.items.isEmpty {
+                    Color.clear
+                        .frame(height: 1)
+                        .onAppear { Task { await model.loadMoreFromSentinel() } }
                 }
                 if model.isLoadingMore {
                     ProgressView().tint(TLColor.accentText).padding(.vertical, 16)

@@ -102,7 +102,7 @@ export function MoreSheet({
               return (
                 <Link
                   key={item.to}
-                  to={language === "vi" && item.to !== "/" ? `/vi${item.to}` : item.to}
+                  to={language === "vi" ? (item.toVi ?? (item.to !== "/" ? `/vi${item.to}` : item.to)) : item.to}
                   onClick={() => onOpenChange(false)}
                   style={{
                     display: "flex",

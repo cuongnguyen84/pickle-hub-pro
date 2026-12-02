@@ -14,7 +14,7 @@ import { UnifiedNotificationBell } from "@/components/social/notifications";
 import { ConnectDuprBanner } from "@/components/dupr/ConnectDuprBanner";
 import { HeaderDuprBadge } from "@/components/dupr/HeaderDuprBadge";
 import { supabase } from "@/integrations/supabase/client";
-import { NAV_ITEMS, type Active } from "./navItems";
+import { NAV_ITEMS, type Active, type NavLeaf } from "./navItems";
 import { editorialHomeHref } from "@/lib/home-feed-redirect";
 import "@/styles/the-line.css";
 
@@ -25,6 +25,8 @@ export interface TheLineLayoutProps {
   /** Optional — production homepage is indexed; pass true for noindex routes. */
   noindex?: boolean;
   active?: Active;
+  /** Exact twin path per language for pages with different slugs - overrides prefix logic. */
+  alternatePaths?: { en?: string; vi?: string };
   children: ReactNode;
 }
 
@@ -51,6 +53,9 @@ const STORAGE_KEY = "tl-theme-mode";
 const localizedPath = (path: string, language: "vi" | "en"): string =>
   language === "vi" ? `/vi${path}` : path;
 
+const navPath = (leaf: NavLeaf, language: "vi" | "en"): string =>
+  language === "vi" && leaf.toVi ? leaf.toVi : localizedPath(leaf.to, language);
+
 /**
  * UX-08 — deep-link back fallback. A fresh tab landing directly on a
  * detail page (history.length <= 1) has nothing to pop, so the back
@@ -76,7 +81,7 @@ const sectionRootFor = (pathname: string): string => {
   return isVi ? `/vi${root}` : root;
 };
 
-export const TheLineLayout = ({ title, exactTitle, description, noindex = false, active, children }: TheLineLayoutProps) => {
+export const TheLineLayout = ({ title, exactTitle, description, noindex = false, active, alternatePaths, children }: TheLineLayoutProps) => {
   const navigate = useNavigate();
   const location = useLocation();
   usePresenceHeartbeat();
@@ -151,6 +156,9 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
     "rankings", "live", "social", "su-kien",
     "u", "org", "account", "notifications", "thong-bao",
     "dang-ky", "khoi-phuc-dang-ky", "search",
+    // 2026-12-01: the pro-player cluster (/players <-> /vi/van-dong-vien)
+    // has real EN/VI route twins, so the toggle must navigate there too.
+    "players", "van-dong-vien",
     // NOTE: "livestream" is intentionally NOT whitelisted. /livestream and
     // /livestream/:id are legacy 301 redirects to /live and /live/:id (App.tsx)
     // and have NO /vi/livestream* route. Prepending /vi here sent the toggle to
@@ -171,22 +179,40 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
     return VI_ENABLED_FIRST_SEGMENTS.has(seg);
   };
   const switchLanguage = (next: "en" | "vi") => {
-    if (next === language) return;
-    setLanguage(next);
     const cur = location.pathname;
-    if (!hasViTwin(cur)) return; // no localized twin → keep URL, flip state only
-    let target = cur;
-    if (next === "vi") {
-      if (!cur.startsWith("/vi/") && cur !== "/vi") {
-        target = cur === "/" ? "/vi" : `/vi${cur}`;
-      }
-    } else {
-      if (cur === "/vi" || cur === "/vi/") {
-        target = "/";
-      } else if (cur.startsWith("/vi/")) {
-        target = cur.slice(3); // "/vi/news" → "/news"
-      }
+    // Stored state can lag the route - comparing against it made the first click a silent no-op.
+    const routeLang = cur === "/vi" || cur.startsWith("/vi/") ? "vi" : "en";
+    if (next === routeLang) {
+      if (next !== language) setLanguage(next);
+      return;
     }
+    setLanguage(next);
+    const twin = alternatePaths?.[next];
+    if (twin) {
+      if (twin !== cur) navigate(twin + location.search + location.hash);
+      return;
+    }
+    if (!hasViTwin(cur)) return; // no localized twin - keep URL, flip state only
+    // EN-canonical form of the current path (strip the "/vi" prefix).
+    let en = cur === "/vi" || cur === "/vi/"
+      ? "/"
+      : cur.startsWith("/vi/")
+        ? cur.slice(3)
+        : cur;
+
+    // 2026-12-01: one route pair changes its first segment with the
+    // language instead of only the "/vi" prefix - the pro-player cluster
+    // is "/players" in EN and "/van-dong-vien" in VI. Translate the
+    // segment so the toggle lands on the real twin route.
+    if (next === "vi") {
+      en = en.replace(/^\/players(?=\/|$)/, "/van-dong-vien");
+    } else {
+      en = en.replace(/^\/van-dong-vien(?=\/|$)/, "/players");
+    }
+
+    const target = next === "vi"
+      ? en === "/" ? "/vi" : `/vi${en}`
+      : en;
     if (target !== cur) navigate(target + location.search + location.hash);
   };
   // gives us auth.users only. Defaults to undefined while loading; the
@@ -526,7 +552,7 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
               return (
                 <Link
                   key={item.key}
-                  to={localizedPath(item.to, language)}
+                  to={navPath(item, language)}
                   className={active === item.key ? "active" : ""}
                 >
                   {label}
@@ -572,7 +598,7 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
                       <Link
                         key={child.key}
                         role="menuitem"
-                        to={localizedPath(child.to, language)}
+                        to={navPath(child, language)}
                         className={active === child.key ? "active" : ""}
                         onClick={() => setOpenNavKey(null)}
                       >
@@ -898,7 +924,7 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
                   return (
                     <Link
                       key={item.key}
-                      to={localizedPath(item.to, language)}
+                      to={navPath(item, language)}
                       onClick={() => setMenuOpen(false)}
                       className={active === item.key ? "active" : ""}
                     >
@@ -917,7 +943,7 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
                     {item.children.map((child) => (
                       <Link
                         key={child.key}
-                        to={localizedPath(child.to, language)}
+                        to={navPath(child, language)}
                         onClick={() => setMenuOpen(false)}
                         className={active === child.key ? "active tl-drawer-nav-child" : "tl-drawer-nav-child"}
                       >
@@ -1075,6 +1101,7 @@ export const TheLineLayout = ({ title, exactTitle, description, noindex = false,
               <ul>
                 <li><Link to={language === "vi" ? "/vi/blog" : "/blog"}>{language === "vi" ? "Bài viết" : "Stories"}</Link></li>
                 <li><Link to={localizedPath("/news", language)}>{language === "vi" ? "Tin tức" : "News"}</Link></li>
+                <li><Link to={language === "vi" ? "/vi/van-dong-vien" : "/players"}>{language === "vi" ? "Hồ sơ vận động viên" : "Player profiles"}</Link></li>
               </ul>
             </div>
             {/* Chân trang là chỗ người mua đến sau khi cuộn hết một trang sản
