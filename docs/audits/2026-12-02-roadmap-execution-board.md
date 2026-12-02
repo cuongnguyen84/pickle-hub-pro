@@ -73,3 +73,7 @@ Task split and the local recovery subtask are complete. The overall roadmap rema
 Fresh read-only product snapshot succeeded for the previous 30 full Vietnam calendar days. QuickTable: 32 tables / 21 creators / 6 scored / 1 completed; two creators had prior tables. This is not intent classification or 30-day retention. Social Events had no new registration sample in the window; all 27 legacy publication timestamps remain unknown. Current reports are under 2026-12-02-product-evidence/. T11 remains open for GA4 delivery/dedupe/PII reconciliation.
 
 T12 scoped save/claim module review and 19/19 targeted tests passed; no demonstrated defect justified a refactor. See scoring-payment-boundaries report. Authenticated UI/payment settlement acceptance remains separate.
+
+## Catalog inventory gate
+
+Fresh public-catalog comparison was executed read-only against production and staging. Production ledger equality does not establish catalog equality. Raw production catalog difference count: 2,822; staging: 3,388. These are object-level inventory differences, not vulnerability counts. Triage ignoring ACL grantor identity is recorded separately; structural, owner, policy, grant-option and effective-role behavior still need review. Do not fix these wholesale from counts. See public-catalog-comparison and catalog-grantor-triage reports. T02/DB-1 remains OPEN.
