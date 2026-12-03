@@ -20,11 +20,11 @@ export default function ProPlayerCountry({
   code,
   lang = "en",
 }: {
-  code: "us" | "vn";
+  code: "us" | "vn" | "au";
   lang?: "en" | "vi";
 }) {
   const c = PLAYERS_HUB_COPY;
-  const page = PLAYERS_COUNTRY_PAGES[code === "us" ? "united-states" : "vietnam"];
+  const page = Object.values(PLAYERS_COUNTRY_PAGES).find((p) => p.code === code)!;
   const hubPath = lang === "vi" ? "/vi/van-dong-vien" : "/players";
   const countryName =
     c.countryNames[code as keyof typeof c.countryNames]?.[lang] ?? code.toUpperCase();
