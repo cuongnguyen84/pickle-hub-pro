@@ -19361,6 +19361,1592 @@ export interface PlayerIndexEntry {
   hasVi: boolean;
 }
 
+export const GENIE_EROKHINA: PlayerProfile = {
+  "slug": "genie-erokhina",
+  "name": "Genie Erokhina",
+  "hasVi": true,
+  "country": {
+    "en": "",
+    "vi": ""
+  },
+  "countryCode": "",
+  "tourLabel": "PPA Tour",
+  "dupr": {
+    "singles": "5.015",
+    "doubles": "5.706",
+    "note": {
+      "en": "From her DUPR-powered pickleball.com record, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2022,
+  "heightCm": 182,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Aliso Viejo, California",
+    "vi": "Aliso Viejo, California"
+  },
+  "born": {
+    "en": "Moscow, Russia",
+    "vi": "Moscow, Nga"
+  },
+  "meta": {
+    "en": {
+      "title": "Genie Erokhina | ThePickleHub",
+      "description": "Explore Genie Erokhina's pickleball profile, from her Moscow tennis roots to the 2026 Newport Beach PPA Challenger title and PPA Finals silver on the PPA Tour."
+    },
+    "vi": {
+      "title": "Genie Erokhina | ThePickleHub",
+      "description": "Khám phá hồ sơ pickleball của Genie Erokhina, từ nền tảng quần vợt tại Moscow đến chức vô địch Newport Beach PPA Challenger 2026 và huy chương bạc PPA Finals trên PPA Tour."
+    }
+  },
+  "bio": {
+    "en": [
+      "Genie Erokhina is a professional pickleball player who grew up in Moscow, Russia, and is now based in Aliso Viejo, California. A former tennis player, she turned professional in 2022 and has built her career mainly in women's doubles.",
+      "Erokhina's breakthrough came in 2026. She won the women's doubles title at the Newport Beach PPA Challenger with Lingwei Kong in April, then reached two more finals during PPA Finals week in May, taking silver at the PPA Finals and at the PPA 500 played the same week, both with Kong.",
+      "She also reached the women's doubles semifinals at the 2026 Mesa Cup with Judit Castillo, finishing fourth, and played the 2026 MLP season with the Bay Area Breakers. Her DUPR ratings are 5.706 in doubles and 5.015 in singles."
+    ],
+    "vi": [
+      "Genie Erokhina là vận động viên pickleball chuyên nghiệp lớn lên tại Moscow, Nga, và hiện sinh sống tại Aliso Viejo, California. Từng là tay vợt quần vợt, cô chuyển sang thi đấu chuyên nghiệp vào năm 2022 và xây dựng sự nghiệp chủ yếu ở nội dung đôi nữ.",
+      "Bước đột phá của Erokhina đến vào năm 2026. Cô vô địch đôi nữ tại Newport Beach PPA Challenger cùng Lingwei Kong vào tháng 4, rồi vào thêm hai trận chung kết trong tuần lễ PPA Finals vào tháng 5, giành huy chương bạc tại PPA Finals và tại giải PPA 500 diễn ra cùng tuần, đều cùng Kong.",
+      "Cô cũng vào bán kết đôi nữ tại Mesa Cup 2026 cùng Judit Castillo và xếp hạng 4, đồng thời thi đấu mùa giải MLP 2026 cho Bay Area Breakers. Điểm DUPR của cô là 5.706 ở nội dung đôi và 5.015 ở nội dung đơn."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2022,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Began her professional career in 2022 after switching from tennis.",
+        "vi": "Bắt đầu sự nghiệp thi đấu chuyên nghiệp vào năm 2022 sau khi chuyển từ quần vợt sang."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Newport Beach PPA Challenger - Women's Doubles Champion",
+        "vi": "Newport Beach PPA Challenger - Vô địch đôi nữ"
+      },
+      "detail": {
+        "en": "Won the women's doubles title with Lingwei Kong in April 2026.",
+        "vi": "Vô địch đôi nữ cùng Lingwei Kong vào tháng 4 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Finals - Women's Doubles Silver",
+        "vi": "PPA Finals - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Finished runner-up with Lingwei Kong at the PPA Finals in May 2026.",
+        "vi": "Giành vị trí á quân cùng Lingwei Kong tại PPA Finals vào tháng 5 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA 500 (PPA Finals week) - Women's Doubles Silver",
+        "vi": "PPA 500 (tuần lễ PPA Finals) - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Finished runner-up with Lingwei Kong at the PPA 500 held during PPA Finals week in May 2026.",
+        "vi": "Giành vị trí á quân cùng Lingwei Kong tại giải PPA 500 diễn ra trong tuần lễ PPA Finals vào tháng 5 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Genie Erokhina?",
+        "a": "Genie Erokhina is a professional pickleball player based in Aliso Viejo, California. Born and raised in Moscow, she switched from tennis and turned professional in 2022."
+      },
+      {
+        "q": "What are Genie Erokhina's best results?",
+        "a": "Her best results came in 2026: the women's doubles title at the Newport Beach PPA Challenger with Lingwei Kong, silver medals at the PPA Finals and the PPA 500 during Finals week, and a fourth-place finish at the Mesa Cup with Judit Castillo."
+      },
+      {
+        "q": "When did Genie Erokhina turn professional?",
+        "a": "She turned professional in 2022."
+      },
+      {
+        "q": "Which MLP team does Genie Erokhina play for?",
+        "a": "She played the 2026 MLP season with the Bay Area Breakers."
+      },
+      {
+        "q": "What are Genie Erokhina's DUPR ratings?",
+        "a": "Her DUPR ratings are 5.706 in doubles and 5.015 in singles, from her DUPR-powered pickleball.com record, read on December 3, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Genie Erokhina là ai?",
+        "a": "Genie Erokhina là vận động viên pickleball chuyên nghiệp sinh sống tại Aliso Viejo, California. Cô sinh ra và lớn lên tại Moscow, chuyển từ quần vợt sang và thi đấu chuyên nghiệp từ năm 2022."
+      },
+      {
+        "q": "Những thành tích tốt nhất của Genie Erokhina là gì?",
+        "a": "Những thành tích tốt nhất của cô đến vào năm 2026: chức vô địch đôi nữ tại Newport Beach PPA Challenger cùng Lingwei Kong, huy chương bạc tại PPA Finals và giải PPA 500 trong tuần lễ Finals, cùng vị trí thứ 4 tại Mesa Cup cùng Judit Castillo."
+      },
+      {
+        "q": "Genie Erokhina chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2022."
+      },
+      {
+        "q": "Genie Erokhina thi đấu cho đội MLP nào?",
+        "a": "Cô thi đấu mùa giải MLP 2026 cho Bay Area Breakers."
+      },
+      {
+        "q": "Điểm DUPR của Genie Erokhina là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 5.706 ở nội dung đôi và 5.015 ở nội dung đơn, theo hồ sơ DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "heroImage": "/images/players/genie-erokhina-hero.webp",
+  "heroImage768": "/images/players/genie-erokhina-hero-768.webp",
+  "heroAlt": {
+    "en": "Studio portrait of Genie Erokhina alone against a black background, wearing a navy shirt and cap with her arms crossed.",
+    "vi": "Ảnh chân dung Genie Erokhina một mình trên nền đen, mặc áo và đội mũ xanh navy, khoanh tay."
+  },
+  "newsSlugToken": "genie-erokhina",
+  "newsTitleToken": "Genie Erokhina"
+}
+
+export const WILL_MACKINNON: PlayerProfile = {
+  "slug": "will-mackinnon",
+  "name": "Will MacKinnon",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 47,
+  "wprPoints": "1,565.9",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.352",
+    "doubles": "6.073",
+    "note": {
+      "en": "From his DUPR-powered pickleball.com record, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR trên pickleball.com của anh, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2023,
+  "heightCm": 172,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Santa Rosa, California",
+    "vi": "Santa Rosa, California"
+  },
+  "born": {
+    "en": "Bainbridge Island, Washington",
+    "vi": "Bainbridge Island, Washington"
+  },
+  "meta": {
+    "en": {
+      "title": "Will MacKinnon | ThePickleHub",
+      "description": "Explore Will MacKinnon's pickleball profile: the Santa Rosa teenager in the men's WPR top 50, his Raleigh PPA Challenger mixed doubles title and his DUPR ratings."
+    },
+    "vi": {
+      "title": "Will MacKinnon | ThePickleHub",
+      "description": "Khám phá hồ sơ pickleball của Will MacKinnon: tay vợt tuổi teen tại Santa Rosa lọt top 50 WPR nam, chức vô địch đôi nam nữ Raleigh PPA Challenger và điểm DUPR của anh."
+    }
+  },
+  "bio": {
+    "en": [
+      "Will MacKinnon is an American professional pickleball player from Santa Rosa, California. Born on Bainbridge Island, Washington, he turned professional in 2023 while still a teenager and has climbed into the top 50 of the men's World Pickleball Rankings.",
+      "MacKinnon's first pro title came at the Raleigh PPA Challenger in December 2025, where he won mixed doubles gold with Kiora Kunimoto. He also reached the men's doubles quarterfinals at the Rate Vegas Cup with Luc Pham in October 2025.",
+      "In November 2026 he reached the men's doubles quarterfinals at the Proton Daytona Beach Open with Wyatt Stone. As of December 3, 2026, he is No. 47 in the men's WPR with 1,565.9 points, and his DUPR ratings are 6.073 in doubles and 5.352 in singles. He also played the 2026 MLP season with the SoCal Hard Eights."
+    ],
+    "vi": [
+      "Will MacKinnon là vận động viên pickleball chuyên nghiệp người Mỹ đến từ Santa Rosa, California. Anh sinh tại Bainbridge Island, Washington, chuyển sang thi đấu chuyên nghiệp vào năm 2023 khi còn ở tuổi thiếu niên và đã lọt vào top 50 bảng xếp hạng World Pickleball Rankings nam.",
+      "Danh hiệu chuyên nghiệp đầu tiên của MacKinnon đến tại Raleigh PPA Challenger vào tháng 12 năm 2025, nơi anh vô địch đôi nam nữ cùng Kiora Kunimoto. Anh cũng vào tứ kết đôi nam tại Rate Vegas Cup cùng Luc Pham vào tháng 10 năm 2025.",
+      "Vào tháng 11 năm 2026, anh vào tứ kết đôi nam tại Proton Daytona Beach Open cùng Wyatt Stone. Tính đến ngày 3 tháng 12 năm 2026, anh đứng thứ 47 trên bảng xếp hạng WPR nam với 1.565,9 điểm, và điểm DUPR của anh là 6.073 ở nội dung đôi và 5.352 ở nội dung đơn. Anh cũng thi đấu mùa giải MLP 2026 cho SoCal Hard Eights."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Began his professional career in 2023 as a teenager.",
+        "vi": "Bắt đầu sự nghiệp thi đấu chuyên nghiệp vào năm 2023 khi còn ở tuổi thiếu niên."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Raleigh PPA Challenger - Mixed Doubles Champion",
+        "vi": "Raleigh PPA Challenger - Vô địch đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won mixed doubles gold with Kiora Kunimoto in December 2025.",
+        "vi": "Vô địch đôi nam nữ cùng Kiora Kunimoto vào tháng 12 năm 2025."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Will MacKinnon?",
+        "a": "Will MacKinnon is an American professional pickleball player from Santa Rosa, California. He turned professional in 2023 and is ranked inside the men's WPR top 50."
+      },
+      {
+        "q": "Where is Will MacKinnon from?",
+        "a": "He was born on Bainbridge Island, Washington, and resides in Santa Rosa, California."
+      },
+      {
+        "q": "When did Will MacKinnon turn professional?",
+        "a": "He turned professional in 2023."
+      },
+      {
+        "q": "What are Will MacKinnon's best results?",
+        "a": "He won mixed doubles gold with Kiora Kunimoto at the Raleigh PPA Challenger in December 2025 and reached the men's doubles quarterfinals at the Proton Daytona Beach Open with Wyatt Stone in November 2026."
+      },
+      {
+        "q": "What are Will MacKinnon's DUPR ratings?",
+        "a": "His DUPR ratings are 6.073 in doubles and 5.352 in singles, from his DUPR-powered pickleball.com record, read on December 3, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Will MacKinnon là ai?",
+        "a": "Will MacKinnon là vận động viên pickleball chuyên nghiệp người Mỹ đến từ Santa Rosa, California. Anh chuyển sang thi đấu chuyên nghiệp vào năm 2023 và đang nằm trong top 50 WPR nam."
+      },
+      {
+        "q": "Will MacKinnon đến từ đâu?",
+        "a": "Anh sinh tại Bainbridge Island, Washington, và hiện sinh sống tại Santa Rosa, California."
+      },
+      {
+        "q": "Will MacKinnon chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp vào năm 2023."
+      },
+      {
+        "q": "Những thành tích tốt nhất của Will MacKinnon là gì?",
+        "a": "Anh vô địch đôi nam nữ cùng Kiora Kunimoto tại Raleigh PPA Challenger vào tháng 12 năm 2025 và vào tứ kết đôi nam tại Proton Daytona Beach Open cùng Wyatt Stone vào tháng 11 năm 2026."
+      },
+      {
+        "q": "Điểm DUPR của Will MacKinnon là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 6.073 ở nội dung đôi và 5.352 ở nội dung đơn, theo hồ sơ DUPR trên pickleball.com của anh, đọc ngày 3 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "heroImage": "/images/players/will-mackinnon-hero.webp",
+  "heroImage768": "/images/players/will-mackinnon-hero-768.webp",
+  "heroAlt": {
+    "en": "Will Mackinnon alone on court in a navy SoCal shirt, in a two-handed backhand ready position during an MLP match.",
+    "vi": "Will Mackinnon một mình trên sân trong màu áo SoCal xanh navy, ở tư thế sẵn sàng đỡ bóng trái tay hai tay trong một trận MLP."
+  },
+  "newsSlugToken": "will-mackinnon",
+  "newsTitleToken": "Will MacKinnon"
+}
+
+export const MOHANED_ALHOUNI: PlayerProfile = {
+  "slug": "mohaned-alhouni",
+  "name": "Mohaned Alhouni",
+  "hasVi": true,
+  "country": {
+    "en": "Libya",
+    "vi": "Libya"
+  },
+  "countryCode": "ly",
+  "tourLabel": "PPA Tour",
+  "wprRank": 48,
+  "wprPoints": "1,564.3",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "6.024",
+    "doubles": "6.127",
+    "note": {
+      "en": "From his DUPR-powered pickleball.com record, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR trên pickleball.com của anh, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2023,
+  "heightCm": 193,
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Thuận tay trái"
+  },
+  "residence": {
+    "en": "Minneapolis, Minnesota",
+    "vi": "Minneapolis, Minnesota"
+  },
+  "meta": {
+    "en": {
+      "title": "Mohaned Alhouni | ThePickleHub",
+      "description": "Explore Mohaned Alhouni's pickleball profile: the Libyan left-hander in the men's WPR top 50, his PPA Tour singles career and his DUPR ratings."
+    },
+    "vi": {
+      "title": "Mohaned Alhouni | ThePickleHub",
+      "description": "Khám phá hồ sơ pickleball của Mohaned Alhouni: tay vợt thuận tay trái người Libya trong top 50 WPR nam, sự nghiệp đơn nam tại PPA Tour và điểm DUPR của anh."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mohaned Alhouni, known as Mo, is a Libyan professional pickleball player based in Minneapolis, Minnesota. The left-hander turned professional in 2023 and has become a regular in PPA Tour main draws across singles, men's doubles and mixed doubles.",
+      "Alhouni's breakthrough came in the 2026 PPA Challenger season, where he won three doubles titles: men's doubles and mixed doubles at the Boise Challenger in June 2026, with Bruno Faletto and Lindsey Newman, and men's doubles at the Grand Rapids Challenger with Julian Arnold. He has also reached a PPA Tour singles semifinal, played the 2024 MLP season with the Las Vegas Night Owls and is one of the highest-ranked African players in the professional game.",
+      "As of December 3, 2026, he is No. 48 in the men's World Pickleball Rankings with 1,564.3 points. His DUPR ratings are 6.024 in singles and 6.127 in doubles."
+    ],
+    "vi": [
+      "Mohaned Alhouni, còn được biết đến với biệt danh Mo, là vận động viên pickleball chuyên nghiệp người Libya, sinh sống tại Minneapolis, Minnesota. Tay vợt thuận tay trái này chuyển sang thi đấu chuyên nghiệp vào năm 2023 và trở thành gương mặt quen thuộc ở các vòng đấu chính của PPA Tour tại nội dung đơn, đôi nam và đôi nam nữ.",
+      "Bước đột phá của Alhouni đến ở mùa PPA Challenger 2026, nơi anh giành ba danh hiệu đôi: đôi nam và đôi nam nữ tại Boise Challenger vào tháng 6 năm 2026, cùng Bruno Faletto và Lindsey Newman, và đôi nam tại Grand Rapids Challenger cùng Julian Arnold. Anh cũng từng vào bán kết đơn nam tại PPA Tour, thi đấu mùa giải MLP 2024 cho Las Vegas Night Owls và là một trong những tay vợt châu Phi có thứ hạng cao nhất của pickleball chuyên nghiệp.",
+      "Tính đến ngày 3 tháng 12 năm 2026, anh đứng thứ 48 trên bảng xếp hạng World Pickleball Rankings nam với 1.564,3 điểm. Điểm DUPR của anh là 6.024 ở nội dung đơn và 6.127 ở nội dung đôi."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Began his professional career in 2023.",
+        "vi": "Bắt đầu sự nghiệp thi đấu chuyên nghiệp vào năm 2023."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Boise PPA Challenger - Men's Doubles Champion",
+        "vi": "Boise PPA Challenger - Vô địch đôi nam"
+      },
+      "detail": {
+        "en": "Won men's doubles gold with Bruno Faletto in June 2026.",
+        "vi": "Vô địch đôi nam cùng Bruno Faletto vào tháng 6 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Boise PPA Challenger - Mixed Doubles Champion",
+        "vi": "Boise PPA Challenger - Vô địch đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won mixed doubles gold with Lindsey Newman in June 2026.",
+        "vi": "Vô địch đôi nam nữ cùng Lindsey Newman vào tháng 6 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Grand Rapids PPA Challenger - Men's Doubles Champion",
+        "vi": "Grand Rapids PPA Challenger - Vô địch đôi nam"
+      },
+      "detail": {
+        "en": "Won men's doubles gold with Julian Arnold in September 2026.",
+        "vi": "Vô địch đôi nam cùng Julian Arnold vào tháng 9 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Mohaned Alhouni?",
+        "a": "Mohaned Alhouni, known as Mo, is a Libyan professional pickleball player based in Minneapolis, Minnesota. The left-hander turned professional in 2023 and competes on the PPA Tour."
+      },
+      {
+        "q": "What country does Mohaned Alhouni represent?",
+        "a": "He represents Libya. His official pickleball.com profile and the PPA Tour rankings both list him under Libya."
+      },
+      {
+        "q": "When did Mohaned Alhouni turn professional?",
+        "a": "He turned professional in 2023."
+      },
+      {
+        "q": "What are Mohaned Alhouni's best results?",
+        "a": "He has reached a PPA Tour singles semifinal and climbed to No. 48 in the men's World Pickleball Rankings as of December 3, 2026. He also played the 2024 MLP season with the Las Vegas Night Owls."
+      },
+      {
+        "q": "What are Mohaned Alhouni's DUPR ratings?",
+        "a": "His DUPR ratings are 6.024 in singles and 6.127 in doubles, from his DUPR-powered pickleball.com record, read on December 3, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mohaned Alhouni là ai?",
+        "a": "Mohaned Alhouni, còn được biết đến với biệt danh Mo, là vận động viên pickleball chuyên nghiệp người Libya, sinh sống tại Minneapolis, Minnesota. Tay vợt thuận tay trái này chuyển sang thi đấu chuyên nghiệp vào năm 2023 và thi đấu trên PPA Tour."
+      },
+      {
+        "q": "Mohaned Alhouni đại diện cho quốc gia nào?",
+        "a": "Anh đại diện cho Libya. Cả hồ sơ chính thức trên pickleball.com và bảng xếp hạng PPA Tour đều ghi anh dưới tên Libya."
+      },
+      {
+        "q": "Mohaned Alhouni chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp vào năm 2023."
+      },
+      {
+        "q": "Những thành tích tốt nhất của Mohaned Alhouni là gì?",
+        "a": "Anh từng vào bán kết đơn nam tại PPA Tour và vươn lên vị trí thứ 48 trên bảng xếp hạng World Pickleball Rankings nam tính đến ngày 3 tháng 12 năm 2026. Anh cũng thi đấu mùa giải MLP 2024 cho Las Vegas Night Owls."
+      },
+      {
+        "q": "Điểm DUPR của Mohaned Alhouni là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 6.024 ở nội dung đơn và 6.127 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com của anh, đọc ngày 3 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "heroImage": "/images/players/mohaned-alhouni-hero.webp",
+  "heroImage768": "/images/players/mohaned-alhouni-hero-768.webp",
+  "heroAlt": {
+    "en": "Mohaned Alhouni alone on court in a black shirt, holding his paddle in a ready stance.",
+    "vi": "Mohaned Alhouni một mình trên sân trong trang phục đen, cầm vợt ở tư thế sẵn sàng."
+  },
+  "newsSlugToken": "mohaned-alhouni",
+  "newsTitleToken": "Mohaned Alhouni"
+}
+
+export const JAMIE_HAAS: PlayerProfile = {
+  "slug": "jamie-haas",
+  "name": "Jamie Haas",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / PPA Tour Asia",
+  "dupr": {
+    "doubles": "5.511",
+    "note": {
+      "en": "From her DUPR-powered rating history on pickleball.com, read on December 3, 2026. Only her doubles rating is listed there.",
+      "vi": "Theo lịch sử điểm DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026. Tại đó chỉ có điểm đôi của cô."
+    }
+  },
+  "turnedPro": 2023,
+  "residence": {
+    "en": "Kailua, Hawaii",
+    "vi": "Kailua, Hawaii"
+  },
+  "meta": {
+    "en": {
+      "title": "Jamie Haas | ThePickleHub",
+      "description": "Explore Jamie Haas's pickleball profile: the former college tennis coach who won the 2026 Macao Open women's doubles title on the PPA Tour Asia."
+    },
+    "vi": {
+      "title": "Jamie Haas | ThePickleHub",
+      "description": "Khám phá hồ sơ pickleball của Jamie Haas: cựu huấn luyện viên quần vợt đại học từng vô địch đôi nữ Macao Open 2026 trên PPA Tour Asia."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jamie Haas is an American professional pickleball player based in Kailua, Hawaii. Originally from California, she was a college tennis coach at Fresno State before pickleball, and she played her first professional event at the 2023 PPA Mesa Open, just three months after the birth of her third child.",
+      "Haas broke through in Asia in 2026. She won the women's doubles title at the PPA Tour Asia Macao Open with Pei-Chuan Kao in May, then took women's doubles silver at the Leapmotor Singapore Open with Lingwei Kong in July.",
+      "Her earlier highlights include beating Lauren Stratman at the 2024 PPA Austin Open on a run that lifted her to a career-high No. 17 in the DUPR singles rankings, and captaining her team to the Global Sports India Season 1 championship. She is married to fellow pro Prycen Haas."
+    ],
+    "vi": [
+      "Jamie Haas là vận động viên pickleball chuyên nghiệp người Mỹ, sinh sống tại Kailua, Hawaii. Cô xuất thân từ California, từng là huấn luyện viên quần vợt đại học tại Fresno State trước khi đến với pickleball, và thi đấu sự kiện chuyên nghiệp đầu tiên tại PPA Mesa Open 2023, chỉ ba tháng sau khi sinh con thứ ba.",
+      "Haas tạo bước đột phá tại châu Á vào năm 2026. Cô vô địch đôi nữ tại Macao Open thuộc PPA Tour Asia cùng Pei-Chuan Kao vào tháng 5, rồi giành huy chương bạc đôi nữ tại Leapmotor Singapore Open cùng Lingwei Kong vào tháng 7.",
+      "Những dấu ấn trước đó của cô gồm chiến thắng trước Lauren Stratman tại PPA Austin Open 2024 trong hành trình vươn lên vị trí cao nhất sự nghiệp là thứ 17 trên bảng xếp hạng đơn DUPR, và vai trò đội trưởng đưa đội của cô vô địch Global Sports India mùa 1. Cô là vợ của tay vợt chuyên nghiệp Prycen Haas."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Played her first professional event at the 2023 PPA Mesa Open.",
+        "vi": "Thi đấu sự kiện chuyên nghiệp đầu tiên tại PPA Mesa Open 2023."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macao Open - Women's Doubles Champion",
+        "vi": "Macao Open - Vô địch đôi nữ"
+      },
+      "detail": {
+        "en": "Won the PPA Tour Asia 500 women's doubles title with Pei-Chuan Kao in May 2026.",
+        "vi": "Vô địch đôi nữ tại giải PPA Tour Asia 500 cùng Pei-Chuan Kao vào tháng 5 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Singapore Open - Women's Doubles Silver",
+        "vi": "Singapore Open - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Finished runner-up with Lingwei Kong at the Leapmotor Singapore Open in July 2026, losing the final to Kara Wheatley and Yufei Long.",
+        "vi": "Giành vị trí á quân cùng Lingwei Kong tại Leapmotor Singapore Open vào tháng 7 năm 2026, thua Kara Wheatley và Yufei Long trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Honolulu Open - Women's Doubles Champion",
+        "vi": "Honolulu Open - Vô địch đôi nữ"
+      },
+      "detail": {
+        "en": "Won the women's doubles title with Christina Chin at the Hawaii Pacific Health ESPN Honolulu Open in April 2025, beating Dana Raugust and Xiao Yi Wang-Beckvall in the final.",
+        "vi": "Vô địch đôi nữ cùng Christina Chin tại Hawaii Pacific Health ESPN Honolulu Open vào tháng 4 năm 2025, thắng Dana Raugust và Xiao Yi Wang-Beckvall ở trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jamie Haas?",
+        "a": "Jamie Haas is an American professional pickleball player based in Kailua, Hawaii. A former college tennis coach, she competes on the PPA Tour and PPA Tour Asia."
+      },
+      {
+        "q": "Where is Jamie Haas from?",
+        "a": "She is originally from California and is now based in Kailua, Hawaii."
+      },
+      {
+        "q": "When did Jamie Haas turn professional?",
+        "a": "She played her first professional event at the 2023 PPA Mesa Open."
+      },
+      {
+        "q": "What are Jamie Haas's best results?",
+        "a": "She won the women's doubles title at the 2026 Macao Open with Pei-Chuan Kao and took women's doubles silver at the 2026 Leapmotor Singapore Open with Lingwei Kong."
+      },
+      {
+        "q": "What are Jamie Haas's DUPR ratings?",
+        "a": "Her DUPR ratings are 5.452 in doubles and 5.344 in singles, from her DUPR listing on PickleWave, read on December 3, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jamie Haas là ai?",
+        "a": "Jamie Haas là vận động viên pickleball chuyên nghiệp người Mỹ, sinh sống tại Kailua, Hawaii. Từng là huấn luyện viên quần vợt đại học, cô thi đấu trên PPA Tour và PPA Tour Asia."
+      },
+      {
+        "q": "Jamie Haas đến từ đâu?",
+        "a": "Cô xuất thân từ California và hiện sinh sống tại Kailua, Hawaii."
+      },
+      {
+        "q": "Jamie Haas chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô thi đấu sự kiện chuyên nghiệp đầu tiên tại PPA Mesa Open 2023."
+      },
+      {
+        "q": "Những thành tích tốt nhất của Jamie Haas là gì?",
+        "a": "Cô vô địch đôi nữ tại Macao Open 2026 cùng Pei-Chuan Kao và giành huy chương bạc đôi nữ tại Leapmotor Singapore Open 2026 cùng Lingwei Kong."
+      },
+      {
+        "q": "Điểm DUPR của Jamie Haas là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 5.452 ở nội dung đôi và 5.344 ở nội dung đơn, theo bảng DUPR trên PickleWave của cô, đọc ngày 3 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "heroImage": "/images/players/jamie-haas-hero.webp",
+  "heroImage768": "/images/players/jamie-haas-hero-768.webp",
+  "heroAlt": {
+    "en": "Portrait of Jamie Haas alone, smiling in a black Honolulu t-shirt.",
+    "vi": "Ảnh chân dung Jamie Haas một mình, mỉm cười trong chiếc áo thun đen in chữ Honolulu."
+  },
+  "newsSlugToken": "jamie-haas",
+  "newsTitleToken": "Jamie Haas"
+}
+
+export const MYA_BUI: PlayerProfile = {
+  slug: "mya-bui",
+  name: "Mya Bui",
+  hasVi: true,
+  country: {
+    en: "Canada",
+    vi: "Canada",
+  },
+  countryCode: "ca",
+  tourLabel: "PPA Tour / MLP",
+  wprRank: 49,
+  wprPoints: "1,362.5",
+  wprAsOf: {
+    en: "December 3, 2026",
+    vi: "Ngày 3 tháng 12 năm 2026",
+  },
+  dupr: {
+    singles: "5.209",
+    doubles: "5.713",
+    note: {
+      en: "DUPR ratings from the dupr.com North America continental rankings, read Dec 3, 2026.",
+      vi: "Điểm DUPR theo bảng xếp hạng khu vực Bắc Mỹ của dupr.com, đọc ngày 3 tháng 12 năm 2026.",
+    },
+  },
+  turnedPro: 2024,
+  heightCm: 170,
+  plays: {
+    en: "Right-handed",
+    vi: "Tay phải",
+  },
+  residence: {
+    en: "Pickering, Ontario",
+    vi: "Pickering, Ontario",
+  },
+  meta: {
+    en: {
+      title: "Mya Bui | ThePickleHub",
+      description: "Explore Mya Bui's pickleball career, from Division I tennis at the University of San Francisco to Challenger titles, the PPA Tour and the Miami Pickleball Club in MLP.",
+    },
+    vi: {
+      title: "Mya Bui | ThePickleHub",
+      description: "Tìm hiểu sự nghiệp pickleball của Mya Bui, từ quần vợt hạng I tại University of San Francisco đến các danh hiệu Challenger, hành trình ở PPA Tour và đội Miami Pickleball Club tại MLP.",
+    },
+  },
+  bio: {
+    en: [
+      "Mya Bui is a right-handed pickleball player from Canada, born in Toronto and based in Pickering, Ontario. She played Division I tennis at the University of San Francisco from 2017-18 through 2021-22, after a junior career in Ontario that brought four LOSSA titles and OFSAA singles and doubles championships at Pickering High School, where she was team MVP in all four years. She graduated from San Francisco in 2022 with a Master of Science in Entrepreneurship and Innovation.",
+      "Bui turned professional in pickleball in 2024, and her first DUPR-recorded scorelines appeared in Tampa in May of that year. Miami Pickleball Club drafted her 17th for the 2025 MLP season, and she was tipped as a breakout candidate for her powerful two-handed baseline drives and the power she generates from the left side of the court.",
+      "Her results include a double gold weekend at the 2026 Wisconsin PPA Challenger, where she won women's doubles with Christa Gecheva and mixed doubles with Matthew Barlow. She then won women's doubles gold at the PPA Canada Vancouver 250 with Jalina Ingram in August 2026.",
+    ],
+    vi: [
+      "Mya Bui là tay vợt pickleball thuận tay phải của Canada, sinh tại Toronto và hiện sinh sống tại Pickering, Ontario. Cô thi đấu quần vợt hạng I trong hệ thống đại học Hoa Kỳ tại University of San Francisco từ mùa 2017-18 đến 2021-22, sau giai đoạn trẻ tại Ontario với bốn chức vô địch LOSSA cùng các danh hiệu đơn và đôi tại giải OFSAA khi học ở Pickering High School, nơi cô là vận động viên giá trị nhất của đội trong cả bốn năm. Cô tốt nghiệp tại San Francisco năm 2022 với bằng thạc sĩ khoa học về khởi nghiệp và đổi mới sáng tạo.",
+      "Bui chuyển sang thi đấu pickleball chuyên nghiệp năm 2024, và những tỷ số đầu tiên của cô được ghi nhận trên hệ thống DUPR xuất hiện tại Tampa vào tháng 5 năm đó. Miami Pickleball Club chọn cô ở lượt thứ 17 cho mùa giải MLP 2025, và cô được đánh giá là gương mặt bứt phá tiềm năng nhờ những cú đánh hai tay đầy uy lực từ cuối sân cùng sức mạnh tạo ra từ phía trái sân.",
+      "Thành tích của cô gồm cú đúp huy chương vàng tại Wisconsin PPA Challenger 2026, nơi cô vô địch đôi nữ cùng Christa Gecheva và vô địch đôi nam nữ cùng Matthew Barlow. Sau đó, cô giành huy chương vàng đôi nữ tại PPA Canada Vancouver 250 cùng Jalina Ingram vào tháng 8 năm 2026.",
+    ],
+  },
+  titles: [
+    {
+      year: 2026,
+      title: {
+        en: "Wisconsin PPA Challenger - Women's Doubles Gold",
+        vi: "Wisconsin PPA Challenger - Huy chương vàng đôi nữ",
+      },
+      detail: {
+        en: "Won women's doubles gold with Christa Gecheva at the Challenger event in Lake Hallie, Wisconsin, held July 31 to August 2, 2026.",
+        vi: "Giành huy chương vàng đôi nữ cùng Christa Gecheva tại giải Challenger ở Lake Hallie, Wisconsin, diễn ra từ ngày 31 tháng 7 đến ngày 2 tháng 8 năm 2026.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "Wisconsin PPA Challenger - Mixed Doubles Gold",
+        vi: "Wisconsin PPA Challenger - Huy chương vàng đôi nam nữ",
+      },
+      detail: {
+        en: "Won mixed doubles gold with Matthew Barlow at the same Wisconsin Challenger weekend.",
+        vi: "Giành huy chương vàng đôi nam nữ cùng Matthew Barlow trong cùng tuần thi đấu tại Wisconsin Challenger.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "PPA Canada Vancouver 250 - Women's Doubles Gold",
+        vi: "PPA Canada Vancouver 250 - Huy chương vàng đôi nữ",
+      },
+      detail: {
+        en: "Won women's doubles gold with Jalina Ingram at the PPA Canada Vancouver 250, held August 21 to 23, 2026.",
+        vi: "Giành huy chương vàng đôi nữ cùng Jalina Ingram tại PPA Canada Vancouver 250, diễn ra từ ngày 21 đến ngày 23 tháng 8 năm 2026.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "Opelika PPA Challenger - Women's Doubles Gold",
+        vi: "Opelika PPA Challenger - Huy chương vàng đôi nữ",
+      },
+      detail: {
+        en: "Won women's doubles gold with Paula Rives at the Opelika PPA Challenger in April 2026.",
+        vi: "Giành huy chương vàng đôi nữ cùng Paula Rives tại Opelika PPA Challenger vào tháng 4 năm 2026.",
+      },
+    },
+  ],
+  faq: {
+    en: [
+      {
+        q: "Where is Mya Bui from and where is she based?",
+        a: "Mya Bui is from Canada. She was born in Toronto and is based in Pickering, Ontario.",
+      },
+      {
+        q: "When did Mya Bui turn professional?",
+        a: "She turned pro in 2024. Before pickleball she played Division I tennis at the University of San Francisco from 2017-18 through 2021-22.",
+      },
+      {
+        q: "What are Mya Bui's DUPR ratings?",
+        a: "Her DUPR ratings were 5.209 in singles and 5.713 in doubles, from the dupr.com North America continental rankings read on December 3, 2026.",
+      },
+      {
+        q: "What are Mya Bui's most notable pickleball results?",
+        a: "She won two gold medals at the 2026 Wisconsin PPA Challenger, in women's doubles with Christa Gecheva and mixed doubles with Matthew Barlow, and women's doubles gold at the PPA Canada Vancouver 250 with Jalina Ingram.",
+      },
+      {
+        q: "Which MLP team does Mya Bui play for?",
+        a: "Miami Pickleball Club drafted her 17th for the 2025 MLP season.",
+      },
+    ],
+    vi: [
+      {
+        q: "Mya Bui đến từ đâu và hiện sinh sống ở đâu?",
+        a: "Mya Bui là vận động viên Canada. Cô sinh tại Toronto và hiện sinh sống tại Pickering, Ontario.",
+      },
+      {
+        q: "Mya Bui chuyển sang thi đấu chuyên nghiệp khi nào?",
+        a: "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2024. Trước pickleball, cô thi đấu quần vợt hạng I tại University of San Francisco từ mùa 2017-18 đến 2021-22.",
+      },
+      {
+        q: "Điểm DUPR của Mya Bui là bao nhiêu?",
+        a: "Điểm DUPR của cô là 5.209 ở nội dung đơn và 5.713 ở nội dung đôi, theo bảng xếp hạng khu vực Bắc Mỹ của dupr.com được đọc ngày 3 tháng 12 năm 2026.",
+      },
+      {
+        q: "Những thành tích pickleball nổi bật nhất của Mya Bui là gì?",
+        a: "Cô giành hai huy chương vàng tại Wisconsin PPA Challenger 2026, gồm đôi nữ cùng Christa Gecheva và đôi nam nữ cùng Matthew Barlow, cùng huy chương vàng đôi nữ tại PPA Canada Vancouver 250 với Jalina Ingram.",
+      },
+      {
+        q: "Mya Bui thi đấu cho đội MLP nào?",
+        a: "Miami Pickleball Club đã chọn cô ở lượt thứ 17 cho mùa giải MLP 2025.",
+      },
+    ],
+  },
+  heroImage: "/images/players/mya-bui-hero.webp",
+  heroImage768: "/images/players/mya-bui-hero-768.webp",
+  heroAlt: {
+    en: "Studio portrait of Mya Bui alone against a black background, wearing a black top and holding a pickleball paddle.",
+    vi: "Ảnh chân dung Mya Bui một mình trên nền đen, mặc áo đen và cầm vợt pickleball.",
+  },
+  newsSlugToken: "mya-bui",
+  newsTitleToken: "Mya Bui",
+}
+
+export const ADAM_HARVEY: PlayerProfile = {
+  slug: "adam-harvey",
+  name: "Adam Harvey",
+  hasVi: true,
+  country: {
+    en: "United States",
+    vi: "Hoa Kỳ",
+  },
+  countryCode: "us",
+  tourLabel: "PPA Tour",
+  wprRank: 50,
+  wprPoints: "1,540.25",
+  wprAsOf: {
+    en: "December 3, 2026",
+    vi: "Ngày 3 tháng 12 năm 2026",
+  },
+  dupr: {
+    singles: "6.257",
+    note: {
+      en: "DUPR singles rating from the dupr.com North America continental rankings, read Dec 3, 2026. His doubles rating was outside the published continental top 50 on that date.",
+      vi: "Điểm DUPR đơn theo bảng xếp hạng khu vực Bắc Mỹ của dupr.com, đọc ngày 3 tháng 12 năm 2026. Điểm đôi của anh nằm ngoài top 50 khu vực được công bố tại ngày đọc.",
+    },
+  },
+  turnedPro: 2023,
+  heightCm: 175,
+  plays: {
+    en: "Right-handed",
+    vi: "Tay phải",
+  },
+  residence: {
+    en: "Lakeville, Minnesota",
+    vi: "Lakeville, Minnesota",
+  },
+  meta: {
+    en: {
+      title: "Adam Harvey | ThePickleHub",
+      description: "Explore Adam Harvey's pickleball career, from 3.5-level PPA events to a Milwaukee Open bronze, Challenger and PPA Asia singles titles on the PPA Tour.",
+    },
+    vi: {
+      title: "Adam Harvey | ThePickleHub",
+      description: "Tìm hiểu sự nghiệp pickleball của Adam Harvey, từ các giải PPA ở trình độ 3.5 đến huy chương đồng Milwaukee Open cùng các danh hiệu đơn tại Challenger và PPA Asia trên PPA Tour.",
+    },
+  },
+  bio: {
+    en: [
+      "Adam Harvey is a right-handed pickleball player from the United States, based in Lakeville, Minnesota, where he has served as head pro at Chip's Pickleball Club. He first played pickleball casually in 2019 and entered PPA tournaments at the 3.5 level before he began training seriously in 2022, playing almost every day. He turned professional in 2023 and competes in men's singles, men's doubles and mixed doubles.",
+      "His breakthrough came at the 2024 Veolia Milwaukee Open, where he won men's singles bronze, his first PPA Tour medal, beating Pablo Tellez 11-5, 11-5 in the bronze-medal match after wins over Dylan Frazier, Blaine Hovenier and Rafa Hewett. In 2025 he added mixed doubles gold at PPA Challenger Wisconsin with Zoey Weil.",
+      "In 2026 Harvey became a singles title winner. He won men's singles at the Boise PPA Challenger in June, then reached back-to-back PPA Asia finals, taking silver at the Singapore Open before winning the men's singles title at the PPA Asia 500 MB Ho Chi Minh City Open, where he beat Luc Pham 11-4, 11-4 in the final.",
+    ],
+    vi: [
+      "Adam Harvey là tay vợt pickleball thuận tay phải của Hoa Kỳ, sinh sống tại Lakeville, Minnesota, nơi anh từng đảm nhiệm vai trò huấn luyện viên trưởng tại Chip's Pickleball Club. Anh bắt đầu chơi pickleball một cách ngẫu hứng vào năm 2019 và tham dự các giải PPA ở trình độ 3.5 trước khi tập luyện nghiêm túc từ năm 2022, chơi gần như mỗi ngày. Anh chuyển sang thi đấu chuyên nghiệp năm 2023 và tranh tài ở các nội dung đơn nam, đôi nam và đôi nam nữ.",
+      "Bước ngoặt của anh đến tại Veolia Milwaukee Open 2024, nơi anh giành huy chương đồng đơn nam, huy chương PPA Tour đầu tiên trong sự nghiệp, khi thắng Pablo Tellez 11-5, 11-5 trong trận tranh huy chương đồng sau các chiến thắng trước Dylan Frazier, Blaine Hovenier và Rafa Hewett. Năm 2025, anh bổ sung huy chương vàng đôi nam nữ tại PPA Challenger Wisconsin cùng Zoey Weil.",
+      "Năm 2026, Harvey vươn lên thành nhà vô địch nội dung đơn. Anh vô địch đơn nam tại Boise PPA Challenger vào tháng 6, rồi vào chung kết PPA Asia hai giải liên tiếp, giành huy chương bạc tại Singapore Open trước khi vô địch đơn nam tại PPA Asia 500 MB Ho Chi Minh City Open, nơi anh thắng Luc Pham 11-4, 11-4 trong trận chung kết.",
+    ],
+  },
+  titles: [
+    {
+      year: 2026,
+      title: {
+        en: "PPA Asia 500 MB Ho Chi Minh City Open - Men's Singles Gold",
+        vi: "PPA Asia 500 MB Ho Chi Minh City Open - Huy chương vàng đơn nam",
+      },
+      detail: {
+        en: "Won the men's singles title at the PPA Asia 500 event in Ho Chi Minh City (August 6 to 9, 2026), beating Luc Pham 11-4, 11-4 in the final.",
+        vi: "Vô địch đơn nam tại giải PPA Asia 500 ở Thành phố Hồ Chí Minh (từ ngày 6 đến ngày 9 tháng 8 năm 2026), thắng Luc Pham 11-4, 11-4 trong trận chung kết.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "Boise PPA Challenger - Men's Singles Gold",
+        vi: "Boise PPA Challenger - Huy chương vàng đơn nam",
+      },
+      detail: {
+        en: "Won the men's singles title at the Boise PPA Challenger, winning the final on June 14, 2026 by 11-3, 8-11, 11-5.",
+        vi: "Vô địch đơn nam tại Boise PPA Challenger, thắng trận chung kết ngày 14 tháng 6 năm 2026 với tỷ số 11-3, 8-11, 11-5.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "PPA Asia Singapore Open - Men's Singles Silver",
+        vi: "PPA Asia Singapore Open - Huy chương bạc đơn nam",
+      },
+      detail: {
+        en: "Finished runner-up in men's singles at the PPA Asia Singapore Open in July 2026, after a comeback win over top seed Hien Truong in the semifinal. Hong Kit Wong won the final.",
+        vi: "Về nhì nội dung đơn nam tại PPA Asia Singapore Open vào tháng 7 năm 2026, sau trận bán kết lội ngược dòng trước hạt giống số một Hien Truong. Hong Kit Wong là người thắng trận chung kết.",
+      },
+    },
+    {
+      year: 2025,
+      title: {
+        en: "PPA Challenger Wisconsin - Mixed Doubles Gold",
+        vi: "PPA Challenger Wisconsin - Huy chương vàng đôi nam nữ",
+      },
+      detail: {
+        en: "Won mixed doubles gold with Zoey Weil at PPA Challenger Wisconsin in 2025.",
+        vi: "Giành huy chương vàng đôi nam nữ cùng Zoey Weil tại PPA Challenger Wisconsin năm 2025.",
+      },
+    },
+    {
+      year: 2024,
+      title: {
+        en: "Veolia Milwaukee Open - Men's Singles Bronze",
+        vi: "Veolia Milwaukee Open - Huy chương đồng đơn nam",
+      },
+      detail: {
+        en: "Won men's singles bronze at the 2024 Veolia Milwaukee Open, his first PPA Tour medal, beating Pablo Tellez 11-5, 11-5 in the bronze-medal match.",
+        vi: "Giành huy chương đồng đơn nam tại Veolia Milwaukee Open 2024, huy chương PPA Tour đầu tiên của anh, khi thắng Pablo Tellez 11-5, 11-5 trong trận tranh huy chương đồng.",
+      },
+    },
+  ],
+  faq: {
+    en: [
+      {
+        q: "Where is Adam Harvey from and where is he based?",
+        a: "Adam Harvey is from the United States and is based in Lakeville, Minnesota, where he has served as head pro at Chip's Pickleball Club.",
+      },
+      {
+        q: "When did Adam Harvey turn professional?",
+        a: "He turned pro in 2023. He first played casually in 2019, entered PPA events at the 3.5 level, and began training seriously in 2022.",
+      },
+      {
+        q: "What is Adam Harvey's DUPR rating?",
+        a: "His DUPR singles rating was 6.257, from the dupr.com North America continental rankings read on December 3, 2026. His doubles rating was outside the published continental top 50 on that date.",
+      },
+      {
+        q: "What are Adam Harvey's most notable pickleball results?",
+        a: "He won men's singles bronze at the 2024 Veolia Milwaukee Open, mixed doubles gold at PPA Challenger Wisconsin in 2025 with Zoey Weil, men's singles at the 2026 Boise PPA Challenger, and the men's singles title at the PPA Asia 500 MB Ho Chi Minh City Open in 2026 after silver at the Singapore Open.",
+      },
+      {
+        q: "What is Adam Harvey's playing style background?",
+        a: "Harvey was a high-level hockey prospect in high school before pickleball. On the PPA Tour he is known as a fighter who contests every point, a self-description he repeated in interviews during his 2026 PPA Asia run.",
+      },
+    ],
+    vi: [
+      {
+        q: "Adam Harvey đến từ đâu và hiện sinh sống ở đâu?",
+        a: "Adam Harvey là vận động viên Hoa Kỳ và hiện sinh sống tại Lakeville, Minnesota, nơi anh từng đảm nhiệm vai trò huấn luyện viên trưởng tại Chip's Pickleball Club.",
+      },
+      {
+        q: "Adam Harvey chuyển sang thi đấu chuyên nghiệp khi nào?",
+        a: "Anh chuyển sang thi đấu chuyên nghiệp vào năm 2023. Anh bắt đầu chơi ngẫu hứng từ năm 2019, dự các giải PPA ở trình độ 3.5 và tập luyện nghiêm túc từ năm 2022.",
+      },
+      {
+        q: "Điểm DUPR của Adam Harvey là bao nhiêu?",
+        a: "Điểm DUPR đơn của anh là 6.257, theo bảng xếp hạng khu vực Bắc Mỹ của dupr.com được đọc ngày 3 tháng 12 năm 2026. Điểm đôi của anh nằm ngoài top 50 khu vực được công bố tại ngày đọc.",
+      },
+      {
+        q: "Những thành tích pickleball nổi bật nhất của Adam Harvey là gì?",
+        a: "Anh giành huy chương đồng đơn nam tại Veolia Milwaukee Open 2024, huy chương vàng đôi nam nữ tại PPA Challenger Wisconsin 2025 cùng Zoey Weil, chức vô địch đơn nam tại Boise PPA Challenger 2026 và danh hiệu đơn nam tại PPA Asia 500 MB Ho Chi Minh City Open 2026 sau huy chương bạc tại Singapore Open.",
+      },
+      {
+        q: "Adam Harvey có nền tảng thể thao gì trước pickleball?",
+        a: "Harvey từng là một tài năng khúc côn cầu triển vọng ở bậc trung học trước khi đến với pickleball. Tại PPA Tour, anh được biết đến như một tay vợt thi đấu quyết liệt ở mọi điểm số, hình ảnh anh tự mô tả trong các cuộc phỏng vấn suốt chuyến thi đấu PPA Asia 2026.",
+      },
+    ],
+  },
+  heroImage: "/images/players/adam-harvey-hero.webp",
+  heroImage768: "/images/players/adam-harvey-hero-768.webp",
+  heroAlt: {
+    en: "Adam Harvey alone on court in a pink outfit, preparing a two-handed backhand.",
+    vi: "Adam Harvey một mình trên sân trong trang phục hồng, chuẩn bị cú trái tay hai tay.",
+  },
+  newsSlugToken: "adam-harvey",
+  newsTitleToken: "Adam Harvey",
+}
+
+export const ALEX_WALKER: PlayerProfile = {
+  slug: "alex-walker",
+  name: "Alex Walker",
+  hasVi: true,
+  country: {
+    en: "Canada",
+    vi: "Canada",
+  },
+  countryCode: "ca",
+  tourLabel: "PPA Tour / MLP",
+  wprRank: 51,
+  wprPoints: "1,320.625",
+  wprAsOf: {
+    en: "December 3, 2026",
+    vi: "Ngày 3 tháng 12 năm 2026",
+  },
+  dupr: {
+    singles: "4.993",
+    doubles: "5.351",
+    note: {
+      en: "DUPR ratings from her DUPR-powered player profile data, read on December 3, 2026. She sat outside the top 50 of the dupr.com North America continental tables on that date.",
+      vi: "Điểm DUPR theo dữ liệu hồ sơ sử dụng DUPR của cô, đọc ngày 3 tháng 12 năm 2026. Tại ngày đọc, cô nằm ngoài top 50 các bảng khu vực Bắc Mỹ của dupr.com.",
+    },
+  },
+  turnedPro: 2023,
+  heightCm: 172,
+  plays: {
+    en: "Right-handed",
+    vi: "Tay phải",
+  },
+  meta: {
+    en: {
+      title: "Alex Walker | ThePickleHub",
+      description: "Explore Alex Walker's pickleball career, from Division I tennis at the University of Montana to a Challenger title with her sister Angie and PPA Canada medals on the PPA Tour.",
+    },
+    vi: {
+      title: "Alex Walker | ThePickleHub",
+      description: "Tìm hiểu sự nghiệp pickleball của Alex Walker, từ quần vợt hạng I tại University of Montana đến danh hiệu Challenger cùng chị gái Angie và các huy chương PPA Canada trên PPA Tour.",
+    },
+  },
+  bio: {
+    en: [
+      "Alex Walker is a right-handed pickleball player from Canada, originally from North Vancouver. A multi-sport athlete who competed at elite levels in basketball and volleyball, she played Division I tennis on scholarship at the University of Montana and graduated with a psychology degree in 2022. Her mother introduced her to pickleball, and she began playing full-time in the fall of 2023, turning professional the same year.",
+      "Walker is best known as one half of the Walker sisters partnership with her older sister Angie Walker, one of the most recognizable sibling duos on the PPA Tour. The pair won women's doubles gold at the Citrus Classic PPA Challenger in Kissimmee in September 2025, beating Danna Funaro and Zoey Weil 11-3, 11-0 in the final, and Alex also took mixed doubles silver at the same event with Ryan Fu.",
+      "In 2026 she added a run of PPA Canada medals: women's doubles silver with Angie at the Vancouver 250 in August, then women's doubles silver with Anne-Sophie Courteau and mixed doubles bronze with Ryan Torresin at the Toronto 125 in November. She was on the Orlando Squeeze roster for the 2026 MLP season, after playing for the Phoenix Flames in 2025.",
+    ],
+    vi: [
+      "Alex Walker là tay vợt pickleball thuận tay phải của Canada, xuất thân từ North Vancouver. Là một vận động viên đa môn từng thi đấu ở đẳng cấp cao trong bóng rổ và bóng chuyền, cô chơi quần vợt hạng I bằng học bổng tại University of Montana và tốt nghiệp ngành tâm lý học năm 2022. Mẹ cô là người giới thiệu cô đến với pickleball, và cô bắt đầu chơi toàn thời gian vào mùa thu năm 2023, chuyển sang chuyên nghiệp cùng năm.",
+      "Walker được biết đến nhiều nhất với vai trò một nửa của cặp chị em nhà Walker cùng chị gái Angie Walker, một trong những cặp chị em dễ nhận diện nhất tại PPA Tour. Hai chị em giành huy chương vàng đôi nữ tại Citrus Classic PPA Challenger ở Kissimmee vào tháng 9 năm 2025, thắng Danna Funaro và Zoey Weil 11-3, 11-0 trong trận chung kết, và Alex còn giành huy chương bạc đôi nam nữ tại cùng giải với Ryan Fu.",
+      "Năm 2026, cô bổ sung chuỗi huy chương tại PPA Canada: huy chương bạc đôi nữ cùng Angie tại Vancouver 250 vào tháng 8, rồi huy chương bạc đôi nữ cùng Anne-Sophie Courteau và huy chương đồng đôi nam nữ cùng Ryan Torresin tại Toronto 125 vào tháng 11. Cô có tên trong đội hình Orlando Squeeze mùa giải MLP 2026, sau khi thi đấu cho Phoenix Flames năm 2025.",
+    ],
+  },
+  titles: [
+    {
+      year: 2026,
+      title: {
+        en: "PPA Canada Toronto 125 - Women's Doubles Silver",
+        vi: "PPA Canada Toronto 125 - Huy chương bạc đôi nữ",
+      },
+      detail: {
+        en: "Won women's doubles silver with Anne-Sophie Courteau at the Toronto 125 (November 26 to 29, 2026), losing the final to Kelly Goodnow and Mari Humberg 8-11, 3-11.",
+        vi: "Giành huy chương bạc đôi nữ cùng Anne-Sophie Courteau tại Toronto 125 (từ ngày 26 đến ngày 29 tháng 11 năm 2026), thua Kelly Goodnow và Mari Humberg 8-11, 3-11 trong trận chung kết.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "PPA Canada Toronto 125 - Mixed Doubles Bronze",
+        vi: "PPA Canada Toronto 125 - Huy chương đồng đôi nam nữ",
+      },
+      detail: {
+        en: "Won mixed doubles bronze with Ryan Torresin at the same Toronto 125 event.",
+        vi: "Giành huy chương đồng đôi nam nữ cùng Ryan Torresin tại cùng giải Toronto 125.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "PPA Canada Vancouver 250 - Women's Doubles Silver",
+        vi: "PPA Canada Vancouver 250 - Huy chương bạc đôi nữ",
+      },
+      detail: {
+        en: "Won women's doubles silver with her sister Angie Walker at the PPA Canada Vancouver 250 (August 21 to 23, 2026), behind gold medalists Jalina Ingram and Mya Bui.",
+        vi: "Giành huy chương bạc đôi nữ cùng chị gái Angie Walker tại PPA Canada Vancouver 250 (từ ngày 21 đến ngày 23 tháng 8 năm 2026), sau hai nhà vô địch Jalina Ingram và Mya Bui.",
+      },
+    },
+    {
+      year: 2025,
+      title: {
+        en: "Citrus Classic PPA Challenger - Women's Doubles Gold",
+        vi: "Citrus Classic PPA Challenger - Huy chương vàng đôi nữ",
+      },
+      detail: {
+        en: "Won women's doubles gold with her sister Angie Walker at the Citrus Classic PPA Challenger in Kissimmee, Florida (September 5 to 7, 2025), beating Danna Funaro and Zoey Weil 11-3, 11-0 in the final. It was the sisters' second women's doubles title of the year.",
+        vi: "Giành huy chương vàng đôi nữ cùng chị gái Angie Walker tại Citrus Classic PPA Challenger ở Kissimmee, Florida (từ ngày 5 đến ngày 7 tháng 9 năm 2025), thắng Danna Funaro và Zoey Weil 11-3, 11-0 trong trận chung kết. Đây là danh hiệu đôi nữ thứ hai của hai chị em trong năm.",
+      },
+    },
+    {
+      year: 2025,
+      title: {
+        en: "Citrus Classic PPA Challenger - Mixed Doubles Silver",
+        vi: "Citrus Classic PPA Challenger - Huy chương bạc đôi nam nữ",
+      },
+      detail: {
+        en: "Won mixed doubles silver with Ryan Fu at the same Citrus Classic weekend, losing the final to Angie Walker and James Delgado.",
+        vi: "Giành huy chương bạc đôi nam nữ cùng Ryan Fu trong cùng tuần thi đấu Citrus Classic, thua Angie Walker và James Delgado trong trận chung kết.",
+      },
+    },
+  ],
+  faq: {
+    en: [
+      {
+        q: "Where is Alex Walker from?",
+        a: "Alex Walker is from North Vancouver, Canada. She is not the same player as her older sister Angie Walker, her regular women's doubles partner.",
+      },
+      {
+        q: "When did Alex Walker turn professional?",
+        a: "She turned pro in 2023 after taking up pickleball full-time in the fall of that year. She previously played Division I tennis at the University of Montana, graduating with a psychology degree in 2022.",
+      },
+      {
+        q: "What are Alex Walker's DUPR ratings?",
+        a: "Her DUPR ratings were 4.993 in singles and 5.351 in doubles, from her DUPR-powered player profile data read on December 3, 2026.",
+      },
+      {
+        q: "What are Alex Walker's most notable pickleball results?",
+        a: "She won women's doubles gold at the 2025 Citrus Classic PPA Challenger with her sister Angie Walker, then took women's doubles silver at both the 2026 PPA Canada Vancouver 250 and Toronto 125, plus mixed doubles bronze at Toronto with Ryan Torresin.",
+      },
+      {
+        q: "Which MLP team does Alex Walker play for?",
+        a: "She was on the Orlando Squeeze roster for the 2026 MLP season, after playing for the Phoenix Flames in 2025.",
+      },
+    ],
+    vi: [
+      {
+        q: "Alex Walker đến từ đâu?",
+        a: "Alex Walker đến từ North Vancouver, Canada. Cô không phải là chị gái Angie Walker, người thường xuyên đánh cặp cùng cô ở nội dung đôi nữ.",
+      },
+      {
+        q: "Alex Walker chuyển sang thi đấu chuyên nghiệp khi nào?",
+        a: "Cô chuyển sang chuyên nghiệp vào năm 2023 sau khi bắt đầu chơi pickleball toàn thời gian vào mùa thu năm đó. Trước đó, cô thi đấu quần vợt hạng I tại University of Montana và tốt nghiệp ngành tâm lý học năm 2022.",
+      },
+      {
+        q: "Điểm DUPR của Alex Walker là bao nhiêu?",
+        a: "Điểm DUPR của cô là 4.993 ở nội dung đơn và 5.351 ở nội dung đôi, theo dữ liệu hồ sơ sử dụng DUPR của cô được đọc ngày 3 tháng 12 năm 2026.",
+      },
+      {
+        q: "Những thành tích pickleball nổi bật nhất của Alex Walker là gì?",
+        a: "Cô giành huy chương vàng đôi nữ tại Citrus Classic PPA Challenger 2025 cùng chị gái Angie Walker, rồi huy chương bạc đôi nữ tại cả PPA Canada Vancouver 250 và Toronto 125 năm 2026, cùng huy chương đồng đôi nam nữ tại Toronto với Ryan Torresin.",
+      },
+      {
+        q: "Alex Walker thi đấu cho đội MLP nào?",
+        a: "Cô có tên trong đội hình Orlando Squeeze mùa giải MLP 2026, sau khi thi đấu cho Phoenix Flames năm 2025.",
+      },
+    ],
+  },
+  heroImage: "/images/players/alex-walker-hero.webp",
+  heroImage768: "/images/players/alex-walker-hero-768.webp",
+  heroAlt: {
+    en: "Alex Walker alone on an outdoor court in a black outfit, in a ready stance with her paddle up.",
+    vi: "Alex Walker một mình trên sân ngoài trời trong trang phục đen, ở tư thế sẵn sàng với vợt giơ cao.",
+  },
+  newsSlugToken: "alex-walker",
+  newsTitleToken: "Alex Walker",
+}
+
+export const LINA_PADEGIMAITE: PlayerProfile = {
+  slug: "lina-padegimaite",
+  name: "Lina Padegimaite",
+  hasVi: true,
+  country: {
+    en: "Lithuania",
+    vi: "Litva",
+  },
+  countryCode: "lt",
+  tourLabel: "PPA Tour / MLP",
+  wprRank: 52,
+  wprPoints: "1,269.45",
+  wprAsOf: {
+    en: "December 2, 2026",
+    vi: "Ngày 2 tháng 12 năm 2026",
+  },
+  dupr: {
+    singles: "5.525",
+    doubles: "5.616",
+    note: {
+      en: "DUPR ratings from the dupr.com rankings, read Dec 3, 2026.",
+      vi: "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 3 tháng 12 năm 2026.",
+    },
+  },
+  turnedPro: 2022,
+  heightCm: 182,
+  plays: {
+    en: "Right-handed",
+    vi: "Tay phải",
+  },
+  residence: {
+    en: "Dripping Springs, Texas",
+    vi: "Dripping Springs, Texas",
+  },
+  meta: {
+    en: {
+      title: "Lina Padegimaite - Profile, Rankings, Titles and News",
+      description:
+        "Lina Padegimaite profile: Lithuanian pro, WPR world No. 52, Macon PPA Challenger women's doubles champion with Isabella Dunlap, California Black Bears player, titles, news and FAQs on ThePickleHub.",
+    },
+    vi: {
+      title: "Lina Padegimaite - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      description:
+        "Hồ sơ Lina Padegimaite: tay vợt người Litva, số 52 thế giới WPR, vô địch đôi nữ Macon PPA Challenger cùng Isabella Dunlap, thành viên California Black Bears, danh hiệu, tin tức và hỏi đáp.",
+    },
+  },
+  bio: {
+    en: [
+      "Lina Padegimaite is a Lithuanian professional pickleball player competing on the PPA Tour and in Major League Pickleball. As of December 2, 2026, she is No. 52 in the World Pickleball Rankings with 1,269.45 points, and her DUPR ratings are 5.525 in singles and 5.616 in doubles.",
+      "In July 2026, Padegimaite won the Macon PPA Challenger women's doubles title with Isabella Dunlap. She plays in MLP for the California Black Bears and won the 2024 MLP Mid-Season Tournament with the Brooklyn Aces. She also represented Lithuania at the 2026 MLP Nations Cup in Dallas.",
+      "Born and raised in Kaunas, Lithuania, Padegimaite played Division I tennis at the University of Texas, where she was named Big XII Freshman of the Year, and represented Lithuania in the 2011 Fed Cup. She earned a Doctorate of Physical Therapy from Texas State University in 2018, lives in Dripping Springs, Texas, plays right-handed and stands 182 cm tall. She took up pickleball in 2020 and turned professional in 2022.",
+    ],
+    vi: [
+      "Lina Padegimaite là vận động viên pickleball chuyên nghiệp người Litva, thi đấu trên PPA Tour và tại Major League Pickleball. Tính đến ngày 2 tháng 12 năm 2026, cô đứng thứ 52 trên bảng xếp hạng World Pickleball Rankings với 1.269,45 điểm, và điểm DUPR của cô là 5.525 ở nội dung đơn và 5.616 ở nội dung đôi.",
+      "Vào tháng 7 năm 2026, Padegimaite giành danh hiệu đôi nữ tại Macon PPA Challenger cùng Isabella Dunlap. Cô thi đấu tại MLP cho California Black Bears và từng vô địch MLP Mid-Season Tournament năm 2024 cùng Brooklyn Aces. Cô cũng đại diện Litva tại MLP Nations Cup 2026 ở Dallas.",
+      "Sinh ra và lớn lên tại Kaunas, Litva, Padegimaite từng thi đấu quần vợt Division I cho University of Texas, nơi cô được bầu là Tân binh của năm của Big XII, và từng đại diện Litva tại Fed Cup 2011. Cô nhận bằng Tiến sĩ Vật lý trị liệu tại Texas State University năm 2018, hiện sống tại Dripping Springs, Texas, thuận tay phải và cao 182 cm. Cô đến với pickleball vào năm 2020 và chuyển sang thi đấu chuyên nghiệp vào năm 2022.",
+    ],
+  },
+  titles: [
+    {
+      year: 2026,
+      title: {
+        en: "Macon PPA Challenger women's doubles champion",
+        vi: "Vô địch đôi nữ tại Macon PPA Challenger",
+      },
+      detail: {
+        en: "Won women's doubles gold with Isabella Dunlap at the Macon PPA Challenger in Macon, Georgia, in July 2026.",
+        vi: "Giành HCV đôi nữ cùng Isabella Dunlap tại Macon PPA Challenger ở Macon, Georgia, vào tháng 7 năm 2026.",
+      },
+    },
+    {
+      year: 2024,
+      title: {
+        en: "MLP Mid-Season Tournament champion",
+        vi: "Vô địch MLP Mid-Season Tournament",
+      },
+      detail: {
+        en: "Won the 2024 Major League Pickleball Mid-Season Tournament with the Brooklyn Aces.",
+        vi: "Vô địch giải Mid-Season Tournament của Major League Pickleball năm 2024 cùng Brooklyn Aces.",
+      },
+    },
+    {
+      year: 2022,
+      title: {
+        en: "Turned professional",
+        vi: "Chuyển sang thi đấu chuyên nghiệp",
+      },
+      detail: {
+        en: "Began her professional pickleball career in 2022, two years after taking up the sport.",
+        vi: "Bắt đầu sự nghiệp pickleball chuyên nghiệp vào năm 2022, hai năm sau khi đến với môn thể thao này.",
+      },
+    },
+  ],
+  faq: {
+    en: [
+      {
+        q: "Who is Lina Padegimaite?",
+        a: "Lina Padegimaite is a Lithuanian professional pickleball player on the PPA Tour and in Major League Pickleball, where she plays for the California Black Bears.",
+      },
+      {
+        q: "What is Lina Padegimaite's world ranking?",
+        a: "As of December 2, 2026, she is No. 52 in the World Pickleball Rankings with 1,269.45 points.",
+      },
+      {
+        q: "What are Lina Padegimaite's DUPR ratings?",
+        a: "Her DUPR ratings are 5.525 in singles and 5.616 in doubles, read from the dupr.com rankings on December 3, 2026.",
+      },
+      {
+        q: "Which MLP team does Lina Padegimaite play for?",
+        a: "She plays for the California Black Bears. She previously won the 2024 MLP Mid-Season Tournament with the Brooklyn Aces.",
+      },
+      {
+        q: "What did Lina Padegimaite do before pickleball?",
+        a: "She played Division I tennis at the University of Texas and represented Lithuania in the 2011 Fed Cup. She also holds a Doctorate of Physical Therapy from Texas State University.",
+      },
+    ],
+    vi: [
+      {
+        q: "Lina Padegimaite là ai?",
+        a: "Lina Padegimaite là vận động viên pickleball chuyên nghiệp người Litva, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo California Black Bears.",
+      },
+      {
+        q: "Lina Padegimaite xếp hạng bao nhiêu thế giới?",
+        a: "Tính đến ngày 2 tháng 12 năm 2026, cô đứng thứ 52 trên bảng xếp hạng World Pickleball Rankings với 1.269,45 điểm.",
+      },
+      {
+        q: "Điểm DUPR của Lina Padegimaite là bao nhiêu?",
+        a: "Điểm DUPR của cô là 5.525 ở nội dung đơn và 5.616 ở nội dung đôi, theo bảng xếp hạng dupr.com đọc ngày 3 tháng 12 năm 2026.",
+      },
+      {
+        q: "Lina Padegimaite thi đấu cho đội MLP nào?",
+        a: "Cô thi đấu cho California Black Bears. Trước đó, cô từng vô địch MLP Mid-Season Tournament năm 2024 cùng Brooklyn Aces.",
+      },
+      {
+        q: "Lina Padegimaite làm gì trước khi chơi pickleball?",
+        a: "Cô từng thi đấu quần vợt Division I cho University of Texas và đại diện Litva tại Fed Cup 2011. Cô cũng có bằng Tiến sĩ Vật lý trị liệu của Texas State University.",
+      },
+    ],
+  },
+  nextEvent: {
+    name: "PPA Tour: Veolia Malibu Showcase",
+    dates: {
+      en: "December 14-20, 2026",
+      vi: "Ngày 14-20 tháng 12 năm 2026",
+    },
+    location: {
+      en: "Malibu, California",
+      vi: "Malibu, California",
+    },
+  },
+  heroImage: "/images/players/lina-padegimaite-hero.webp",
+  heroImage768: "/images/players/lina-padegimaite-hero-768.webp",
+  heroAlt: {
+    en: "Lina Padegimaite alone on court in a blue top and white skirt, in a ready stance at the Carvana Mesa Cup.",
+    vi: "Lina Padegimaite một mình trên sân với áo xanh và váy trắng, ở tư thế sẵn sàng tại Carvana Mesa Cup.",
+  },
+  newsSlugToken: "padegimaite",
+  newsTitleToken: "Padegimaite",
+}
+
+export const CARLOTA_TREVINO: PlayerProfile = {
+  slug: "carlota-trevino",
+  name: "Carlota Trevino",
+  hasVi: true,
+  country: {
+    en: "Mexico",
+    vi: "Mexico",
+  },
+  countryCode: "mx",
+  tourLabel: "PPA Tour",
+  wprRank: 53,
+  wprPoints: "1,268.95",
+  wprAsOf: {
+    en: "December 3, 2026",
+    vi: "Ngày 3 tháng 12 năm 2026",
+  },
+  dupr: {
+    doubles: "5.902",
+    note: {
+      en: "DUPR doubles rating from the dupr.com rankings, read Dec 3, 2026.",
+      vi: "Điểm DUPR đôi theo bảng xếp hạng dupr.com, đọc ngày 3 tháng 12 năm 2026.",
+    },
+  },
+  turnedPro: 2024,
+  heightCm: 163,
+  plays: {
+    en: "Right-handed",
+    vi: "Tay phải",
+  },
+  residence: {
+    en: "San José del Cabo, Baja California Sur, Mexico",
+    vi: "San José del Cabo, Baja California Sur, Mexico",
+  },
+  meta: {
+    en: {
+      title: "Carlota Trevino - Profile, Rankings, Titles and News",
+      description:
+        "Carlota Trevino profile: Mexican pro known as Charlie, WPR world No. 53, Houston PPA Challenger singles champion, titles, news and FAQs on ThePickleHub.",
+    },
+    vi: {
+      title: "Carlota Trevino - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      description:
+        "Hồ sơ Carlota Trevino: tay vợt người Mexico với biệt danh Charlie, số 53 thế giới WPR, vô địch đơn nữ Houston PPA Challenger, danh hiệu, tin tức và hỏi đáp.",
+    },
+  },
+  bio: {
+    en: [
+      "Carlota Trevino, known as \"Charlie\", is a Mexican professional pickleball player on the PPA Tour. As of December 3, 2026, she is No. 53 in the World Pickleball Rankings with 1,268.95 points, and her DUPR doubles rating is 5.902.",
+      "Trevino began competing professionally in 2024 and earned multiple medals on the PPA Challenger Tour. In February 2026, she won the Houston PPA Challenger women's singles title, beating Zoey Weil and Jada Bui on her run to gold. In 2026, she reached the No. 1 ranking across all three PPA Challenger disciplines and signed a professional player contract with the PPA Tour.",
+      "Based in San José del Cabo, Mexico, Trevino plays right-handed and stands 163 cm tall. She is a Selkirk Sparta Pro Team athlete and also works as a coach, helping to develop the next generation of players.",
+    ],
+    vi: [
+      "Carlota Trevino, thường được gọi là \"Charlie\", là vận động viên pickleball chuyên nghiệp người Mexico thi đấu trên PPA Tour. Tính đến ngày 3 tháng 12 năm 2026, cô đứng thứ 53 trên bảng xếp hạng World Pickleball Rankings với 1.268,95 điểm, và điểm DUPR đôi của cô là 5.902.",
+      "Trevino bắt đầu thi đấu chuyên nghiệp vào năm 2024 và giành nhiều huy chương trên PPA Challenger Tour. Vào tháng 2 năm 2026, cô vô địch đơn nữ tại Houston PPA Challenger sau khi vượt qua Zoey Weil và Jada Bui trên đường tới tấm huy chương vàng. Trong năm 2026, cô vươn lên vị trí số 1 ở cả ba nội dung trên bảng xếp hạng PPA Challenger và ký hợp đồng vận động viên chuyên nghiệp với PPA Tour.",
+      "Sinh sống tại San José del Cabo, Mexico, Trevino thuận tay phải và cao 163 cm. Cô là thành viên Selkirk Sparta Pro Team và còn làm huấn luyện viên, góp phần phát triển thế hệ vận động viên kế tiếp.",
+    ],
+  },
+  titles: [
+    {
+      year: 2026,
+      title: {
+        en: "Houston PPA Challenger women's singles champion",
+        vi: "Vô địch đơn nữ tại Houston PPA Challenger",
+      },
+      detail: {
+        en: "Won her first PPA Challenger singles title in Houston in February 2026, beating Zoey Weil and Jada Bui on her run to gold.",
+        vi: "Giành danh hiệu đơn nữ PPA Challenger đầu tiên tại Houston vào tháng 2 năm 2026, sau khi vượt qua Zoey Weil và Jada Bui trên đường tới huy chương vàng.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "No. 1 across all three PPA Challenger disciplines",
+        vi: "Số 1 ở cả ba nội dung PPA Challenger",
+      },
+      detail: {
+        en: "Reached the No. 1 ranking in singles, doubles and mixed doubles on the PPA Challenger Tour in 2026 and signed a professional player contract with the PPA Tour.",
+        vi: "Vươn lên vị trí số 1 ở cả ba nội dung đơn, đôi và đôi nam nữ trên PPA Challenger Tour trong năm 2026 và ký hợp đồng vận động viên chuyên nghiệp với PPA Tour.",
+      },
+    },
+    {
+      year: 2024,
+      title: {
+        en: "Turned professional",
+        vi: "Chuyển sang thi đấu chuyên nghiệp",
+      },
+      detail: {
+        en: "Began competing professionally in 2024 after living and working in Los Cabos, Mexico.",
+        vi: "Bắt đầu thi đấu chuyên nghiệp vào năm 2024 sau thời gian sống và làm việc tại Los Cabos, Mexico.",
+      },
+    },,
+    {
+      year: 2026,
+      title: {
+        en: "Boise PPA Challenger women's doubles champion",
+        vi: "Vô địch đôi nữ tại Boise PPA Challenger",
+      },
+      detail: {
+        en: "Won women's doubles gold with Kelly Goodnow at the Boise PPA Challenger in June 2026.",
+        vi: "Giành huy chương vàng đôi nữ cùng Kelly Goodnow tại Boise PPA Challenger vào tháng 6 năm 2026.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "Seattle PPA Challenger mixed doubles champion",
+        vi: "Vô địch đôi nam nữ tại Seattle PPA Challenger",
+      },
+      detail: {
+        en: "Won mixed doubles gold with Bruno Faletto at the Seattle PPA Challenger in August 2026.",
+        vi: "Giành huy chương vàng đôi nam nữ cùng Bruno Faletto tại Seattle PPA Challenger vào tháng 8 năm 2026.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "Fracas in Fort Collins PPA Challenger mixed doubles champion",
+        vi: "Vô địch đôi nam nữ tại Fracas in Fort Collins PPA Challenger",
+      },
+      detail: {
+        en: "Won mixed doubles gold with Joel Poland at the Fracas in Fort Collins PPA Challenger in May 2026.",
+        vi: "Giành huy chương vàng đôi nam nữ cùng Joel Poland tại Fracas in Fort Collins PPA Challenger vào tháng 5 năm 2026.",
+      },
+    }
+  ],
+  faq: {
+    en: [
+      {
+        q: "Who is Carlota Trevino?",
+        a: "Carlota Trevino, known as \"Charlie\", is a Mexican professional pickleball player on the PPA Tour, based in San José del Cabo.",
+      },
+      {
+        q: "What is Carlota Trevino's world ranking?",
+        a: "As of December 3, 2026, she is No. 53 in the World Pickleball Rankings with 1,268.95 points.",
+      },
+      {
+        q: "What is Carlota Trevino's DUPR rating?",
+        a: "Her DUPR doubles rating is 5.902, read from the dupr.com rankings on December 3, 2026.",
+      },
+      {
+        q: "When did Carlota Trevino turn professional?",
+        a: "She began competing professionally in 2024 and signed a professional player contract with the PPA Tour in 2026.",
+      },
+      {
+        q: "What is Carlota Trevino's biggest title so far?",
+        a: "Her biggest title so far is the women's singles gold at the Houston PPA Challenger in February 2026, where she beat Zoey Weil and Jada Bui.",
+      },
+    ],
+    vi: [
+      {
+        q: "Carlota Trevino là ai?",
+        a: "Carlota Trevino, thường được gọi là \"Charlie\", là vận động viên pickleball chuyên nghiệp người Mexico thi đấu trên PPA Tour, sinh sống tại San José del Cabo.",
+      },
+      {
+        q: "Carlota Trevino xếp hạng bao nhiêu thế giới?",
+        a: "Tính đến ngày 3 tháng 12 năm 2026, cô đứng thứ 53 trên bảng xếp hạng World Pickleball Rankings với 1.268,95 điểm.",
+      },
+      {
+        q: "Điểm DUPR của Carlota Trevino là bao nhiêu?",
+        a: "Điểm DUPR đôi của cô là 5.902, theo bảng xếp hạng dupr.com đọc ngày 3 tháng 12 năm 2026.",
+      },
+      {
+        q: "Carlota Trevino chuyển sang thi đấu chuyên nghiệp khi nào?",
+        a: "Cô bắt đầu thi đấu chuyên nghiệp vào năm 2024 và ký hợp đồng vận động viên chuyên nghiệp với PPA Tour trong năm 2026.",
+      },
+      {
+        q: "Danh hiệu lớn nhất của Carlota Trevino đến nay là gì?",
+        a: "Danh hiệu lớn nhất của cô đến nay là huy chương vàng đơn nữ tại Houston PPA Challenger vào tháng 2 năm 2026, nơi cô vượt qua Zoey Weil và Jada Bui.",
+      },
+    ],
+  },
+  nextEvent: {
+    name: "PPA Tour: Veolia Malibu Showcase",
+    dates: {
+      en: "December 14-20, 2026",
+      vi: "Ngày 14-20 tháng 12 năm 2026",
+    },
+    location: {
+      en: "Malibu, California",
+      vi: "Malibu, California",
+    },
+  },
+  heroImage: "/images/players/carlota-trevino-hero.webp",
+  heroImage768: "/images/players/carlota-trevino-hero-768.webp",
+  heroAlt: {
+    en: "Carlota Trevino alone on an outdoor court in a white outfit, playing a forehand with the ball in frame.",
+    vi: "Carlota Trevino một mình trên sân ngoài trời trong trang phục trắng, đang đánh cú thuận tay với bóng trong khung hình.",
+  },
+  newsSlugToken: "trevino",
+  newsTitleToken: "Trevino",
+}
+
+export const RAFA_HEWETT: PlayerProfile = {
+  slug: "rafa-hewett",
+  name: "Rafa Hewett",
+  hasVi: true,
+  country: {
+    en: "United States",
+    vi: "Hoa Kỳ",
+  },
+  countryCode: "us",
+  tourLabel: "PPA Tour / MLP",
+  dupr: {
+    singles: "6.022",
+    doubles: "6.171",
+    note: {
+      en: "DUPR ratings from the dupr.com rankings, read Dec 3, 2026.",
+      vi: "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 3 tháng 12 năm 2026.",
+    },
+  },
+  turnedPro: 2019,
+  heightCm: 187,
+  plays: {
+    en: "Left-handed",
+    vi: "Tay trái",
+  },
+  residence: {
+    en: "Auburn, Alabama",
+    vi: "Auburn, Alabama",
+  },
+  meta: {
+    en: {
+      title: "Rafa Hewett - Profile, Rankings, Titles and News",
+      description:
+        "Rafa Hewett profile: American pro and two-time MLP champion with BLQK, Las Vegas Night Owls player, 2022 Atlanta Open singles finalist, titles, news and FAQs on ThePickleHub.",
+    },
+    vi: {
+      title: "Rafa Hewett - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      description:
+        "Hồ sơ Rafa Hewett: tay vợt người Mỹ, hai lần vô địch MLP cùng BLQK, thành viên Las Vegas Night Owls, á quân đơn nam Atlanta Open 2022, danh hiệu, tin tức và hỏi đáp.",
+    },
+  },
+  bio: {
+    en: [
+      "Rafa Hewett is an American professional pickleball player competing on the PPA Tour and in Major League Pickleball, where he plays for the Las Vegas Night Owls. His DUPR ratings are 6.022 in singles and 6.171 in doubles, placing him No. 29 in men's singles and No. 31 in men's doubles on the DUPR North America continental tables, read on December 3, 2026.",
+      "Hewett is a two-time MLP champion from the 2022 season with BLQK, and he reached his first PPA Tour singles final at the 2022 Atlanta Open, where he lost to Federico Staksrud. In 2026, he won mixed doubles silver at the Macon PPA Challenger with Isabella Dunlap and reached the men's doubles round of 16 at the World Championships with Luc Pham.",
+      "Born in Bradenton, Florida, and based in Auburn, Alabama, the left-hander played collegiate tennis at Point University in West Point, Georgia, where he served as team captain. He turned professional in 2019, is sponsored by Adidas, and works as the Director of Pickleball at Moore's Mill Club in Auburn, where he runs a junior academy.",
+    ],
+    vi: [
+      "Rafa Hewett là vận động viên pickleball chuyên nghiệp người Mỹ, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Las Vegas Night Owls. Điểm DUPR của anh là 6.022 ở nội dung đơn và 6.171 ở nội dung đôi, tương ứng với vị trí 29 đơn nam và vị trí 31 đôi nam trên các bảng lục địa Bắc Mỹ của DUPR, đọc ngày 3 tháng 12 năm 2026.",
+      "Hewett hai lần vô địch MLP ở mùa giải 2022 cùng BLQK, và anh vào trận chung kết đơn PPA Tour đầu tiên tại Atlanta Open 2022, nơi anh thua Federico Staksrud. Trong năm 2026, anh giành huy chương bạc đôi nam nữ tại Macon PPA Challenger cùng Isabella Dunlap và vào vòng 16 đôi nam tại World Championships cùng Luc Pham.",
+      "Sinh tại Bradenton, Florida, và hiện sống tại Auburn, Alabama, tay vợt thuận tay trái này từng thi đấu quần vợt đại học cho Point University ở West Point, Georgia, nơi anh làm đội trưởng. Anh chuyển sang thi đấu chuyên nghiệp vào năm 2019, được Adidas tài trợ và làm Giám đốc Pickleball tại Moore's Mill Club ở Auburn, nơi anh điều hành một học viện trẻ.",
+    ],
+  },
+  titles: [
+    {
+      year: 2026,
+      title: {
+        en: "Macon PPA Challenger mixed doubles silver",
+        vi: "Huy chương bạc đôi nam nữ tại Macon PPA Challenger",
+      },
+      detail: {
+        en: "Won mixed doubles silver with Isabella Dunlap at the Macon PPA Challenger in July 2026, losing the final to Liz Truluck and Anouar Braham.",
+        vi: "Giành huy chương bạc đôi nam nữ cùng Isabella Dunlap tại Macon PPA Challenger vào tháng 7 năm 2026, sau khi thua Liz Truluck và Anouar Braham ở trận chung kết.",
+      },
+    },
+    {
+      year: 2022,
+      title: {
+        en: "Two-time Major League Pickleball champion",
+        vi: "Hai lần vô địch Major League Pickleball",
+      },
+      detail: {
+        en: "Won two MLP titles in the 2022 season with BLQK, including the Austin event, where BLQK beat the Florida Smash 3-0 in the final.",
+        vi: "Giành hai danh hiệu MLP ở mùa giải 2022 cùng BLQK, trong đó có chặng Austin, nơi BLQK thắng Florida Smash 3-0 trong trận chung kết.",
+      },
+    },
+    {
+      year: 2022,
+      title: {
+        en: "Atlanta Open men's singles silver",
+        vi: "Huy chương bạc đơn nam tại Atlanta Open",
+      },
+      detail: {
+        en: "Reached his first PPA Tour singles final at the 2022 Acrytech Atlanta Open, beating No. 3 seed Tyson McGuffin in the round of 16 before losing the final to Federico Staksrud, in what was Staksrud's first PPA title.",
+        vi: "Vào trận chung kết đơn PPA Tour đầu tiên tại Acrytech Atlanta Open 2022, sau khi thắng hạt giống số 3 Tyson McGuffin ở vòng 16, rồi thua Federico Staksrud trong trận chung kết - danh hiệu PPA đầu tiên của Staksrud.",
+      },
+    },
+  ],
+  faq: {
+    en: [
+      {
+        q: "Who is Rafa Hewett?",
+        a: "Rafa Hewett is an American professional pickleball player on the PPA Tour and in Major League Pickleball, where he plays for the Las Vegas Night Owls.",
+      },
+      {
+        q: "What are Rafa Hewett's DUPR ratings?",
+        a: "His DUPR ratings are 6.022 in singles and 6.171 in doubles, read from the dupr.com rankings on December 3, 2026.",
+      },
+      {
+        q: "How many MLP titles has Rafa Hewett won?",
+        a: "He is a two-time MLP champion, winning both titles in the 2022 season with BLQK. He is also a four-time MLP finalist.",
+      },
+      {
+        q: "What is Rafa Hewett's best PPA Tour result?",
+        a: "His best PPA Tour result is the men's singles silver at the 2022 Atlanta Open, where he reached his first Championship Sunday and lost the final to Federico Staksrud.",
+      },
+      {
+        q: "Where is Rafa Hewett based?",
+        a: "He is based in Auburn, Alabama, where he works as the Director of Pickleball at Moore's Mill Club. He played collegiate tennis at Point University in Georgia.",
+      },
+    ],
+    vi: [
+      {
+        q: "Rafa Hewett là ai?",
+        a: "Rafa Hewett là vận động viên pickleball chuyên nghiệp người Mỹ, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Las Vegas Night Owls.",
+      },
+      {
+        q: "Điểm DUPR của Rafa Hewett là bao nhiêu?",
+        a: "Điểm DUPR của anh là 6.022 ở nội dung đơn và 6.171 ở nội dung đôi, theo bảng xếp hạng dupr.com đọc ngày 3 tháng 12 năm 2026.",
+      },
+      {
+        q: "Rafa Hewett đã giành bao nhiêu danh hiệu MLP?",
+        a: "Anh hai lần vô địch MLP, cả hai đều ở mùa giải 2022 cùng BLQK. Anh cũng bốn lần vào chung kết MLP.",
+      },
+      {
+        q: "Thành tích tốt nhất của Rafa Hewett trên PPA Tour là gì?",
+        a: "Thành tích tốt nhất của anh trên PPA Tour là huy chương bạc đơn nam tại Atlanta Open 2022, nơi anh lần đầu vào tới ngày chung kết và thua Federico Staksrud trong trận tranh huy chương vàng.",
+      },
+      {
+        q: "Rafa Hewett sinh sống ở đâu?",
+        a: "Anh sống tại Auburn, Alabama, nơi anh làm Giám đốc Pickleball tại Moore's Mill Club. Anh từng thi đấu quần vợt đại học cho Point University ở Georgia.",
+      },
+    ],
+  },
+  heroImage: "/images/players/rafa-hewett-hero.webp",
+  heroImage768: "/images/players/rafa-hewett-hero-768.webp",
+  heroAlt: {
+    en: "Rafa Hewett alone at the net in a black shirt and cap, with the ball in frame during a match.",
+    vi: "Rafa Hewett một mình sát lưới trong áo đen và mũ lưỡi trai, với bóng trong khung hình khi thi đấu.",
+  },
+  newsSlugToken: "hewett",
+  newsTitleToken: "Hewett",
+}
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -19480,6 +21066,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "jalina-ingram", name: "Jalina Ingram", countryCode: "us", status: "live", hasVi: true },
   { slug: "hsiang-wen-huang", name: "Hsiang-Wen Huang", countryCode: "tw", status: "live", hasVi: true },
   { slug: "christa-gecheva", name: "Christa Gecheva", countryCode: "bg", status: "live", hasVi: true },
+  { slug: "genie-erokhina", name: "Genie Erokhina", countryCode: "", status: "live", hasVi: true },
+  { slug: "will-mackinnon", name: "Will Mackinnon", countryCode: "us", status: "live", hasVi: true },
+  { slug: "mohaned-alhouni", name: "Mohaned Alhouni", countryCode: "ly", status: "live", hasVi: true },
+  { slug: "jamie-haas", name: "Jamie Haas", countryCode: "us", status: "live", hasVi: true },
+  { slug: "mya-bui", name: "Mya Bui", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "adam-harvey", name: "Adam Harvey", countryCode: "us", status: "live", hasVi: true },
+  { slug: "alex-walker", name: "Alex Walker", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "lina-padegimaite", name: "Lina Padegimaite", countryCode: "lt", status: "live", hasVi: true },
+  { slug: "carlota-trevino", name: "Carlota Trevino", countryCode: "mx", status: "live", hasVi: true },
+  { slug: "rafa-hewett", name: "Rafa Hewett", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -19601,6 +21197,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [JALINA_INGRAM.slug]: JALINA_INGRAM,
   [HSIANG_WEN_HUANG.slug]: HSIANG_WEN_HUANG,
   [CHRISTA_GECHEVA.slug]: CHRISTA_GECHEVA,
+  [GENIE_EROKHINA.slug]: GENIE_EROKHINA,
+  [WILL_MACKINNON.slug]: WILL_MACKINNON,
+  [MOHANED_ALHOUNI.slug]: MOHANED_ALHOUNI,
+  [JAMIE_HAAS.slug]: JAMIE_HAAS,
+  [MYA_BUI.slug]: MYA_BUI,
+  [ADAM_HARVEY.slug]: ADAM_HARVEY,
+  [ALEX_WALKER.slug]: ALEX_WALKER,
+  [LINA_PADEGIMAITE.slug]: LINA_PADEGIMAITE,
+  [CARLOTA_TREVINO.slug]: CARLOTA_TREVINO,
+  [RAFA_HEWETT.slug]: RAFA_HEWETT,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
@@ -19845,5 +21451,8 @@ export const PLAYERS_HUB_COPY = {
     cl: { en: "Chile", vi: "Chile" },
     kg: { en: "Kyrgyzstan", vi: "Kyrgyzstan" },
     tn: { en: "Tunisia", vi: "Tunisia" },
+    lt: { en: "Lithuania", vi: "Litva" },
+    mx: { en: "Mexico", vi: "Mexico" },
+    ly: { en: "Libya", vi: "Libya" },
   },
 } as const;

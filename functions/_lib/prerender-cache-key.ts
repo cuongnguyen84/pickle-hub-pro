@@ -1,3 +1,4 @@
+// v199 - 2026-12-03: player-profiles round 13 - 10 new bilingual profiles (Genie Erokhina, Will Mackinnon, Mohaned Alhouni, Jamie Haas, Mya Bui, Adam Harvey, Alex Walker, Lina Padegimaite, Carlota Trevino, Rafa Hewett), all with solo heroes except 9 without a usable solo photo; hub now lists 128 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v198 shell.
 // v197 - 2026-12-03: player country pages - new indexed landing page for Japan (EN /players/country/japan, VI /vi/van-dong-vien/quoc-gia/nhat-ban) with bilingual intro and profile grid; hub chip for jp now links to this page; bump so the new routes and hub SSR re-render instead of serving the v196 shell.
 // v196 - 2026-12-03: SEO rankings cluster - /rankings/ppa-tour retitled at the "ppa rankings" intent with a standing PPA points explainer and player-profile links; /vi/rankings retitled at the "bảng xếp hạng pickleball thế giới" intent with a two-system (PPA + DUPR) static layer in SSR. Bump so both routes re-render instead of serving the v195 shell.
 // v195 - 2026-12-03: player-profiles round 12 - 10 new bilingual profiles (Lucas Pascoe, Wyatt Stone, Michael Loyd, Mitchell Hargreaves, Camden Chaffin, Xiao Yi Wang-Beckvall, Zoey Weil, Jalina Ingram, Hsiang-Wen Huang, Christa Gecheva), all with solo heroes; hub now lists 118 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v194 shell.
@@ -36,5 +37,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v197:${human ? "human:" : ""}${pathname}`;
+  return `pr:v199:${human ? "human:" : ""}${pathname}`;
 }

@@ -33,6 +33,7 @@ export default function ProPlayersHub({ lang = "en" }: { lang?: "en" | "vi" }) {
   };
   const countryCounts = new Map<string, number>();
   visibleIndex.forEach((entry) => {
+    if (!entry.countryCode) return;
     countryCounts.set(entry.countryCode, (countryCounts.get(entry.countryCode) ?? 0) + 1);
   });
   const countryChips = Array.from(countryCounts, ([code, count]) => ({
