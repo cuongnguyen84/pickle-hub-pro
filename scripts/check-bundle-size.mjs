@@ -45,6 +45,7 @@ import { gzipSync } from "node:zlib";
 import { join, dirname, resolve } from "node:path";
 
 const BUDGETS = {
+  // 2135 -> 2135 (2026-12-03): player profiles round 10 - 8 more bilingual profiles, hub 90 -> 98 on top of the dedicated player country pages; pristine CODE gz measured 2127.7 KB, within the 2135 KB ceiling, so budget stays at 2135 KB.
   // 2115 -> 2135 (2026-12-03): dedicated player country pages for the United States and Vietnam - new page component, SSR renderer, hub chip links and bilingual intro copy on top of round 9; pristine CODE gz measured 2115.1 KB, just over the 2115 KB ceiling.
   // 2095 -> 2115 (2026-12-03): the player profiles round 8 -
   // 10 more bilingual profiles (Rika Fujiwara, Thomas Yu,
