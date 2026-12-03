@@ -341,6 +341,8 @@ export const onRequest: PagesFunction<Env> = async (context) => {
     { loc: "/vi/rankings", changefreq: "daily", priority: "0.9", lastmod: TODAY, hreflang: bilingual("/rankings", "/vi/rankings") },
     { loc: "/rankings/ppa-tour", changefreq: "weekly", priority: "0.7", lastmod: TODAY, hreflang: bilingual("/rankings/ppa-tour", "/vi/rankings/ppa-tour") },
     { loc: "/vi/rankings/ppa-tour", changefreq: "weekly", priority: "0.7", lastmod: TODAY, hreflang: bilingual("/rankings/ppa-tour", "/vi/rankings/ppa-tour") },
+  { loc: "/rankings/dupr", changefreq: "weekly", priority: "0.7", lastmod: TODAY, hreflang: bilingual("/rankings/dupr", "/vi/rankings/dupr") },
+  { loc: "/vi/rankings/dupr", changefreq: "weekly", priority: "0.7", lastmod: TODAY, hreflang: bilingual("/rankings/dupr", "/vi/rankings/dupr") },
     // Court directory hubs: SSR'd by renderVenuesList but never listed in any
     // sitemap (sitemap-venues.xml carries only /san/{slug} + /san/khu-vuc/{city}).
     { loc: "/san", changefreq: "daily", priority: "0.9", lastmod: TODAY, hreflang: bilingual("/san", "/vi/san") },
