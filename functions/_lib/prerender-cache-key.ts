@@ -1,4 +1,8 @@
-// v188 - 2026-12-03: player-profiles round 9 - 10 new bilingual profiles (Jade Kawamoto, Jackie Kawamoto, Nicolas Acevedo, Luc Pham, Genie Bouchard, Isabella Dunlap, Joey Wild, Cailyn Campbell, Julian Arnold, Will Howells), all with solo heroes; hub now lists 90 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v187 shell.
+// v189 - 2026-12-03: player-profiles round 9 - 10 new bilingual profiles (Jade Kawamoto, Jackie Kawamoto, Nicolas Acevedo, Luc Pham, Genie Bouchard, Isabella Dunlap, Joey Wild, Cailyn Campbell, Julian Arnold, Will Howells), all with solo heroes; hub now lists 90 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v188 shell.
+// v188 - 2026-12-03: PPA WPR snapshot fetched-at 2026-11-30 merged over main.
+// Main's pr:v187 shell still rendered the 2026-11-25 table. Men's and women's
+// top 25 names match the 2026-11-30 snapshot; Vietnam-flag highlight ranks
+// differ on tied points. Cached v187 HTML would keep the older table.
 // v187 - 2026-12-03: player-profiles round 8 - 10 new bilingual profiles (Rika Fujiwara, Thomas Yu, Kenta Miyoshi, Daniel Moore, Matt Wright, Kiora Kunimoto, Callie Smith, Lucy Kovalova, Dekel Bar, Pablo Tellez), all with solo heroes; hub now lists 80 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v186 shell.
 // v186 - 2026-12-03: player-profiles round 7 - 10 new bilingual profiles (Layne Sleeth, Milan Rane, Truong Vinh Hien, Yufei Long, Andie Dikosavljevic, Yuta Funemizu, Roos van Reek, Grayson Goldin, Ho Tam, Lingwei Kong), all with solo heroes; hub now lists 70 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v185 shell.
 // v185 - 2026-12-03: player-profiles round 6 - 10 new bilingual profiles (Meghan Dizon, Len Yang, Brooke Buckner, Augustus Ge, Riley Newman, Ting Chieh Wei, Judit Castillo, Armaan Bhatia, Eunggwon Kim, Danni-Elle Townsend), all with solo heroes; hub now lists 60 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v184 shell.
@@ -24,5 +28,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v188:${human ? "human:" : ""}${pathname}`;
+  return `pr:v189:${human ? "human:" : ""}${pathname}`;
 }
