@@ -15,7 +15,7 @@ import {
   playerProfilePath,
 } from "@/content/players/players";
 
-const LINKED_COUNTRY_CODES = new Set(["us", "vn"]);
+const LINKED_COUNTRY_CODES = new Set(["us", "vn", "jp"]);
 
 /**
  * Pro player profiles hub (SEO expansion round 2, 2026-12-01).
