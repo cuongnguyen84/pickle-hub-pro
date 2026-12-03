@@ -250,6 +250,8 @@ export const BLOG_IMAGE_DIMS: Record<string, readonly [number, number]> = {
   "/images/blog/sophia-phuong-anh-dai-hoi-the-thao-toan-quoc-2026-hero.webp": [900, 600],
   "/images/blog/tama-shimabukuro-atlanta-hero-768.webp": [768, 954],
   "/images/blog/tama-shimabukuro-atlanta-hero.webp": [1260, 1565],
+  "/images/blog/thi-cong-san-pickleball-chi-phi-hero-768.webp": [768, 512],
+  "/images/blog/thi-cong-san-pickleball-chi-phi-hero.webp": [1536, 1024],
   "/images/blog/thuat-ngu-pickleball-hero-768.webp": [768, 404],
   "/images/blog/thuat-ngu-pickleball-hero.webp": [1729, 910],
   "/images/blog/top-san-pickleball-ha-noi-2026-hero-768.webp": [768, 406],
