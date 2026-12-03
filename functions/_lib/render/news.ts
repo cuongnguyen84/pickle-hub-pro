@@ -22,40 +22,229 @@ import { isIndexableEnNews } from "../news-indexing";
 import { render404 } from "./static-pages";
 
 export async function renderNews(supabase: SupabaseClient, siteUrl: string, rawPath = "/news", lang: "en" | "vi" = "en"): Promise<Response> {
+  const todayKey = newsHubVietnamDayKey(new Date());
   const { data: news } = await supabase
     .from("news_items")
-    .select("id, title, summary, slug, language")
+    .select("id, title, summary, slug, language, published_at")
     .eq("status", "published")
     .eq("language", lang)
     .order("published_at", { ascending: false })
-    .limit(20);
-  const items = (news || []).map((n) =>
-    `<li><a href="${siteUrl}${lang === "en" ? "" : "/vi"}/news/${escapeHtml(n.slug)}">${escapeHtml(n.title)}</a>${
-      n.summary ? `: ${escapeHtml(n.summary.slice(0, 80))}` : ""
-    }</li>`,
-  ).join("");
-  const listItems = (news || []).map((n) => ({
-    url: `${siteUrl}${lang === "en" ? "" : "/vi"}/news/${n.slug}`,
-    name: n.title,
+    .limit(30);
+
+  const newsItems = news || [];
+  const newsPath = lang === "en" ? "/news" : "/vi/news";
+  const listItems = newsItems.slice(0, 20).map((item) => ({
+    url: `${siteUrl}${newsPath}/${item.slug}`,
+    name: item.title,
   }));
 
+// Group publication timestamps by Vietnam calendar day, using a fixed UTC+7 shift.
+  const dayGroups = new Map<string, string[]>();
+  const todayNewsItems: string[] = [];
+
+  for (const item of newsItems) {
+    const publishedAt = item.published_at ? new Date(item.published_at) : null;
+    const dayKey = publishedAt && !Number.isNaN(publishedAt.getTime())
+      ? newsHubVietnamDayKey(publishedAt)
+      : "";
+    const link = `<a href="${escapeHtml(`${siteUrl}${newsPath}/${item.slug}`)}">${escapeHtml(item.title)}</a>`;
+    const summary = item.summary ? `: ${escapeHtml(item.summary.slice(0, 80))}` : "";
+    const listItem = `<li>${link}${summary}</li>`;
+    const group = dayGroups.get(dayKey);
+
+    if (group) {
+      group.push(listItem);
+    } else {
+      dayGroups.set(dayKey, [listItem]);
+    }
+
+    if (lang === "vi" && dayKey !== "" && dayKey === todayKey && todayNewsItems.length < 6) {
+      todayNewsItems.push(`<li>${link}</li>`);
+    }
+  }
+
+  const latestGroups = Array.from(dayGroups.entries())
+    .sort(([firstDay], [secondDay]) => secondDay.localeCompare(firstDay))
+    .map(([dayKey, items], index) => {
+      if (dayKey === "") {
+        return `<ul>${items.join("")}</ul>`;
+      }
+
+      const headingTag = lang === "vi" || index === 0 ? "h3" : "h4";
+      const moreHeading = lang === "en" && index === 1
+        ? "<h3>More pickleball news by day</h3>"
+        : "";
+
+      return `${moreHeading}<${headingTag}>${escapeHtml(formatNewsHubDayLabel(dayKey, lang))}</${headingTag}><ul>${items.join("")}</ul>`;
+    })
+    .join("");
+
+  let todayLayer = "";
+
+  if (lang === "vi") {
+    const [tournaments, livestreams] = await Promise.all([
+      fetchNewsHubTournaments(supabase, todayKey),
+      fetchNewsHubLivestreams(supabase),
+    ]);
+
+    const tournamentItems = tournaments.map((tournament) =>
+      `<li><a href="${escapeHtml(`${siteUrl}/tournament/${tournament.slug}`)}">${escapeHtml(tournament.name)}</a></li>`,
+    ).join("");
+    const livestreamItems = livestreams.map((stream) =>
+      `<li><a href="${escapeHtml(`${siteUrl}/live/${stream.id}`)}">${escapeHtml(stream.title)}</a></li>`,
+    ).join("");
+
+    todayLayer = `<section>
+  <h2>Pickleball hôm nay</h2>
+  <p>Mọi diễn biến của ngày thi đấu hiện tại được gom tại đây: kết quả các trận vừa kết thúc, lịch thi đấu của ngày và các trận đang phát trực tiếp.</p>
+  <h3>Kết quả pickleball hôm nay</h3>
+  <p>Kết quả các trận đấu và các giải đang diễn ra trong ngày, cập nhật theo tiến trình thi đấu.</p>
+  ${todayNewsItems.length ? `<ul>${todayNewsItems.join("")}</ul>` : ""}
+  <h3>Lịch thi đấu pickleball hôm nay</h3>
+  <p>Lịch thi đấu của ngày hiện tại tại các giải PPA Tour, MLP Asia và các giải tại Việt Nam.</p>
+  ${tournamentItems ? `<ul>${tournamentItems}</ul>` : ""}
+  <h3>Trực tiếp pickleball hôm nay</h3>
+  <p>Các trận đang diễn ra được phát trực tiếp trên ThePickleHub.</p>
+  ${livestreamItems ? `<ul>${livestreamItems}</ul>` : ""}
+  <p><a href="${escapeHtml(siteUrl + "/vi/live")}">Xem trực tiếp pickleball hôm nay</a></p>
+</section>`;
+  }
+
   const title = lang === "en"
-    ? "Pickleball News — Vietnam & Asia | ThePickleHub"
-    : "Tin tức Pickleball | ThePickleHub";
+    ? "Pickleball News Today - PPA Tour, MLP Asia | ThePickleHub"
+    : "Tin tức pickleball hôm nay: kết quả, lịch thi đấu mới nhất";
   const description = lang === "en"
-    ? "Latest pickleball news from Vietnam, PPA Tour Asia, MLP, the Pickleball World Cup, and the regional pro circuit — curated by ThePickleHub."
-    : "Tin pickleball mới nhất Việt Nam và thế giới: PPA Tour Asia, World Cup, sự kiện cộng đồng, phân tích chuyên sâu — ThePickleHub.";
+    ? "Pickleball news today from the PPA Tour, MLP Asia and Vietnam tournaments: results, draws and player stories, updated daily on ThePickleHub."
+    : "Tin tức pickleball hôm nay: kết quả, lịch thi đấu, tin vận động viên PPA Tour, MLP Asia và giải Việt Nam, cập nhật hằng ngày.";
+
+  // The custom hub header precedes coverage, dated news, topics and entity links.
+  // The Vietnamese hub also includes a today layer before coverage.
+  const bodyContent = lang === "en"
+    ? `<h1>Pickleball News Today - PPA Tour, MLP Asia and Vietnam</h1>
+<p>ThePickleHub covers pickleball news from the PPA Tour, MLP Asia and tournaments across Vietnam, following the professional players who compete in them. New stories are published every day during tournament weeks and across the season: match results, draws, schedules and the storylines around the players.</p>
+<section>
+  <h2>What ThePickleHub covers</h2>
+  <h3>PPA Tour news</h3><p>Results, draws and storylines from PPA Tour events, the professional tour where the world game is led by its top-ranked singles and doubles players.</p>
+  <h3>MLP Asia news</h3><p>Team results, standings and Finals coverage from MLP Asia, the Major League Pickleball team competition played across Asian host cities.</p>
+  <h3>Vietnam pickleball news</h3><p>News from tournaments held in Vietnam, from national events to international stops, and from the Vietnamese pickleball community.</p>
+  <h3>Player news</h3><p>Form, milestones and off-court stories about the professional players competing on the PPA Tour, in MLP Asia and in Vietnam.</p>
+</section>
+<section>
+  <h2>Today's pickleball news</h2>
+  <p>The newest stories come first. Results and reports are added as tournaments are played, and every story stays filed under its day so readers can follow a full event from the opening rounds to the finals.</p>
+  ${latestGroups}
+</section>
+<section>
+  <h2>Browse pickleball news by topic</h2>
+  <h3>Tournament news</h3><p>Draws, schedules, results and finals reports from the PPA Tour, MLP Asia and tournaments in Vietnam.</p>
+  <h3>Player news</h3><p>Stories built around individual players - winning runs, ranking moves, comebacks and milestones.</p>
+  <h3>Vietnam news</h3><p>Pickleball news from Vietnam: domestic tournaments, visiting international events and Vietnamese players at home and abroad.</p>
+  <h3>Asia news</h3><p>Pickleball news from across Asia, led by MLP Asia and the regional stops of the professional tours.</p>
+</section>
+<section>
+  <h2>Follow the tournaments, players and rankings</h2>
+  <ul>
+    <li><a href="${escapeHtml(siteUrl + "/tournaments")}">PPA Tour, MLP Asia and Vietnam tournament pages</a></li>
+    <li><a href="${escapeHtml(siteUrl + "/players")}">Pickleball player profiles</a></li>
+    <li><a href="${escapeHtml(siteUrl + "/rankings")}">Pickleball rankings</a></li>
+    <li><a href="${escapeHtml(siteUrl + "/live")}">Watch pickleball live</a></li>
+  </ul>
+</section>`
+    : `<h1>Tin tức pickleball hôm nay</h1>
+<p>ThePickleHub đăng tin pickleball từ PPA Tour, MLP Asia và các giải đấu tại Việt Nam, theo sát các vận động viên thi đấu ở những giải này. Tin mới được cập nhật hằng ngày trong tuần thi đấu và suốt mùa giải: kết quả trận đấu, bốc thăm, lịch thi đấu và những câu chuyện quanh vận động viên.</p>
+${todayLayer}
+<section>
+  <h2>ThePickleHub đưa tin những gì</h2>
+  <h3>Tin PPA Tour</h3><p>Kết quả, bốc thăm và diễn biến tại các giải PPA Tour, hệ thống giải chuyên nghiệp nơi các tay vợt đơn và đôi hàng đầu thế giới thi đấu.</p>
+  <h3>Tin MLP Asia</h3><p>Kết quả đồng đội, bảng xếp hạng và vòng Finals của MLP Asia, giải pickleball đồng đội theo mô hình Major League Pickleball diễn ra tại các thành phố châu Á.</p>
+  <h3>Tin pickleball Việt Nam</h3><p>Tin từ các giải đấu tổ chức tại Việt Nam, từ giải quốc gia tới các chặng quốc tế, và từ cộng đồng pickleball Việt Nam.</p>
+  <h3>Tin vận động viên</h3><p>Phong độ, cột mốc và câu chuyện bên lề của các vận động viên chuyên nghiệp thi đấu tại PPA Tour, MLP Asia và Việt Nam.</p>
+</section>
+<section>
+  <h2>Tin mới nhất theo ngày</h2>
+  <p>Tin mới nhất lên trước. Kết quả và bài tường thuật được bổ sung trong lúc giải đang diễn ra, và mỗi tin được lưu theo ngày đăng để bạn đọc theo dõi trọn một giải từ vòng đầu tới chung kết.</p>
+  ${latestGroups}
+</section>
+<section>
+  <h2>Xem tin theo chủ đề</h2>
+  <h3>Tin giải đấu</h3><p>Bốc thăm, lịch thi đấu, kết quả và tường thuật chung kết từ PPA Tour, MLP Asia và các giải tại Việt Nam.</p>
+  <h3>Tin vận động viên</h3><p>Những câu chuyện quanh từng vận động viên - chuỗi thắng, thay đổi thứ hạng, màn trở lại và các cột mốc sự nghiệp.</p>
+  <h3>Tin Việt Nam</h3><p>Tin pickleball tại Việt Nam: các giải trong nước, các chặng quốc tế ghé Việt Nam và vận động viên Việt Nam thi đấu trong nước và quốc tế.</p>
+  <h3>Tin châu Á</h3><p>Tin pickleball khắp châu Á, dẫn đầu là MLP Asia và các chặng khu vực của những hệ thống giải chuyên nghiệp.</p>
+</section>
+<section>
+  <h2>Theo dõi giải đấu, vận động viên và bảng xếp hạng</h2>
+  <ul>
+    <li><a href="${escapeHtml(siteUrl + "/vi/tournaments")}">Các giải đấu PPA Tour, MLP Asia và Việt Nam</a></li>
+    <li><a href="${escapeHtml(siteUrl + "/vi/van-dong-vien")}">Hồ sơ vận động viên pickleball</a></li>
+    <li><a href="${escapeHtml(siteUrl + "/vi/rankings")}">Bảng xếp hạng pickleball</a></li>
+    <li><a href="${escapeHtml(siteUrl + "/vi/live")}">Xem trực tiếp pickleball</a></li>
+  </ul>
+</section>`;
 
   return htmlResponse(buildHtml({
     title,
     description,
-    url: `${siteUrl}${rawPath}`,
+    url: siteUrl + rawPath,
     siteUrl,
-    extraMeta: bilingualHreflang(`${siteUrl}/news`, `${siteUrl}/vi/news`),
+    extraMeta: bilingualHreflang(siteUrl + "/news", siteUrl + "/vi/news"),
     jsonLd: buildListJsonLd(title, listItems),
-    bodyContent: items ? `<h2>${lang === "en" ? "News" : "Tin tức"}</h2><ul>${items}</ul>` : "",
+    omitAutoHeader: true,
+    bodyContent,
     lang,
   }));
+}
+
+function newsHubVietnamDayKey(date: Date): string {
+  return new Date(date.getTime() + 7 * 60 * 60 * 1000).toISOString().slice(0, 10);
+}
+
+function formatNewsHubDayLabel(dayKey: string, lang: "en" | "vi"): string {
+  const year = dayKey.slice(0, 4);
+  const month = dayKey.slice(5, 7);
+  const day = dayKey.slice(8, 10);
+
+  if (lang === "vi") {
+    return `${day}/${month}/${year}`;
+  }
+
+  const months = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+  ];
+
+  return `${months[Number(month) - 1]} ${Number(day)}, ${year}`;
+}
+
+// Auxiliary feeds are optional; query errors must not block the news hub.
+async function fetchNewsHubTournaments(supabase: SupabaseClient, todayKey: string) {
+  try {
+    const { data, error } = await supabase
+      .from("tournaments")
+      .select("id, name, slug, status, start_date, end_date")
+      .or(`status.eq.ongoing,start_date.eq.${todayKey}`)
+      .order("start_date", { ascending: true })
+      .limit(6);
+
+    return error ? [] : (data || []);
+  } catch {
+    return [];
+  }
+}
+
+async function fetchNewsHubLivestreams(supabase: SupabaseClient) {
+  try {
+    const { data, error } = await supabase
+      .from("public_livestreams")
+      .select("id, title, status")
+      .eq("status", "live")
+      .order("created_at", { ascending: false })
+      .limit(5);
+
+    return error ? [] : (data || []);
+  } catch {
+    return [];
+  }
 }
 
 // ─── News article detail (Phase 4 hot-fix 2026-05-19) ─────────
