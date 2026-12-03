@@ -16636,6 +16636,1342 @@ export const MIHAE_KWON: PlayerProfile = {
   "newsTitleToken": "Mihae Kwon"
 };
 
+export const LAUREN_STRATMAN: PlayerProfile = {
+  "slug": "lauren-stratman",
+  "name": "Lauren Stratman",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / APP Tour",
+  "dupr": {
+    "singles": "5.635",
+    "doubles": "5.678",
+    "note": {
+      "en": "From her DUPR profile, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2020,
+  "heightCm": 170,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Nashville, Tennessee",
+    "vi": "Nashville, Tennessee"
+  },
+  "heroImage": "/images/players/lauren-stratman-hero.webp",
+  "heroImage768": "/images/players/lauren-stratman-hero-768.webp",
+  "heroAlt": {
+    "en": "Lauren Stratman is alone on court in a pink top and dark visor, holding her paddle with both hands, with a blue PPA Tour backdrop behind her.",
+    "vi": "Lauren Stratman một mình trên sân, mặc áo màu hồng và đội mũ lưỡi trai không có phần chóp màu tối, cầm vợt bằng cả hai tay, phía sau là phông nền PPA Tour màu xanh dương."
+  },
+  "meta": {
+    "en": {
+      "title": "Lauren Stratman - Profile, Rankings, Titles and News",
+      "description": "Lauren Stratman represents the United States and has DUPR ratings of 5.635 in singles and 5.678 in doubles."
+    },
+    "vi": {
+      "title": "Lauren Stratman - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Lauren Stratman đại diện Hoa Kỳ và có điểm DUPR 5.635 ở nội dung đơn, 5.678 ở nội dung đôi."
+    }
+  },
+  "bio": {
+    "en": [
+      "Lauren Stratman is a professional pickleball player representing the United States and based in Nashville, Tennessee. The right-handed player stands 170 cm tall. Her current DUPR ratings are 5.635 in singles and 5.678 in doubles.",
+      "Stratman came to pickleball from D1 tennis at Columbia and Westmont. She started playing pickleball in 2018, entered her first tournament in February 2019 and turned pro in 2020. She finished 2021 as the APP Tour's No. 1 women's player and has won several APP gold medals. Her PPA results include reaching the PPA Masters women's doubles final and the PPA Arizona Grand Slam mixed doubles final.",
+      "Stratman grew up in Santa Barbara, California, and is known by the nickname Lolo. She has been engaged to PPA pro Julian Arnold since May 2025."
+    ],
+    "vi": [
+      "Lauren Stratman là tay vợt pickleball chuyên nghiệp đại diện Hoa Kỳ, hiện sinh sống tại Nashville, Tennessee. Cô thuận tay phải và cao 170 cm. Điểm DUPR hiện tại của cô là 5.635 ở nội dung đơn và 5.678 ở nội dung đôi.",
+      "Trước khi đến với pickleball, Stratman chơi quần vợt D1 tại Columbia và Westmont. Cô bắt đầu chơi pickleball vào năm 2018, dự giải đấu đầu tiên vào tháng 2 năm 2019 và chuyển sang chuyên nghiệp vào năm 2020. Cô kết thúc năm 2021 với tư cách là tay vợt nữ số 1 của APP Tour và đã giành nhiều huy chương vàng APP. Tại PPA, cô từng vào chung kết đôi nữ PPA Masters và chung kết đôi nam nữ PPA Arizona Grand Slam.",
+      "Stratman lớn lên tại Santa Barbara, California, và được biết đến với biệt danh Lolo. Cô đã đính hôn với Julian Arnold, một tay vợt chuyên nghiệp thi đấu tại PPA Tour, từ tháng 5 năm 2025."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Lauren Stratman represent?",
+        "a": "Lauren Stratman represents the United States."
+      },
+      {
+        "q": "What are Lauren Stratman's DUPR ratings?",
+        "a": "Her DUPR ratings are 5.635 in singles and 5.678 in doubles."
+      },
+      {
+        "q": "When did Lauren Stratman start playing pickleball and turn pro?",
+        "a": "She started playing pickleball in 2018 and turned pro in 2020."
+      },
+      {
+        "q": "What are Lauren Stratman's main career results?",
+        "a": "She finished 2021 as the APP Tour's No. 1 women's player. She also reached the PPA Masters women's doubles final and the PPA Arizona Grand Slam mixed doubles final."
+      },
+      {
+        "q": "Who is Lauren Stratman engaged to?",
+        "a": "She is engaged to PPA pro Julian Arnold."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Lauren Stratman đại diện quốc gia nào?",
+        "a": "Lauren Stratman đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Lauren Stratman là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 5.635 ở nội dung đơn và 5.678 ở nội dung đôi."
+      },
+      {
+        "q": "Lauren Stratman bắt đầu chơi pickleball và chuyển sang chuyên nghiệp khi nào?",
+        "a": "Cô bắt đầu chơi pickleball vào năm 2018 và chuyển sang chuyên nghiệp vào năm 2020."
+      },
+      {
+        "q": "Những thành tích chính trong sự nghiệp của Lauren Stratman là gì?",
+        "a": "Cô kết thúc năm 2021 với tư cách là tay vợt nữ số 1 của APP Tour. Cô cũng từng vào chung kết đôi nữ PPA Masters và chung kết đôi nam nữ PPA Arizona Grand Slam."
+      },
+      {
+        "q": "Lauren Stratman đính hôn với ai?",
+        "a": "Cô đã đính hôn với Julian Arnold, một tay vợt chuyên nghiệp thi đấu tại PPA Tour."
+      }
+    ]
+  },
+  "newsSlugToken": "lauren-stratman",
+  "newsTitleToken": "Lauren Stratman"
+};
+
+export const ALLYCE_JONES: PlayerProfile = {
+  "slug": "allyce-jones",
+  "name": "Allyce Jones",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "dupr": {
+    "singles": "5.386",
+    "doubles": "5.829",
+    "note": {
+      "en": "From her DUPR profile, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2021,
+  "heightCm": 157,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Pleasant Grove, Utah",
+    "vi": "Pleasant Grove, Utah"
+  },
+  "heroImage": "/images/players/allyce-jones-hero.webp",
+  "heroImage768": "/images/players/allyce-jones-hero-768.webp",
+  "heroAlt": {
+    "en": "Allyce Jones celebrates alone with both arms raised and her paddle held high, wearing a white top and black skirt in front of a crowd.",
+    "vi": "Allyce Jones ăn mừng một mình với hai tay giơ cao và cầm vợt trên cao, mặc áo trắng và váy đen trước đám đông."
+  },
+  "meta": {
+    "en": {
+      "title": "Allyce Jones - Profile, Rankings, Titles and News",
+      "description": "Allyce Jones is a right-handed United States pro with DUPR ratings of 5.386 in singles and 5.829 in doubles."
+    },
+    "vi": {
+      "title": "Allyce Jones - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Allyce Jones là vận động viên pickleball chuyên nghiệp thuận tay phải của Hoa Kỳ, có DUPR đơn 5.386 và đôi 5.829."
+    }
+  },
+  "bio": {
+    "en": [
+      "Allyce Jones, known as Mighty Mouse, is a right-handed professional pickleball player representing the United States. She is 157 cm tall, lives in Pleasant Grove, Utah, and has DUPR ratings of 5.386 in singles and 5.829 in doubles.",
+      "She turned pro in 2021 after starting pickleball in her school gym. Her biggest listed title is the 2025 PPA Tour Asia Fukuoka Open mixed doubles gold. Her coaching page reports 20 professional medals: 1 gold, 7 silver, and 12 bronze.",
+      "A former D1 volleyball libero at Utah Valley and a championship-winning volleyball coach, Jones is known for diving and rolling returns. She plays for the Utah Black Diamonds in MLP as she continues her professional pickleball career."
+    ],
+    "vi": [
+      "Allyce Jones, có biệt danh Mighty Mouse, là vận động viên pickleball chuyên nghiệp thuận tay phải đại diện cho Hoa Kỳ. Cô cao 157 cm, sống tại Pleasant Grove, Utah, và có điểm DUPR đơn 5.386, đôi 5.829.",
+      "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2021 sau khi bắt đầu chơi pickleball tại phòng thể dục của trường. Danh hiệu nổi bật nhất được nêu là chức vô địch đôi nam nữ tại PPA Tour Asia Fukuoka Open 2025. Trang huấn luyện của cô ghi nhận 20 huy chương chuyên nghiệp: 1 vàng, 7 bạc và 12 đồng.",
+      "Từng là libero bóng chuyền D1 tại Utah Valley và là huấn luyện viên bóng chuyền từng vô địch, Jones nổi tiếng với những pha cứu bóng bằng cách lao người và lăn trên sân. Cô thi đấu cho Utah Black Diamonds tại MLP và tiếp tục sự nghiệp pickleball chuyên nghiệp."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Asia Fukuoka Open Mixed Doubles",
+        "vi": "Đôi nam nữ PPA Tour Asia Fukuoka Open"
+      },
+      "detail": {
+        "en": "Won gold in mixed doubles; her partner is not recorded.",
+        "vi": "Giành huy chương vàng nội dung đôi nam nữ; không có thông tin về bạn đánh cặp."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What are Allyce Jones's DUPR ratings?",
+        "a": "Her singles rating is 5.386 and her doubles rating is 5.829."
+      },
+      {
+        "q": "When did Allyce Jones turn pro?",
+        "a": "She turned pro in 2021."
+      },
+      {
+        "q": "What is Allyce Jones's biggest listed pickleball title?",
+        "a": "She won gold in mixed doubles at the PPA Tour Asia Fukuoka Open in 2025."
+      },
+      {
+        "q": "Which team does Allyce Jones play for in MLP?",
+        "a": "She plays for the Utah Black Diamonds."
+      },
+      {
+        "q": "What is Allyce Jones's volleyball background?",
+        "a": "She was a D1 libero at Utah Valley and later became a championship-winning volleyball coach."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Điểm DUPR của Allyce Jones là bao nhiêu?",
+        "a": "Điểm đơn của cô là 5.386 và điểm đôi là 5.829."
+      },
+      {
+        "q": "Allyce Jones chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2021."
+      },
+      {
+        "q": "Danh hiệu pickleball nổi bật nhất được nêu của Allyce Jones là gì?",
+        "a": "Cô giành huy chương vàng đôi nam nữ tại PPA Tour Asia Fukuoka Open năm 2025."
+      },
+      {
+        "q": "Allyce Jones thi đấu cho đội nào tại MLP?",
+        "a": "Cô thi đấu cho Utah Black Diamonds."
+      },
+      {
+        "q": "Allyce Jones có nền tảng bóng chuyền như thế nào?",
+        "a": "Cô từng là libero D1 tại Utah Valley và sau đó trở thành huấn luyện viên bóng chuyền từng vô địch."
+      }
+    ]
+  },
+  "newsSlugToken": "allyce-jones",
+  "newsTitleToken": "Allyce Jones"
+};
+
+export const LINDSEY_NEWMAN: PlayerProfile = {
+  "slug": "lindsey-newman",
+  "name": "Lindsey Newman",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "dupr": {
+    "singles": "4.878",
+    "doubles": "5.586",
+    "note": {
+      "en": "From her DUPR profile, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2017,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Queen Creek, Arizona",
+    "vi": "Queen Creek, Arizona"
+  },
+  "heroImage": "/images/players/lindsey-newman-hero.webp",
+  "heroImage768": "/images/players/lindsey-newman-hero-768.webp",
+  "heroAlt": {
+    "en": "Lindsey Newman smiles alone while holding her signature Gamma paddle and a gold medal at the 2021 Nationals.",
+    "vi": "Lindsey Newman xuất hiện một mình, mỉm cười và cầm cây vợt Gamma phiên bản riêng của cô cùng một huy chương vàng tại Nationals 2021."
+  },
+  "meta": {
+    "en": {
+      "title": "Lindsey Newman - Profile, Rankings, Titles and News",
+      "description": "Lindsey Newman is a right-handed American pickleball pro with DUPR ratings of 4.878 in singles and 5.586 in doubles."
+    },
+    "vi": {
+      "title": "Lindsey Newman - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Lindsey Newman là vận động viên pickleball chuyên nghiệp người Mỹ thuận tay phải, với điểm DUPR đơn là 4.878 và điểm DUPR đôi là 5.586."
+    }
+  },
+  "bio": {
+    "en": [
+      "Lindsey Newman represents the United States and is based in Queen Creek, Arizona. Her DUPR ratings are 4.878 in singles and 5.586 in doubles.",
+      "She turned pro in 2017 after playing Division I tennis at Seattle University, and took up pickleball while officiating women's college basketball. In 2021, she won the USA Pickleball National Championships mixed doubles title with her brother Riley Newman while six months pregnant. She also won gold at her first-ever 5.0 tournament with Riley.",
+      "Raised on Whidbey Island, Washington, Newman earned a sociology degree at Seattle University and is a PCI-certified teacher. She plays for the Atlanta Bouncers in MLP."
+    ],
+    "vi": [
+      "Lindsey Newman đại diện Hoa Kỳ và sống tại Queen Creek, Arizona. DUPR của cô là 4.878 ở nội dung đơn và 5.586 ở nội dung đôi.",
+      "Cô thi đấu chuyên nghiệp từ năm 2017, sau khi thi đấu quần vợt đại học hạng I tại Seattle University, và bắt đầu chơi pickleball khi đang làm trọng tài bóng rổ nữ cấp đại học. Năm 2021, cô cùng em trai Riley Newman giành danh hiệu đôi nam nữ tại USA Pickleball National Championships khi đang mang thai 6 tháng. Cô cũng giành huy chương vàng ở giải đấu 5.0 đầu tiên của mình cùng Riley.",
+      "Lớn lên ở Whidbey Island, Washington, Newman lấy bằng xã hội học tại Seattle University và là giáo viên được chứng nhận PCI. Cô thi đấu cho Atlanta Bouncers tại MLP."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2021,
+      "title": {
+        "en": "USA Pickleball National Championships mixed doubles title",
+        "vi": "Danh hiệu đôi nam nữ tại USA Pickleball National Championships"
+      },
+      "detail": {
+        "en": "Won with her brother Riley Newman while six months pregnant.",
+        "vi": "Giành danh hiệu cùng em trai Riley Newman khi đang mang thai 6 tháng."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Lindsey Newman represent?",
+        "a": "She represents the United States."
+      },
+      {
+        "q": "What are her DUPR ratings?",
+        "a": "Her singles rating is 4.878 and her doubles rating is 5.586."
+      },
+      {
+        "q": "Where does she live?",
+        "a": "She lives in Queen Creek, Arizona."
+      },
+      {
+        "q": "Which MLP team does she play for?",
+        "a": "She plays for the Atlanta Bouncers."
+      },
+      {
+        "q": "What title did she win at the 2021 USA Pickleball National Championships?",
+        "a": "She won the mixed doubles title with her brother Riley Newman."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Lindsey Newman đại diện cho quốc gia nào?",
+        "a": "Cô đại diện Hoa Kỳ."
+      },
+      {
+        "q": "DUPR của cô là bao nhiêu?",
+        "a": "Điểm đơn của cô là 4.878 và điểm đôi là 5.586."
+      },
+      {
+        "q": "Cô sống ở đâu?",
+        "a": "Cô sống tại Queen Creek, Arizona."
+      },
+      {
+        "q": "Cô thi đấu cho đội MLP nào?",
+        "a": "Cô thi đấu cho Atlanta Bouncers."
+      },
+      {
+        "q": "Cô đã giành danh hiệu nào tại USA Pickleball National Championships năm 2021?",
+        "a": "Cô giành danh hiệu đôi nam nữ cùng em trai Riley Newman."
+      }
+    ]
+  },
+  "newsSlugToken": "lindsey-newman",
+  "newsTitleToken": "Lindsey Newman"
+};
+
+export const TYLER_LOONG: PlayerProfile = {
+  "slug": "tyler-loong",
+  "name": "Tyler Loong",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "dupr": {
+    "singles": "6.388",
+    "doubles": "6.513",
+    "note": {
+      "en": "From his DUPR profile, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR của anh, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2020,
+  "heightCm": 182,
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Thuận tay trái"
+  },
+  "residence": {
+    "en": "Vineyard, Utah",
+    "vi": "Vineyard, Utah"
+  },
+  "heroImage": "/images/players/tyler-loong-hero.webp",
+  "heroImage768": "/images/players/tyler-loong-hero-768.webp",
+  "heroAlt": {
+    "en": "Tyler Loong, alone in a light blue kit, hits a two-handed backhand in front of a blue PPA Tour backdrop.",
+    "vi": "Tyler Loong mặc trang phục xanh lam nhạt, một mình thực hiện cú trái tay bằng hai tay trước phông nền PPA Tour màu xanh lam."
+  },
+  "meta": {
+    "en": {
+      "title": "Tyler Loong - Profile, Rankings, Titles and News",
+      "description": "Tyler Loong represents the United States, has DUPR ratings of 6.388 in singles and 6.513 in doubles, and plays for the Utah Black Diamonds."
+    },
+    "vi": {
+      "title": "Tyler Loong - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Tyler Loong đại diện Hoa Kỳ, có chỉ số DUPR đơn 6.388, đôi 6.513 và thi đấu cho Utah Black Diamonds."
+    }
+  },
+  "bio": {
+    "en": [
+      "Tyler Loong is a professional pickleball player representing the United States. The left-hander stands 182 cm tall and lives in Vineyard, Utah. His current DUPR ratings are 6.388 in singles and 6.513 in doubles.",
+      "Introduced to pickleball by a neighbor around 2014, Loong turned pro in 2020. In 2025, he won the PPA Tour Asia Fukuoka Open men's doubles title with Connor Garnett, defeating Miyoshi/Stirling 2-0 in the final.",
+      "Originally from Salt Lake City, Utah, Loong played D1 tennis at BYU, graduated in sociology and worked in higher-education sports management before going pro. Known as the \"Erne King,\" he is recognized for turning rallies into Erne attacks. He also plays for the Utah Black Diamonds in MLP."
+    ],
+    "vi": [
+      "Tyler Loong là tay vợt pickleball chuyên nghiệp đại diện Hoa Kỳ. Anh thuận tay trái, cao 182 cm và sống tại Vineyard, Utah. Chỉ số DUPR hiện tại của anh là 6.388 ở nội dung đơn và 6.513 ở nội dung đôi.",
+      "Được một người hàng xóm giới thiệu môn pickleball vào khoảng năm 2014, Loong chuyển sang thi đấu chuyên nghiệp năm 2020. Năm 2025, anh cùng Connor Garnett giành chức vô địch đôi nam PPA Tour Asia Fukuoka Open sau khi thắng Miyoshi/Stirling 2-0 trong trận chung kết.",
+      "Đến từ Salt Lake City, Utah, Loong từng chơi quần vợt D1 tại BYU, tốt nghiệp ngành xã hội học và làm công việc quản lý thể thao trong lĩnh vực giáo dục đại học trước khi thi đấu chuyên nghiệp. Mang biệt danh \"Erne King\", anh nổi tiếng với khả năng chuyển các loạt bóng qua lại thành những pha tấn công Erne. Anh cũng khoác áo Utah Black Diamonds tại MLP."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Asia Fukuoka Open men's doubles champion",
+        "vi": "Vô địch đôi nam PPA Tour Asia Fukuoka Open"
+      },
+      "detail": {
+        "en": "Won the title with Connor Garnett, defeating Miyoshi/Stirling 2-0 in the final.",
+        "vi": "Giành chức vô địch cùng Connor Garnett sau khi đánh bại Miyoshi/Stirling 2-0 trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What are Tyler Loong's DUPR ratings?",
+        "a": "His DUPR ratings are 6.388 in singles and 6.513 in doubles."
+      },
+      {
+        "q": "When did Tyler Loong turn pro?",
+        "a": "He turned pro in 2020 after being introduced to pickleball by a neighbor around 2014."
+      },
+      {
+        "q": "Which MLP team does Tyler Loong play for?",
+        "a": "He plays for the Utah Black Diamonds in MLP."
+      },
+      {
+        "q": "Which title did Tyler Loong win with Connor Garnett?",
+        "a": "They won the PPA Tour Asia Fukuoka Open men's doubles title in 2025, beating Miyoshi/Stirling 2-0 in the final."
+      },
+      {
+        "q": "Why is Tyler Loong known as the \"Erne King\"?",
+        "a": "He is known for turning rallies into Erne attacks. He made 10 Ernes in a Las Vegas Cup semifinal with Connor Garnett."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Chỉ số DUPR của Tyler Loong là bao nhiêu?",
+        "a": "Chỉ số DUPR của anh là 6.388 ở nội dung đơn và 6.513 ở nội dung đôi."
+      },
+      {
+        "q": "Tyler Loong chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp năm 2020 sau khi được một người hàng xóm giới thiệu môn pickleball vào khoảng năm 2014."
+      },
+      {
+        "q": "Tyler Loong thi đấu cho đội nào tại MLP?",
+        "a": "Anh thi đấu cho Utah Black Diamonds tại MLP."
+      },
+      {
+        "q": "Tyler Loong đã giành danh hiệu nào cùng Connor Garnett?",
+        "a": "Họ giành chức vô địch đôi nam PPA Tour Asia Fukuoka Open năm 2025 sau khi thắng Miyoshi/Stirling 2-0 trong trận chung kết."
+      },
+      {
+        "q": "Vì sao Tyler Loong được biết đến với biệt danh \"Erne King\"?",
+        "a": "Anh nổi tiếng với khả năng chuyển các loạt bóng qua lại thành những pha tấn công Erne. Anh đã thực hiện 10 pha Erne trong một trận bán kết Las Vegas Cup cùng Connor Garnett."
+      }
+    ]
+  },
+  "newsSlugToken": "tyler-loong",
+  "newsTitleToken": "Tyler Loong"
+};
+
+export const RAFAEL_LENHARD: PlayerProfile = {
+  "slug": "rafael-lenhard",
+  "name": "Rafael Lenhard",
+  "hasVi": true,
+  "country": {
+    "en": "Brazil",
+    "vi": "Brazil"
+  },
+  "countryCode": "br",
+  "tourLabel": "PPA Tour",
+  "dupr": {
+    "singles": "5.846",
+    "doubles": "5.282",
+    "note": {
+      "en": "From his DUPR profile, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR của anh, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2024,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Las Vegas, Nevada",
+    "vi": "Las Vegas, Nevada"
+  },
+  "heroImage": "/images/players/rafael-lenhard-hero.webp",
+  "heroImage768": "/images/players/rafael-lenhard-hero-768.webp",
+  "heroAlt": {
+    "en": "Rafael Lenhard stands alone in a ready stance, holding his Selkirk paddle with both hands on a blue court, wearing a white shirt and black cap.",
+    "vi": "Rafael Lenhard đứng một mình trong tư thế sẵn sàng, cầm vợt Selkirk bằng cả hai tay trên sân màu xanh, mặc áo trắng và đội mũ đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Rafael Lenhard - Profile, Rankings, Titles and News",
+      "description": "Brazilian pro Rafael Lenhard is based in Las Vegas and competes on tour and for the SoCal Hard Eights."
+    },
+    "vi": {
+      "title": "Rafael Lenhard - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Tay vợt chuyên nghiệp người Brazil Rafael Lenhard sống tại Las Vegas và thi đấu trên hệ thống giải đấu chuyên nghiệp, đồng thời chơi cho SoCal Hard Eights."
+    }
+  },
+  "bio": {
+    "en": [
+      "Representing Brazil, Rafael Lenhard is a right-handed player based in Las Vegas, Nevada, who turned pro in 2024. His DUPR ratings are 5.846 in singles and 5.282 in doubles. His 2,650 PPA singles points place him 18th in the singles discipline standings, not as a world ranking.",
+      "At the Proton Daytona Beach Open in November 2026, the No. 10 seed beat No. 5 seed Christian Alshon in the men's singles round of 16 after losing the first game 0-11.",
+      "Based in Las Vegas, Lenhard also plays for the SoCal Hard Eights in MLP in 2026. The supplied record lists no verified tour title, leaving future results to shape the next step in his career."
+    ],
+    "vi": [
+      "Đại diện Brazil, Rafael Lenhard là tay vợt thuận tay phải sống tại Las Vegas, Nevada và chuyển sang thi đấu chuyên nghiệp vào năm 2024. DUPR của anh là 5.846 ở nội dung đơn và 5.282 ở nội dung đôi. Với 2,650 điểm PPA ở nội dung đơn, anh đứng thứ 18 trong bảng xếp hạng nội dung đơn, không phải thứ hạng thế giới.",
+      "Tại Proton Daytona Beach Open vào tháng 11 năm 2026, hạt giống số 10 Lenhard đánh bại hạt giống số 5 Christian Alshon ở vòng 1/8 nội dung đơn nam, sau khi thua ván đầu tiên 0-11.",
+      "Sống tại Las Vegas, Lenhard cũng thi đấu cho SoCal Hard Eights ở MLP trong năm 2026. Hồ sơ được cung cấp không ghi nhận danh hiệu nào ở các giải đấu chuyên nghiệp đã được xác minh; những kết quả sắp tới sẽ định hình bước tiếp theo trong sự nghiệp của anh."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Rafael Lenhard represent?",
+        "a": "He represents Brazil."
+      },
+      {
+        "q": "Where is Rafael Lenhard based?",
+        "a": "He is based in Las Vegas, Nevada."
+      },
+      {
+        "q": "What are his singles and doubles DUPR ratings?",
+        "a": "His singles DUPR is 5.846 and his doubles DUPR is 5.282."
+      },
+      {
+        "q": "What is his PPA singles standing?",
+        "a": "His 2,650 PPA singles points place him 18th in the singles discipline standings, not as a world ranking."
+      },
+      {
+        "q": "What was his result at the Proton Daytona Beach Open?",
+        "a": "In November 2026, the No. 10 seed beat No. 5 seed Christian Alshon in the men's singles round of 16 after losing the first game 0-11."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Rafael Lenhard đại diện cho quốc gia nào?",
+        "a": "Anh đại diện Brazil."
+      },
+      {
+        "q": "Rafael Lenhard sống ở đâu?",
+        "a": "Anh sống tại Las Vegas, Nevada."
+      },
+      {
+        "q": "DUPR nội dung đơn và đôi của anh là bao nhiêu?",
+        "a": "DUPR đơn của anh là 5.846 và DUPR đôi là 5.282."
+      },
+      {
+        "q": "Thứ hạng PPA đơn của anh là gì?",
+        "a": "Với 2,650 điểm PPA ở nội dung đơn, anh đứng thứ 18 trong bảng xếp hạng nội dung đơn, không phải thứ hạng thế giới."
+      },
+      {
+        "q": "Anh đạt kết quả gì tại Proton Daytona Beach Open?",
+        "a": "Vào tháng 11 năm 2026, hạt giống số 10 đánh bại hạt giống số 5 Christian Alshon ở vòng 1/8 nội dung đơn nam, sau khi thua ván đầu tiên 0-11."
+      }
+    ]
+  },
+  "newsSlugToken": "rafael-lenhard",
+  "newsTitleToken": "Rafael Lenhard"
+};
+
+export const GEORGE_WALL: PlayerProfile = {
+  "slug": "george-wall",
+  "name": "George Wall",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour / PPA Tour Australia",
+  "dupr": {
+    "singles": "4.436",
+    "doubles": "6.103",
+    "note": {
+      "en": "From his DUPR profile, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR của anh, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2025,
+  "heightCm": 190,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Hawthorne, Queensland",
+    "vi": "Hawthorne, Queensland"
+  },
+  "heroImage": "/images/players/george-wall-hero.webp",
+  "heroImage768": "/images/players/george-wall-hero-768.webp",
+  "heroAlt": {
+    "en": "A head-and-shoulders portrait of George Wall smiling, wearing a medal lanyard against a dark navy background.",
+    "vi": "Ảnh chân dung George Wall từ vai trở lên, đang mỉm cười và đeo dây huy chương trước nền xanh hải quân đậm."
+  },
+  "meta": {
+    "en": {
+      "title": "George Wall - Profile, Rankings, Titles and News",
+      "description": "Australian pro George Wall has DUPR ratings of 4.436 in singles and 6.103 in doubles."
+    },
+    "vi": {
+      "title": "George Wall - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Vận động viên chuyên nghiệp người Australia George Wall có điểm DUPR đơn 4.436 và đôi 6.103."
+    }
+  },
+  "bio": {
+    "en": [
+      "George Wall represents Australia and has current DUPR ratings of 4.436 in singles and 6.103 in doubles.",
+      "Wall turned pro in 2025. That year, he won Brisbane Cup men's doubles gold with Joey Wild and mixed doubles gold with Roos van Reek, Gold Coast Slam mixed doubles gold with van Reek, and Vietnam Open men's doubles silver with Wild.",
+      "He played college tennis at Dartmouth, is 190 cm tall and right-handed, and resides in Hawthorne, Queensland. Joey Wild is his most frequent partner. The supplied information does not name an upcoming event or next goal."
+    ],
+    "vi": [
+      "George Wall đại diện Australia và hiện có điểm DUPR đơn 4.436, đôi 6.103.",
+      "Wall chuyển sang thi đấu chuyên nghiệp vào năm 2025. Trong năm đó, anh giành huy chương vàng đôi nam tại Brisbane Cup cùng Joey Wild và huy chương vàng đôi nam nữ cùng Roos van Reek, huy chương vàng đôi nam nữ tại Gold Coast Slam cùng van Reek, cùng huy chương bạc đôi nam tại Vietnam Open với Wild.",
+      "Anh từng chơi quần vợt đại học tại Dartmouth, cao 190 cm, thuận tay phải và cư trú tại Hawthorne, Queensland. Joey Wild là đối tác thi đấu thường xuyên nhất của anh. Thông tin được cung cấp không nêu giải đấu sắp tới hay mục tiêu tiếp theo."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Brisbane Cup - Men's Doubles Gold",
+        "vi": "Brisbane Cup - Đôi nam, huy chương vàng"
+      },
+      "detail": {
+        "en": "Won gold with Joey Wild.",
+        "vi": "Giành huy chương vàng cùng Joey Wild."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Brisbane Cup - Mixed Doubles Gold",
+        "vi": "Brisbane Cup - Đôi nam nữ, huy chương vàng"
+      },
+      "detail": {
+        "en": "Won gold with Roos van Reek.",
+        "vi": "Giành huy chương vàng cùng Roos van Reek."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Gold Coast Slam - Mixed Doubles Gold",
+        "vi": "Gold Coast Slam - Đôi nam nữ, huy chương vàng"
+      },
+      "detail": {
+        "en": "Won gold with van Reek.",
+        "vi": "Giành huy chương vàng cùng van Reek."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Vietnam Open - Men's Doubles Silver",
+        "vi": "Vietnam Open - Đôi nam, huy chương bạc"
+      },
+      "detail": {
+        "en": "Won silver with Wild.",
+        "vi": "Giành huy chương bạc cùng Wild."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What country does George Wall represent?",
+        "a": "He represents Australia."
+      },
+      {
+        "q": "What are George Wall's DUPR ratings?",
+        "a": "His singles rating is 4.436 and his doubles rating is 6.103."
+      },
+      {
+        "q": "How tall is George Wall?",
+        "a": "He is 190 cm tall."
+      },
+      {
+        "q": "Where did George Wall play college tennis?",
+        "a": "He played college tennis at Dartmouth."
+      },
+      {
+        "q": "Who is George Wall's most frequent partner?",
+        "a": "His most frequent partner is Joey Wild."
+      }
+    ],
+    "vi": [
+      {
+        "q": "George Wall đại diện cho quốc gia nào?",
+        "a": "Anh đại diện Australia."
+      },
+      {
+        "q": "Điểm DUPR của George Wall là bao nhiêu?",
+        "a": "Điểm đơn của anh là 4.436 và điểm đôi là 6.103."
+      },
+      {
+        "q": "George Wall cao bao nhiêu?",
+        "a": "Anh cao 190 cm."
+      },
+      {
+        "q": "George Wall chơi quần vợt đại học ở đâu?",
+        "a": "Anh chơi quần vợt đại học tại Dartmouth."
+      },
+      {
+        "q": "Đối tác thi đấu thường xuyên nhất của George Wall là ai?",
+        "a": "Đối tác thi đấu thường xuyên nhất của anh là Joey Wild."
+      }
+    ]
+  },
+  "newsSlugToken": "george-wall",
+  "newsTitleToken": "George Wall"
+};
+
+export const NOK_YIU_TANG: PlayerProfile = {
+  "slug": "nok-yiu-tang",
+  "name": "Nok Yiu Tang",
+  "hasVi": true,
+  "country": {
+    "en": "Hong Kong",
+    "vi": "Hồng Kông"
+  },
+  "countryCode": "hk",
+  "tourLabel": "PPA Tour Asia",
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating was listed on her DUPR profile when it was read on December 3, 2026; this profile will be updated when a rating is published.",
+      "vi": "Hồ sơ DUPR của cô chưa có điểm khi đọc ngày 3 tháng 12 năm 2026; hồ sơ này sẽ cập nhật khi điểm được công bố."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "heroImage": "/images/players/nok-yiu-tang-hero.webp",
+  "heroImage768": "/images/players/nok-yiu-tang-hero-768.webp",
+  "heroAlt": {
+    "en": "Nok Yiu Tang is pictured alone, wearing a white shirt and black visor as she lunges low for a forehand dink at the net.",
+    "vi": "Nok Yiu Tang xuất hiện một mình, mặc áo trắng và đội mũ lưỡi trai hở chóp màu đen, hạ thấp người vươn tới thực hiện cú dink thuận tay sát lưới."
+  },
+  "meta": {
+    "en": {
+      "title": "Nok Yiu Tang - Profile, Rankings, Titles and News",
+      "description": "Nok Yiu Tang represents Hong Kong and won women's singles and doubles titles at the 2026 Skechers Shandong Challenger."
+    },
+    "vi": {
+      "title": "Nok Yiu Tang - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Nok Yiu Tang đại diện Hong Kong và giành danh hiệu đơn nữ, đôi nữ tại Skechers Shandong Challenger 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Nok Yiu Tang, also known as Tang Nok Yiu, is a right-handed pickleball player representing Hong Kong. She has no published DUPR rating, and no WPR ranking is available in the current data.",
+      "Her first-ever PPA event, the Panas Malaysia Open 2025, brought bronze in women's singles and mixed doubles with Hong Kit Wong, who competes as Jack Wong. That experience inspired her to turn professional. In 2026, she won the Skechers Shandong Challenger women's singles title and the women's doubles title with Yufei Long, and earned women's doubles silver with Xiao Yi Wang-Beckvall at the MB Ho Chi Minh City Open 2026.",
+      "Tang played tennis from primary school and favors finesse over power. She now plays for the Hong Kong Cannons in MLP Asia and is part of the UPA Asia Trailblazers class."
+    ],
+    "vi": [
+      "Nok Yiu Tang, còn được biết đến với tên Tang Nok Yiu, là tay vợt pickleball thuận tay phải, đại diện Hong Kong. Cô chưa có chỉ số DUPR được công bố, còn dữ liệu hiện có không ghi nhận thứ hạng WPR của cô.",
+      "Ngay tại sự kiện PPA đầu tiên tham dự, Panas Malaysia Open 2025, cô giành huy chương đồng đơn nữ và đôi nam nữ cùng Hong Kit Wong, người thi đấu với tên Jack Wong. Trải nghiệm đó đã thôi thúc cô theo đuổi con đường chuyên nghiệp. Năm 2026, cô giành chức vô địch đơn nữ và đôi nữ cùng Yufei Long tại Skechers Shandong Challenger, đồng thời giành huy chương bạc đôi nữ cùng Xiao Yi Wang-Beckvall tại MB Ho Chi Minh City Open 2026.",
+      "Tang chơi quần vợt từ bậc tiểu học và có lối chơi thiên về sự tinh tế hơn sức mạnh. Cô hiện thi đấu cho Hong Kong Cannons tại MLP Asia và thuộc lớp vận động viên UPA Asia Trailblazers."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Skechers Shandong Challenger 2026 - Women's singles title",
+        "vi": "Skechers Shandong Challenger 2026 - Vô địch đơn nữ"
+      },
+      "detail": {
+        "en": "Won the women's singles gold medal.",
+        "vi": "Giành huy chương vàng nội dung đơn nữ."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Skechers Shandong Challenger 2026 - Women's doubles title",
+        "vi": "Skechers Shandong Challenger 2026 - Vô địch đôi nữ"
+      },
+      "detail": {
+        "en": "Won the women's doubles title with Yufei Long.",
+        "vi": "Giành chức vô địch đôi nữ cùng Yufei Long."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MB Ho Chi Minh City Open 2026 - Women's doubles silver",
+        "vi": "MB Ho Chi Minh City Open 2026 - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Earned women's doubles silver with Xiao Yi Wang-Beckvall.",
+        "vi": "Giành huy chương bạc đôi nữ cùng Xiao Yi Wang-Beckvall."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Hangzhou Open 2025 - Mixed doubles silver",
+        "vi": "Hangzhou Open 2025 - Huy chương bạc đôi nam nữ"
+      },
+      "detail": {
+        "en": "Earned mixed doubles silver with Eunggwon Kim.",
+        "vi": "Giành huy chương bạc đôi nam nữ cùng Eunggwon Kim."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open 2025 - Women's singles bronze",
+        "vi": "Panas Malaysia Open 2025 - Huy chương đồng đơn nữ"
+      },
+      "detail": {
+        "en": "Won women's singles bronze at her first-ever PPA event.",
+        "vi": "Giành huy chương đồng đơn nữ ngay tại sự kiện PPA đầu tiên tham dự."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open 2025 - Mixed doubles bronze",
+        "vi": "Panas Malaysia Open 2025 - Huy chương đồng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won mixed doubles bronze with Hong Kit Wong, who competes as Jack Wong, at her first-ever PPA event.",
+        "vi": "Giành huy chương đồng đôi nam nữ cùng Hong Kit Wong, người thi đấu với tên Jack Wong, ngay tại sự kiện PPA đầu tiên tham dự."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Nok Yiu Tang represent?",
+        "a": "Nok Yiu Tang represents Hong Kong. Her name also appears as Tang Nok Yiu."
+      },
+      {
+        "q": "What is Nok Yiu Tang's playing background and style?",
+        "a": "She played tennis from primary school. She is right-handed and favors finesse over power."
+      },
+      {
+        "q": "What did Nok Yiu Tang win at the Skechers Shandong Challenger 2026?",
+        "a": "She won the women's singles title and the women's doubles title with Yufei Long."
+      },
+      {
+        "q": "How did Nok Yiu Tang perform at her first PPA event?",
+        "a": "At her first-ever PPA event, the Panas Malaysia Open 2025, she won bronze in women's singles and mixed doubles with Hong Kit Wong, who competes as Jack Wong. The experience inspired her to turn professional."
+      },
+      {
+        "q": "Which MLP Asia team does Nok Yiu Tang play for?",
+        "a": "She plays for the Hong Kong Cannons in MLP Asia. She is also part of the UPA Asia Trailblazers class."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Nok Yiu Tang đại diện quốc gia nào?",
+        "a": "Nok Yiu Tang đại diện Hong Kong. Tên cô cũng được viết là Tang Nok Yiu."
+      },
+      {
+        "q": "Nok Yiu Tang có nền tảng thể thao và lối chơi như thế nào?",
+        "a": "Cô chơi quần vợt từ bậc tiểu học. Cô thuận tay phải và có lối chơi thiên về sự tinh tế hơn sức mạnh."
+      },
+      {
+        "q": "Nok Yiu Tang giành được những danh hiệu nào tại Skechers Shandong Challenger 2026?",
+        "a": "Cô giành chức vô địch đơn nữ và chức vô địch đôi nữ cùng Yufei Long."
+      },
+      {
+        "q": "Nok Yiu Tang thi đấu ra sao tại sự kiện PPA đầu tiên tham dự?",
+        "a": "Tại sự kiện PPA đầu tiên tham dự, Panas Malaysia Open 2025, cô giành huy chương đồng đơn nữ và đôi nam nữ cùng Hong Kit Wong, người thi đấu với tên Jack Wong. Trải nghiệm đó đã thôi thúc cô theo đuổi con đường chuyên nghiệp."
+      },
+      {
+        "q": "Nok Yiu Tang thi đấu cho đội nào tại MLP Asia?",
+        "a": "Cô thi đấu cho Hong Kong Cannons tại MLP Asia. Cô cũng thuộc lớp vận động viên UPA Asia Trailblazers."
+      }
+    ]
+  },
+  "newsSlugToken": "nok-yiu-tang",
+  "newsTitleToken": "Nok Yiu Tang"
+};
+
+export const AIKO_YOSHITOMI: PlayerProfile = {
+  "slug": "aiko-yoshitomi",
+  "name": "Aiko Yoshitomi",
+  "hasVi": true,
+  "country": {
+    "en": "Japan",
+    "vi": "Nhật Bản"
+  },
+  "countryCode": "jp",
+  "tourLabel": "PPA Tour Asia",
+  "dupr": {
+    "singles": "4.605",
+    "doubles": "5.176",
+    "note": {
+      "en": "From her DUPR profile, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2025,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Saitama, Japan",
+    "vi": "Saitama, Nhật Bản"
+  },
+  "heroImage": "/images/players/aiko-yoshitomi-hero.webp",
+  "heroImage768": "/images/players/aiko-yoshitomi-hero-768.webp",
+  "heroAlt": {
+    "en": "Aiko Yoshitomi stands alone in a ready stance at the net, wearing a white visor and reflective sunglasses with her paddle in front of her.",
+    "vi": "Aiko Yoshitomi đứng một mình trong tư thế sẵn sàng bên lưới, đội mũ lưỡi trai hở chóp màu trắng, đeo kính râm phản quang và giữ vợt phía trước người."
+  },
+  "meta": {
+    "en": {
+      "title": "Aiko Yoshitomi - Profile, Rankings, Titles and News",
+      "description": "Aiko Yoshitomi represents Japan, with DUPR ratings of 4.605 in singles and 5.176 in doubles."
+    },
+    "vi": {
+      "title": "Aiko Yoshitomi - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Aiko Yoshitomi đại diện Nhật Bản, có điểm DUPR đơn 4.605 và đôi 5.176."
+    }
+  },
+  "bio": {
+    "en": [
+      "Aiko Yoshitomi is a professional pickleball player who represents Japan. Her current DUPR ratings are 4.605 in singles and 5.176 in doubles.",
+      "Yoshitomi turned pro in 2025 and reached the Hangzhou Open 2025 women's doubles semifinal. She won women's doubles silver at the Capital Securities Beijing Open 2026 with Chao Yi Wang and women's doubles bronze at the MB Ho Chi Minh City Open 2026 with Kei Sawaki.",
+      "The right-handed player lives in Saitama, Japan. She was a near-ever-present across the 2026 PPA Tour Asia calendar and also played US stops, including Atlanta, Chicago and the World Championships."
+    ],
+    "vi": [
+      "Aiko Yoshitomi là vận động viên pickleball chuyên nghiệp đại diện Nhật Bản. Điểm DUPR hiện tại của cô là 4.605 ở nội dung đơn và 5.176 ở nội dung đôi.",
+      "Yoshitomi chuyển sang thi đấu chuyên nghiệp năm 2025 và vào bán kết đôi nữ tại Hangzhou Open 2025. Cô giành huy chương bạc đôi nữ tại Capital Securities Beijing Open 2026 cùng Chao Yi Wang và huy chương đồng đôi nữ tại MB Ho Chi Minh City Open 2026 cùng Kei Sawaki.",
+      "Tay vợt thuận tay phải này sinh sống tại Saitama, Nhật Bản. Cô góp mặt ở gần như mọi chặng thuộc lịch thi đấu PPA Tour Asia năm 2026 và cũng thi đấu tại các chặng ở Hoa Kỳ, bao gồm Atlanta, Chicago và World Championships."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Capital Securities Beijing Open 2026 women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ tại Capital Securities Beijing Open 2026"
+      },
+      "detail": {
+        "en": "Won women's doubles silver with Chao Yi Wang.",
+        "vi": "Giành huy chương bạc đôi nữ cùng Chao Yi Wang."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MB Ho Chi Minh City Open 2026 women's doubles bronze",
+        "vi": "Huy chương đồng đôi nữ tại MB Ho Chi Minh City Open 2026"
+      },
+      "detail": {
+        "en": "Won women's doubles bronze with Kei Sawaki.",
+        "vi": "Giành huy chương đồng đôi nữ cùng Kei Sawaki."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Aiko Yoshitomi represent?",
+        "a": "Aiko Yoshitomi represents Japan and lives in Saitama, Japan."
+      },
+      {
+        "q": "What are Aiko Yoshitomi's DUPR ratings?",
+        "a": "Her DUPR ratings are 4.605 in singles and 5.176 in doubles."
+      },
+      {
+        "q": "When did Aiko Yoshitomi turn pro?",
+        "a": "Aiko Yoshitomi turned pro in 2025."
+      },
+      {
+        "q": "Which women's doubles medals did Aiko Yoshitomi win in 2026?",
+        "a": "She won women's doubles silver at the Capital Securities Beijing Open 2026 with Chao Yi Wang. She also won women's doubles bronze at the MB Ho Chi Minh City Open 2026 with Kei Sawaki."
+      },
+      {
+        "q": "What was Aiko Yoshitomi's result at the Hangzhou Open 2025?",
+        "a": "She reached the Hangzhou Open 2025 women's doubles semifinal."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Aiko Yoshitomi đại diện quốc gia nào?",
+        "a": "Aiko Yoshitomi đại diện Nhật Bản và sinh sống tại Saitama, Nhật Bản."
+      },
+      {
+        "q": "Điểm DUPR của Aiko Yoshitomi là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 4.605 ở nội dung đơn và 5.176 ở nội dung đôi."
+      },
+      {
+        "q": "Aiko Yoshitomi chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Aiko Yoshitomi chuyển sang thi đấu chuyên nghiệp năm 2025."
+      },
+      {
+        "q": "Aiko Yoshitomi giành những huy chương đôi nữ nào trong năm 2026?",
+        "a": "Cô giành huy chương bạc đôi nữ tại Capital Securities Beijing Open 2026 cùng Chao Yi Wang. Cô cũng giành huy chương đồng đôi nữ tại MB Ho Chi Minh City Open 2026 cùng Kei Sawaki."
+      },
+      {
+        "q": "Aiko Yoshitomi đạt kết quả gì tại Hangzhou Open 2025?",
+        "a": "Cô vào bán kết đôi nữ tại Hangzhou Open 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "aiko-yoshitomi",
+  "newsTitleToken": "Aiko Yoshitomi"
+};
+
+export const KEI_SAWAKI: PlayerProfile = {
+  "slug": "kei-sawaki",
+  "name": "Kei Sawaki",
+  "hasVi": true,
+  "country": {
+    "en": "Japan",
+    "vi": "Nhật Bản"
+  },
+  "countryCode": "jp",
+  "tourLabel": "PPA Tour Asia",
+  "dupr": {
+    "singles": "5.285",
+    "doubles": "5.375",
+    "note": {
+      "en": "From her official website's DUPR listing, read on December 3, 2026 (rating dated November 7, 2026).",
+      "vi": "Theo mục DUPR trên trang chính thức của cô, đọc ngày 3 tháng 12 năm 2026 (điểm ghi ngày 7 tháng 11 năm 2026)."
+    }
+  },
+  "turnedPro": 2025,
+  "heightCm": 165,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Tokyo, Japan",
+    "vi": "Tokyo, Nhật Bản"
+  },
+  "born": {
+    "en": "August 3, 2010, Shibuya, Tokyo",
+    "vi": "Ngày 3 tháng 8 năm 2010, tại Shibuya, Tokyo"
+  },
+  "birthDateISO": "2010-08-03",
+  "heroImage": "/images/players/kei-sawaki-hero.webp",
+  "heroImage768": "/images/players/kei-sawaki-hero-768.webp",
+  "heroAlt": {
+    "en": "Kei Sawaki stands alone, fist-pumping with her paddle in her left hand, wearing a white top and red skirt.",
+    "vi": "Kei Sawaki đứng một mình, giơ nắm đấm ăn mừng, tay trái cầm vợt, mặc áo trắng và váy đỏ."
+  },
+  "meta": {
+    "en": {
+      "title": "Kei Sawaki - Profile, Rankings, Titles and News",
+      "description": "Kei Sawaki is a Japanese professional pickleball player with DUPR ratings of 5.375 in doubles and 5.285 in singles."
+    },
+    "vi": {
+      "title": "Kei Sawaki - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Kei Sawaki là vận động viên pickleball chuyên nghiệp người Nhật Bản, có DUPR đôi 5.375 và đơn 5.285."
+    }
+  },
+  "bio": {
+    "en": [
+      "Kei Sawaki represents Japan and is a 16-year-old pro based in Tokyo. Born on August 3, 2010, in Shibuya, Tokyo, she is one of the youngest pros on tour. She is 165 cm tall and right-handed. Her official website lists DUPR ratings of 5.375 in doubles and 5.285 in singles, dated November 7, 2026.",
+      "A dual-sport athlete, Sawaki was an elite Japanese junior tennis player from age five and discovered pickleball in autumn 2024. At the 2025 Jenius Bank World Championships in Dallas, she won three junior golds: U16 women's singles, U16 mixed doubles and 5.0 women's doubles. In 2026, she won women's doubles silver at Sansan Tokyo Open with Rika Fujiwara and bronze at MB Ho Chi Minh City Open with Aiko Yoshitomi.",
+      "Sawaki represents Japan's national team. She signed a UPA pro contract in June 2026, made a paddle deal with Team LUZZ in September 2026 and was drafted into MLP Asia."
+    ],
+    "vi": [
+      "Kei Sawaki đại diện cho Nhật Bản và là vận động viên chuyên nghiệp 16 tuổi, sống tại Tokyo. Cô sinh ngày 3 tháng 8 năm 2010 tại Shibuya, Tokyo, và là một trong những vận động viên chuyên nghiệp trẻ nhất trong hệ thống giải đấu. Cô cao 165 cm, thuận tay phải. Trang web chính thức của cô ghi nhận DUPR đôi 5.375 và đơn 5.285, theo dữ liệu ngày 7 tháng 11 năm 2026.",
+      "Là vận động viên theo đuổi hai môn, Sawaki từng là vận động viên quần vợt trẻ ưu tú của Nhật Bản từ khi lên 5 tuổi và biết đến pickleball vào mùa thu năm 2024. Tại Jenius Bank World Championships 2025 ở Dallas, cô giành ba huy chương vàng ở các nội dung dành cho vận động viên trẻ: đơn nữ U16, đôi hỗn hợp U16 và đôi nữ 5.0. Năm 2026, cô giành huy chương bạc đôi nữ tại Sansan Tokyo Open cùng Rika Fujiwara và huy chương đồng đôi nữ tại MB Ho Chi Minh City Open cùng Aiko Yoshitomi.",
+      "Sawaki đại diện cho đội tuyển quốc gia Nhật Bản. Cô ký hợp đồng chuyên nghiệp với UPA vào tháng 6 năm 2026, đạt thỏa thuận hợp tác về vợt với Team LUZZ vào tháng 9 năm 2026 và được chọn trong kỳ tuyển quân của MLP Asia."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Junior U16 women's singles gold",
+        "vi": "Huy chương vàng đơn nữ trẻ U16"
+      },
+      "detail": {
+        "en": "Won the junior gold at the 2025 Jenius Bank World Championships in Dallas.",
+        "vi": "Giành huy chương vàng ở nội dung trẻ tại Jenius Bank World Championships 2025 ở Dallas."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Junior U16 mixed doubles gold",
+        "vi": "Huy chương vàng đôi hỗn hợp trẻ U16"
+      },
+      "detail": {
+        "en": "Won the junior gold at the 2025 Jenius Bank World Championships in Dallas.",
+        "vi": "Giành huy chương vàng ở nội dung trẻ tại Jenius Bank World Championships 2025 ở Dallas."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Junior 5.0 women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ trẻ hạng 5.0"
+      },
+      "detail": {
+        "en": "Won the junior gold at the 2025 Jenius Bank World Championships in Dallas.",
+        "vi": "Giành huy chương vàng ở nội dung trẻ tại Jenius Bank World Championships 2025 ở Dallas."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Women's doubles silver at Sansan Tokyo Open",
+        "vi": "Huy chương bạc đôi nữ tại Sansan Tokyo Open"
+      },
+      "detail": {
+        "en": "Won silver with Rika Fujiwara at Sansan Tokyo Open 2026.",
+        "vi": "Giành huy chương bạc cùng Rika Fujiwara tại Sansan Tokyo Open 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Women's doubles bronze at MB Ho Chi Minh City Open",
+        "vi": "Huy chương đồng đôi nữ tại MB Ho Chi Minh City Open"
+      },
+      "detail": {
+        "en": "Won bronze with Aiko Yoshitomi at MB Ho Chi Minh City Open 2026.",
+        "vi": "Giành huy chương đồng cùng Aiko Yoshitomi tại MB Ho Chi Minh City Open 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "When and where was Kei Sawaki born?",
+        "a": "She was born on August 3, 2010, in Shibuya, Tokyo."
+      },
+      {
+        "q": "What are her latest DUPR ratings?",
+        "a": "Her official website lists doubles 5.375 and singles 5.285, dated November 7, 2026."
+      },
+      {
+        "q": "When did she discover pickleball?",
+        "a": "She discovered pickleball in autumn 2024."
+      },
+      {
+        "q": "What titles did she win at the 2025 Jenius Bank World Championships?",
+        "a": "She won gold medals in U16 women's singles, U16 mixed doubles and 5.0 women's doubles."
+      },
+      {
+        "q": "Which women's doubles medals did she earn in 2026?",
+        "a": "She won silver at Sansan Tokyo Open with Rika Fujiwara and bronze at MB Ho Chi Minh City Open with Aiko Yoshitomi."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Kei Sawaki sinh khi nào và ở đâu?",
+        "a": "Cô sinh ngày 3 tháng 8 năm 2010 tại Shibuya, Tokyo."
+      },
+      {
+        "q": "Các chỉ số DUPR gần nhất của cô là bao nhiêu?",
+        "a": "Trang web chính thức ghi nhận chỉ số đôi 5.375 và đơn 5.285, theo dữ liệu ngày 7 tháng 11 năm 2026."
+      },
+      {
+        "q": "Cô bắt đầu chơi pickleball khi nào?",
+        "a": "Cô bắt đầu chơi pickleball vào mùa thu năm 2024."
+      },
+      {
+        "q": "Cô giành những danh hiệu nào tại Jenius Bank World Championships 2025?",
+        "a": "Cô giành huy chương vàng ở các nội dung đơn nữ U16, đôi hỗn hợp U16 và đôi nữ trình độ 5.0."
+      },
+      {
+        "q": "Cô giành những huy chương đôi nữ nào trong năm 2026?",
+        "a": "Cô giành huy chương bạc tại Sansan Tokyo Open cùng Rika Fujiwara và huy chương đồng tại MB Ho Chi Minh City Open cùng Aiko Yoshitomi."
+      }
+    ]
+  },
+  "newsSlugToken": "kei-sawaki",
+  "newsTitleToken": "Kei Sawaki"
+};
+
+export const YU_CHIEH_HSIEH: PlayerProfile = {
+  "slug": "yu-chieh-hsieh",
+  "name": "Yu-Chieh Hsieh",
+  "hasVi": true,
+  "country": {
+    "en": "Chinese Taipei",
+    "vi": "Đài Bắc Trung Hoa"
+  },
+  "countryCode": "tw",
+  "tourLabel": "PPA Tour Asia",
+  "dupr": {
+    "singles": "5.733",
+    "doubles": "5.554",
+    "note": {
+      "en": "From her DUPR profile, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "heightCm": 167,
+  "residence": {
+    "en": "Taipei City, Taiwan",
+    "vi": "Đài Bắc, Đài Loan"
+  },
+  "born": {
+    "en": "July 23, 1993, Hsinchu, Taiwan",
+    "vi": "Ngày 23 tháng 7 năm 1993, tại Tân Trúc, Đài Loan"
+  },
+  "birthDateISO": "1993-07-23",
+  "heroImage": "/images/players/yu-chieh-hsieh-hero.webp",
+  "heroImage768": "/images/players/yu-chieh-hsieh-hero-768.webp",
+  "heroAlt": {
+    "en": "Yu-Chieh Hsieh stands alone at the net, smiling and holding her paddle and the ball in her right hand.",
+    "vi": "Yu-Chieh Hsieh đứng một mình ở lưới, mỉm cười và cầm vợt cùng quả bóng bằng tay phải."
+  },
+  "meta": {
+    "en": {
+      "title": "Yu-Chieh Hsieh - Profile, Rankings, Titles and News",
+      "description": "Yu-Chieh Hsieh represents Chinese Taipei and earned three medals at the 2026 PPA Asia 125 Skechers Nanjing Challenger."
+    },
+    "vi": {
+      "title": "Hsieh Yu-chieh - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Yu-Chieh Hsieh đại diện Đài Bắc Trung Hoa và giành ba huy chương tại PPA Asia 125 Skechers Nanjing Challenger 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Yu-Chieh Hsieh, whose full name is Hsieh Yu-chieh, represents Chinese Taipei. Her DUPR ratings are 5.733 in singles and 5.554 in doubles.",
+      "In pickleball, she won women's singles gold and women's doubles silver with Zhe Chen, plus mixed doubles silver with Yaxuann Miao at the PPA Asia 125 Skechers Nanjing Challenger 2026. She also took women's doubles bronze with A. Huang at Shenzhen Open 2026. Separately, her tennis career included a WTA doubles career-high of No. 129, a WTA 125 doubles title with her sister at the 2017 Hawaii Open, and an appearance at the Tokyo 2020 Olympics.",
+      "Born July 23, 1993, in Hsinchu, Taiwan, and based in Taipei City, she is 167 cm tall and the younger sister of tennis star Hsieh Su-wei. Formerly known as Hsieh Shu-ying, she brings her tennis background into pickleball, where her 2026 podiums are the latest achievements in her career record."
+    ],
+    "vi": [
+      "Yu-Chieh Hsieh, tên đầy đủ là Hsieh Yu-chieh, đại diện Đài Bắc Trung Hoa. Điểm DUPR của cô là 5.733 ở nội dung đơn và 5.554 ở nội dung đôi.",
+      "Ở môn pickleball, cô giành huy chương vàng đơn nữ và huy chương bạc đôi nữ cùng Zhe Chen, đồng thời giành huy chương bạc đôi nam nữ cùng Yaxuann Miao tại PPA Asia 125 Skechers Nanjing Challenger 2026. Cô cũng giành huy chương đồng đôi nữ cùng A. Huang tại Shenzhen Open 2026. Riêng trong quần vợt, thứ hạng đôi WTA cao nhất trong sự nghiệp của cô là hạng 129; cô giành danh hiệu đôi WTA 125 cùng chị gái tại Hawaii Open 2017 và tham dự Thế vận hội Tokyo 2020.",
+      "Sinh ngày 23 tháng 7 năm 1993 tại Hsinchu, Đài Loan và hiện sinh sống tại thành phố Đài Bắc, cô cao 167 cm và là em gái của ngôi sao quần vợt Hsieh Su-wei. Trước đây được biết đến với tên Hsieh Shu-ying, cô vận dụng nền tảng quần vợt khi thi đấu pickleball; những lần giành huy chương trong năm 2026 là các thành tích mới nhất trong sự nghiệp của cô."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Women's singles gold",
+        "vi": "Huy chương vàng đơn nữ"
+      },
+      "detail": {
+        "en": "PPA Asia 125 Skechers Nanjing Challenger 2026.",
+        "vi": "PPA Asia 125 Skechers Nanjing Challenger 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "With Zhe Chen at PPA Asia 125 Skechers Nanjing Challenger 2026.",
+        "vi": "Cùng Zhe Chen tại PPA Asia 125 Skechers Nanjing Challenger 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Mixed doubles silver",
+        "vi": "Huy chương bạc đôi nam nữ"
+      },
+      "detail": {
+        "en": "With Yaxuann Miao at PPA Asia 125 Skechers Nanjing Challenger 2026.",
+        "vi": "Cùng Yaxuann Miao tại PPA Asia 125 Skechers Nanjing Challenger 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Women's doubles bronze",
+        "vi": "Huy chương đồng đôi nữ"
+      },
+      "detail": {
+        "en": "With A. Huang at Shenzhen Open 2026.",
+        "vi": "Cùng A. Huang tại Shenzhen Open 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What name was Yu-Chieh Hsieh formerly known by?",
+        "a": "She was formerly known as Hsieh Shu-ying; her full name is Hsieh Yu-chieh."
+      },
+      {
+        "q": "What are her DUPR ratings?",
+        "a": "Her DUPR ratings are 5.733 in singles and 5.554 in doubles."
+      },
+      {
+        "q": "What pickleball medals has she won?",
+        "a": "She won women's singles gold, women's doubles silver with Zhe Chen, and mixed doubles silver with Yaxuann Miao at PPA Asia 125 Skechers Nanjing Challenger 2026. She also won women's doubles bronze with A. Huang at Shenzhen Open 2026."
+      },
+      {
+        "q": "What are her notable tennis achievements?",
+        "a": "Her WTA doubles career-high was No. 129, and she won a WTA 125 doubles title with her sister at the 2017 Hawaii Open. She also competed at the Tokyo 2020 Olympics."
+      },
+      {
+        "q": "Where was she born, and where is she based?",
+        "a": "She was born July 23, 1993, in Hsinchu, Taiwan, and is based in Taipei City."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Yu-Chieh Hsieh từng được biết đến với tên nào?",
+        "a": "Trước đây cô được biết đến với tên Hsieh Shu-ying; tên đầy đủ của cô là Hsieh Yu-chieh."
+      },
+      {
+        "q": "Điểm DUPR của cô là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 5.733 ở nội dung đơn và 5.554 ở nội dung đôi."
+      },
+      {
+        "q": "Cô đã giành những huy chương pickleball nào?",
+        "a": "Cô giành huy chương vàng đơn nữ, huy chương bạc đôi nữ cùng Zhe Chen và huy chương bạc đôi nam nữ cùng Yaxuann Miao tại PPA Asia 125 Skechers Nanjing Challenger 2026. Cô cũng giành huy chương đồng đôi nữ cùng A. Huang tại Shenzhen Open 2026."
+      },
+      {
+        "q": "Những thành tích quần vợt đáng chú ý của cô là gì?",
+        "a": "Thứ hạng đôi WTA cao nhất trong sự nghiệp của cô là hạng 129 và cô giành danh hiệu đôi WTA 125 cùng chị gái tại Hawaii Open 2017. Cô cũng thi đấu tại Thế vận hội Tokyo 2020."
+      },
+      {
+        "q": "Cô sinh ở đâu và hiện ở đâu?",
+        "a": "Cô sinh ngày 23 tháng 7 năm 1993 tại Hsinchu, Đài Loan, và hiện ở Taipei City."
+      }
+    ]
+  },
+  "newsSlugToken": "yu-chieh-hsieh",
+  "newsTitleToken": "Yu-Chieh Hsieh"
+};
+
 export interface PlayerIndexEntry {
   slug: string;
   name: string;
@@ -16744,6 +18080,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anouar-braham", name: "Anouar Braham", countryCode: "tn", status: "live", hasVi: true },
   { slug: "harrison-brown", name: "Harrison Brown", countryCode: "au", status: "live", hasVi: true },
   { slug: "mihae-kwon", name: "Mihae Kwon", countryCode: "kr", status: "live", hasVi: true },
+  { slug: "lauren-stratman", name: "Lauren Stratman", countryCode: "us", status: "live", hasVi: true },
+  { slug: "allyce-jones", name: "Allyce Jones", countryCode: "us", status: "live", hasVi: true },
+  { slug: "lindsey-newman", name: "Lindsey Newman", countryCode: "us", status: "live", hasVi: true },
+  { slug: "tyler-loong", name: "Tyler Loong", countryCode: "us", status: "live", hasVi: true },
+  { slug: "rafael-lenhard", name: "Rafael Lenhard", countryCode: "br", status: "live", hasVi: true },
+  { slug: "george-wall", name: "George Wall", countryCode: "au", status: "live", hasVi: true },
+  { slug: "nok-yiu-tang", name: "Nok Yiu Tang", countryCode: "hk", status: "live", hasVi: true },
+  { slug: "aiko-yoshitomi", name: "Aiko Yoshitomi", countryCode: "jp", status: "live", hasVi: true },
+  { slug: "kei-sawaki", name: "Kei Sawaki", countryCode: "jp", status: "live", hasVi: true },
+  { slug: "yu-chieh-hsieh", name: "Yu-Chieh Hsieh", countryCode: "tw", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -16845,6 +18191,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [ANOUAR_BRAHAM.slug]: ANOUAR_BRAHAM,
   [HARRISON_BROWN.slug]: HARRISON_BROWN,
   [MIHAE_KWON.slug]: MIHAE_KWON,
+  [LAUREN_STRATMAN.slug]: LAUREN_STRATMAN,
+  [ALLYCE_JONES.slug]: ALLYCE_JONES,
+  [LINDSEY_NEWMAN.slug]: LINDSEY_NEWMAN,
+  [TYLER_LOONG.slug]: TYLER_LOONG,
+  [RAFAEL_LENHARD.slug]: RAFAEL_LENHARD,
+  [GEORGE_WALL.slug]: GEORGE_WALL,
+  [NOK_YIU_TANG.slug]: NOK_YIU_TANG,
+  [AIKO_YOSHITOMI.slug]: AIKO_YOSHITOMI,
+  [KEI_SAWAKI.slug]: KEI_SAWAKI,
+  [YU_CHIEH_HSIEH.slug]: YU_CHIEH_HSIEH,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
