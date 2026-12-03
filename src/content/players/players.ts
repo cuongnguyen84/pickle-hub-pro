@@ -16927,6 +16927,39 @@ export const PLAYERS_COUNTRY_PAGES = {
       ],
     },
   },
+  australia: {
+    code: "au",
+    pathSegments: {
+      en: "australia",
+      vi: "uc",
+    },
+    meta: {
+      en: {
+        title: "Australian Pickleball Players | ThePickleHub",
+        description:
+          "Explore Australian pickleball pros across PPA Tour Australia and MLP Australia, including Danni-Elle Townsend and Joey Wild.",
+      },
+      vi: {
+        title: "Vận động viên Pickleball Úc | ThePickleHub",
+        description:
+          "Khám phá các vận động viên pickleball Úc tại PPA Tour Australia và MLP Australia, gồm Danni-Elle Townsend và Joey Wild.",
+      },
+    },
+    h1: {
+      en: "Australian Pickleball Players",
+      vi: "Vận động viên Pickleball Úc",
+    },
+    intro: {
+      en: [
+        "Australia has a full PPA Tour Australia circuit and MLP Australia, with standout pros including Danni-Elle Townsend, Andie Dikosavljevic and Joey Wild.",
+        "ThePickleHub brings together profiles, results and tour context for the Australian pros profiled here. Townsend won the PPA 500 San Clemente women's doubles title in May 2026 alongside Sahra Dennehy, who is ranked No. 12 in the women's WPR. Dikosavljevic won both 2026 PPA 1500 women's singles titles. Wild leads Pickleball Australia's men's doubles rankings, won a PPA Tour title in 2023 and now plays for MLP Australia's California Black Bears. The hub also profiles Harrison Brown, who won double gold at the 2025 Australian Championships and finished the year as Pickleball Australia's No. 1 in men's singles.",
+      ],
+      vi: [
+        "Pickleball Úc có hệ thống giải PPA Tour Australia đầy đủ và MLP Australia, với những gương mặt nổi bật như Danni-Elle Townsend, Andie Dikosavljevic và Joey Wild.",
+        "ThePickleHub tập hợp hồ sơ, thành tích và thông tin giải đấu của các tay vợt Úc được giới thiệu tại đây. Townsend giành chức vô địch đôi nữ PPA 500 San Clemente vào tháng 5 năm 2026 cùng Sahra Dennehy, tay vợt đang đứng thứ 12 trên bảng xếp hạng WPR nữ. Dikosavljevic thắng cả hai danh hiệu đơn nữ PPA 1500 năm 2026. Wild dẫn đầu bảng xếp hạng đôi nam của Pickleball Australia, từng vô địch một giải PPA Tour năm 2023 và hiện thi đấu cho California Black Bears tại MLP Australia. Trang cũng giới thiệu Harrison Brown, người giành hai huy chương vàng tại Giải vô địch Úc 2025 và đứng đầu bảng xếp hạng đơn nam cuối năm của Pickleball Australia.",
+      ],
+    },
+  },
 } as const;
 
 export function playerCountryPath(code: string, lang: "en" | "vi"): string {
