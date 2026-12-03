@@ -34,7 +34,7 @@ import {
   renderPlayersHub, renderPlayerProfile, renderPlayerCountry,
   renderBlogPost, renderBlog,
   renderViBlogPost, renderViBlogIndex,
-  renderLivestreamList, renderRankings, renderPpaRankings, renderPrivacy, renderTerms, renderAdvertise,
+  renderLivestreamList, renderRankings, renderPpaRankings, renderDuprRankings, renderPrivacy, renderTerms, renderAdvertise,
   renderAbout, renderContact,
   renderNotificationsShell,
   renderNoindexShell,
@@ -1890,6 +1890,7 @@ if (countryMatch) {
   // Việt Nam title/default; query-string scopes never reach this renderer
   // (routeAndRender is pathname-only), so a "tab" could never be a landing.
   if (path === "/rankings/ppa-tour") return renderPpaRankings(siteUrl, rawPath, lang);
+    if (path === "/rankings/dupr") return renderDuprRankings(siteUrl, rawPath, lang);
 
   // PPA Tour Asia hub — results, schedule and coverage for the Asia circuit
   // plus Vietnam tournaments; the SPA page mirrors the same data.
