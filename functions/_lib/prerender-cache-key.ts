@@ -1,3 +1,4 @@
+// v189 - 2026-12-03: player-profiles round 9 - 10 new bilingual profiles (Jade Kawamoto, Jackie Kawamoto, Nicolas Acevedo, Luc Pham, Genie Bouchard, Isabella Dunlap, Joey Wild, Cailyn Campbell, Julian Arnold, Will Howells), all with solo heroes; hub now lists 90 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v188 shell.
 // v188 - 2026-12-03: PPA WPR snapshot fetched-at 2026-11-30 merged over main.
 // Main's pr:v187 shell still rendered the 2026-11-25 table. Men's and women's
 // top 25 names match the 2026-11-30 snapshot; Vietnam-flag highlight ranks
@@ -27,5 +28,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v188:${human ? "human:" : ""}${pathname}`;
+  return `pr:v189:${human ? "human:" : ""}${pathname}`;
 }
