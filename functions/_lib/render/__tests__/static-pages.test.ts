@@ -36,4 +36,29 @@ describe("static bot pages", () => {
     expect(markdown).toContain("# 404 — Page not found");
     expect(markdown).toContain(`${SITE}/openapi.json`);
   });
+
+  it("renders the English 404 page with same-origin links and tagline", async () => {
+    const response = render404("/missing", SITE);
+    const html = await response.text();
+
+    expect(response.status).toBe(404);
+    expect(html).toContain(`href="${SITE}/players"`);
+    expect(html).toContain(`href="${SITE}/live"`);
+    expect(html).toContain(`href="${SITE}/news"`);
+    expect(html).toContain(`href="${SITE}/tournaments"`);
+    expect(html).toContain(
+      "Tournaments, livestreams, news and community for pickleball in Vietnam and Asia."
+    );
+  });
+
+  it("renders the Vietnamese 404 page with same-origin localized links and label", async () => {
+    const response = render404("/vi/missing", SITE);
+    const html = await response.text();
+
+    expect(html).toContain(`href="${SITE}/vi/van-dong-vien"`);
+    expect(html).toContain(`href="${SITE}/vi/live"`);
+    expect(html).toContain(`href="${SITE}/vi/news"`);
+    expect(html).toContain(`href="${SITE}/vi/tournaments"`);
+    expect(html).toContain("Vận động viên");
+  });
 });
