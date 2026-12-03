@@ -1,3 +1,4 @@
+// v188 - 2026-12-03: player country pages - new indexed landing pages for the United States and Vietnam (EN /players/country/united-states + /players/country/vietnam, VI /vi/van-dong-vien/quoc-gia/hoa-ky + /vi/van-dong-vien/quoc-gia/viet-nam) with bilingual intros and profile grids; hub chips for us/vn now link to these pages; bump so the new routes and hub SSR re-render instead of serving the v187 shell.
 // v187 - 2026-12-03: player-profiles round 8 - 10 new bilingual profiles (Rika Fujiwara, Thomas Yu, Kenta Miyoshi, Daniel Moore, Matt Wright, Kiora Kunimoto, Callie Smith, Lucy Kovalova, Dekel Bar, Pablo Tellez), all with solo heroes; hub now lists 80 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v186 shell.
 // v186 - 2026-12-03: player-profiles round 7 - 10 new bilingual profiles (Layne Sleeth, Milan Rane, Truong Vinh Hien, Yufei Long, Andie Dikosavljevic, Yuta Funemizu, Roos van Reek, Grayson Goldin, Ho Tam, Lingwei Kong), all with solo heroes; hub now lists 70 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v185 shell.
 // v185 - 2026-12-03: player-profiles round 6 - 10 new bilingual profiles (Meghan Dizon, Len Yang, Brooke Buckner, Augustus Ge, Riley Newman, Ting Chieh Wei, Judit Castillo, Armaan Bhatia, Eunggwon Kim, Danni-Elle Townsend), all with solo heroes; hub now lists 60 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v184 shell.
@@ -23,5 +24,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v187:${human ? "human:" : ""}${pathname}`;
+  return `pr:v188:${human ? "human:" : ""}${pathname}`;
 }

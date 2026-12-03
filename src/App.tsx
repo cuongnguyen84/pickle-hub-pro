@@ -123,6 +123,7 @@ const Tools = lazyRetry(() => import("./pages/Tools"));
 const CreateByChat = lazyRetry(() => import("./pages/CreateByChat"));
 const RoundRobin = lazyRetry(() => import("./pages/RoundRobin"));
 const ProPlayersHub = lazyRetry(() => import("./pages/ProPlayersHub"));
+const ProPlayerCountry = lazyRetry(() => import("./pages/ProPlayerCountry"));
 const ProPlayerProfile = lazyRetry(() => import("./pages/ProPlayerProfile"));
 const QuickTables = lazyRetry(() => import("./pages/QuickTables"));
 const QuickTableSetup = lazyRetry(() => import("./pages/QuickTableSetup"));
@@ -841,6 +842,10 @@ const App = () => (
                     <Route path="/players/:slug" element={<ProPlayerProfile />} />
                     <Route path="/vi/van-dong-vien" element={<ViLanguageWrapper><ProPlayersHub lang="vi" /></ViLanguageWrapper>} />
                     <Route path="/vi/van-dong-vien/:slug" element={<ViLanguageWrapper><ProPlayerProfile lang="vi" /></ViLanguageWrapper>} />
+                    <Route path="/players/country/united-states" element={<ProPlayerCountry code="us" />} />
+                    <Route path="/players/country/vietnam" element={<ProPlayerCountry code="vn" />} />
+                    <Route path="/vi/van-dong-vien/quoc-gia/hoa-ky" element={<ViLanguageWrapper><ProPlayerCountry code="us" lang="vi" /></ViLanguageWrapper>} />
+                    <Route path="/vi/van-dong-vien/quoc-gia/viet-nam" element={<ViLanguageWrapper><ProPlayerCountry code="vn" lang="vi" /></ViLanguageWrapper>} />
                     <Route path="/match" element={<RequireAuth><MatchSubmitPage /></RequireAuth>} />
                     <Route path="/match/new" element={<RequireAuth><MatchNewPage /></RequireAuth>} />
                     <Route path="/match/confirm" element={<RequireAuth><MatchConfirm /></RequireAuth>} />

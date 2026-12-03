@@ -64,4 +64,4 @@ export {
 } from "./shop";
 export { renderProTourEvent } from "./pro-tour-event";
 export { renderPpaAsiaHub } from "./ppa-hub";
-export { renderPlayersHub, renderPlayerProfile } from "./players";
+export { renderPlayersHub, renderPlayerProfile, renderPlayerCountry } from "./players";

@@ -1825,6 +1825,26 @@ async function routeAndRender(pathname: string, env: Env, siteUrl: string, accep
   if (path === "/players" || path === "/van-dong-vien") {
     return renderPlayersHub(siteUrl, rawPath, lang);
   }
+const countryMatch = lang === "vi"
+  ? path.match(/^\/van-dong-vien\/quoc-gia\/([^/]+)$/)
+  : path.match(/^\/players\/country\/([^/]+)$/);
+
+if (countryMatch) {
+  let countryCode: "us" | "vn" | undefined;
+
+  if (lang === "vi") {
+    if (countryMatch[1] === "hoa-ky") countryCode = "us";
+    if (countryMatch[1] === "viet-nam") countryCode = "vn";
+  } else {
+    if (countryMatch[1] === "united-states") countryCode = "us";
+    if (countryMatch[1] === "vietnam") countryCode = "vn";
+  }
+
+  if (countryCode) {
+    return renderPlayerCountry(siteUrl, rawPath, lang, countryCode);
+  }
+}
+
   match = path.match(/^\/(?:players|van-dong-vien)\/([^/]+)$/);
   if (match) {
     const rendered = await renderPlayerProfile(supabase, siteUrl, rawPath, lang, match[1]);

@@ -28,6 +28,7 @@ const DYNAMIC_PATHS: RegExp[] = [
   /^\/san\/khu-vuc\/[^/]+$/, /^\/san\/[^/]+$/, /^\/dang-ky\/[^/]+$/,
   /^\/news\/[^/]+$/, /^\/blog\/[^/]+$/, /^\/forum\/post\/[^/]+$/,
   /^\/players\/[^/]+$/, /^\/van-dong-vien\/[^/]+$/,
+  /^\/players\/country\/[^/]+$/, /^\/van-dong-vien\/quoc-gia\/[^/]+$/,
   /^\/forum\/[^/]+$/,
   /^\/tools\/quick-tables\/(?:parent\/|referee\/)?[^/]+(?:\/setup)?$/,
   /^\/tools\/team-match\/(?:match\/[^/]+\/score|[^/]+)$/,
