@@ -83,6 +83,8 @@ export const onRequest: PagesFunction<Env> = async (context) => {
     { loc: "/vi/van-dong-vien/quoc-gia/hoa-ky", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players/country/united-states", "/vi/van-dong-vien/quoc-gia/hoa-ky") },
     { loc: "/players/country/vietnam", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players/country/vietnam", "/vi/van-dong-vien/quoc-gia/viet-nam") },
     { loc: "/vi/van-dong-vien/quoc-gia/viet-nam", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players/country/vietnam", "/vi/van-dong-vien/quoc-gia/viet-nam") },
+    { loc: "/players/country/japan", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players/country/japan", "/vi/van-dong-vien/quoc-gia/nhat-ban") },
+    { loc: "/vi/van-dong-vien/quoc-gia/nhat-ban", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players/country/japan", "/vi/van-dong-vien/quoc-gia/nhat-ban") },
     { loc: "/players/anna-leigh-waters", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players/anna-leigh-waters", "/vi/van-dong-vien/anna-leigh-waters") },
     { loc: "/vi/van-dong-vien/anna-leigh-waters", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players/anna-leigh-waters", "/vi/van-dong-vien/anna-leigh-waters") },
     { loc: "/players/ben-johns", changefreq: "weekly", priority: "0.8", lastmod: TODAY, hreflang: bilingual("/players/ben-johns", "/vi/van-dong-vien/ben-johns") },
