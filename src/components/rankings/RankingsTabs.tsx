@@ -1,16 +1,17 @@
 import { Link } from "react-router-dom";
 
 /**
- * Top-level ranking-type switcher shown on BOTH /rankings and
- * /rankings/ppa-tour. These are two real pathnames, so this is a <nav> of
+ * Top-level ranking-type switcher shown on /rankings, /rankings/ppa-tour
+ * and /rankings/dupr. These are real pathnames, so this is a <nav> of
  * links with aria-current — NOT role="tablist" (no in-page panels, no
  * arrow-key model). Proposal rankings-dupr-wpr-tabs §4a; label copy from
  * ui-ux round 1 (blocker #2: bare "DUPR"/"WPR" are ambiguous to casual
- * Vietnamese players).
+ * Vietnamese players). Third tab (2026-12-03): the DUPR world top-25
+ * page was orphaned - no hub link - so the hub now links to it here.
  */
 
 interface RankingsTabsProps {
-  active: "dupr" | "wpr";
+  active: "dupr" | "wpr" | "dupr-world";
   language: "vi" | "en";
 }
 
@@ -28,6 +29,12 @@ export function RankingsTabs({ active, language }: RankingsTabsProps) {
       to: vi ? "/vi/rankings/ppa-tour" : "/rankings/ppa-tour",
       title: "WPR",
       caption: vi ? "NHÀ NGHỀ PPA TOUR" : "PPA TOUR PROS",
+    },
+    {
+      key: "dupr-world" as const,
+      to: vi ? "/vi/rankings/dupr" : "/rankings/dupr",
+      title: "DUPR",
+      caption: vi ? "TOP 25 THẾ GIỚI" : "WORLD TOP 25",
     },
   ];
 
