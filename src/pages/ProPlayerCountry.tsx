@@ -7,6 +7,7 @@ import {
   PLAYERS_COUNTRY_PAGES,
   PLAYERS_HUB_COPY,
   getPlayerProfile,
+  playerCountryPath,
   playerProfilePath,
 } from "@/content/players/players";
 
@@ -32,7 +33,7 @@ export default function ProPlayerCountry({
   );
 
   return (
-    <TheLineLayout title={page.meta[lang].title} description={page.meta[lang].description}>
+    <TheLineLayout title={page.meta[lang].title} description={page.meta[lang].description} alternatePaths={{ en: playerCountryPath(code, "en"), vi: playerCountryPath(code, "vi") }}>
       <div className="tl-shell py-10">
         <nav
           aria-label={lang === "vi" ? "Đường dẫn điều hướng" : "Breadcrumb"}
