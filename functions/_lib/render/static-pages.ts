@@ -251,16 +251,46 @@ export function render404(path: string, siteUrl: string, accept = ""): Response 
 <meta name="twitter:site" content="@ThePickleHub"/>
 <meta name="twitter:title" content="${escapeHtml(title)}"/>
 <meta name="twitter:description" content="${escapeHtml(description)}"/>
+<style>
+body{max-width:48rem;margin:0 auto;padding:2rem 1.25rem;font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1f2937;background:#fff}
+header{padding-bottom:1.5rem;border-bottom:1px solid #e5e7eb}
+.wordmark{font-size:1.5rem;font-weight:700}
+main{padding-top:1.5rem}
+h1{font-size:clamp(1.5rem,5vw,2rem);line-height:1.25}
+h2{font-size:1.125rem}
+a{color:#087044;text-underline-offset:.2em}
+li{margin:.5rem 0}
+.resources{margin-top:2rem;padding-top:1rem;border-top:1px solid #e5e7eb;color:#667085;font-size:.875rem}
+.resources a{color:inherit}
+</style>
 </head>
 <body>
+<header>
+<a class="wordmark" href="${escapeHtml(homeHref)}">ThePickleHub</a>
+<p>${escapeHtml(isVi ? "Giải đấu, livestream, tin tức và cộng đồng pickleball tại Việt Nam và châu Á." : "Tournaments, livestreams, news and community for pickleball in Vietnam and Asia.")}</p>
+</header>
+<main>
 <h1>${escapeHtml(title)}</h1>
 <p>${escapeHtml(description)}</p>
+<nav aria-labelledby="helpful-links">
+<h2 id="helpful-links">${escapeHtml(isVi ? "Liên kết hữu ích" : "Helpful links")}</h2>
 <ul>
 <li><a href="${escapeHtml(homeHref)}">${escapeHtml(homeLabel)}</a></li>
+<li><a href="${escapeHtml(isVi ? `${siteUrl}/vi/van-dong-vien` : `${siteUrl}/players`)}">${escapeHtml(isVi ? "Vận động viên" : "Players")}</a></li>
+<li><a href="${escapeHtml(isVi ? `${siteUrl}/vi/live` : `${siteUrl}/live`)}">${escapeHtml(isVi ? "Trực tiếp" : "Live")}</a></li>
+<li><a href="${escapeHtml(isVi ? `${siteUrl}/vi/news` : `${siteUrl}/news`)}">${escapeHtml(isVi ? "Tin tức" : "News")}</a></li>
+<li><a href="${escapeHtml(isVi ? `${siteUrl}/vi/tournaments` : `${siteUrl}/tournaments`)}">${escapeHtml(isVi ? "Giải đấu" : "Tournaments")}</a></li>
+</ul>
+</nav>
+<section class="resources" aria-labelledby="technical-resources">
+<h2 id="technical-resources">${escapeHtml(isVi ? "Tài nguyên kỹ thuật" : "Technical resources")}</h2>
+<ul>
 <li><a href="${escapeHtml(siteUrl)}/llms.txt">AI agent guide</a></li>
 <li><a href="${escapeHtml(siteUrl)}/openapi.json">OpenAPI specification</a></li>
 <li><a href="${escapeHtml(siteUrl)}/sitemap.xml">Sitemap</a></li>
 </ul>
+</section>
+</main>
 </body>
 </html>`;
   return htmlResponse(html, 404);
