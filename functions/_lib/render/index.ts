@@ -25,6 +25,7 @@ export { renderTools, renderToolPage, renderToolNewPage, renderCreateByChatPage,
 export { renderBlogPost, renderBlog, renderViBlogPost, renderViBlogIndex } from "./blog";
 export { renderRankings } from "./rankings";
 export { renderPpaRankings } from "./ppa-rankings";
+export { renderDuprRankings } from "./dupr-rankings";
 export { renderProfile } from "./profile";
 export { renderMatch } from "./match-page";
 export { renderFeed } from "./feed";

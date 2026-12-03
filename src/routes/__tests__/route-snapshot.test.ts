@@ -109,7 +109,8 @@ describe("App.tsx route table characterization", () => {
     // 77 -> 78: PPA Tour Asia hub /ppa-tour-asia.
     // 78 -> 79: round-robin tools landing /tools/round-robin (was a literal
     // EN-only Route; its /vi twin 404ed in the SPA).
-    expect(mirrored.length).toBe(79);
+    // 79 -> 80: SEO rankings cluster adds /rankings/dupr (mirrored EN+VI).
+    expect(mirrored.length).toBe(80);
   });
 
   it("route table matches the checked-in snapshot exactly", () => {

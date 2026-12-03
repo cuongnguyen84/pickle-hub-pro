@@ -432,8 +432,16 @@
     "element": "<Rankings />"
   },
   {
+    "path": "/rankings/dupr",
+    "element": "<DuprRankings />"
+  },
+  {
     "path": "/vi/rankings",
     "element": "<ViLanguageWrapper><Rankings /></ViLanguageWrapper>"
+  },
+  {
+    "path": "/vi/rankings/dupr",
+    "element": "<ViLanguageWrapper><DuprRankings /></ViLanguageWrapper>"
   },
   {
     "path": "/feed",

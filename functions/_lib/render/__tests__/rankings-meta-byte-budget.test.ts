@@ -36,6 +36,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { renderRankings } from "../rankings";
 import { renderPpaRankings } from "../ppa-rankings";
+import { renderDuprRankings } from "../dupr-rankings";
 import type { SupabaseClient } from "../../supabase";
 
 const SITE = "https://www.thepicklehub.net";
@@ -98,6 +99,14 @@ const cases: Case[] = [
   {
     name: "/vi/rankings/ppa-tour",
     render: () => renderPpaRankings(SITE, "/vi/rankings/ppa-tour", "vi"),
+  },
+  {
+    name: "/rankings/dupr",
+    render: () => renderDuprRankings(SITE, "/rankings/dupr", "en"),
+  },
+  {
+    name: "/vi/rankings/dupr",
+    render: () => renderDuprRankings(SITE, "/vi/rankings/dupr", "vi"),
   },
 ];
 
@@ -178,6 +187,28 @@ describe("SPA titles match the SSR titles they overwrite", () => {
       expect(
         src,
         `PpaRankings.tsx is missing the ${lang} SSR description`,
+      ).toContain(ssrDescription);
+    }
+  });
+
+  it("DuprRankings.tsx passes the SSR strings minus the brand suffix", async () => {
+    const src = pageSource("DuprRankings.tsx");
+
+    for (const [rawPath, lang] of [
+      ["/rankings/dupr", "en"],
+      ["/vi/rankings/dupr", "vi"],
+    ] as const) {
+      const html = await (await renderDuprRankings(SITE, rawPath, lang)).text();
+      const ssrTitle = extractTitle(html);
+      const ssrDescription = extractDescription(html);
+
+      expect(ssrTitle.endsWith(BRAND)).toBe(true);
+      const bare = ssrTitle.slice(0, -BRAND.length);
+
+      expect(src, `DuprRankings.tsx is missing the ${lang} SSR title ${bare}`).toContain(bare);
+      expect(
+        src,
+        `DuprRankings.tsx is missing the ${lang} SSR description`,
       ).toContain(ssrDescription);
     }
   });

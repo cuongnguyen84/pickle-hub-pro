@@ -4,7 +4,7 @@ const STATIC_PATHS = new Set([
   "", "/", "/live", "/videos", "/tournaments", "/login", "/account",
   "/account/my-tournaments", "/social", "/clubs", "/san", "/san/them",
   "/tim-ban-choi", "/tin-nhan", "/khoi-phuc-dang-ky", "/notifications",
-  "/thong-bao", "/search", "/news", "/rankings", "/rankings/ppa-tour",
+  "/thong-bao", "/search", "/news", "/rankings", "/rankings/ppa-tour", "/rankings/dupr",
   "/feed", "/blog", "/forum", "/forum/new", "/tools",
   "/tools/quick-tables", "/tools/team-match", "/tools/team-match/new",
   "/tools/doubles-elimination", "/tools/doubles-elimination/new",
