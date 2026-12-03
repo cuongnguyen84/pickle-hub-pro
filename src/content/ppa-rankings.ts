@@ -33,7 +33,7 @@ export interface PpaRankingEntry {
 }
 
 /** Ngày ThePickleHub lấy số liệu từ trang nguồn (không phải ngày PPA cập nhật). */
-export const PPA_WPR_FETCHED_AT = "2026-11-25";
+export const PPA_WPR_FETCHED_AT = "2026-11-30";
 
 export const PPA_WPR_SOURCE_URL = "https://www.ppatour.com/rankings/";
 
@@ -132,29 +132,29 @@ export const PPA_WPR_VIET_HIGHLIGHTS: PpaVietHighlight[] = [
   { board: "men", rank: 251, name: "Hoang Nguyen Anh", countryCode: "vn", points: 105 },
   { board: "men", rank: 255, name: "Nguyen Huy", countryCode: "vn", points: 100.9 },
   { board: "men", rank: 260, name: "Hai Dang Ngo", countryCode: "vn", points: 95 },
-  { board: "women", rank: 266, name: "Tran Tue Ngoc", countryCode: "vn", points: 50 },
+  { board: "women", rank: 264, name: "Tran Tue Ngoc", countryCode: "vn", points: 50 },
   { board: "men", rank: 271, name: "HO Hoan", countryCode: "vn", points: 83.1 },
   { board: "women", rank: 280, name: "Binh Phan", countryCode: "vn", points: 42.5 },
-  { board: "men", rank: 281, name: "Tiến Đạt Lê", countryCode: "vn", points: 75 },
-  { board: "men", rank: 282, name: "Carlos Rubio", countryCode: "vn", points: 75 },
-  { board: "men", rank: 309, name: "Anh Pham", countryCode: "vn", points: 57.5 },
-  { board: "men", rank: 328, name: "Khuong Huynh", countryCode: "vn", points: 50 },
+  { board: "men", rank: 281, name: "Carlos Rubio", countryCode: "vn", points: 75 },
+  { board: "men", rank: 282, name: "Tiến Đạt Lê", countryCode: "vn", points: 75 },
+  { board: "men", rank: 308, name: "Anh Pham", countryCode: "vn", points: 57.5 },
+  { board: "men", rank: 329, name: "Khuong Huynh", countryCode: "vn", points: 50 },
   { board: "men", rank: 353, name: "Andrew Anh Pham", countryCode: "vn", points: 43.5 },
-  { board: "women", rank: 368, name: "Thuy Pham", countryCode: "vn", points: 25 },
+  { board: "women", rank: 359, name: "Thuy Pham", countryCode: "vn", points: 25 },
   { board: "men", rank: 373, name: "Nhật Minh T", countryCode: "vn", points: 38.4 },
-  { board: "men", rank: 381, name: "Khoa Vo", countryCode: "vn", points: 37.5 },
-  { board: "men", rank: 456, name: "Ngoc Trieu Tran", countryCode: "vn", points: 25 },
-  { board: "men", rank: 457, name: "Nguyen Thang", countryCode: "vn", points: 25 },
-  { board: "women", rank: 473, name: "Huong Dan Linh", countryCode: "vn", points: 12.75 },
+  { board: "men", rank: 377, name: "Khoa Vo", countryCode: "vn", points: 37.5 },
+  { board: "men", rank: 455, name: "Ngoc Trieu Tran", countryCode: "vn", points: 25 },
+  { board: "men", rank: 460, name: "Nguyen Thang", countryCode: "vn", points: 25 },
+  { board: "women", rank: 474, name: "Huong Dan Linh", countryCode: "vn", points: 12.75 },
   { board: "men", rank: 530, name: "Minh Nhật", countryCode: "vn", points: 17.5 },
-  { board: "men", rank: 550, name: "Nguyen Tien", countryCode: "vn", points: 16.25 },
-  { board: "men", rank: 569, name: "Nguyễn Hoàng", countryCode: "vn", points: 15 },
-  { board: "men", rank: 619, name: "Hoang Bao Long", countryCode: "vn", points: 12.5 },
-  { board: "men", rank: 620, name: "Quang Tran", countryCode: "vn", points: 12.5 },
+  { board: "men", rank: 551, name: "Nguyen Tien", countryCode: "vn", points: 16.25 },
+  { board: "men", rank: 568, name: "Nguyễn Hoàng", countryCode: "vn", points: 15 },
+  { board: "men", rank: 610, name: "Phong Tran", countryCode: "vn", points: 12.5 },
+  { board: "men", rank: 622, name: "Hoang Bao Long", countryCode: "vn", points: 12.5 },
   { board: "men", rank: 626, name: "Tran Tuan Minh", countryCode: "vn", points: 12.5 },
-  { board: "men", rank: 628, name: "Nam Vu", countryCode: "vn", points: 12.5 },
-  { board: "men", rank: 630, name: "Phong Tran", countryCode: "vn", points: 12.5 },
-  { board: "men", rank: 631, name: "Minh Nguyễn Hoàng", countryCode: "vn", points: 12.5 },
+  { board: "men", rank: 628, name: "Quang Tran", countryCode: "vn", points: 12.5 },
+  { board: "men", rank: 629, name: "Minh Nguyễn Hoàng", countryCode: "vn", points: 12.5 },
+  { board: "men", rank: 633, name: "Nam Vu", countryCode: "vn", points: 12.5 },
   { board: "men", rank: 655, name: "Pham XuanVu", countryCode: "vn", points: 11.25 },
   { board: "men", rank: 1198, name: "Đạt Trần", countryCode: "vn", points: 2.45 },
 ];
