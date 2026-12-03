@@ -43,7 +43,7 @@ export function renderPpaRankings(
     : "PPA Rankings: PPA Tour Points and Standings | ThePickleHub";
   const description = vi
     ? "Xếp hạng PPA Tour: top 25 nam và top 25 nữ theo điểm World Pickleball Ranking, kèm các VĐV Việt Nam và gốc Việt."
-    : "PPA Tour rankings for men's and women's singles, doubles and mixed doubles, updated weekly. How PPA points, event tiers and seeding work.";
+    : "PPA Tour rankings for the top men and women in singles, doubles and mixed doubles, updated weekly. How PPA points, event tiers and seeding work.";
 
   const heading = vi
     ? "Bảng xếp hạng PPA Tour — World Pickleball Ranking (WPR)"
