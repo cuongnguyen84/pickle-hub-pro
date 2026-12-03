@@ -1,3 +1,4 @@
+// v191 - 2026-12-03: player-profiles round 10 - 8 new bilingual profiles (Liz Truluck, Etta Tuionetoa, Blaine Hovenier, Max Freeman, Trang Huynh, Anouar Braham, Harrison Brown, Mihae Kwon), all with solo heroes; hub now lists 98 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v190 shell.
 // v190 - 2026-12-03: player country pages - new indexed landing pages for the United States and Vietnam (EN /players/country/united-states + /players/country/vietnam, VI /vi/van-dong-vien/quoc-gia/hoa-ky + /vi/van-dong-vien/quoc-gia/viet-nam) with bilingual intros and profile grids; hub chips for us/vn now link to these pages; bump so the new routes and hub SSR re-render instead of serving the v189 shell.
 // v189 - 2026-12-03: player-profiles round 9 - 10 new bilingual profiles (Jade Kawamoto, Jackie Kawamoto, Nicolas Acevedo, Luc Pham, Genie Bouchard, Isabella Dunlap, Joey Wild, Cailyn Campbell, Julian Arnold, Will Howells), all with solo heroes; hub now lists 90 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v188 shell.
 // v188 - 2026-12-03: PPA WPR snapshot fetched-at 2026-11-30 merged over main.
@@ -29,5 +30,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v190:${human ? "human:" : ""}${pathname}`;
+  return `pr:v191:${human ? "human:" : ""}${pathname}`;
 }
