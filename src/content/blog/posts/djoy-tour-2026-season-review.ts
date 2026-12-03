@@ -3,7 +3,7 @@ import type { BlogPost } from "../types";
 const post: BlogPost = {
   "slug": "djoy-tour-2026-season-review",
   "publishedDate": "2026-12-01",
-  "updatedDate": "2026-12-01",
+  "updatedDate": "2026-12-03",
   "author": "The PickleHub Team",
   "tags": [
     "results",
@@ -89,8 +89,12 @@ const post: BlogPost = {
           "content": "The D-Joy Tour 2026 is the most structured season-long pro circuit Vietnam has had, with a Race Points system settled at a Masters stop worth more than 6 billion VND (more than 3 billion for the Pro events), head referee Byron Freso and the \"DRS by Stupa\" video review system in use at D-Joy Pickleball South Saigon. The season showed both sides of Vietnamese pro pickleball: a home player good enough to win the men's singles against an international field, but limited depth behind him - international players took four of the five Masters titles and four of the five season No. 1 spots. Developing the next group of Vietnamese pros is the task for 2027."
         },
         {
+          "heading": "How big was the D-Joy Tour 2026 season?",
+          "content": "According to the D-Joy organisers, the season's 4 stops drew more than 5,500 registrations, with players from more than 20 countries and territories, and reached a total prize value of 15 billion VND. The organisers put the Vietnam Masters share of that total at 6 billion VND. The organisers also reported more than 30 million views across media platforms for Vietnam Masters week alone."
+        },
+        {
           "heading": "Follow the next events on ThePickleHub",
-          "content": "Two more big dates follow the Vietnam Masters on the Vietnam pickleball calendar: the National Games pickleball competition on December 5-9, 2026 at NSC The Global City, and the APP Asia Ho Chi Minh City Open on December 10-13, 2026. Follow schedules, draws and live results in the ThePickleHub app and the Vietnam pickleball tournament calendar 2026 on thepicklehub.net. Sources: World Pickleball Magazine; Pickleball News Asia (November 30, 2026). Season points per the D-Joy Race Points tables as reported by World Pickleball Magazine from D-Joy's official draws."
+          "content": "Two more big dates follow the Vietnam Masters on the Vietnam pickleball calendar: the National Games pickleball competition on December 5-9, 2026 at NSC The Global City, and the APP Asia Ho Chi Minh City Open on December 10-13, 2026. Follow schedules, draws and live results in the ThePickleHub app and the Vietnam pickleball tournament calendar 2026 on thepicklehub.net. Sources: World Pickleball Magazine; Pickleball News Asia (November 30, 2026); Danviet (December 2, 2026), reporting the D-Joy organisers' season totals. Season points per the D-Joy Race Points tables as reported by World Pickleball Magazine from D-Joy's official draws."
         }
       ],
       "faqItems": [
@@ -105,6 +109,10 @@ const post: BlogPost = {
         {
           "question": "How much prize money did the Vietnam Masters 2026 offer?",
           "answer": "More than 6 billion VND across the event, with more than 3 billion VND in the Pro events."
+        },
+        {
+          "question": "How many registrations did the D-Joy Tour 2026 season draw?",
+          "answer": "According to the D-Joy organisers, the season drew more than 5,500 registrations across its 4 stops."
         },
         {
           "question": "Which big pickleball events come next in Vietnam?",
