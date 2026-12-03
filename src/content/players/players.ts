@@ -17972,6 +17972,1386 @@ export const YU_CHIEH_HSIEH: PlayerProfile = {
   "newsTitleToken": "Yu-Chieh Hsieh"
 };
 
+export const LUCAS_PASCOE: PlayerProfile = {
+  "slug": "lucas-pascoe",
+  "name": "Lucas Pascoe",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour Australia / MLP Australia",
+  "dupr": {
+    "singles": "5.155",
+    "doubles": "5.696",
+    "note": {
+      "en": "From the DUPR Australia-Oceania continental rankings, read on December 3, 2026.",
+      "vi": "Theo bảng xếp hạng châu lục Úc - châu Đại Dương của DUPR, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2025,
+  "heightCm": 187,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Gold Coast, Queensland",
+    "vi": "Gold Coast, Queensland"
+  },
+  "heroImage": "/images/players/lucas-pascoe-hero.webp",
+  "heroImage768": "/images/players/lucas-pascoe-hero-768.webp",
+  "heroAlt": {
+    "en": "Studio portrait of Lucas Pascoe alone in a white polo and black cap against a dark background.",
+    "vi": "Ảnh chân dung Lucas Pascoe được chụp trong phòng chụp với phông nền tối. Anh xuất hiện một mình, mặc áo polo trắng và đội mũ lưỡi trai đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Lucas Pascoe - Australian Pickleball Player | ThePickleHub",
+      "description": "Meet Lucas Pascoe, an Australian pickleball player with Pacific Flame team gold in 2026 and Gold Coast Slam men's doubles bronze in 2025."
+    },
+    "vi": {
+      "title": "Lucas Pascoe - Vận động viên pickleball Úc | ThePickleHub",
+      "description": "Tìm hiểu về Lucas Pascoe, tay vợt pickleball người Úc giành HCV đồng đội cùng Pacific Flame năm 2026 và HCĐ đôi nam tại Gold Coast Slam năm 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Lucas Pascoe, whose full name is Lucas Yusei Pascoe, is an Australian pickleball player residing in Gold Coast, Queensland. He stands 187 cm tall, plays right-handed and turned professional in 2025.",
+      "Pascoe competes on PPA Tour Australia / MLP Australia. He won men's doubles bronze at the 2025 PPA Australia Gold Coast Slam with Mitchell Hargreaves. In November 2026, he won team gold with Pacific Flame at the MLP Australia Gold Coast leg, beating Brisbane Breakers 3-0.",
+      "His mixed pairing with Bernadette Massih is noted as MLP Australia's dominant pairing. In the DUPR Australia-Oceania continental rankings read on December 3, 2026, his doubles rating was 5.696 and his singles rating was 5.155."
+    ],
+    "vi": [
+      "Lucas Pascoe, tên đầy đủ là Lucas Yusei Pascoe, là vận động viên pickleball Úc sinh sống tại Gold Coast, Queensland. Anh cao 187 cm, thuận tay phải và chuyển sang thi đấu chuyên nghiệp năm 2025.",
+      "Pascoe thi đấu tại PPA Tour Australia / MLP Australia. Anh giành HCĐ đôi nam tại PPA Australia Gold Coast Slam 2025 cùng Mitchell Hargreaves. Tháng 11 năm 2026, anh giành HCV đồng đội cùng Pacific Flame tại chặng Gold Coast của MLP Australia, đánh bại Brisbane Breakers với tỷ số 3-0.",
+      "Anh và Bernadette Massih được ghi nhận là bộ đôi nam nữ có sức mạnh áp đảo tại MLP Australia. Theo bảng xếp hạng châu lục Úc - châu Đại Dương của DUPR được tra cứu vào ngày 3 tháng 12 năm 2026, điểm đôi của anh là 5.696 và điểm đơn là 5.155."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Australia Gold Coast leg team GOLD",
+        "vi": "HCV đồng đội chặng Gold Coast của MLP Australia"
+      },
+      "detail": {
+        "en": "Won team gold with Pacific Flame in November 2026, beating Brisbane Breakers 3-0.",
+        "vi": "Giành HCV đồng đội cùng Pacific Flame vào tháng 11 năm 2026, đánh bại Brisbane Breakers với tỷ số 3-0."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Australia Gold Coast Slam men's doubles BRONZE",
+        "vi": "HCĐ đôi nam PPA Australia Gold Coast Slam"
+      },
+      "detail": {
+        "en": "Won men's doubles bronze with Mitchell Hargreaves at the 2025 PPA Australia Gold Coast Slam.",
+        "vi": "Giành HCĐ đôi nam cùng Mitchell Hargreaves tại PPA Australia Gold Coast Slam 2025."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Where is Lucas Pascoe from, and where does he live?",
+        "a": "Lucas Pascoe represents Australia and resides in Gold Coast, Queensland. His full name is Lucas Yusei Pascoe."
+      },
+      {
+        "q": "When did Lucas Pascoe turn professional?",
+        "a": "He turned professional in 2025 and competes on PPA Tour Australia / MLP Australia."
+      },
+      {
+        "q": "What are Lucas Pascoe's DUPR ratings?",
+        "a": "His doubles rating was 5.696 and his singles rating was 5.155 in the DUPR Australia-Oceania continental rankings read on December 3, 2026."
+      },
+      {
+        "q": "Which medals has Lucas Pascoe won?",
+        "a": "He won team gold with Pacific Flame at the MLP Australia Gold Coast leg in November 2026, beating Brisbane Breakers 3-0. He also won men's doubles bronze with Mitchell Hargreaves at the 2025 PPA Australia Gold Coast Slam."
+      },
+      {
+        "q": "Who is Lucas Pascoe's mixed doubles partner in MLP Australia?",
+        "a": "His mixed pairing with Bernadette Massih is noted as MLP Australia's dominant pairing."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Lucas Pascoe đến từ quốc gia nào và sống ở đâu?",
+        "a": "Lucas Pascoe đại diện cho Úc và sinh sống tại Gold Coast, Queensland. Tên đầy đủ của anh là Lucas Yusei Pascoe."
+      },
+      {
+        "q": "Lucas Pascoe chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp năm 2025 và thi đấu tại PPA Tour Australia / MLP Australia."
+      },
+      {
+        "q": "Điểm DUPR của Lucas Pascoe là bao nhiêu?",
+        "a": "Điểm đôi của anh là 5.696 và điểm đơn là 5.155, theo bảng xếp hạng châu lục Úc - châu Đại Dương của DUPR, đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Lucas Pascoe đã giành những huy chương nào?",
+        "a": "Anh giành HCV đồng đội cùng Pacific Flame tại chặng Gold Coast của MLP Australia vào tháng 11 năm 2026, đánh bại Brisbane Breakers với tỷ số 3-0. Anh cũng giành HCĐ đôi nam cùng Mitchell Hargreaves tại PPA Australia Gold Coast Slam 2025."
+      },
+      {
+        "q": "Ai là người đánh cặp với Lucas Pascoe ở nội dung đôi nam nữ tại MLP Australia?",
+        "a": "Anh và Bernadette Massih được ghi nhận là bộ đôi nam nữ có sức mạnh áp đảo tại MLP Australia."
+      }
+    ]
+  },
+  "newsSlugToken": "lucas-pascoe",
+  "newsTitleToken": "Lucas Pascoe"
+};
+
+export const WYATT_STONE: PlayerProfile = {
+  "slug": "wyatt-stone",
+  "name": "Wyatt Stone",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "dupr": {
+    "doubles": "6.211",
+    "note": {
+      "en": "Doubles rating from the DUPR North America continental rankings, read on December 3, 2026; he is not listed in the current singles table.",
+      "vi": "Điểm đôi theo bảng xếp hạng châu lục Bắc Mỹ của DUPR, đọc ngày 3 tháng 12 năm 2026; anh không có tên trong bảng đơn hiện tại."
+    }
+  },
+  "turnedPro": 2022,
+  "heightCm": 175,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "New Braunfels, Texas",
+    "vi": "New Braunfels, Texas"
+  },
+  "heroImage": "/images/players/wyatt-stone-hero.webp",
+  "heroImage768": "/images/players/wyatt-stone-hero-768.webp",
+  "heroAlt": {
+    "en": "A studio portrait of Wyatt Stone alone, arms crossed, in a white long-sleeve shirt against a dark background.",
+    "vi": "Ảnh chân dung của Wyatt Stone chụp trong phòng chụp ảnh; anh xuất hiện một mình, khoanh tay, mặc áo trắng dài tay trên nền tối."
+  },
+  "meta": {
+    "en": {
+      "title": "Wyatt Stone | ThePickleHub",
+      "description": "Explore Wyatt Stone's profile on ThePickleHub, covering his PPA Tour career, men's doubles gold, MLP teams and current DUPR doubles rating."
+    },
+    "vi": {
+      "title": "Wyatt Stone | ThePickleHub",
+      "description": "Hồ sơ Wyatt Stone trên ThePickleHub: sự nghiệp PPA Tour, huy chương vàng đôi nam, các đội MLP và điểm DUPR đôi hiện tại."
+    }
+  },
+  "bio": {
+    "en": [
+      "Wyatt Stone represents the United States on the PPA Tour and lives in New Braunfels, Texas. A right-handed player standing 175 cm tall, he turned professional in 2022.",
+      "Stone teamed with Brandon French to win men's doubles gold at the Fairfield & Suisun Valley PPA Challenger on August 23, 2025. They defeated Wesley Burrows / Naveen Beasley 10-12, 11-5, 11-6 in the final.",
+      "At the 2026 Sansan Tokyo Open on PPA Tour Asia, Wyatt Stone and Brandon French reached the men's doubles semifinals and finished in 4th place. Stone is listed with the Texas Ranchers in MLP and played for the Chicago Slice in 2025."
+    ],
+    "vi": [
+      "Wyatt Stone đại diện Hoa Kỳ trên PPA Tour và sinh sống tại New Braunfels, Texas. Anh thuận tay phải, cao 175 cm và chuyển sang thi đấu chuyên nghiệp năm 2022.",
+      "Stone cùng Brandon French giành huy chương vàng đôi nam tại Fairfield & Suisun Valley PPA Challenger ngày 23 tháng 8 năm 2025. Họ đánh bại Wesley Burrows / Naveen Beasley với tỷ số 10-12, 11-5, 11-6 trong trận chung kết.",
+      "Tại giải 2026 Sansan Tokyo Open thuộc PPA Tour Asia, Wyatt Stone và Brandon French vào bán kết đôi nam và xếp hạng 4. Stone có tên trong đội Texas Ranchers tại MLP và từng thi đấu cho Chicago Slice năm 2025."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Fairfield & Suisun Valley PPA Challenger - Men's Doubles Gold",
+        "vi": "Fairfield & Suisun Valley PPA Challenger - Huy chương vàng đôi nam"
+      },
+      "detail": {
+        "en": "Won gold with Brandon French on August 23, 2025, defeating Wesley Burrows / Naveen Beasley 10-12, 11-5, 11-6 in the final.",
+        "vi": "Giành huy chương vàng cùng Brandon French ngày 23 tháng 8 năm 2025, đánh bại Wesley Burrows / Naveen Beasley với tỷ số 10-12, 11-5, 11-6 trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Wyatt Stone represent, and where does he live?",
+        "a": "Wyatt Stone represents the United States and lives in New Braunfels, Texas."
+      },
+      {
+        "q": "When did Wyatt Stone turn professional?",
+        "a": "Wyatt Stone turned professional in 2022 and competes on the PPA Tour."
+      },
+      {
+        "q": "What is Wyatt Stone's current DUPR rating?",
+        "a": "His doubles rating is 6.211, from the DUPR North America continental rankings read on December 3, 2026. He is not listed in the current singles table."
+      },
+      {
+        "q": "Which tournament title has Wyatt Stone won?",
+        "a": "He won men's doubles gold at the Fairfield & Suisun Valley PPA Challenger in 2025 with Brandon French."
+      },
+      {
+        "q": "Which MLP team is Wyatt Stone listed with?",
+        "a": "He is listed with the Texas Ranchers. He played for the Chicago Slice in 2025."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Wyatt Stone đại diện cho quốc gia nào và sống ở đâu?",
+        "a": "Wyatt Stone đại diện cho Hoa Kỳ và sinh sống tại New Braunfels, Texas."
+      },
+      {
+        "q": "Wyatt Stone chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Wyatt Stone chuyển sang thi đấu chuyên nghiệp năm 2022 và tranh tài trên PPA Tour."
+      },
+      {
+        "q": "Điểm DUPR hiện tại của Wyatt Stone là bao nhiêu?",
+        "a": "Điểm đôi của anh là 6.211 theo bảng xếp hạng châu lục Bắc Mỹ của DUPR, được tra cứu ngày 3 tháng 12 năm 2026. Anh không có tên trong bảng đơn hiện tại."
+      },
+      {
+        "q": "Wyatt Stone đã giành danh hiệu giải đấu nào?",
+        "a": "Anh giành huy chương vàng đôi nam tại Fairfield & Suisun Valley PPA Challenger năm 2025 cùng Brandon French."
+      },
+      {
+        "q": "Wyatt Stone có tên trong đội MLP nào?",
+        "a": "Anh có tên trong đội Texas Ranchers. Anh thi đấu cho Chicago Slice năm 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "wyatt-stone",
+  "newsTitleToken": "Wyatt Stone"
+};
+
+export const MICHAEL_LOYD: PlayerProfile = {
+  "slug": "michael-loyd",
+  "name": "Michael Loyd",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "singles": "5.944",
+    "doubles": "6.231",
+    "note": {
+      "en": "From the DUPR North America continental rankings, read on December 3, 2026.",
+      "vi": "Theo bảng xếp hạng châu lục Bắc Mỹ của DUPR, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2023,
+  "heightCm": 180,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Austin, Texas",
+    "vi": "Austin, Texas"
+  },
+  "heroImage": "/images/players/michael-loyd-hero.webp",
+  "heroImage768": "/images/players/michael-loyd-hero-768.webp",
+  "heroAlt": {
+    "en": "Michael Loyd, alone on an outdoor pickleball court, lunges for a forehand.",
+    "vi": "Michael Loyd một mình vươn người đánh cú thuận tay trên sân pickleball ngoài trời."
+  },
+  "meta": {
+    "en": {
+      "title": "Michael Loyd | ThePickleHub",
+      "description": "Explore Michael Loyd's pickleball career, PPA medals, MLP teams and tennis background, with DUPR ratings and player facts at ThePickleHub."
+    },
+    "vi": {
+      "title": "Michael Loyd | ThePickleHub",
+      "description": "Khám phá sự nghiệp pickleball, các huy chương PPA, các đội MLP và nền tảng quần vợt của Michael Loyd, cùng các chỉ số DUPR và thông tin về anh tại ThePickleHub."
+    }
+  },
+  "bio": {
+    "en": [
+      "Michael Loyd is a professional pickleball player representing the United States and based in Austin, Texas. He grew up across Texas playing basketball and tennis, played Division 1 tennis at the University of Texas Rio Grande Valley and completed an MBA in 2022. After working for HEAD pickleball, he turned professional in September 2023. His younger brother, Jason Loyd, is also a professional player, and the brothers occasionally compete together in men's doubles.",
+      "Loyd earned men's singles silver at the 2024 Lapiplasty Pickleball World Championships. Seeded No. 21, he defeated Ben Johns, JW Johnson and Quang Duong before losing the final to Federico Staksrud. PPA Tour's recap called it his first PPA medal. His other podium finishes included men's singles silver at the 2024 USAPA Pickleball National Championships and bronze at the 2024 PPA Daytona Beach Open.",
+      "In MLP, Loyd played for the Frisco Pandas during their 2024 Challenger Level playoff run. The Texas Ranchers drafted him 26th overall in the 2025 Premier Level Draft before he was traded to the California Black Bears. In early 2026, he was named Head of Development for the Texas Ranchers Academy while continuing to compete for the Black Bears."
+    ],
+    "vi": [
+      "Michael Loyd là vận động viên pickleball chuyên nghiệp đại diện cho Hoa Kỳ và sinh sống tại Austin, Texas. Anh lớn lên tại nhiều nơi ở Texas, chơi bóng rổ và quần vợt, thi đấu quần vợt ở cấp độ Division 1 tại University of Texas Rio Grande Valley và hoàn thành chương trình MBA năm 2022. Sau thời gian làm việc cho HEAD pickleball, anh chuyển sang thi đấu chuyên nghiệp vào tháng 9 năm 2023. Em trai của anh, Jason Loyd, cũng là vận động viên chuyên nghiệp; hai anh em thỉnh thoảng cùng thi đấu đôi nam.",
+      "Loyd giành huy chương bạc đơn nam tại 2024 Lapiplasty Pickleball World Championships. Là hạt giống số 21, anh đánh bại Ben Johns, JW Johnson và Quang Duong trước khi thua Federico Staksrud ở chung kết. Bài tổng kết của PPA Tour gọi đây là huy chương PPA đầu tiên của anh. Những lần lên bục nhận huy chương khác gồm huy chương bạc đơn nam tại 2024 USAPA Pickleball National Championships và huy chương đồng tại 2024 PPA Daytona Beach Open.",
+      "Tại MLP, Loyd thi đấu cho Frisco Pandas trong hành trình của đội ở vòng loại trực tiếp hạng Challenger năm 2024. Texas Ranchers chọn anh ở vị trí thứ 26 trong toàn bộ đợt tuyển chọn hạng Premier năm 2025, trước khi anh được trao đổi sang California Black Bears. Đầu năm 2026, anh được bổ nhiệm làm Trưởng bộ phận Phát triển của Texas Ranchers Academy trong khi vẫn thi đấu cho Black Bears."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "Silver - Lapiplasty Pickleball World Championships",
+        "vi": "Huy chương bạc - Lapiplasty Pickleball World Championships"
+      },
+      "detail": {
+        "en": "Men's singles. As the No. 21 seed, Loyd defeated Ben Johns in the round of 16, JW Johnson in the quarterfinals and Quang Duong in the semifinals before losing to Federico Staksrud in the final. PPA Tour's recap called it his first PPA medal.",
+        "vi": "Nội dung đơn nam. Là hạt giống số 21, Loyd đánh bại Ben Johns ở vòng 1/8, JW Johnson ở tứ kết và Quang Duong ở bán kết trước khi thua Federico Staksrud ở chung kết. Bài tổng kết của PPA Tour gọi đây là huy chương PPA đầu tiên của anh."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Silver - USAPA Pickleball National Championships",
+        "vi": "Huy chương bạc - USAPA Pickleball National Championships"
+      },
+      "detail": {
+        "en": "Men's singles silver medal.",
+        "vi": "Huy chương bạc nội dung đơn nam."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Bronze - PPA Daytona Beach Open",
+        "vi": "Huy chương đồng - PPA Daytona Beach Open"
+      },
+      "detail": {
+        "en": "Men's singles bronze medal; lost to Zane Ford in the semifinals.",
+        "vi": "Huy chương đồng nội dung đơn nam; thua Zane Ford ở bán kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Where does Michael Loyd live and which country does he represent?",
+        "a": "Michael Loyd lives in Austin, Texas, and represents the United States."
+      },
+      {
+        "q": "When did Michael Loyd turn professional?",
+        "a": "He turned professional in 2023 after working for HEAD pickleball."
+      },
+      {
+        "q": "How tall is Michael Loyd and which hand does he play with?",
+        "a": "Michael Loyd is 180 cm tall and plays right-handed."
+      },
+      {
+        "q": "What are Michael Loyd's DUPR ratings?",
+        "a": "According to DUPR's North America continental rankings, read on December 3, 2026, his doubles rating was 6.231 and his singles rating was 5.944."
+      },
+      {
+        "q": "Which MLP teams has Michael Loyd played for?",
+        "a": "He played for the Frisco Pandas in 2024. The Texas Ranchers drafted him 26th overall in 2025 before he was traded to the California Black Bears."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Michael Loyd sống ở đâu và đại diện cho quốc gia nào?",
+        "a": "Michael Loyd sống tại Austin, Texas, và đại diện cho Hoa Kỳ."
+      },
+      {
+        "q": "Michael Loyd chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp năm 2023 sau thời gian làm việc cho HEAD pickleball."
+      },
+      {
+        "q": "Michael Loyd cao bao nhiêu và thi đấu thuận tay nào?",
+        "a": "Michael Loyd cao 180 cm và thi đấu thuận tay phải."
+      },
+      {
+        "q": "Các chỉ số DUPR của Michael Loyd là bao nhiêu?",
+        "a": "Theo bảng xếp hạng châu lục Bắc Mỹ của DUPR được tra cứu vào ngày 3 tháng 12 năm 2026, chỉ số đánh đôi của anh khi đó là 6.231 và chỉ số đánh đơn là 5.944."
+      },
+      {
+        "q": "Michael Loyd đã thi đấu cho những đội MLP nào?",
+        "a": "Anh thi đấu cho Frisco Pandas năm 2024. Texas Ranchers chọn anh ở vị trí thứ 26 trong toàn bộ đợt tuyển chọn năm 2025 trước khi anh được trao đổi sang California Black Bears."
+      }
+    ]
+  },
+  "newsSlugToken": "michael-loyd",
+  "newsTitleToken": "Michael Loyd"
+};
+
+export const MITCHELL_HARGREAVES: PlayerProfile = {
+  "slug": "mitchell-hargreaves",
+  "name": "Mitchell Hargreaves",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour Australia / APP",
+  "dupr": {
+    "singles": "5.509",
+    "doubles": "5.662",
+    "note": {
+      "en": "From the DUPR Australia-Oceania continental rankings, read on December 3, 2026.",
+      "vi": "Theo bảng xếp hạng châu lục Úc - châu Đại Dương của DUPR, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Sydney, New South Wales",
+    "vi": "Sydney, New South Wales"
+  },
+  "heroImage": "/images/players/mitchell-hargreaves-hero.webp",
+  "heroImage768": "/images/players/mitchell-hargreaves-hero-768.webp",
+  "heroAlt": {
+    "en": "Mitchell Hargreaves is pictured alone, smiling in a white shirt and black cap in front of a PPA backdrop.",
+    "vi": "Mitchell Hargreaves xuất hiện một mình, mỉm cười, mặc áo trắng và đội mũ lưỡi trai đen trước phông nền PPA."
+  },
+  "meta": {
+    "en": {
+      "title": "Mitchell Hargreaves | ThePickleHub",
+      "description": "Explore Mitchell Hargreaves' pickleball career, Wellington and Melbourne gold medals, Sansan Tokyo Open men's singles silver and DUPR ratings."
+    },
+    "vi": {
+      "title": "Mitchell Hargreaves | ThePickleHub",
+      "description": "Khám phá sự nghiệp pickleball của Mitchell Hargreaves, các huy chương vàng tại Wellington và Melbourne, huy chương bạc đơn nam tại Sansan Tokyo Open cùng các chỉ số DUPR."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mitchell Hargreaves is a right-handed Australian pickleball player based in Sydney, New South Wales, whose competitive record includes PPA Tour Australia and APP events. He earned men's singles silver at the 2023 PPL Pacific Pro Melbourne, followed by men's doubles gold with Kyle Yates and mixed doubles silver with Emilia Schmidt at the 2024 PPA Tour Australia Melbourne Championships.",
+      "In 2025, Hargreaves took men's singles silver and mixed doubles bronze with Somer Dalla-Bona at the PPA Tour Australia Brisbane Cup. He also won men's doubles bronze with Lucas Pascoe and mixed doubles bronze with Nicola Schoeman at the PPA Tour Australia Gold Coast Slam. He also played in the Indian Pickleball League (IPBL) in December 2025.",
+      "In 2026, Hargreaves won men's singles and men's doubles gold at the PPA Tour Australia PPA125 stop in Wellington, partnering Zachary Grabovic in doubles. A PPA Tour Asia regular that year across events in Vietnam, Malaysia, Hong Kong and Japan, he reached his first men's singles final on the tour at the Sansan Tokyo Open and earned silver."
+    ],
+    "vi": [
+      "Mitchell Hargreaves là tay vợt pickleball người Úc thuận tay phải, sinh sống tại Sydney, New South Wales và từng thi đấu tại các giải thuộc PPA Tour Australia cùng APP. Anh giành huy chương bạc đơn nam tại PPL Pacific Pro Melbourne năm 2023, sau đó giành huy chương vàng đôi nam cùng Kyle Yates và huy chương bạc đôi nam nữ cùng Emilia Schmidt tại PPA Tour Australia Melbourne Championships năm 2024.",
+      "Năm 2025, Hargreaves giành huy chương bạc đơn nam và huy chương đồng đôi nam nữ cùng Somer Dalla-Bona tại PPA Tour Australia Brisbane Cup. Anh còn giành huy chương đồng đôi nam cùng Lucas Pascoe và huy chương đồng đôi nam nữ cùng Nicola Schoeman tại PPA Tour Australia Gold Coast Slam. Anh cũng thi đấu tại Indian Pickleball League (IPBL) vào tháng 12 năm 2025.",
+      "Năm 2026, Hargreaves giành huy chương vàng đơn nam và đôi nam tại chặng PPA Tour Australia PPA125 ở Wellington, với Zachary Grabovic là đồng đội ở nội dung đôi nam. Anh thường xuyên góp mặt tại các giải PPA Tour Asia ở Việt Nam, Malaysia, Hồng Kông và Nhật Bản trong năm này, đồng thời lần đầu vào chung kết đơn nam của hệ thống tại Sansan Tokyo Open và giành huy chương bạc."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Wellington - Men's Singles and Men's Doubles Gold",
+        "vi": "Wellington - Huy chương vàng đơn nam và đôi nam"
+      },
+      "detail": {
+        "en": "Won men's singles gold and men's doubles gold with Zachary Grabovic at the 2026 PPA Tour Australia PPA125 stop in Wellington.",
+        "vi": "Giành huy chương vàng đơn nam và huy chương vàng đôi nam cùng Zachary Grabovic tại chặng PPA Tour Australia PPA125 ở Wellington năm 2026."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "PPA Tour Australia Melbourne Championships - Men's Doubles Gold",
+        "vi": "PPA Tour Australia Melbourne Championships - Huy chương vàng đôi nam"
+      },
+      "detail": {
+        "en": "Partnered Kyle Yates to win men's doubles gold at the 2024 PPA Tour Australia Melbourne Championships.",
+        "vi": "Giành huy chương vàng đôi nam cùng Kyle Yates tại PPA Tour Australia Melbourne Championships năm 2024."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Sansan Tokyo Open - Men's Singles Silver",
+        "vi": "Sansan Tokyo Open - Huy chương bạc đơn nam"
+      },
+      "detail": {
+        "en": "Reached his first PPA Tour Asia men's singles final, beating Nasa Hatakeyama in the semifinal before losing to Hong Kit Wong (Jack Wong) 4-11, 3-11.",
+        "vi": "Lần đầu vào chung kết đơn nam PPA Tour Asia sau khi vượt qua Nasa Hatakeyama ở bán kết, rồi thua Hong Kit Wong (Jack Wong) 4-11, 3-11 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Australia Brisbane Cup - Men's Singles Silver",
+        "vi": "PPA Tour Australia Brisbane Cup - Huy chương bạc đơn nam"
+      },
+      "detail": {
+        "en": "Won men's singles silver at the 2025 PPA Tour Australia Brisbane Cup.",
+        "vi": "Giành huy chương bạc đơn nam tại PPA Tour Australia Brisbane Cup năm 2025."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "PPA Tour Australia Melbourne Championships - Mixed Doubles Silver",
+        "vi": "PPA Tour Australia Melbourne Championships - Huy chương bạc đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won mixed doubles silver with Emilia Schmidt, losing the final to Shelby Bates / Armaan Bhatia.",
+        "vi": "Giành huy chương bạc đôi nam nữ cùng Emilia Schmidt, sau khi thua Shelby Bates / Armaan Bhatia ở chung kết."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "PPL Pacific Pro Melbourne - Men's Singles Silver",
+        "vi": "PPL Pacific Pro Melbourne - Huy chương bạc đơn nam"
+      },
+      "detail": {
+        "en": "Earned men's singles silver, losing the final to Jai Grewal 5-11, 9-11.",
+        "vi": "Giành huy chương bạc đơn nam, thua Jai Grewal 5-11, 9-11 ở chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Mitchell Hargreaves represent, and where does he live?",
+        "a": "He represents Australia and lives in Sydney, New South Wales."
+      },
+      {
+        "q": "Is Mitchell Hargreaves right-handed?",
+        "a": "Yes, Mitchell Hargreaves plays right-handed."
+      },
+      {
+        "q": "What are Mitchell Hargreaves' DUPR ratings?",
+        "a": "His doubles DUPR rating is 5.662, and his singles rating is 5.509. These figures come from the DUPR Australia-Oceania continental rankings, read on December 3, 2026."
+      },
+      {
+        "q": "Which gold medals has Mitchell Hargreaves won?",
+        "a": "At the 2026 PPA Tour Australia PPA125 stop in Wellington, he won men's singles gold and partnered Zachary Grabovic to win men's doubles gold. He also won men's doubles gold with Kyle Yates at the 2024 PPA Tour Australia Melbourne Championships."
+      },
+      {
+        "q": "Where did Mitchell Hargreaves reach his first PPA Tour Asia men's singles final?",
+        "a": "His first PPA Tour Asia men's singles final came at the 2026 Sansan Tokyo Open, where he earned silver. He beat Nasa Hatakeyama in the semifinal before losing to Hong Kit Wong (Jack Wong) in the final."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mitchell Hargreaves đại diện cho quốc gia nào và sống ở đâu?",
+        "a": "Anh đại diện cho Úc và sống tại Sydney, New South Wales."
+      },
+      {
+        "q": "Mitchell Hargreaves có thuận tay phải không?",
+        "a": "Có, Mitchell Hargreaves thi đấu thuận tay phải."
+      },
+      {
+        "q": "Chỉ số DUPR của Mitchell Hargreaves là bao nhiêu?",
+        "a": "Chỉ số DUPR đánh đôi của anh là 5.662 và đánh đơn là 5.509. Các chỉ số này lấy từ bảng xếp hạng châu lục Úc - châu Đại Dương của DUPR, đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Mitchell Hargreaves đã giành những huy chương vàng nào?",
+        "a": "Tại chặng PPA Tour Australia PPA125 ở Wellington năm 2026, anh giành huy chương vàng đơn nam và cùng Zachary Grabovic giành huy chương vàng đôi nam. Anh cũng giành huy chương vàng đôi nam cùng Kyle Yates tại PPA Tour Australia Melbourne Championships năm 2024."
+      },
+      {
+        "q": "Mitchell Hargreaves lần đầu vào chung kết đơn nam PPA Tour Asia tại giải nào?",
+        "a": "Anh lần đầu vào chung kết đơn nam PPA Tour Asia tại Sansan Tokyo Open năm 2026 và giành huy chương bạc. Anh thắng Nasa Hatakeyama ở bán kết trước khi thua Hong Kit Wong (Jack Wong) trong trận chung kết."
+      }
+    ]
+  },
+  "newsSlugToken": "mitchell-hargreaves",
+  "newsTitleToken": "Mitchell Hargreaves"
+};
+
+export const CAMDEN_CHAFFIN: PlayerProfile = {
+  "slug": "camden-chaffin",
+  "name": "Camden Chaffin",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "dupr": {
+    "singles": "6.198",
+    "doubles": "6.167",
+    "note": {
+      "en": "From the DUPR top rankings lists, read on December 3, 2026.",
+      "vi": "Theo các bảng xếp hạng cao nhất của DUPR, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2024,
+  "heightCm": 177,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Grove City, Ohio",
+    "vi": "Grove City, Ohio"
+  },
+  "heroImage": "/images/players/camden-chaffin-hero.webp",
+  "heroImage768": "/images/players/camden-chaffin-hero-768.webp",
+  "heroAlt": {
+    "en": "Camden Chaffin holds his paddle up with both hands, alone in front of a blue backdrop.",
+    "vi": "Camden Chaffin một mình giơ vợt bằng cả hai tay trước phông nền màu xanh dương."
+  },
+  "meta": {
+    "en": {
+      "title": "Camden Chaffin | ThePickleHub",
+      "description": "Explore Camden Chaffin's pickleball career, PPA Challenger men's doubles medals, Grove City, Ohio roots and DUPR ratings on ThePickleHub."
+    },
+    "vi": {
+      "title": "Camden Chaffin | ThePickleHub",
+      "description": "Khám phá sự nghiệp pickleball của Camden Chaffin, các huy chương đôi nam tại PPA Challenger, quê nhà Grove City, Ohio và các chỉ số DUPR trên ThePickleHub."
+    }
+  },
+  "bio": {
+    "en": [
+      "Camden Chaffin is a right-handed pickleball player representing the United States and residing in Grove City, Ohio. He is 177 cm tall and turned professional in 2024.",
+      "Chaffin took up pickleball in October 2020 during COVID lockdowns, with no tennis background. He and his older brother Connor chalked a court on their driveway in Grove City and learned from YouTube videos. He became the youngest male player ever to win a PPA Tour main-draw match, at 12.",
+      "Chaffin won men's doubles bronze with Ross Whittaker at the Charleston Metro PPA Challenger in October 2025, followed by gold with Juan Benitez at PPA Challenger Punta Gorda in January 2026. He also beat Federico Staksrud in singles at Punta Gorda in January 2026, 4-11, 11-4, 11-8."
+    ],
+    "vi": [
+      "Camden Chaffin là tay vợt pickleball thuận tay phải, đại diện Hoa Kỳ và sinh sống tại Grove City, Ohio. Anh cao 177 cm và chuyển sang thi đấu chuyên nghiệp năm 2024.",
+      "Chaffin bắt đầu chơi pickleball vào tháng 10 năm 2020 trong thời gian phong tỏa vì COVID, khi chưa có nền tảng quần vợt. Anh cùng anh trai Connor dùng phấn vạch một sân pickleball trên lối xe vào nhà ở Grove City và học chơi qua các video trên YouTube. Anh trở thành tay vợt nam trẻ nhất từng thắng một trận ở vòng đấu chính PPA Tour khi mới 12 tuổi.",
+      "Chaffin giành huy chương đồng đôi nam cùng Ross Whittaker tại Charleston Metro PPA Challenger vào tháng 10 năm 2025, sau đó giành huy chương vàng cùng Juan Benitez tại PPA Challenger Punta Gorda vào tháng 1 năm 2026. Anh cũng đánh bại Federico Staksrud ở nội dung đơn tại Punta Gorda vào tháng 1 năm 2026 với tỷ số 4-11, 11-4, 11-8."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Punta Gorda - Men's Doubles Gold",
+        "vi": "PPA Challenger Punta Gorda - Huy chương vàng đôi nam"
+      },
+      "detail": {
+        "en": "January 2026, partnering Juan Benitez.",
+        "vi": "Tháng 1 năm 2026, đánh cặp cùng Juan Benitez."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Charleston Metro PPA Challenger - Men's Doubles Bronze",
+        "vi": "Charleston Metro PPA Challenger - Huy chương đồng đôi nam"
+      },
+      "detail": {
+        "en": "October 2025, partnering Ross Whittaker.",
+        "vi": "Tháng 10 năm 2025, đánh cặp cùng Ross Whittaker."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Where is Camden Chaffin from?",
+        "a": "He represents the United States and resides in Grove City, Ohio."
+      },
+      {
+        "q": "When did Camden Chaffin turn professional?",
+        "a": "He turned professional in 2024."
+      },
+      {
+        "q": "Which hand does Camden Chaffin play with, and how tall is he?",
+        "a": "He plays right-handed and is 177 cm tall."
+      },
+      {
+        "q": "Which PPA Challenger men's doubles medals has Camden Chaffin won?",
+        "a": "He won gold with Juan Benitez at PPA Challenger Punta Gorda in January 2026. He also won bronze with Ross Whittaker at the Charleston Metro PPA Challenger in October 2025."
+      },
+      {
+        "q": "What are Camden Chaffin's DUPR ratings?",
+        "a": "According to the DUPR top rankings lists read on December 3, 2026, his doubles rating was 6.167 and his singles rating was 6.198."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Camden Chaffin đến từ đâu?",
+        "a": "Anh đại diện Hoa Kỳ và sinh sống tại Grove City, Ohio."
+      },
+      {
+        "q": "Camden Chaffin chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp năm 2024."
+      },
+      {
+        "q": "Camden Chaffin thuận tay nào và cao bao nhiêu?",
+        "a": "Anh thuận tay phải và cao 177 cm."
+      },
+      {
+        "q": "Camden Chaffin đã giành những huy chương đôi nam nào tại PPA Challenger?",
+        "a": "Anh giành huy chương vàng cùng Juan Benitez tại PPA Challenger Punta Gorda vào tháng 1 năm 2026. Anh cũng giành huy chương đồng cùng Ross Whittaker tại Charleston Metro PPA Challenger vào tháng 10 năm 2025."
+      },
+      {
+        "q": "Điểm DUPR của Camden Chaffin là bao nhiêu?",
+        "a": "Theo các bảng xếp hạng cao nhất của DUPR được đọc ngày 3 tháng 12 năm 2026, điểm đôi của anh là 6.167 và điểm đơn là 6.198."
+      }
+    ]
+  },
+  "newsSlugToken": "camden-chaffin",
+  "newsTitleToken": "Camden Chaffin"
+};
+
+export const XIAO_YI_WANG_BECKVALL: PlayerProfile = {
+  "slug": "xiao-yi-wang-beckvall",
+  "name": "Xiao Yi Wang-Beckvall",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour Asia",
+  "dupr": {
+    "singles": "4.627",
+    "doubles": "5.506",
+    "note": {
+      "en": "From her DUPR-powered pickleball.com rating history, read on December 3, 2026.",
+      "vi": "Theo lịch sử điểm DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2025,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Honolulu, Hawaii",
+    "vi": "Honolulu, Hawaii"
+  },
+  "heroImage": "/images/players/xiao-yi-wang-beckvall-hero.webp",
+  "heroImage768": "/images/players/xiao-yi-wang-beckvall-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Xiao Yi Wang-Beckvall alone against a dark background.",
+    "vi": "Ảnh chân dung cận mặt chỉ có Xiao Yi Wang-Beckvall trên nền tối."
+  },
+  "meta": {
+    "en": {
+      "title": "Xiao Yi Wang-Beckvall | ThePickleHub",
+      "description": "Meet Xiao Yi Wang-Beckvall, a United States pickleball pro on PPA Tour Asia. Explore her tennis roots, career and women's doubles medals."
+    },
+    "vi": {
+      "title": "Xiao Yi Wang-Beckvall | ThePickleHub",
+      "description": "Gặp gỡ tay vợt pickleball chuyên nghiệp Xiao Yi Wang-Beckvall, đại diện Hoa Kỳ trên PPA Tour Asia. Tìm hiểu về nền tảng quần vợt, sự nghiệp và các huy chương đôi nữ của cô."
+    }
+  },
+  "bio": {
+    "en": [
+      "Xiao Yi Wang-Beckvall, known as Xiao, is a right-handed pickleball player representing the United States on PPA Tour Asia. Born and raised in Honolulu, Hawaii, she grew up in a tennis family and captained the Iolani School tennis team before stepping away from competition to focus on academics. She earned a biology degree from Hawaii Pacific University and worked as a genetic counseling assistant at the Fetal Diagnostic Institute.",
+      "She began playing pickleball in 2022 after her boyfriend entered them in Honolulu's Diamond Head League. Within months, she earned bronze in a pro mixed doubles division at the Hawaii State Tournament. Drafted into MLP Australia in early 2024, she left her counseling job to focus on pickleball full-time. Her PPA Tour profile lists 2025 as the year she turned professional.",
+      "She won women's doubles gold at the PPA Tour Asia Panas Malaysia Open in 2025 with Ting Chieh Wei, followed by silver at the PPA Tour Asia Hong Kong Open with Yufei Long and the PPA Tour Asia MB Vietnam Open with Lauren Mercado that year. In February 2026, she announced Kuala Lumpur as her competition base for 2026, while official listings kept Honolulu, Hawaii as her residence. She added women's doubles silver with Nok Yiu Tang at the PPA Asia 500 MB Ho Chi Minh City Open in August 2026."
+    ],
+    "vi": [
+      "Xiao Yi Wang-Beckvall, thường được gọi là Xiao, là tay vợt pickleball thuận tay phải, đại diện cho Hoa Kỳ trên PPA Tour Asia. Sinh ra và lớn lên tại Honolulu, Hawaii trong một gia đình gắn bó với quần vợt, cô từng là đội trưởng đội quần vợt Iolani School trước khi rời thi đấu để tập trung học tập. Cô nhận bằng ngành sinh học tại Hawaii Pacific University và từng làm trợ lý tư vấn di truyền tại Fetal Diagnostic Institute.",
+      "Cô bắt đầu chơi pickleball vào năm 2022 sau khi bạn trai đăng ký cho cả hai tham gia Diamond Head League ở Honolulu. Chỉ sau vài tháng, cô giành huy chương đồng ở nội dung đôi nam nữ chuyên nghiệp tại Hawaii State Tournament. Được tuyển chọn vào MLP Australia đầu năm 2024, cô nghỉ công việc tư vấn để tập trung toàn thời gian cho pickleball. Hồ sơ của cô trên PPA Tour ghi năm chuyển sang chuyên nghiệp là 2025.",
+      "Vào tháng 2 năm 2026, cô thông báo Kuala Lumpur sẽ là trung tâm hoạt động thi đấu của mình trong năm 2026, trong khi các hồ sơ chính thức vẫn ghi nơi cư trú là Honolulu, Hawaii."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Asia Panas Malaysia Open - Women's Doubles Gold",
+        "vi": "PPA Tour Asia Panas Malaysia Open - Huy chương vàng đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles gold with Ting Chieh Wei in Kuala Lumpur.",
+        "vi": "Giành huy chương vàng đôi nữ cùng Ting Chieh Wei tại Kuala Lumpur."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Asia 500 MB Ho Chi Minh City Open - Women's Doubles Silver",
+        "vi": "PPA Asia 500 MB Ho Chi Minh City Open - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles silver with Nok Yiu Tang in August 2026.",
+        "vi": "Giành huy chương bạc đôi nữ cùng Nok Yiu Tang vào tháng 8 năm 2026."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Asia MB Vietnam Open - Women's Doubles Silver",
+        "vi": "PPA Tour Asia MB Vietnam Open - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles silver with Lauren Mercado.",
+        "vi": "Giành huy chương bạc đôi nữ cùng Lauren Mercado."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Asia Hong Kong Open - Women's Doubles Silver",
+        "vi": "PPA Tour Asia Hong Kong Open - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles silver with Yufei Long.",
+        "vi": "Giành huy chương bạc đôi nữ cùng Yufei Long."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Where is Xiao Yi Wang-Beckvall from, and where is her competition base?",
+        "a": "She represents the United States and was born and raised in Honolulu, Hawaii, which remains her officially listed residence. In February 2026, she announced Kuala Lumpur as her competition base for that season."
+      },
+      {
+        "q": "When did Xiao Yi Wang-Beckvall start playing pickleball and turn professional?",
+        "a": "She started playing pickleball in 2022 and was drafted into MLP Australia in early 2024. Her PPA Tour profile lists 2025 as the year she turned professional."
+      },
+      {
+        "q": "What was Xiao Yi Wang-Beckvall's background before pickleball?",
+        "a": "She captained the Iolani School tennis team and earned a biology degree from Hawaii Pacific University. Before focusing on pickleball full-time, she worked as a genetic counseling assistant at the Fetal Diagnostic Institute."
+      },
+      {
+        "q": "Which PPA Tour Asia title has Xiao Yi Wang-Beckvall won?",
+        "a": "She won women's doubles gold at the PPA Tour Asia Panas Malaysia Open in 2025 with Ting Chieh Wei."
+      },
+      {
+        "q": "What are Xiao Yi Wang-Beckvall's DUPR ratings?",
+        "a": "Her DUPR-powered rating history on pickleball.com lists 5.506 for doubles and 4.627 for singles. These figures were read on December 3, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Xiao Yi Wang-Beckvall đến từ đâu và đóng quân thi đấu ở đâu?",
+        "a": "Cô đại diện cho Hoa Kỳ, sinh ra và lớn lên tại Honolulu, Hawaii, nơi vẫn được ghi là nơi cư trú trong hồ sơ chính thức. Vào tháng 2 năm 2026, cô thông báo chọn Kuala Lumpur làm nơi đóng quân thi đấu cho mùa giải đó."
+      },
+      {
+        "q": "Xiao Yi Wang-Beckvall bắt đầu chơi pickleball và chuyển sang chuyên nghiệp khi nào?",
+        "a": "Cô bắt đầu chơi pickleball vào năm 2022 và được tuyển chọn vào MLP Australia đầu năm 2024. Hồ sơ của cô trên PPA Tour ghi năm chuyển sang chuyên nghiệp là 2025."
+      },
+      {
+        "q": "Trước khi chơi pickleball, Xiao Yi Wang-Beckvall có nền tảng như thế nào?",
+        "a": "Cô từng là đội trưởng đội quần vợt Iolani School và nhận bằng ngành sinh học tại Hawaii Pacific University. Trước khi tập trung toàn thời gian cho pickleball, cô làm trợ lý tư vấn di truyền tại Fetal Diagnostic Institute."
+      },
+      {
+        "q": "Xiao Yi Wang-Beckvall đã giành danh hiệu nào trên PPA Tour Asia?",
+        "a": "Cô giành huy chương vàng đôi nữ tại PPA Tour Asia Panas Malaysia Open năm 2025, đánh cặp cùng Ting Chieh Wei."
+      },
+      {
+        "q": "Điểm DUPR của Xiao Yi Wang-Beckvall là bao nhiêu?",
+        "a": "Theo lịch sử điểm do DUPR cung cấp trên pickleball.com, cô có điểm đôi 5.506 và điểm đơn 4.627. Các số liệu này được tra cứu vào ngày 3 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "xiao-yi-wang-beckvall",
+  "newsTitleToken": "Xiao Yi Wang-Beckvall"
+};
+
+export const ZOEY_WEIL: PlayerProfile = {
+  "slug": "zoey-weil",
+  "name": "Zoey Weil",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "singles": "5.290",
+    "doubles": "5.763",
+    "note": {
+      "en": "From her DUPR-powered pickleball.com profile, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2024,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Minneapolis, Minnesota",
+    "vi": "Minneapolis, Minnesota"
+  },
+  "heroImage": "/images/players/zoey-weil-hero.webp",
+  "heroImage768": "/images/players/zoey-weil-hero-768.webp",
+  "heroAlt": {
+    "en": "A studio portrait of Zoey Weil alone, smiling in a maroon tank top against a dark background.",
+    "vi": "Ảnh chân dung Zoey Weil chụp một mình trong studio, mỉm cười và mặc áo ba lỗ màu đỏ nâu trên nền tối."
+  },
+  "meta": {
+    "en": {
+      "title": "Zoey Weil | ThePickleHub",
+      "description": "Explore Zoey Weil's pickleball career, from Division I tennis to Challenger gold medals, the PPA Tour and the California Black Bears in MLP."
+    },
+    "vi": {
+      "title": "Zoey Weil | ThePickleHub",
+      "description": "Tìm hiểu sự nghiệp pickleball của Zoey Weil, từ quần vợt hạng I ở đại học đến những huy chương vàng tại Challenger, hành trình ở PPA Tour và đội California Black Bears tại MLP."
+    }
+  },
+  "bio": {
+    "en": [
+      "Zoey Weil is a right-handed pickleball player from the United States, originally from Columbus, Ohio, and based in Minneapolis, Minnesota. Before pickleball, she played Division I tennis at the University of Washington and completed a graduate season at the University of Minnesota, where she earned a top-50 national doubles ranking.",
+      "Weil picked up pickleball in 2023 and began playing consistently in September 2023. After winning local prize-money events in Minnesota, she signed with the PPA Tour and turned pro in 2024. She plays an aggressive, full-court game that uses her length, and her favorite shot is the backhand flick.",
+      "Her results include mixed doubles gold at PPA Challenger Wisconsin in 2025 with Adam Harvey and at Houston PPA Challenger in 2026 with Camden Chaffin. Her biggest result is women's doubles bronze with Mari Humberg at the 2026 PPA Tour Virginia Beach Open, a main-tour event. She is on the California Black Bears roster for the 2026 MLP season and works as head pro at Pure Pickleball Club in Minneapolis."
+    ],
+    "vi": [
+      "Zoey Weil là tay vợt pickleball thuận tay phải của Hoa Kỳ, xuất thân từ Columbus, Ohio và hiện sinh sống tại Minneapolis, Minnesota. Trước khi đến với pickleball, cô thi đấu quần vợt hạng I trong hệ thống đại học Hoa Kỳ tại University of Washington rồi có một mùa giải sau đại học tại University of Minnesota, nơi cô nằm trong 50 tay vợt hàng đầu toàn quốc ở nội dung đôi.",
+      "cú búng bóng trái tay",
+      "Cô có tên trong đội hình California Black Bears mùa giải MLP 2026 và đảm nhiệm vai trò huấn luyện viên pickleball chính tại Pure Pickleball Club ở Minneapolis."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Virginia Beach Open - Women's Doubles Bronze",
+        "vi": "PPA Tour Virginia Beach Open - Huy chương đồng đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles bronze with Mari Humberg at this main PPA Tour event, her biggest result.",
+        "vi": "Giành huy chương đồng đôi nữ cùng Mari Humberg tại giải thuộc hệ thống chính của PPA Tour, kết quả tốt nhất của cô."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Houston PPA Challenger - Mixed Doubles Gold",
+        "vi": "Houston PPA Challenger - Huy chương vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won mixed doubles gold with Camden Chaffin.",
+        "vi": "Giành huy chương vàng đôi nam nữ cùng Camden Chaffin."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Challenger Wisconsin - Mixed Doubles Gold",
+        "vi": "PPA Challenger Wisconsin - Huy chương vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won mixed doubles gold with Adam Harvey.",
+        "vi": "Giành huy chương vàng đôi nam nữ cùng Adam Harvey."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Houston PPA Challenger - Women's Doubles Silver",
+        "vi": "Houston PPA Challenger - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles silver with Samantha Parker.",
+        "vi": "Giành huy chương bạc đôi nữ cùng Samantha Parker."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Challenger Wisconsin - Women's Doubles Silver",
+        "vi": "PPA Challenger Wisconsin - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles silver with Zoeya Khan.",
+        "vi": "Giành huy chương bạc đôi nữ cùng Zoeya Khan."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Houston PPA Challenger - Women's Singles Bronze",
+        "vi": "Houston PPA Challenger - Huy chương đồng đơn nữ"
+      },
+      "detail": {
+        "en": "Won bronze in women's singles.",
+        "vi": "Giành huy chương đồng nội dung đơn nữ."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Where is Zoey Weil from and where is she based?",
+        "a": "Zoey Weil is from Columbus, Ohio, in the United States and is based in Minneapolis, Minnesota."
+      },
+      {
+        "q": "When did Zoey Weil turn professional?",
+        "a": "She turned pro in 2024 after starting pickleball in 2023. She previously played Division I tennis at the University of Washington and the University of Minnesota."
+      },
+      {
+        "q": "What are Zoey Weil's DUPR ratings?",
+        "a": "Her DUPR ratings were 5.290 in singles and 5.763 in doubles, according to her DUPR-powered pickleball.com profile read on December 3, 2026."
+      },
+      {
+        "q": "What are Zoey Weil's most notable pickleball results?",
+        "a": "She won mixed doubles gold at PPA Challenger Wisconsin in 2025 with Adam Harvey and at Houston PPA Challenger in 2026 with Camden Chaffin. Her biggest result is women's doubles bronze at the 2026 PPA Tour Virginia Beach Open with Mari Humberg."
+      },
+      {
+        "q": "Which MLP team does Zoey Weil play for?",
+        "a": "She is on the California Black Bears roster for the 2026 MLP season."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Zoey Weil đến từ đâu và hiện sinh sống ở đâu?",
+        "a": "Zoey Weil đến từ Columbus, Ohio, Hoa Kỳ và hiện sinh sống tại Minneapolis, Minnesota."
+      },
+      {
+        "q": "Zoey Weil chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2024 sau khi bắt đầu chơi pickleball năm 2023. Trước đó, cô thi đấu quần vợt ở hạng I tại University of Washington và University of Minnesota."
+      },
+      {
+        "q": "Điểm DUPR của Zoey Weil là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 5.290 ở nội dung đơn và 5.763 ở nội dung đôi, theo hồ sơ sử dụng dữ liệu DUPR trên pickleball.com được đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Những thành tích pickleball nổi bật nhất của Zoey Weil là gì?",
+        "a": "Cô giành huy chương vàng đôi nam nữ tại PPA Challenger Wisconsin năm 2025 cùng Adam Harvey và tại Houston PPA Challenger năm 2026 cùng Camden Chaffin. Thành tích nổi bật nhất của cô là huy chương đồng đôi nữ tại PPA Tour Virginia Beach Open năm 2026 cùng Mari Humberg."
+      },
+      {
+        "q": "Zoey Weil thi đấu cho đội MLP nào?",
+        "a": "Cô có tên trong đội hình California Black Bears mùa giải MLP 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "zoey-weil",
+  "newsTitleToken": "Zoey Weil"
+};
+
+export const JALINA_INGRAM: PlayerProfile = {
+  "slug": "jalina-ingram",
+  "name": "Jalina Ingram",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "singles": "5.444",
+    "doubles": "5.471",
+    "note": {
+      "en": "From her DUPR profile, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2025,
+  "heightCm": 167,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Peoria, Arizona",
+    "vi": "Peoria, Arizona"
+  },
+  "born": {
+    "en": "2007, in Tucson, Arizona",
+    "vi": "Năm 2007, tại Tucson, Arizona"
+  },
+  "heroImage": "/images/players/jalina-ingram-hero.webp",
+  "heroImage768": "/images/players/jalina-ingram-hero-768.webp",
+  "heroAlt": {
+    "en": "Studio portrait of Jalina Ingram alone with pink pigtails and arms crossed against a dark background.",
+    "vi": "Ảnh chân dung trong phòng chụp, với Jalina Ingram xuất hiện một mình, tóc hồng buộc hai bên và hai tay khoanh trước ngực trên nền tối."
+  },
+  "meta": {
+    "en": {
+      "title": "Jalina Ingram - Pickleball Player Profile | ThePickleHub",
+      "description": "Meet Jalina Ingram, the United States pickleball pro based in Peoria, Arizona, with PPA Tour and MLP contracts and 2026 Vancouver women's doubles gold."
+    },
+    "vi": {
+      "title": "Jalina Ingram - Hồ sơ tay vợt pickleball | ThePickleHub",
+      "description": "Tìm hiểu về Jalina Ingram, tay vợt pickleball chuyên nghiệp Hoa Kỳ sinh sống tại Peoria, Arizona, có hợp đồng với PPA Tour và MLP và giành huy chương vàng đôi nữ tại Vancouver năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jalina Ingram is a United States pickleball player based in Peoria, Arizona. Born in 2007 in Tucson, Arizona, she was adopted at age six by relatives Marion and Michael Ingram, with the adoption finalised on National Adoption Day. She plays right-handed and stands 167 cm tall.",
+      "Ingram began tennis at age seven and won multiple Arizona junior events before quitting tennis in October 2023. Weeks later, she started playing pickleball with her mother at neighbourhood courts in Vistancia, Peoria. She progressed through open play in Surprise, Arizona, with mentoring from local players Larry Lam and Mikki Lieu.",
+      "Her PPA Tour debut came at the 2024 Desert Ridge Open, where she advanced through qualifiers at age 16 and reached the singles Round of 16. Her listed turning-pro year is 2025, when she signed exclusive PPA Tour and Major League Pickleball contracts. She joined the SoCal Hard Eights' alternate roster in May 2025, earned women's doubles silver with Audrey Brown at the 2025 Fairfield Challenger, and won women's doubles gold with Mya Bui at the PPA Canada Vancouver 250 in August 2026."
+    ],
+    "vi": [
+      "Jalina Ingram là tay vợt pickleball Hoa Kỳ, sinh năm 2007 tại Tucson, Arizona và sinh sống tại Peoria, Arizona. Cô được hai người họ hàng Marion và Michael Ingram nhận nuôi khi lên sáu tuổi; thủ tục nhận nuôi được hoàn tất vào Ngày Nhận con nuôi Quốc gia. Ingram cao 167 cm và thuận tay phải.",
+      "Trước khi đến với pickleball, Ingram bắt đầu chơi quần vợt từ khi bảy tuổi và từng giành nhiều danh hiệu trẻ tại Arizona. Cô ngừng chơi quần vợt vào tháng 10 năm 2023, rồi bắt đầu chơi pickleball cùng mẹ tại các sân ở Vistancia, Peoria chỉ vài tuần sau đó. Cô tiến bộ qua các buổi chơi giao lưu tại Surprise, Arizona, với sự hướng dẫn của các tay vợt địa phương Larry Lam và Mikki Lieu. Tại PPA Desert Ridge Open 2024, cô ra mắt PPA Tour ở tuổi 16, vượt qua vòng loại và vào vòng 16 tay vợt nội dung đơn.",
+      "Năm chuyển sang chuyên nghiệp của Ingram được ghi nhận là 2025, khi cô ký hợp đồng độc quyền với PPA Tour và Major League Pickleball (MLP). Cô gia nhập danh sách dự bị của SoCal Hard Eights vào tháng 5 năm 2025, giành huy chương bạc đôi nữ tại Fairfield Challenger 2025 cùng Audrey Brown và giành huy chương vàng đôi nữ tại PPA Canada Vancouver 250 vào tháng 8 năm 2026 cùng Mya Bui."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "GOLD women's doubles PPA Canada Vancouver 250 (Aug 2026) with Mya Bui",
+        "vi": "Huy chương vàng đôi nữ PPA Canada Vancouver 250 (tháng 8 năm 2026) cùng Mya Bui"
+      },
+      "detail": {
+        "en": "Won professional women's doubles gold with Mya Bui at the PPA Canada Vancouver 250, held August 21-23, 2026.",
+        "vi": "Cùng Mya Bui giành huy chương vàng nội dung đôi nữ chuyên nghiệp tại PPA Canada Vancouver 250, diễn ra từ ngày 21 tháng 8 năm 2026 đến ngày 23 tháng 8 năm 2026."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "SILVER women's doubles 2025 Fairfield Challenger with Audrey Brown",
+        "vi": "Huy chương bạc đôi nữ Fairfield Challenger 2025 cùng Audrey Brown"
+      },
+      "detail": {
+        "en": "Women's doubles runner-up with Audrey Brown at the PPA Challenger Fairfield & Suisun Valley. The final was played on August 24, 2025.",
+        "vi": "Cùng Audrey Brown giành ngôi á quân nội dung đôi nữ tại PPA Challenger Fairfield & Suisun Valley. Trận chung kết diễn ra ngày 24 tháng 8 năm 2025."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Where is Jalina Ingram from?",
+        "a": "She was born in 2007 in Tucson, Arizona, and lives in Peoria, Arizona. Her competing nationality is United States."
+      },
+      {
+        "q": "When did Jalina Ingram turn professional?",
+        "a": "Her listed turning-pro year is 2025, when she signed exclusive PPA Tour and MLP contracts. Her PPA debut came earlier, at the 2024 Desert Ridge Open, where she reached the singles Round of 16 through qualifiers at age 16."
+      },
+      {
+        "q": "Which MLP team does Jalina Ingram play for?",
+        "a": "Her MLP team is the SoCal Hard Eights. She was added to their alternate roster during MLP Waiver Period #1 in May 2025 and played MLP events for the team that year."
+      },
+      {
+        "q": "What medals did Jalina Ingram win at the 2024 USA Pickleball National Championships?",
+        "a": "At the 2024 Biofreeze USA Pickleball National Championships, she earned amateur skill-division gold in women's singles, silver in mixed doubles with Andy Lum, and silver in women's doubles with Melissa Ferger. These were amateur medals, not professional titles."
+      },
+      {
+        "q": "What are Jalina Ingram's DUPR ratings?",
+        "a": "Her DUPR profile, read on December 3, 2026, listed a singles rating of 5.444 and a doubles rating of 5.471."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jalina Ingram đến từ đâu?",
+        "a": "Jalina Ingram sinh năm 2007 tại Tucson, Arizona. Cô là tay vợt Hoa Kỳ và sinh sống tại Peoria, Arizona."
+      },
+      {
+        "q": "Jalina Ingram chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô ra mắt PPA Tour tại Desert Ridge Open 2024 khi 16 tuổi, vượt qua vòng loại và vào vòng 16 tay vợt nội dung đơn. Mốc chuyển sang chuyên nghiệp của cô là năm 2025, cũng là năm cô ký hợp đồng độc quyền với PPA Tour và MLP."
+      },
+      {
+        "q": "Jalina Ingram thi đấu cho đội MLP nào?",
+        "a": "Ingram thi đấu cho SoCal Hard Eights. Cô được bổ sung vào danh sách dự bị của đội trong kỳ bổ sung lực lượng đầu tiên của MLP vào tháng 5 năm 2025 và thi đấu tại các sự kiện MLP trong năm đó."
+      },
+      {
+        "q": "Jalina Ingram giành được những huy chương nào tại USA Pickleball National Championships 2024?",
+        "a": "Tại Biofreeze USA Pickleball National Championships 2024, cô giành huy chương vàng đơn nữ, huy chương bạc đôi nam nữ cùng Andy Lum và huy chương bạc đôi nữ cùng Melissa Ferger ở các bảng đấu nghiệp dư phân hạng theo trình độ. Đây là các huy chương nghiệp dư, không phải danh hiệu chuyên nghiệp."
+      },
+      {
+        "q": "Chỉ số DUPR của Jalina Ingram là bao nhiêu?",
+        "a": "Chỉ số DUPR của Ingram là 5.444 ở nội dung đơn và 5.471 ở nội dung đôi. Theo hồ sơ DUPR của cô, đọc ngày 3 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "jalina-ingram",
+  "newsTitleToken": "Jalina Ingram"
+};
+
+export const HSIANG_WEN_HUANG: PlayerProfile = {
+  "slug": "hsiang-wen-huang",
+  "name": "Hsiang-Wen Huang",
+  "hasVi": true,
+  "country": {
+    "en": "Taiwan",
+    "vi": "Đài Loan"
+  },
+  "countryCode": "tw",
+  "tourLabel": "PPA Tour / PPA Tour Asia",
+  "dupr": {
+    "singles": "5.205",
+    "doubles": "5.212",
+    "note": {
+      "en": "From the DUPR Asia continental rankings, read on December 3, 2026.",
+      "vi": "Theo bảng xếp hạng châu lục châu Á của DUPR, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2025,
+  "heightCm": 172,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Albuquerque, New Mexico",
+    "vi": "Albuquerque, New Mexico"
+  },
+  "heroImage": "/images/players/hsiang-wen-huang-hero.webp",
+  "heroImage768": "/images/players/hsiang-wen-huang-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Hsiang-Wen Huang alone, smiling against a white background.",
+    "vi": "Hsiang-Wen Huang xuất hiện một mình trong ảnh chân dung cận mặt, mỉm cười trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Hsiang-Wen Huang | ThePickleHub",
+      "description": "Meet Hsiang-Wen Huang, known as Albie Huang, Taiwan's pickleball pro. Explore her tennis background, PPA Tour career and verified results."
+    },
+    "vi": {
+      "title": "Hsiang-Wen Huang | ThePickleHub",
+      "description": "Tìm hiểu về Hsiang-Wen Huang, còn được biết đến với tên Albie Huang, tay vợt pickleball chuyên nghiệp của Đài Loan. Khám phá nền tảng quần vợt, sự nghiệp thi đấu tại PPA Tour và các kết quả đã được xác minh của cô."
+    }
+  },
+  "bio": {
+    "en": [
+      "Hsiang-Wen Huang, known as Albie Huang, is a professional pickleball player from Taiwan based in Albuquerque, New Mexico. Before switching to pickleball, she played NCAA Division I tennis for the University of New Mexico Lobos.",
+      "Huang turned professional in 2025 and was selected by the Melbourne Mavericks with the No. 24 overall pick for the 2025 Premier season of MLP Australia. She signed with the PPA Tour in September 2025 and competes on the PPA Tour and PPA Tour Asia.",
+      "Her verified results include a women's singles semifinal and 4th-place finish at the PPA Tour Asia MB Vietnam Open 2025, a women's singles quarterfinal at the PPA Tour Asia Fukuoka Open 2025, and a women's doubles quarterfinal with Hannah Blatt at the PPA Tour Asia MB Vietnam Cup 2025."
+    ],
+    "vi": [
+      "Hsiang-Wen Huang, được biết đến với tên Albie Huang, là vận động viên pickleball chuyên nghiệp của Đài Loan, sinh sống tại Albuquerque, New Mexico. Trước khi chuyển sang pickleball, cô từng thi đấu tennis NCAA Division I cho đội Lobos của University of New Mexico.",
+      "Huang chuyển sang thi đấu chuyên nghiệp vào năm 2025 và được Melbourne Mavericks chọn ở lượt thứ 24 của kỳ tuyển chọn cho mùa giải Premier 2025 của MLP Australia. Cô ký hợp đồng với PPA Tour vào tháng 9 năm 2025 và thi đấu trên cả PPA Tour lẫn PPA Tour Asia.",
+      "Các kết quả đã được xác minh của cô gồm vào bán kết và xếp hạng 4 đơn nữ tại PPA Tour Asia MB Vietnam Open 2025, vào tứ kết đơn nữ tại PPA Tour Asia Fukuoka Open 2025 và vào tứ kết đôi nữ cùng Hannah Blatt tại PPA Tour Asia MB Vietnam Cup 2025."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Hsiang-Wen Huang?",
+        "a": "Hsiang-Wen Huang is a professional pickleball player from Taiwan who competes as Albie Huang. She is based in Albuquerque, New Mexico."
+      },
+      {
+        "q": "How tall is Hsiang-Wen Huang, and which hand does she play with?",
+        "a": "She is 172 cm tall and plays right-handed."
+      },
+      {
+        "q": "When did Hsiang-Wen Huang turn professional?",
+        "a": "She turned professional in 2025 and signed with the PPA Tour in September 2025. The Melbourne Mavericks also selected her with the No. 24 overall pick for MLP Australia's 2025 Premier season."
+      },
+      {
+        "q": "What are Hsiang-Wen Huang's best verified results?",
+        "a": "She reached the women's singles semifinal and finished 4th at the PPA Tour Asia MB Vietnam Open 2025. She also reached the women's singles quarterfinal at the PPA Tour Asia Fukuoka Open 2025 and the women's doubles quarterfinal with Hannah Blatt at the PPA Tour Asia MB Vietnam Cup 2025."
+      },
+      {
+        "q": "What are Hsiang-Wen Huang's DUPR ratings?",
+        "a": "Her DUPR ratings are 5.205 in singles and 5.212 in doubles, from the DUPR Asia continental rankings read on December 3, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Hsiang-Wen Huang là ai?",
+        "a": "Hsiang-Wen Huang là vận động viên pickleball chuyên nghiệp của Đài Loan, thi đấu với tên Albie Huang. Cô sinh sống tại Albuquerque, New Mexico."
+      },
+      {
+        "q": "Hsiang-Wen Huang cao bao nhiêu và thuận tay nào?",
+        "a": "Cô cao 172 cm và thuận tay phải."
+      },
+      {
+        "q": "Hsiang-Wen Huang chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2025 và ký hợp đồng với PPA Tour vào tháng 9 năm 2025. Melbourne Mavericks cũng chọn cô ở lượt chọn thứ 24 toàn kỳ cho mùa giải Premier 2025 của MLP Australia."
+      },
+      {
+        "q": "Những kết quả tốt nhất đã được xác minh của Hsiang-Wen Huang là gì?",
+        "a": "Cô vào bán kết đơn nữ và xếp hạng 4 tại PPA Tour Asia MB Vietnam Open 2025. Cô cũng vào tứ kết đơn nữ tại PPA Tour Asia Fukuoka Open 2025 và tứ kết đôi nữ cùng Hannah Blatt tại PPA Tour Asia MB Vietnam Cup 2025."
+      },
+      {
+        "q": "Chỉ số DUPR của Hsiang-Wen Huang là bao nhiêu?",
+        "a": "Theo bảng xếp hạng châu lục châu Á của DUPR được tra cứu ngày 3 tháng 12 năm 2026, chỉ số của cô là 5.205 ở nội dung đơn và 5.212 ở nội dung đôi."
+      }
+    ]
+  },
+  "newsSlugToken": "hsiang-wen-huang",
+  "newsTitleToken": "Hsiang-Wen Huang"
+};
+
+export const CHRISTA_GECHEVA: PlayerProfile = {
+  "slug": "christa-gecheva",
+  "name": "Christa Gecheva",
+  "hasVi": true,
+  "country": {
+    "en": "Bulgaria",
+    "vi": "Bulgaria"
+  },
+  "countryCode": "bg",
+  "tourLabel": "PPA Tour / APP Tour",
+  "dupr": {
+    "singles": "5.207",
+    "doubles": "5.587",
+    "note": {
+      "en": "From her DUPR-powered pickleball.com record, read on December 3, 2026.",
+      "vi": "Theo hồ sơ DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2022,
+  "heightCm": 170,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Boca Raton, Florida",
+    "vi": "Boca Raton, Florida"
+  },
+  "born": {
+    "en": "December 30, 1991, Lebach, Germany",
+    "vi": "Ngày 30 tháng 12 năm 1991, tại Lebach, Đức"
+  },
+  "birthDateISO": "1991-12-30",
+  "heroImage": "/images/players/christa-gecheva-hero.webp",
+  "heroImage768": "/images/players/christa-gecheva-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Christa Gecheva alone against a dark background.",
+    "vi": "Ảnh chân dung cận mặt Christa Gecheva một mình trên nền tối."
+  },
+  "meta": {
+    "en": {
+      "title": "Christa Gecheva | ThePickleHub",
+      "description": "Explore Christa Gecheva's Bulgarian pickleball profile, from Wyoming tennis to her APP Philadelphia Open silver and PPA Tour career."
+    },
+    "vi": {
+      "title": "Christa Gecheva | ThePickleHub",
+      "description": "Khám phá hồ sơ tay vợt pickleball người Bulgaria Christa Gecheva, từ quãng thời gian chơi quần vợt tại Wyoming đến huy chương bạc APP Philadelphia Open và sự nghiệp thi đấu tại PPA Tour."
+    }
+  },
+  "bio": {
+    "en": [
+      "Christa Viktoria Gecheva competes as Christa Gecheva and represents Bulgaria. Born on December 30, 1991, in Lebach, Germany, she was raised in Wimbledon, London. She played NCAA Division I tennis at the University of Wyoming (2011-2015) and earned All-Mountain West honors in doubles as a senior.",
+      "After college, Gecheva pursued a Division I tennis coaching career, including roles at Wyoming and Northern Arizona University, and also coached junior players. She discovered pickleball in Newport Beach, California, in 2021, turned pro in 2022 and was drafted into MLP in December 2022. She later moved to Florida to travel the pro tour.",
+      "Gecheva has played for five MLP teams: Dallas Pickleball Club, Milwaukee Mashers, Florida Smash, New Jersey 5s and DC Pickleball Team. The right-handed player is based in Boca Raton, Florida, and was appointed Pickleball Touring Pro at Boca West Country Club in July 2023. Her results include women's singles silver at the APP Philadelphia Open in 2023 and a women's doubles semifinal finish, placing 4th with Kaitlyn Christian, at the Black Desert Resort Red Rock Open in 2025."
+    ],
+    "vi": [
+      "Christa Viktoria Gecheva thi đấu dưới tên Christa Gecheva và đại diện cho Bulgaria. Cô sinh ngày 30 tháng 12 năm 1991 tại Lebach, Đức, và lớn lên ở Wimbledon, London. Cô từng chơi quần vợt NCAA Division I tại University of Wyoming (2011-2015) và được chọn vào đội hình All-Mountain West ở nội dung đôi trong năm cuối.",
+      "Sau khi tốt nghiệp đại học, Gecheva theo đuổi sự nghiệp huấn luyện quần vợt Division I, từng làm việc tại Wyoming và Northern Arizona University, đồng thời huấn luyện các tay vợt trẻ. Cô biết đến pickleball tại Newport Beach, California vào năm 2021, chuyển sang thi đấu chuyên nghiệp năm 2022 và được chọn vào MLP trong tháng 12 năm 2022. Sau đó, cô chuyển đến Florida để thi đấu trong hệ thống giải chuyên nghiệp.",
+      "Gecheva đã thi đấu cho năm đội MLP: Dallas Pickleball Club, Milwaukee Mashers, Florida Smash, New Jersey 5s và DC Pickleball Team. Tay vợt thuận tay phải này sinh sống tại Boca Raton, Florida, và được Boca West Country Club bổ nhiệm làm tay vợt pickleball chuyên nghiệp tham gia các giải đấu vào tháng 7 năm 2023. Thành tích của cô gồm huy chương bạc đơn nữ tại APP Philadelphia Open năm 2023 và vào bán kết đôi nữ, xếp thứ 4 cùng Kaitlyn Christian, tại Black Desert Resort Red Rock Open năm 2025."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "APP Philadelphia Open - Women's Singles Silver",
+        "vi": "APP Philadelphia Open - Huy chương bạc đơn nữ"
+      },
+      "detail": {
+        "en": "Won women's singles silver, losing the final to Salome Devidze.",
+        "vi": "Giành huy chương bạc đơn nữ sau khi thua Salome Devidze trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What country does Christa Gecheva represent?",
+        "a": "She represents Bulgaria. She was born in Lebach, Germany, and raised in Wimbledon, London."
+      },
+      {
+        "q": "What was Christa Gecheva's background before pickleball?",
+        "a": "She played NCAA Division I tennis at the University of Wyoming and earned All-Mountain West honors in doubles as a senior. She later coached Division I tennis and junior players."
+      },
+      {
+        "q": "When did Christa Gecheva discover pickleball and turn pro?",
+        "a": "She discovered pickleball in Newport Beach, California, in 2021 and turned pro in 2022. She was drafted into MLP in December 2022."
+      },
+      {
+        "q": "What are Christa Gecheva's notable results?",
+        "a": "She won women's singles silver at the APP Philadelphia Open in 2023, losing the final to Salome Devidze. In 2025, she reached the women's doubles semifinal and finished 4th with Kaitlyn Christian at the Black Desert Resort Red Rock Open."
+      },
+      {
+        "q": "What are Christa Gecheva's DUPR ratings?",
+        "a": "Her doubles rating is 5.587 and her singles rating is 5.207. These values come from her DUPR-powered pickleball.com record, read on December 3, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Christa Gecheva đại diện cho quốc gia nào?",
+        "a": "Cô đại diện cho Bulgaria. Cô sinh tại Lebach, Đức, và lớn lên ở Wimbledon, London."
+      },
+      {
+        "q": "Christa Gecheva có nền tảng thể thao như thế nào trước khi chơi pickleball?",
+        "a": "Cô từng chơi quần vợt NCAA Division I tại University of Wyoming và được chọn vào đội hình All-Mountain West ở nội dung đôi trong năm cuối. Sau đó, cô huấn luyện quần vợt Division I và các tay vợt trẻ."
+      },
+      {
+        "q": "Christa Gecheva biết đến pickleball và chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô biết đến pickleball tại Newport Beach, California vào năm 2021 và chuyển sang thi đấu chuyên nghiệp năm 2022. Cô được chọn vào MLP trong tháng 12 năm 2022."
+      },
+      {
+        "q": "Christa Gecheva có những thành tích nổi bật nào?",
+        "a": "Cô giành huy chương bạc đơn nữ tại APP Philadelphia Open năm 2023 sau khi thua Salome Devidze trong trận chung kết. Năm 2025, cô cùng Kaitlyn Christian vào bán kết đôi nữ và xếp thứ 4 tại Black Desert Resort Red Rock Open."
+      },
+      {
+        "q": "Điểm DUPR của Christa Gecheva là bao nhiêu?",
+        "a": "Điểm đôi của cô là 5.587 và điểm đơn là 5.207. Các điểm số này lấy từ hồ sơ sử dụng dữ liệu DUPR trên pickleball.com của cô, được đọc ngày 3 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "christa-gecheva",
+  "newsTitleToken": "Christa Gecheva"
+};
+
 export interface PlayerIndexEntry {
   slug: string;
   name: string;
@@ -18090,6 +19470,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "aiko-yoshitomi", name: "Aiko Yoshitomi", countryCode: "jp", status: "live", hasVi: true },
   { slug: "kei-sawaki", name: "Kei Sawaki", countryCode: "jp", status: "live", hasVi: true },
   { slug: "yu-chieh-hsieh", name: "Yu-Chieh Hsieh", countryCode: "tw", status: "live", hasVi: true },
+  { slug: "lucas-pascoe", name: "Lucas Pascoe", countryCode: "au", status: "live", hasVi: true },
+  { slug: "wyatt-stone", name: "Wyatt Stone", countryCode: "us", status: "live", hasVi: true },
+  { slug: "michael-loyd", name: "Michael Loyd", countryCode: "us", status: "live", hasVi: true },
+  { slug: "mitchell-hargreaves", name: "Mitchell Hargreaves", countryCode: "au", status: "live", hasVi: true },
+  { slug: "camden-chaffin", name: "Camden Chaffin", countryCode: "us", status: "live", hasVi: true },
+  { slug: "xiao-yi-wang-beckvall", name: "Xiao Yi Wang-Beckvall", countryCode: "us", status: "live", hasVi: true },
+  { slug: "zoey-weil", name: "Zoey Weil", countryCode: "us", status: "live", hasVi: true },
+  { slug: "jalina-ingram", name: "Jalina Ingram", countryCode: "us", status: "live", hasVi: true },
+  { slug: "hsiang-wen-huang", name: "Hsiang-Wen Huang", countryCode: "tw", status: "live", hasVi: true },
+  { slug: "christa-gecheva", name: "Christa Gecheva", countryCode: "bg", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -18201,6 +19591,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [AIKO_YOSHITOMI.slug]: AIKO_YOSHITOMI,
   [KEI_SAWAKI.slug]: KEI_SAWAKI,
   [YU_CHIEH_HSIEH.slug]: YU_CHIEH_HSIEH,
+  [LUCAS_PASCOE.slug]: LUCAS_PASCOE,
+  [WYATT_STONE.slug]: WYATT_STONE,
+  [MICHAEL_LOYD.slug]: MICHAEL_LOYD,
+  [MITCHELL_HARGREAVES.slug]: MITCHELL_HARGREAVES,
+  [CAMDEN_CHAFFIN.slug]: CAMDEN_CHAFFIN,
+  [XIAO_YI_WANG_BECKVALL.slug]: XIAO_YI_WANG_BECKVALL,
+  [ZOEY_WEIL.slug]: ZOEY_WEIL,
+  [JALINA_INGRAM.slug]: JALINA_INGRAM,
+  [HSIANG_WEN_HUANG.slug]: HSIANG_WEN_HUANG,
+  [CHRISTA_GECHEVA.slug]: CHRISTA_GECHEVA,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
