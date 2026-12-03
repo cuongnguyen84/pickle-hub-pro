@@ -18,8 +18,10 @@ import {
   DUPR_FORMATS,
   DUPR_LAST_UPDATED,
   DUPR_RANKINGS,
-  DUPR_SOURCE_URL,
+  getAvailableFormats,
 } from "@/content/dupr-rankings";
+
+const DUPR_SOURCE_URL = "https://www.dupr.com/rankings";
 import {
   playerProfilePath,
   playerProfileSlugForName,
@@ -41,10 +43,11 @@ export default function DuprRankings() {
 
   const boards = useMemo(
     () =>
-      DUPR_FORMATS.map((format) => ({
-        format,
-        rows: DUPR_RANKINGS.open[format.key],
-      })),
+      getAvailableFormats("open").map((formatKey) => {
+        const key = formatKey as keyof typeof DUPR_RANKINGS.open;
+        const format = DUPR_FORMATS.find((entry) => entry.key === key)!;
+        return { format, rows: DUPR_RANKINGS.open[key] };
+      }),
     [],
   );
 
@@ -53,7 +56,7 @@ export default function DuprRankings() {
     : "DUPR Rankings: Top Singles & Doubles Ratings";
   const description = vi
     ? "Bảng xếp hạng DUPR: các tay vợt có rating cao nhất thế giới ở đơn và đôi, nam và nữ, đọc từ bảng công khai của DUPR."
-    : "DUPR rankings for the top-rated pickleball players in the world: singles and doubles ratings for men and women, read from DUPR's public boards.";
+    : "DUPR rankings for the top-rated pickleball players in the world: singles and doubles ratings for men and women, read from the public DUPR boards.";
 
   return (
     <TheLineLayout
@@ -240,7 +243,7 @@ export default function DuprRankings() {
                             {player.age === null ? "-" : player.age}
                           </td>
                           <td className="tl-rank-pts">
-                            {player.rating.toFixed(3)}
+                            {player.rating === null ? "-" : player.rating.toFixed(3)}
                           </td>
                         </tr>
                       );
