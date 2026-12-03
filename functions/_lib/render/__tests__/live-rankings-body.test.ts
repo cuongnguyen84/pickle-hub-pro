@@ -334,13 +334,26 @@ describe("renderRankings — explainer content (THIN-01)", () => {
   it("names the players actually rendered, not a fixed Top 25", async () => {
     const html = await renderRank(PLAYERS);
     expect(html).toContain("<h3>Top 2 đôi — Việt Nam</h3>");
-    expect(html).not.toContain("Top 25");
+    // The heading must name the rows actually rendered, never a fixed
+    // "Top 25". (The hub now also links the DUPR World Top 25 page, so
+    // the literal "Top 25" legitimately appears in that link - only the
+    // heading is asserted here.)
+    expect(html).not.toContain("<h3>Top 25");
     const en = await renderRank(PLAYERS, "en");
     expect(en).toContain("<h1>Top 2 Doubles — Vietnam</h1>");
     const empty = await renderRank([]);
     expect(empty).not.toContain("Top 0");
-    expect(empty).not.toContain("Top 25");
+    expect(empty).not.toContain("<h3>Top 25");
     expect(empty).toContain("<h3>Bảng xếp hạng đôi — Việt Nam</h3>");
+  });
+
+  it("links the DUPR World Top 25 page from the hub (both languages)", async () => {
+    const vi = await renderRank(PLAYERS);
+    expect(vi).toContain(`${SITE}/vi/rankings/dupr`);
+    expect(vi).toContain("DUPR Top 25 thế giới");
+    const en = await renderRank(PLAYERS, "en");
+    expect(en).toContain(`${SITE}/rankings/dupr`);
+    expect(en).toContain("DUPR World Top 25");
   });
 
   it("still emits the ItemList and the player links it wraps", async () => {

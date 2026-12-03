@@ -193,6 +193,13 @@ export async function renderRankings(
   const ppaBlock = lang === "vi"
     ? `<h2>Bảng xếp hạng PPA Tour</h2><p>Các tay vợt dẫn đầu PPA Tour theo điểm xếp hạng ở từng nội dung. Xem bảng đầy đủ và phần giải thích cách tính điểm PPA tại trang PPA Tour rankings bản tiếng Anh, liên kết ở cuối trang.</p><p><a href="${siteUrl}/vi/rankings/ppa-tour">Bảng xếp hạng PPA Tour đầy đủ</a></p>`
     : `<p><a href="${siteUrl}/rankings/ppa-tour">See more: PPA Tour world rankings (WPR)</a></p>`;
+  // Hub-link fix (2026-12-03): the DUPR world top-25 page (/rankings/dupr)
+  // shipped with no link from this hub, so it was orphaned for bots and
+  // readers alike - the React tab bar is client-rendered only and never
+  // reaches this SSR layer. Link it here with the same label as the tab.
+  const duprWorldLink = lang === "vi"
+    ? `<p><a href="${siteUrl}/vi/rankings/dupr">Xem thêm: DUPR Top 25 thế giới - đơn và đôi</a></p>`
+    : `<p><a href="${siteUrl}/rankings/dupr">See more: DUPR World Top 25 - singles and doubles</a></p>`;
   const viClosing = lang === "vi"
     ? `<h2>Bảng xếp hạng pickleball thế giới là gì?</h2><p>Pickleball không có một bảng xếp hạng thế giới duy nhất cho mọi hệ thống giải. PPA Tour dùng World Pickleball Ranking để xếp các tay vợt chuyên nghiệp theo điểm tour, còn DUPR là hệ thống rating toàn cầu dùng cho mọi cấp độ người chơi. Hai con số này đo hai thứ khác nhau và không thay thế cho nhau.</p>`
     : "";
@@ -216,6 +223,7 @@ export async function renderRankings(
       </header>
       ${duprBlockHead}
       ${listItems}
+      ${duprWorldLink}
       ${ppaBlock}
       ${explainer}
       ${viClosing}

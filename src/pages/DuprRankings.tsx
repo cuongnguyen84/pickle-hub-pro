@@ -163,7 +163,7 @@ export default function DuprRankings() {
           </p>
         </section>
 
-        <RankingsTabs active="dupr" language={language} />
+        <RankingsTabs active="dupr-world" language={language} />
 
         <section
           aria-label={vi ? "Bảng xếp hạng DUPR Open" : "DUPR Open rankings"}
