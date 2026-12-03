@@ -31,7 +31,7 @@ import {
   renderOrgDetail,
   renderQuickTable, renderTeamMatch, renderDoublesElimination, renderFlexTournament,
   renderTools, renderToolPage, renderToolNewPage, renderCreateByChatPage, renderRoundRobinPage,
-  renderPlayersHub, renderPlayerProfile,
+  renderPlayersHub, renderPlayerProfile, renderPlayerCountry,
   renderBlogPost, renderBlog,
   renderViBlogPost, renderViBlogIndex,
   renderLivestreamList, renderRankings, renderPpaRankings, renderPrivacy, renderTerms, renderAdvertise,
