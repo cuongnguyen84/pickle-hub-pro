@@ -12,13 +12,15 @@ import { playerProfilePath } from "../../../src/content/players/players";
 import {
   DUPR_RANKINGS,
   DUPR_LAST_UPDATED,
-  DUPR_SOURCE_URL,
   DUPR_FORMATS,
-  type DuprFormatKey,
-  type DuprScopeKey,
+  getAvailableFormats,
+  type DuprFormat,
+  type DuprScope,
 } from "../../../src/content/dupr-rankings";
 
-const CAPTIONS: Record<"en" | "vi", Record<DuprFormatKey, string>> = {
+const DUPR_SOURCE_URL = "https://www.dupr.com/rankings";
+
+const CAPTIONS: Record<"en" | "vi", Record<DuprFormat, string>> = {
   en: {
     "mens-singles":
       "The highest DUPR singles ratings in men's pickleball, from DUPR's public world leaderboard.",
@@ -62,7 +64,7 @@ export function renderDuprRankings(
   lang: Lang,
 ): Response {
   const isVi = lang === "vi";
-  const scope: DuprScopeKey = "open";
+  const scope: Exclude<DuprScope, "vietnam"> = "open";
 
   const title = isVi
     ? "Bảng xếp hạng DUPR: đơn và đôi | ThePickleHub"
@@ -70,7 +72,7 @@ export function renderDuprRankings(
 
   const description = isVi
     ? "Bảng xếp hạng DUPR: các tay vợt có rating cao nhất thế giới ở đơn và đôi, nam và nữ, đọc từ bảng công khai của DUPR."
-    : "DUPR rankings for the top-rated pickleball players in the world: singles and doubles ratings for men and women, read from DUPR's public boards.";
+    : "DUPR rankings for the top-rated pickleball players in the world: singles and doubles ratings for men and women, read from the public DUPR boards.";
 
   const heading = isVi ? "Bảng xếp hạng DUPR" : "DUPR Rankings";
 
@@ -95,7 +97,15 @@ export function renderDuprRankings(
 
   const captions = CAPTIONS[isVi ? "vi" : "en"];
 
-  const tables = DUPR_FORMATS.map((format) => {
+  const boardFormats = getAvailableFormats(scope).map((key) => {
+    const format = DUPR_FORMATS.find((entry) => entry.key === key)!;
+    return {
+      ...format,
+      key: key as Exclude<DuprFormat, "singles" | "doubles">,
+    };
+  });
+
+  const tables = boardFormats.map((format) => {
     const label = isVi ? format.labelVi : format.labelEn;
     const headingId = `dupr-${format.key}`;
 
@@ -125,7 +135,7 @@ export function renderDuprRankings(
             ? ` - ${isVi ? "tuổi" : "age"} ${escapeHtml(String(player.age))}`
             : "";
 
-        return `<li>#${escapeHtml(String(player.rank))} ${renderedName} - ${escapeHtml(player.rating.toFixed(3))}${age}</li>`;
+        return `<li>#${escapeHtml(String(player.rank))} ${renderedName} - ${escapeHtml(player.rating === null ? "-" : player.rating.toFixed(3))}${age}</li>`;
       })
       .join("\n");
 
