@@ -116,13 +116,16 @@ const Rankings = () => {
   // appends " | ThePickleHub" itself, so the brand is omitted here. Before this
   // commit the bot saw the SSR title and a hydrated browser overwrote it with
   // "DUPR Rankings | ThePickleHub" — two different titles for one URL.
+  // SEO rankings refresh (2026-12-03): the VI strings were retitled at the
+  // "bảng xếp hạng pickleball thế giới" intent; the byte-parity rule above
+  // still applies to both languages.
   return (
     <TheLineLayout
       title={language === "vi"
-        ? "Bảng xếp hạng DUPR Việt Nam"
+        ? "Bảng xếp hạng pickleball thế giới"
         : "DUPR Pickleball Rankings: Vietnam & World"}
       description={language === "vi"
-        ? "Bảng xếp hạng DUPR pickleball: bảng Việt Nam cập nhật trực tiếp từ DUPR, kèm Open, Junior và 5 châu lục. Xem cách để có tên."
+        ? "Bảng xếp hạng pickleball thế giới 2026 mới nhất: điểm PPA Tour và rating DUPR của các tay vợt, cập nhật hằng tuần kèm nguồn."
         : "DUPR pickleball rankings: the Vietnam board updated live from DUPR, plus Open, Junior and five continental boards. See how to get listed."}
       active="rankings"
     >
