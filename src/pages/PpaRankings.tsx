@@ -11,6 +11,7 @@ import {
   type PpaBoardKey,
 } from "@/content/ppa-rankings";
 import { filterWpr, WPR_SEARCH_INDEX, type WprSearchRow } from "@/lib/wpr-search";
+import { playerProfileSlugForName, playerProfilePath } from "@/lib/player-link";
 import { useUrlBackedState } from "@/hooks/useUrlBackedState";
 import { trackEvent } from "@/utils/ga";
 
@@ -111,9 +112,12 @@ const PpaRankings = () => {
 
   const fetchedLabel = useMemo(() => {
     const d = new Date(PPA_WPR_FETCHED_AT);
-    return d.toLocaleDateString(vi ? "vi-VN" : "en-GB", {
-      year: "numeric", month: "short", day: "numeric",
-    });
+    return new Intl.DateTimeFormat(vi ? "vi-VN" : "en-GB", {
+      year: "numeric",
+      month: vi ? "2-digit" : "short",
+      day: vi ? "2-digit" : "numeric",
+      timeZone: "UTC",
+    }).format(d);
   }, [vi]);
 
   const trackSourceClick = (ctx: string) => trackEvent("wpr_source_click", { ctx, lang: language });
@@ -134,13 +138,28 @@ const PpaRankings = () => {
     </a>
   );
 
+  const profileLinkFor = (name: string) => {
+    const profile = playerProfileSlugForName(name);
+    if (!profile) return name;
+
+    const effectiveLang = language === "vi" && !profile.hasVi ? "en" : language;
+    return (
+      <Link
+        to={playerProfilePath(profile.slug, effectiveLang)}
+        style={{ color: "inherit", textDecoration: "none" }}
+      >
+        {name}
+      </Link>
+    );
+  };
+
   const resultRow = (p: WprSearchRow) => (
     <tr key={`${p.board}-${p.rank}`}>
       <td className="tl-rank-pos">{p.rank.toString().padStart(2, "0")}</td>
       <td>
         <div className="tl-rank-name">
           <span>
-            {p.name}
+            {profileLinkFor(p.name)}
             {p.countryCode === "vn" && (
               <span style={{ marginLeft: 6 }} role="img" aria-label={vi ? "Việt Nam" : "Vietnam"}>🇻🇳</span>
             )}
@@ -158,10 +177,10 @@ const PpaRankings = () => {
   // functions/_lib/render/ppa-rankings.ts. DynamicMeta appends the brand.
   return (
     <TheLineLayout
-      title={vi ? "Bảng xếp hạng PPA Tour: Top 25 WPR" : "PPA Tour Rankings — Top 25 WPR"}
+      title={vi ? "Bảng xếp hạng PPA Tour: Top 25 WPR" : "PPA Rankings: PPA Tour Points and Standings"}
       description={vi
         ? "Xếp hạng PPA Tour: top 25 nam và top 25 nữ theo điểm World Pickleball Ranking, kèm các VĐV Việt Nam và gốc Việt."
-        : "PPA Tour world rankings: top 25 men and top 25 women by World Pickleball Ranking points, plus every Vietnamese pro on the board."}
+        : "PPA Tour rankings for men's and women's singles, doubles and mixed doubles, updated weekly. How PPA points, event tiers and seeding work."}
       active="rankings"
     >
       <div className="tl-shell">
@@ -347,7 +366,7 @@ const PpaRankings = () => {
                         </td>
                         <td>
                           <div className="tl-rank-name">
-                            <span>{p.name}</span>
+                            <span>{profileLinkFor(p.name)}</span>
                           </div>
                         </td>
                         <td className="hide-mobile" style={{ color: "var(--tl-fg-3)", fontFamily: "Geist Mono", fontSize: 12 }}>
@@ -412,6 +431,101 @@ const PpaRankings = () => {
           </>
         )}
 
+        <div className="tl-panel" style={{ marginBottom: 32 }}>
+          <div className="tl-panel-head">
+            <h3>{vi ? "Cách tính điểm xếp hạng PPA Tour" : "How PPA Tour rankings work"}</h3>
+          </div>
+          <div style={{ display: "grid", gap: 24, padding: "20px 24px", fontSize: 15, lineHeight: 1.6, color: "var(--tl-fg-2)" }}>
+            <div>
+              <h4 style={{ margin: "0 0 8px", fontFamily: "Geist Mono", fontSize: 14, fontWeight: 500 }}>
+                {vi ? "Bảng xếp hạng PPA Tour hoạt động như thế nào?" : "How do PPA Tour rankings work?"}
+              </h4>
+              <p style={{ margin: 0 }}>
+                {vi
+                  ? "PPA Tour sử dụng một bảng xếp hạng tổng hợp duy nhất, World Pickleball Ranking, cho mùa giải 2026-27. World Pickleball Ranking của một tay vợt kết hợp kết quả thi đấu đôi nam hoặc đôi nữ, đôi nam nữ và đơn trong 52 tuần gần nhất. Bảng xếp hạng tổng hợp quyết định tay vợt nào được tham dự các giải PPA Tour và được miễn vòng, đồng thời vào cuối năm, 8 tay vợt nam và 8 tay vợt nữ đứng đầu World Pickleball Ranking sẽ giành quyền dự PPA Finals."
+                  : "The PPA Tour uses one overall ranking, the World Pickleball Ranking, for the 2026-27 season. A player's World Pickleball Ranking blends their results in gender doubles, mixed doubles and singles over the past 52 weeks. The overall ranking decides who gets into PPA Tour events and who earns byes, and at the end of the year the top 8 men and top 8 women in the World Pickleball Ranking qualify for the PPA Finals."}
+              </p>
+            </div>
+
+            <div>
+              <h4 style={{ margin: "0 0 8px", fontFamily: "Geist Mono", fontSize: 14, fontWeight: 500 }}>
+                {vi
+                  ? "Điểm xếp hạng PPA được phân bổ trọng số giữa đơn và đôi như thế nào?"
+                  : "How are PPA ranking points weighted across singles and doubles?"}
+              </h4>
+              <p style={{ margin: 0 }}>
+                {vi
+                  ? "Ba nội dung không có trọng số bằng nhau trong World Pickleball Ranking. Đôi nam hoặc đôi nữ chiếm 50 phần trăm, đôi nam nữ chiếm 35 phần trăm và đơn chiếm 15 phần trăm. Ở mỗi nội dung, chỉ 14 kết quả giải đấu tốt nhất của một tay vợt được tính vào bảng xếp hạng. Bốn giải đấu lớn nhất là ngoại lệ: Pickleball World Championships và ba giải PPA Major còn lại là các giải bắt buộc và luôn được tính điểm, bất kể kết quả."
+                  : "The three disciplines are not weighted equally in the World Pickleball Ranking. Gender doubles counts for 50 percent, mixed doubles for 35 percent and singles for 15 percent. Only a player's best 14 tournament results in each discipline count toward the ranking. The four biggest events are the exception: the Pickleball World Championships and the three other PPA Majors are mandatory and always count, whatever the result."}
+              </p>
+            </div>
+
+            <div>
+              <h4 style={{ margin: "0 0 8px", fontFamily: "Geist Mono", fontSize: 14, fontWeight: 500 }}>
+                {vi ? "Một chức vô địch PPA Tour mang lại bao nhiêu điểm?" : "How many points is a PPA Tour title worth?"}
+              </h4>
+              <p style={{ margin: 0 }}>
+                {vi
+                  ? "Mỗi giải PPA Tour thuộc một cấp độ, và cấp độ đó quyết định số điểm có thể giành được. Chức vô địch Pickleball World Championships mang lại 3.000 điểm, Major 2.000 điểm, Cup 1.500 điểm và Open 1.000 điểm. Các giải Challenger và một số chặng quốc tế trao từ 125 đến 500 điểm. Nhà vô địch PPA Finals nhận 2.000 điểm, được tính theo thể thức vòng tròn thay vì một vị trí chung cuộc duy nhất."
+                  : "Every PPA Tour event sits in a tier, and the tier sets the points on offer. A title at the Pickleball World Championships is worth 3,000 points, a Major title 2,000 points, a Cup title 1,500 points and an Open title 1,000 points. Challenger events and select international stops award 125 to 500 points. The PPA Finals is worth 2,000 points to its champion, scored through its round robin format rather than a single finishing position."}
+              </p>
+              <ul style={{ margin: "12px 0", paddingLeft: 20 }}>
+                <li>
+                  {vi
+                    ? "Worlds (cấp 3.000 điểm): vô địch 3.000, á quân 2.400, bán kết 1.500, tứ kết 600."
+                    : "Worlds (3,000 tier): champion 3,000, finalist 2,400, semifinals 1,500, quarterfinals 600."}
+                </li>
+                <li>
+                  {vi
+                    ? "Majors (cấp 2.000 điểm): vô địch 2.000, á quân 1.600, bán kết 1.000, tứ kết 400."
+                    : "Majors (2,000 tier): champion 2,000, finalist 1,600, semifinals 1,000, quarterfinals 400."}
+                </li>
+                <li>
+                  {vi
+                    ? "Cups (cấp 1.500 điểm): vô địch 1.500, á quân 1.200, bán kết 750, tứ kết 300."
+                    : "Cups (1,500 tier): champion 1,500, finalist 1,200, semifinals 750, quarterfinals 300."}
+                </li>
+                <li>
+                  {vi
+                    ? "Opens (cấp 1.000 điểm): vô địch 1.000, á quân 800, bán kết 500, tứ kết 200."
+                    : "Opens (1,000 tier): champion 1,000, finalist 800, semifinals 500, quarterfinals 200."}
+                </li>
+              </ul>
+              <p style={{ margin: 0 }}>
+                {vi
+                  ? "Các giải Challenger ở các mức 500, 250 và 125 điểm áp dụng cùng cách phân bổ với quy mô điểm nhỏ hơn."
+                  : "Challenger events at 500, 250 and 125 points follow the same pattern at a smaller scale."}
+              </p>
+            </div>
+
+            <div>
+              <h4 style={{ margin: "0 0 8px", fontFamily: "Geist Mono", fontSize: 14, fontWeight: 500 }}>
+                {vi
+                  ? "World Pickleball Ranking và Current Seed khác nhau như thế nào?"
+                  : "What is the difference between the World Pickleball Ranking and Current Seed?"}
+              </h4>
+              <p style={{ margin: 0 }}>
+                {vi
+                  ? "World Pickleball Ranking là chỉ số tổng hợp của cả ba nội dung, quyết định quyền tham dự giải và các suất miễn vòng. Current Seed là chỉ số riêng cho một nội dung: 14 kết quả tốt nhất của một tay vợt chỉ ở nội dung đơn, đôi nam nữ hoặc đôi nam hay đôi nữ. Các nhánh đấu tại mỗi giải được xếp hạt giống theo Current Seed; ở nội dung đôi và đôi nam nữ, chỉ số hạt giống của hai đồng đội được cộng lại cho cặp đấu. Vì vậy, một tay vợt có thể được xếp hạt giống thuộc nhóm đầu ở nhánh đơn trong khi đứng thấp hơn trên bảng World Pickleball Ranking tổng hợp."
+                  : "The World Pickleball Ranking is the overall number across all three disciplines, and it decides event entry and byes. Current Seed is a separate number for one discipline only: a player's best 14 results in just singles, just mixed doubles or just gender doubles. Each event draw is seeded on Current Seed, and in doubles and mixed doubles the two partners' seed numbers are combined for the team. A player can therefore be seeded near the top of a singles draw while sitting lower in the overall World Pickleball Ranking."}
+              </p>
+            </div>
+
+            <div>
+              <h4 style={{ margin: "0 0 8px", fontFamily: "Geist Mono", fontSize: 14, fontWeight: 500 }}>
+                {vi
+                  ? "Suất miễn vòng tại các giải PPA Tour được quyết định như thế nào?"
+                  : "How are byes decided at PPA Tour events?"}
+              </h4>
+              <p style={{ margin: 0 }}>
+                {vi
+                  ? "Suất miễn vòng được trao dựa trên World Pickleball Ranking tổng hợp, không dựa trên Current Seed. Tại các giải Cup, 8 tay vợt đứng đầu World Pickleball Ranking được miễn vòng để vào vòng 32. Tại các giải Open, 4 tay vợt đứng đầu được miễn vòng để vào vòng 16, còn các tay vợt xếp hạng 5 đến 8 được miễn vòng để vào vòng 32. Nhánh đấu Major đầy đủ 64 tay vợt không có suất miễn vòng."
+                  : "Byes are awarded on the overall World Pickleball Ranking, not on Current Seed. At Cups, the top 8 players by World Pickleball Ranking receive a bye into the Round of 32. At Opens, the top 4 receive a bye into the Round of 16 and ranks 5 to 8 receive a bye into the Round of 32. A full 64-player Major draw has no byes."}
+              </p>
+            </div>
+          </div>
+        </div>
+
         {/* Attribution / disclaimer */}
         <div
           className="tl-mono"
@@ -433,24 +547,38 @@ const PpaRankings = () => {
           </strong>
           {vi ? (
             <>
-              WPR là bảng tổng hợp: đôi 50%, đôi nam nữ 35%, đơn 15%, tính trên điểm 52 tuần gần nhất — mỗi VĐV một
+              Nguồn: bảng xếp hạng chính thức PPA Tour (ppatour.com). Số liệu cập nhật ngày {fetchedLabel}. Điểm tuân theo hệ thống World Pickleball Ranking áp dụng cho mùa PPA Tour 2026-27.{" "}
+              WPR là bảng tổng hợp: đôi 50%, đôi nam nữ 35%, đơn 15%, tính trên điểm 52 tuần gần nhất - mỗi VĐV một
               hạng duy nhất. Điểm do PPA Tour công bố tại {sourceLink("attribution")}.
               ThePickleHub trích top 25 mỗi bảng + các VĐV Việt làm tư liệu tham khảo (số liệu lấy ngày {fetchedLabel}) và
               hiển thị theo định dạng số tiếng Việt. ThePickleHub không phải kênh chính thức hay đối tác của
               PPA Tour. Xem bảng đầy đủ hơn 2.000 VĐV tại trang gốc. Muốn hiểu cách tính điểm?{" "}
               <Link to="/vi/blog/bang-xep-hang-pickleball-the-gioi-wpr" style={{ color: "var(--tl-green)" }}>
                 Đọc bài giải thích WPR
+              </Link>.{" "}
+              <Link to={vi ? "/vi/rankings/dupr" : "/rankings/dupr"} style={{ color: "var(--tl-green)" }}>
+                Xem rating DUPR của các tay vợt PPA hàng đầu
+              </Link>.{" "}
+              <Link to={vi ? "/vi/van-dong-vien" : "/players"} style={{ color: "var(--tl-green)" }}>
+                Hồ sơ vận động viên PPA Tour
               </Link>.
             </>
           ) : (
             <>
-              The WPR is a composite board: doubles 50%, mixed 35%, singles 15%, over the trailing 52 weeks — one rank
+              Source: PPA Tour official standings (ppatour.com). Rankings data snapshot updated {fetchedLabel}. Points follow the World Pickleball Ranking system in place for the 2026-27 PPA Tour season.{" "}
+              The WPR is a composite board: doubles 50%, mixed 35%, singles 15%, over the trailing 52 weeks - one rank
               per player. Points are published by PPA Tour at {sourceLink("attribution")}.
               ThePickleHub excerpts the top 25 per board plus Vietnamese pros for reference (data pulled {fetchedLabel}).
               ThePickleHub is not an official PPA Tour channel or partner.
               See the full 2,000+ player board on the source site. Curious how the points work?{" "}
               <Link to="/blog/world-pickleball-rankings-wpr-explained" style={{ color: "var(--tl-green)" }}>
                 Read the WPR explainer
+              </Link>.{" "}
+              <Link to={vi ? "/vi/rankings/dupr" : "/rankings/dupr"} style={{ color: "var(--tl-green)" }}>
+                See how the top PPA players rate on DUPR
+              </Link>.{" "}
+              <Link to={vi ? "/vi/van-dong-vien" : "/players"} style={{ color: "var(--tl-green)" }}>
+                PPA Tour player profiles
               </Link>.
             </>
           )}
