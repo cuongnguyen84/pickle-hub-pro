@@ -179,7 +179,7 @@ ${news
 </ul>`;
 
   const bodyContent = `<h1>${esc(profile.name)}</h1>
-<p>${esc(profile.tourLabel)}${profile.wprRank !== undefined ? ` - ${esc(labels.rank)} #${profile.wprRank}` : ""} - ${esc(profile.country[lang])}</p>
+<p>${esc(profile.tourLabel)}${profile.wprRank !== undefined ? ` - ${esc(labels.rank)} #${profile.wprRank}` : ""}${profile.country[lang] ? ` - ${esc(profile.country[lang])}` : ""}</p>
 <ul>
 ${factLines.join("\n")}
 </ul>
@@ -221,7 +221,9 @@ ${profile.faq[lang]
             "@type": "Person",
             "@id": `${canonical}#person`,
             name: profile.name,
-            nationality: { "@type": "Country", name: profile.country.en },
+            ...(profile.country.en
+              ? { nationality: { "@type": "Country", name: profile.country.en } }
+              : {}),
             ...(profile.birthDateISO ? { birthDate: profile.birthDateISO } : {}),
             ...(profile.heightCm !== undefined
               ? {
