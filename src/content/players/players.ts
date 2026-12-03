@@ -20947,6 +20947,1580 @@ export const RAFA_HEWETT: PlayerProfile = {
   newsTitleToken: "Hewett",
 }
 
+export const ANGIE_WALKER: PlayerProfile = {
+  slug: "angie-walker",
+  name: "Angie Walker",
+  hasVi: true,
+  country: {
+    en: "Canada",
+    vi: "Canada",
+  },
+  countryCode: "ca",
+  tourLabel: "PPA Tour",
+  wprRank: 54,
+  wprPoints: "1,267.5",
+  wprAsOf: {
+    en: "December 3, 2026",
+    vi: "Ngày 3 tháng 12 năm 2026",
+  },
+  dupr: {
+    note: {
+      en: "Not listed in the dupr.com public Open women's singles or doubles rankings (top 50), read Dec 3, 2026.",
+      vi: "Không có tên trong bảng xếp hạng công khai Open đơn nữ hoặc đôi nữ trên dupr.com (top 50), đọc ngày 3 tháng 12 năm 2026.",
+    },
+  },
+  turnedPro: 2023,
+  residence: {
+    en: "Scottsdale, Arizona",
+    vi: "Scottsdale, Arizona",
+  },
+  meta: {
+    en: {
+      title: "Angie Walker - Profile, Ranking and Titles",
+      description:
+        "Angie Walker profile: Canadian PPA Tour player, WPR world No. 54 with 1,267.5 points, career titles, latest news and FAQs on ThePickleHub.",
+    },
+    vi: {
+      title: "Angie Walker - Hồ sơ, thứ hạng và danh hiệu",
+      description:
+        "Hồ sơ Angie Walker: vận động viên Canada trên PPA Tour, số 54 thế giới WPR với 1.267,5 điểm, các danh hiệu sự nghiệp, tin mới nhất và hỏi đáp.",
+    },
+  },
+  bio: {
+    en: [
+      "Angie Walker is a Canadian professional pickleball player on the PPA Tour, competing in women's singles, women's doubles and mixed doubles. As of December 3, 2026, she is ranked No. 54 in the WPR with 1,267.5 points.",
+      "Walker grew up in Vancouver, British Columbia, and played Division I tennis at Idaho State from 2016 to 2021, where she holds the school record for most singles wins. She turned professional in January 2023 and was the first overall pick in the Canadian National Pickleball League draft.",
+      "She often partners her sister Alex Walker in women's doubles. In 2025 she won two gold medals at the Citrus Classic PPA Challenger in Kissimmee, taking women's doubles with Alex Walker and mixed doubles with James Delgado. She resides in Scottsdale, Arizona.",
+    ],
+    vi: [
+      "Angie Walker là vận động viên pickleball chuyên nghiệp người Canada thi đấu trên PPA Tour ở các nội dung đơn nữ, đôi nữ và đôi nam nữ. Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 54 thế giới trên bảng xếp hạng WPR với 1.267,5 điểm.",
+      "Walker lớn lên tại Vancouver, British Columbia và thi đấu quần vợt Division I tại Idaho State từ năm 2016 đến năm 2021, nơi cô giữ kỷ lục của trường về số trận thắng đơn. Cô chuyển sang thi đấu chuyên nghiệp vào tháng 1 năm 2023 và là lượt chọn đầu tiên tại kỳ tuyển chọn của Canadian National Pickleball League.",
+      "Cô thường đánh đôi nữ cùng em gái Alex Walker. Năm 2025, cô giành hai huy chương vàng tại Citrus Classic PPA Challenger ở Kissimmee, vô địch đôi nữ cùng Alex Walker và đôi nam nữ cùng James Delgado. Cô hiện sống tại Scottsdale, Arizona.",
+    ],
+  },
+  titles: [
+    {
+      year: 2023,
+      title: {
+        en: "Turned professional",
+        vi: "Chuyển sang thi đấu chuyên nghiệp",
+      },
+      detail: {
+        en: "Began her professional pickleball career in January 2023.",
+        vi: "Bắt đầu sự nghiệp pickleball chuyên nghiệp vào tháng 1 năm 2023.",
+      },
+    },
+    {
+      year: 2023,
+      title: {
+        en: "CNPL first overall draft pick",
+        vi: "Lượt chọn đầu tiên tại kỳ tuyển chọn CNPL",
+      },
+      detail: {
+        en: "Selected first overall in the Canadian National Pickleball League draft.",
+        vi: "Được chọn đầu tiên tại kỳ tuyển chọn của Canadian National Pickleball League.",
+      },
+    },
+    {
+      year: 2025,
+      title: {
+        en: "Citrus Classic PPA Challenger women's doubles champion",
+        vi: "Vô địch đôi nữ Citrus Classic PPA Challenger",
+      },
+      detail: {
+        en: "Won with Alex Walker in Kissimmee, defeating Danna Funaro and Zoey Weil.",
+        vi: "Vô địch cùng Alex Walker tại Kissimmee, đánh bại Danna Funaro và Zoey Weil.",
+      },
+    },
+    {
+      year: 2025,
+      title: {
+        en: "Citrus Classic PPA Challenger mixed doubles champion",
+        vi: "Vô địch đôi nam nữ Citrus Classic PPA Challenger",
+      },
+      detail: {
+        en: "Won with James Delgado in Kissimmee, defeating Alex Walker and Ryan Fu.",
+        vi: "Vô địch cùng James Delgado tại Kissimmee, đánh bại Alex Walker và Ryan Fu.",
+      },
+    },
+  ],
+  faq: {
+    en: [
+      {
+        q: "Who is Angie Walker?",
+        a: "Angie Walker is a Canadian professional pickleball player on the PPA Tour who competes in women's singles, women's doubles and mixed doubles.",
+      },
+      {
+        q: "What is Angie Walker's world ranking?",
+        a: "As of December 3, 2026, she is ranked No. 54 in the WPR with 1,267.5 points.",
+      },
+      {
+        q: "When did Angie Walker turn professional?",
+        a: "She turned professional in January 2023, after a Division I tennis career at Idaho State from 2016 to 2021.",
+      },
+      {
+        q: "How is Angie Walker different from Alex Walker?",
+        a: "Angie and Alex Walker are sisters and frequent women's doubles partners. Angie played Division I tennis at Idaho State and holds its record for most singles wins; Alex played tennis at the University of Montana.",
+      },
+      {
+        q: "What paddle does Angie Walker use?",
+        a: "Her PPA Tour profile lists the CRBN TRUFOAM BARRAGE 4.",
+      },
+    ],
+    vi: [
+      {
+        q: "Angie Walker là ai?",
+        a: "Angie Walker là vận động viên pickleball chuyên nghiệp người Canada thi đấu trên PPA Tour ở các nội dung đơn nữ, đôi nữ và đôi nam nữ.",
+      },
+      {
+        q: "Angie Walker xếp hạng bao nhiêu thế giới?",
+        a: "Tính đến ngày 3 tháng 12 năm 2026, cô đứng thứ 54 trên bảng xếp hạng WPR với 1.267,5 điểm.",
+      },
+      {
+        q: "Angie Walker chuyển sang thi đấu chuyên nghiệp khi nào?",
+        a: "Cô chuyển sang thi đấu chuyên nghiệp vào tháng 1 năm 2023, sau sự nghiệp quần vợt Division I tại Idaho State từ năm 2016 đến năm 2021.",
+      },
+      {
+        q: "Angie Walker khác Alex Walker như thế nào?",
+        a: "Angie và Alex Walker là hai chị em và thường đánh đôi nữ cùng nhau. Angie thi đấu quần vợt Division I tại Idaho State và giữ kỷ lục của trường về số trận thắng đơn; Alex thi đấu quần vợt tại University of Montana.",
+      },
+      {
+        q: "Angie Walker dùng vợt nào?",
+        a: "Hồ sơ PPA Tour của cô ghi vợt CRBN TRUFOAM BARRAGE 4.",
+      },
+    ],
+  },
+  newsSlugToken: "angie-walker",
+  newsTitleToken: "Angie Walker",
+};
+export const HANNAH_BLATT: PlayerProfile = {
+  slug: "hannah-blatt",
+  name: "Hannah Blatt",
+  hasVi: true,
+  country: {
+    en: "Canada",
+    vi: "Canada",
+  },
+  countryCode: "ca",
+  tourLabel: "PPA Tour",
+  wprRank: 55,
+  wprPoints: "1,253.125",
+  wprAsOf: {
+    en: "December 3, 2026",
+    vi: "Ngày 3 tháng 12 năm 2026",
+  },
+  dupr: {
+    singles: "5.368",
+    note: {
+      en: "DUPR Open women's singles rating 5.368 (rank 47) from the dupr.com rankings, read Dec 3, 2026; not listed in Open women's doubles.",
+      vi: "Điểm DUPR đơn nữ Open là 5.368 (hạng 47) theo bảng xếp hạng dupr.com, đọc ngày 3 tháng 12 năm 2026; không có tên trong bảng đôi nữ Open.",
+    },
+  },
+  turnedPro: 2023,
+  residence: {
+    en: "Delray Beach, Florida",
+    vi: "Delray Beach, Florida",
+  },
+  meta: {
+    en: {
+      title: "Hannah Blatt - Profile, Ranking and Titles",
+      description:
+        "Hannah Blatt profile: Canadian PPA Tour player, WPR world No. 55 with 1,253.125 points, DUPR singles rating, career titles and FAQs on ThePickleHub.",
+    },
+    vi: {
+      title: "Hannah Blatt - Hồ sơ, thứ hạng và danh hiệu",
+      description:
+        "Hồ sơ Hannah Blatt: vận động viên Canada trên PPA Tour, số 55 thế giới WPR với 1.253,125 điểm, điểm DUPR đơn, các danh hiệu sự nghiệp và hỏi đáp.",
+    },
+  },
+  bio: {
+    en: [
+      "Hannah Blatt is a Canadian professional pickleball player on the PPA Tour, competing in women's singles, women's doubles and mixed doubles. As of December 3, 2026, she is ranked No. 55 in the WPR with 1,253.125 points.",
+      "Born and raised in Winnipeg, Manitoba, Blatt was Canada's No. 1-ranked junior girls squash player and played college squash at Drexel University before a professional squash career that reached world No. 108. She switched to pickleball and entered her first professional tournament in May 2023.",
+      "In September 2026 she won women's doubles gold with Judit Castillo at the PPA Tour Europe P250 Barcelona Open, after finishing runner-up to Castillo in singles. She resides in Delray Beach, Florida.",
+    ],
+    vi: [
+      "Hannah Blatt là vận động viên pickleball chuyên nghiệp người Canada thi đấu trên PPA Tour ở các nội dung đơn nữ, đôi nữ và đôi nam nữ. Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 55 thế giới trên bảng xếp hạng WPR với 1.253,125 điểm.",
+      "Sinh ra và lớn lên tại Winnipeg, Manitoba, Blatt từng là tay vợt squash nữ trẻ số 1 của Canada và thi đấu squash đại học tại Drexel University trước khi có sự nghiệp squash chuyên nghiệp đạt hạng 108 thế giới. Cô chuyển sang pickleball và dự giải chuyên nghiệp đầu tiên vào tháng 5 năm 2023.",
+      "Tháng 9 năm 2026, cô giành huy chương vàng đôi nữ cùng Judit Castillo tại PPA Tour Europe P250 Barcelona Open, sau khi về nhì trước Castillo ở nội dung đơn. Cô hiện sống tại Delray Beach, Florida.",
+    ],
+  },
+  titles: [
+    {
+      year: 2023,
+      title: {
+        en: "Turned professional",
+        vi: "Chuyển sang thi đấu chuyên nghiệp",
+      },
+      detail: {
+        en: "Entered her first professional tournament at the Boca Raton APP New York City Open in May 2023 and signed exclusively with the PPA Tour in 2023.",
+        vi: "Dự giải chuyên nghiệp đầu tiên tại Boca Raton APP New York City Open vào tháng 5 năm 2023 và ký hợp đồng độc quyền với PPA Tour trong năm 2023.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "Barcelona Open women's doubles champion",
+        vi: "Vô địch đôi nữ Barcelona Open",
+      },
+      detail: {
+        en: "September 2026 - Won with Judit Castillo, defeating Olivia McMillan and Katie Morris 11-8, 5-11, 11-5; also finished runner-up in women's singles.",
+        vi: "Tháng 9 năm 2026 - Vô địch cùng Judit Castillo, đánh bại Olivia McMillan và Katie Morris với tỷ số 11-8, 5-11, 11-5; đồng thời về nhì ở nội dung đơn nữ.",
+      },
+    },
+  ],
+  faq: {
+    en: [
+      {
+        q: "Who is Hannah Blatt?",
+        a: "Hannah Blatt is a Canadian professional pickleball player on the PPA Tour who competes in women's singles, women's doubles and mixed doubles.",
+      },
+      {
+        q: "What is Hannah Blatt's world ranking?",
+        a: "As of December 3, 2026, she is ranked No. 55 in the WPR with 1,253.125 points.",
+      },
+      {
+        q: "What is Hannah Blatt's DUPR rating?",
+        a: "Her DUPR Open women's singles rating is 5.368 (rank 47) on the dupr.com rankings read on December 3, 2026. She is not listed in the Open women's doubles rankings.",
+      },
+      {
+        q: "What sport did Hannah Blatt play before pickleball?",
+        a: "She played squash. She was Canada's No. 1-ranked junior girls player, played college squash at Drexel University, and reached world No. 108 as a professional squash player.",
+      },
+      {
+        q: "Where is Hannah Blatt from?",
+        a: "She was born and raised in Winnipeg, Manitoba, Canada. She resides in Delray Beach, Florida.",
+      },
+    ],
+    vi: [
+      {
+        q: "Hannah Blatt là ai?",
+        a: "Hannah Blatt là vận động viên pickleball chuyên nghiệp người Canada thi đấu trên PPA Tour ở các nội dung đơn nữ, đôi nữ và đôi nam nữ.",
+      },
+      {
+        q: "Hannah Blatt xếp hạng bao nhiêu thế giới?",
+        a: "Tính đến ngày 3 tháng 12 năm 2026, cô đứng thứ 55 trên bảng xếp hạng WPR với 1.253,125 điểm.",
+      },
+      {
+        q: "Điểm DUPR của Hannah Blatt là bao nhiêu?",
+        a: "Điểm DUPR đơn nữ Open của cô là 5.368 (hạng 47) theo bảng xếp hạng dupr.com đọc ngày 3 tháng 12 năm 2026. Cô không có tên trong bảng xếp hạng đôi nữ Open.",
+      },
+      {
+        q: "Hannah Blatt chơi môn nào trước pickleball?",
+        a: "Cô chơi squash. Cô từng là tay vợt nữ trẻ số 1 của Canada, thi đấu squash đại học tại Drexel University và đạt hạng 108 thế giới khi thi đấu squash chuyên nghiệp.",
+      },
+      {
+        q: "Hannah Blatt đến từ đâu?",
+        a: "Cô sinh ra và lớn lên tại Winnipeg, Manitoba, Canada. Cô hiện sống tại Delray Beach, Florida.",
+      },
+    ],
+  },
+  newsSlugToken: "hannah-blatt",
+  newsTitleToken: "Hannah Blatt",
+};
+export const JAMES_DELGADO: PlayerProfile = {
+  slug: "james-delgado",
+  name: "James Delgado",
+  hasVi: true,
+  country: {
+    en: "United States",
+    vi: "Hoa Kỳ",
+  },
+  countryCode: "us",
+  tourLabel: "PPA Tour",
+  wprRank: 57,
+  wprPoints: "1,367.775",
+  wprAsOf: {
+    en: "December 3, 2026",
+    vi: "Ngày 3 tháng 12 năm 2026",
+  },
+  dupr: {
+    note: {
+      en: "Not listed in the dupr.com public Open men's singles or doubles rankings (top 50), read Dec 3, 2026.",
+      vi: "Không có tên trong bảng xếp hạng công khai Open đơn nam hoặc đôi nam trên dupr.com (top 50), đọc ngày 3 tháng 12 năm 2026.",
+    },
+  },
+  turnedPro: 2024,
+  plays: {
+    en: "Right-handed",
+    vi: "Tay phải",
+  },
+  residence: {
+    en: "High Point, North Carolina",
+    vi: "High Point, North Carolina",
+  },
+  meta: {
+    en: {
+      title: "James Delgado - Profile, Ranking and Titles",
+      description:
+        "James Delgado profile: American PPA Tour player, WPR world No. 57 with 1,367.775 points, career titles, latest news and FAQs on ThePickleHub.",
+    },
+    vi: {
+      title: "James Delgado - Hồ sơ, thứ hạng và danh hiệu",
+      description:
+        "Hồ sơ James Delgado: vận động viên Hoa Kỳ trên PPA Tour, số 57 thế giới WPR với 1.367,775 điểm, các danh hiệu sự nghiệp, tin mới nhất và hỏi đáp.",
+    },
+  },
+  bio: {
+    en: [
+      "James Delgado is an American professional pickleball player on the PPA Tour. As of December 3, 2026, he is ranked No. 57 in the WPR with 1,367.775 points.",
+      "Delgado is a native of Long Island, New York, who began playing tennis at age three in a tennis family. He found pickleball in 2023, turned professional in 2024, and is based in High Point, North Carolina.",
+      "In 2025 he won the mixed doubles title at the Citrus Classic PPA Challenger in Kissimmee with Angie Walker, defeating Alex Walker and Ryan Fu in three games. It was his third mixed doubles title of the season.",
+    ],
+    vi: [
+      "James Delgado là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 57 thế giới trên bảng xếp hạng WPR với 1.367,775 điểm.",
+      "Delgado là người gốc Long Island, New York và bắt đầu chơi quần vợt từ năm ba tuổi trong một gia đình yêu quần vợt. Anh đến với pickleball vào năm 2023, chuyển sang thi đấu chuyên nghiệp vào năm 2024 và hiện đóng quân tại High Point, North Carolina.",
+      "Năm 2025, anh vô địch nội dung đôi nam nữ tại Citrus Classic PPA Challenger ở Kissimmee cùng Angie Walker, đánh bại Alex Walker và Ryan Fu trong ba ván. Đó là danh hiệu đôi nam nữ thứ ba của anh trong mùa giải.",
+    ],
+  },
+  titles: [
+    {
+      year: 2024,
+      title: {
+        en: "Turned professional",
+        vi: "Chuyển sang thi đấu chuyên nghiệp",
+      },
+      detail: {
+        en: "Began his professional pickleball career in 2024.",
+        vi: "Bắt đầu sự nghiệp pickleball chuyên nghiệp vào năm 2024.",
+      },
+    },
+    {
+      year: 2025,
+      title: {
+        en: "Citrus Classic PPA Challenger mixed doubles champion",
+        vi: "Vô địch đôi nam nữ Citrus Classic PPA Challenger",
+      },
+      detail: {
+        en: "Won with Angie Walker in Kissimmee, defeating Alex Walker and Ryan Fu in three games.",
+        vi: "Vô địch cùng Angie Walker tại Kissimmee, đánh bại Alex Walker và Ryan Fu trong ba ván.",
+      },
+    },
+  ],
+  faq: {
+    en: [
+      {
+        q: "Who is James Delgado?",
+        a: "James Delgado is an American professional pickleball player on the PPA Tour, ranked No. 57 in the WPR as of December 3, 2026.",
+      },
+      {
+        q: "What is James Delgado's world ranking?",
+        a: "As of December 3, 2026, he is ranked No. 57 in the WPR with 1,367.775 points.",
+      },
+      {
+        q: "When did James Delgado turn professional?",
+        a: "He turned professional in 2024, one year after finding pickleball in 2023.",
+      },
+      {
+        q: "What is James Delgado's biggest title?",
+        a: "He won the mixed doubles title at the Citrus Classic PPA Challenger in 2025 with Angie Walker, defeating Alex Walker and Ryan Fu in three games.",
+      },
+      {
+        q: "What paddle does James Delgado use?",
+        a: "His PPA Tour profile lists the Adidas ADIPOWER RX PRO 16.",
+      },
+    ],
+    vi: [
+      {
+        q: "James Delgado là ai?",
+        a: "James Delgado là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour, xếp hạng 57 thế giới trên bảng xếp hạng WPR tính đến ngày 3 tháng 12 năm 2026.",
+      },
+      {
+        q: "James Delgado xếp hạng bao nhiêu thế giới?",
+        a: "Tính đến ngày 3 tháng 12 năm 2026, anh đứng thứ 57 trên bảng xếp hạng WPR với 1.367,775 điểm.",
+      },
+      {
+        q: "James Delgado chuyển sang thi đấu chuyên nghiệp khi nào?",
+        a: "Anh chuyển sang thi đấu chuyên nghiệp vào năm 2024, một năm sau khi đến với pickleball vào năm 2023.",
+      },
+      {
+        q: "Danh hiệu lớn nhất của James Delgado là gì?",
+        a: "Anh vô địch nội dung đôi nam nữ tại Citrus Classic PPA Challenger năm 2025 cùng Angie Walker, đánh bại Alex Walker và Ryan Fu trong ba ván.",
+      },
+      {
+        q: "James Delgado dùng vợt nào?",
+        a: "Hồ sơ PPA Tour của anh ghi vợt Adidas ADIPOWER RX PRO 16.",
+      },
+    ],
+  },
+  newsSlugToken: "james-delgado",
+  newsTitleToken: "James Delgado",
+};
+export const ELLIOTT_SCHUPP: PlayerProfile = {
+  slug: "elliott-schupp",
+  name: "Elliott Schupp",
+  hasVi: true,
+  country: {
+    en: "United States",
+    vi: "Hoa Kỳ",
+  },
+  countryCode: "us",
+  tourLabel: "PPA Tour",
+  wprRank: 58,
+  wprPoints: "1,354.4",
+  wprAsOf: {
+    en: "December 3, 2026",
+    vi: "Ngày 3 tháng 12 năm 2026",
+  },
+  dupr: {
+    doubles: "6.237",
+    note: {
+      en: "DUPR doubles rating from the dupr.com public Open men's doubles rankings (rank 31), read Dec 3, 2026. Not listed in the Open men's singles rankings (top 50).",
+      vi: "Điểm DUPR đôi nam theo bảng xếp hạng công khai Open đôi nam trên dupr.com (hạng 31), đọc ngày 3 tháng 12 năm 2026. Không có tên trong bảng Open đơn nam (top 50).",
+    },
+  },
+  plays: {
+    en: "Left-handed",
+    vi: "Tay trái",
+  },
+  residence: {
+    en: "Phoenix, Arizona",
+    vi: "Phoenix, Arizona",
+  },
+  meta: {
+    en: {
+      title: "Elliott Schupp - Profile, Ranking and Titles",
+      description:
+        "Elliott Schupp profile: American PPA Tour player, WPR world No. 58 with 1,354.4 points, career titles, latest news and FAQs on ThePickleHub.",
+    },
+    vi: {
+      title: "Elliott Schupp - Hồ sơ, thứ hạng và danh hiệu",
+      description:
+        "Hồ sơ Elliott Schupp: vận động viên Hoa Kỳ trên PPA Tour, số 58 thế giới WPR với 1.354,4 điểm, các danh hiệu sự nghiệp, tin mới nhất và hỏi đáp.",
+    },
+  },
+  bio: {
+    en: [
+      "Elliott Schupp is an American professional pickleball player on the PPA Tour. As of December 3, 2026, the 19-year-old left-hander is ranked No. 58 in the WPR with 1,354.4 points.",
+      "Schupp started playing pickleball at age 12 with his grandfather in Arkansas after 10 years of baseball. His grandfather became his coach and limited him to two sessions a week in the early years to prevent burnout, and Schupp later moved to Phoenix, Arizona, for more training.",
+      "He signed with the PPA Tour in 2026 and won gold medals in mixed doubles and men's doubles on the PPA Challengers Tour. In October 2026 he won his first PPA Tour title, taking the men's doubles crown at the Virginia Beach Open with Jaume Martinez Vich.",
+    ],
+    vi: [
+      "Elliott Schupp là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 3 tháng 12 năm 2026, tay vợt thuận tay trái 19 tuổi này xếp hạng 58 thế giới trên bảng xếp hạng WPR với 1.354,4 điểm.",
+      "Schupp bắt đầu chơi pickleball từ năm 12 tuổi cùng ông nội tại Arkansas sau 10 năm chơi bóng chày. Ông nội trở thành huấn luyện viên của anh và giới hạn anh chỉ tập hai buổi mỗi tuần trong những năm đầu để tránh kiệt sức, và Schupp sau đó chuyển tới Phoenix, Arizona để tập luyện nhiều hơn.",
+      "Anh ký hợp đồng với PPA Tour vào năm 2026 và giành huy chương vàng đôi nam nữ cùng đôi nam trên hệ thống PPA Challengers. Vào tháng 10 năm 2026, anh giành danh hiệu PPA Tour đầu tiên khi vô địch đôi nam tại Virginia Beach Open cùng Jaume Martinez Vich.",
+    ],
+  },
+  titles: [
+    {
+      year: 2026,
+      title: {
+        en: "Signed with the PPA Tour",
+        vi: "Ký hợp đồng với PPA Tour",
+      },
+      detail: {
+        en: "Signed with the PPA Tour in 2026.",
+        vi: "Ký hợp đồng với PPA Tour vào năm 2026.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "PPA Challengers gold medals",
+        vi: "Huy chương vàng PPA Challengers",
+      },
+      detail: {
+        en: "Won gold in mixed doubles and men's doubles on the PPA Challengers Tour.",
+        vi: "Giành huy chương vàng đôi nam nữ và đôi nam trên hệ thống PPA Challengers.",
+      },
+    },
+    {
+      year: 2026,
+      title: {
+        en: "Virginia Beach Open men's doubles champion",
+        vi: "Vô địch đôi nam Virginia Beach Open",
+      },
+      detail: {
+        en: "October 2026 - Won his first PPA Tour title with Jaume Martinez Vich, defeating Noe Khlif and Riley Newman 11-4, 4-11, 11-4.",
+        vi: "Tháng 10 năm 2026 - Giành danh hiệu PPA Tour đầu tiên cùng Jaume Martinez Vich, đánh bại Noe Khlif và Riley Newman với tỷ số 11-4, 4-11, 11-4.",
+      },
+    },
+  ],
+  faq: {
+    en: [
+      {
+        q: "Who is Elliott Schupp?",
+        a: "Elliott Schupp is an American professional pickleball player on the PPA Tour, a 19-year-old left-hander ranked No. 58 in the WPR as of December 3, 2026.",
+      },
+      {
+        q: "What is Elliott Schupp's world ranking?",
+        a: "As of December 3, 2026, he is ranked No. 58 in the WPR with 1,354.4 points.",
+      },
+      {
+        q: "What was Elliott Schupp's first PPA Tour title?",
+        a: "He won the men's doubles title at the Virginia Beach Open in October 2026 with Jaume Martinez Vich, defeating Noe Khlif and Riley Newman 11-4, 4-11, 11-4.",
+      },
+      {
+        q: "Who coaches Elliott Schupp?",
+        a: "His grandfather, who introduced him to pickleball at age 12 in Arkansas and has coached him through his career.",
+      },
+      {
+        q: "What is Elliott Schupp's DUPR rating?",
+        a: "His DUPR doubles rating is 6.237, rank 31 in the dupr.com public Open men's doubles rankings read on December 3, 2026. He is not listed in the Open men's singles top 50.",
+      },
+    ],
+    vi: [
+      {
+        q: "Elliott Schupp là ai?",
+        a: "Elliott Schupp là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour, tay vợt thuận tay trái 19 tuổi xếp hạng 58 thế giới trên bảng xếp hạng WPR tính đến ngày 3 tháng 12 năm 2026.",
+      },
+      {
+        q: "Elliott Schupp xếp hạng bao nhiêu thế giới?",
+        a: "Tính đến ngày 3 tháng 12 năm 2026, anh đứng thứ 58 trên bảng xếp hạng WPR với 1.354,4 điểm.",
+      },
+      {
+        q: "Danh hiệu PPA Tour đầu tiên của Elliott Schupp là gì?",
+        a: "Anh vô địch nội dung đôi nam tại Virginia Beach Open vào tháng 10 năm 2026 cùng Jaume Martinez Vich, đánh bại Noe Khlif và Riley Newman với tỷ số 11-4, 4-11, 11-4.",
+      },
+      {
+        q: "Ai huấn luyện Elliott Schupp?",
+        a: "Ông nội của anh, người đã giới thiệu anh với pickleball từ năm 12 tuổi tại Arkansas và huấn luyện anh trong suốt sự nghiệp.",
+      },
+      {
+        q: "Điểm DUPR của Elliott Schupp là bao nhiêu?",
+        a: "Điểm DUPR đôi nam của anh là 6.237, hạng 31 trong bảng xếp hạng công khai Open đôi nam trên dupr.com đọc ngày 3 tháng 12 năm 2026. Anh không có tên trong top 50 Open đơn nam.",
+      },
+    ],
+  },
+  newsSlugToken: "elliott-schupp",
+  newsTitleToken: "Elliott Schupp",
+};
+export const CLAYTON_POWELL: PlayerProfile = {
+  "slug": "clayton-powell",
+  "name": "Clayton Powell",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 55,
+  "wprPoints": "1,428",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour record (since June 2023)",
+        "vi": "Thành tích PPA Tour (từ tháng 6 năm 2023)"
+      },
+      "value": {
+        "en": "49-54 (48%)",
+        "vi": "49-54 (48%)"
+      },
+      "sub": {
+        "en": "38-36 in 2026",
+        "vi": "38-36 trong năm 2026"
+      }
+    }
+  ],
+  "turnedPro": 2021,
+  "residence": {
+    "en": "Bend, Oregon",
+    "vi": "Bend, Oregon"
+  },
+  "meta": {
+    "en": {
+      "title": "Clayton Powell - Profile, Ranking and Titles",
+      "description": "Clayton Powell profile: WPR world No. 55 with 1,428 points, PPA Tour and MLP Las Vegas Night Owls pro from Bend, Oregon, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Clayton Powell - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Clayton Powell: số 55 thế giới WPR với 1.428 điểm, tay vợt PPA Tour và MLP Las Vegas Night Owls đến từ Bend, Oregon, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Clayton Powell is an American professional pickleball player from Bend, Oregon. As of December 3, 2026, he is ranked No. 55 in the men's World Pickleball Rankings with 1,428 points, and he plays on the PPA Tour and in Major League Pickleball with the Las Vegas Night Owls.",
+      "Powell started playing pickleball in 2018, when his grandmother introduced him to the sport at Thousand Rivers in Sunriver, Oregon. He turned professional in 2021 and now trains four to six hours a day in Bend.",
+      "His 2026 highlights include the men's doubles final at the PPA 500 in San Clemente with Nicolas Acevedo, the semi-finals at the Leapmotor Kuala Lumpur Cup with Armaan Bhatia, and the quarter-finals at the Proton Daytona Beach Open with Anouar Braham. His PPA Tour record since June 2023 is 49-54, including 38-36 in 2026."
+    ],
+    "vi": [
+      "Clayton Powell là vận động viên pickleball chuyên nghiệp người Mỹ đến từ Bend, Oregon. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 55 trên bảng xếp hạng WPR nam với 1.428 điểm, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Las Vegas Night Owls.",
+      "Powell bắt đầu chơi pickleball vào năm 2018, khi bà ngoại giới thiệu môn này với anh tại Thousand Rivers ở Sunriver, Oregon. Anh chuyển sang thi đấu chuyên nghiệp vào năm 2021 và hiện tập luyện 4-6 giờ mỗi ngày tại Bend.",
+      "Dấu ấn năm 2026 của anh gồm trận chung kết đôi nam tại PPA 500 ở San Clemente cùng Nicolas Acevedo, vòng bán kết tại Leapmotor Kuala Lumpur Cup cùng Armaan Bhatia và vòng tứ kết tại Proton Daytona Beach Open cùng Anouar Braham. Thành tích PPA Tour của anh từ tháng 6 năm 2023 là 49-54, trong đó 38-36 trong năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2018,
+      "title": {
+        "en": "Started playing pickleball",
+        "vi": "Bắt đầu chơi pickleball"
+      },
+      "detail": {
+        "en": "Introduced to the sport by his grandmother at Thousand Rivers in Sunriver, Oregon.",
+        "vi": "Bà ngoại giới thiệu môn pickleball với anh tại Thousand Rivers ở Sunriver, Oregon."
+      }
+    },
+    {
+      "year": 2021,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Began his professional career in 2021.",
+        "vi": "Bắt đầu sự nghiệp thi đấu chuyên nghiệp vào năm 2021."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "APP Next Gen St. Louis runner-up",
+        "vi": "Á quân APP Next Gen St. Louis"
+      },
+      "detail": {
+        "en": "Finished second at the APP Next Gen tournament in St. Louis, Missouri.",
+        "vi": "Về nhì tại giải APP Next Gen ở St. Louis, Missouri."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "APP Great Lakes Open men's doubles finalist",
+        "vi": "Vào chung kết đôi nam APP Great Lakes Open"
+      },
+      "detail": {
+        "en": "Reached the final with Aidan Schenk, losing to Richard Livornese Jr. and Tanner Tomassi 11-5, 11-7.",
+        "vi": "Vào chung kết cùng Aidan Schenk, thua Richard Livornese Jr. và Tanner Tomassi với tỷ số 11-5, 11-7."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA 500 San Clemente men's doubles finalist",
+        "vi": "Vào chung kết đôi nam PPA 500 San Clemente"
+      },
+      "detail": {
+        "en": "Reached the 500-level final with Nicolas Acevedo, losing to Tama Shimabukuro and Yuta Funemizu.",
+        "vi": "Vào chung kết nhánh 500 cùng Nicolas Acevedo, thua Tama Shimabukuro và Yuta Funemizu."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Clayton Powell?",
+        "a": "Clayton Powell is an American professional pickleball player from Bend, Oregon, on the PPA Tour and with the Las Vegas Night Owls in Major League Pickleball."
+      },
+      {
+        "q": "What is Clayton Powell's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 55 in the men's WPR with 1,428 points."
+      },
+      {
+        "q": "When did Clayton Powell turn professional?",
+        "a": "He started playing pickleball in 2018 and turned professional in 2021."
+      },
+      {
+        "q": "What is Clayton Powell's DUPR rating?",
+        "a": "He has no DUPR rating on the public dupr.com table read on December 3, 2026, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "Which Major League Pickleball team does Clayton Powell play for?",
+        "a": "He was on the Las Vegas Night Owls roster in the 2026 MLP season."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Clayton Powell là ai?",
+        "a": "Clayton Powell là vận động viên pickleball chuyên nghiệp người Mỹ đến từ Bend, Oregon, thi đấu trên PPA Tour và trong màu áo Las Vegas Night Owls tại Major League Pickleball."
+      },
+      {
+        "q": "Clayton Powell xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 55 trên bảng WPR nam với 1.428 điểm."
+      },
+      {
+        "q": "Clayton Powell chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh bắt đầu chơi pickleball vào năm 2018 và chuyển sang thi đấu chuyên nghiệp vào năm 2021."
+      },
+      {
+        "q": "Điểm DUPR của Clayton Powell là bao nhiêu?",
+        "a": "Anh không có điểm DUPR trên bảng công khai dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Clayton Powell thi đấu cho đội Major League Pickleball nào?",
+        "a": "Anh nằm trong đội hình Las Vegas Night Owls ở mùa giải MLP 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "powell",
+  "newsTitleToken": "Powell"
+};
+export const ELSIE_HENDERSHOT: PlayerProfile = {
+  "slug": "elsie-hendershot",
+  "name": "Elsie Hendershot",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 58,
+  "wprPoints": "1,200.05",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "4.874",
+    "doubles": "5.478",
+    "note": {
+      "en": "DUPR ratings from the dupr.com junior rankings, read Dec 3, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng trẻ của dupr.com, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2026 MLP Draft pick",
+        "vi": "Lượt chọn tại MLP Draft 2026"
+      },
+      "value": {
+        "en": "No. 30 overall, St. Louis Shock",
+        "vi": "Lượt chọn số 30, St. Louis Shock"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Canada Ottawa 125",
+        "vi": "PPA Canada Ottawa 125"
+      },
+      "value": {
+        "en": "2 golds, 1 silver",
+        "vi": "2 huy chương vàng, 1 huy chương bạc"
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Thuận tay trái"
+  },
+  "residence": {
+    "en": "Mapleton, Utah",
+    "vi": "Mapleton, Utah"
+  },
+  "heroImage": "/images/players/elsie-hendershot-hero.webp",
+  "heroImage768": "/images/players/elsie-hendershot-hero-768.webp",
+  "heroAlt": {
+    "en": "Elsie Hendershot poses alone in a navy cap and navy polo shirt against a black background.",
+    "vi": "Elsie Hendershot tạo dáng một mình, đội mũ lưỡi trai màu xanh navy và mặc áo polo màu xanh navy, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Elsie Hendershot - Profile, Rankings, Titles and News",
+      "description": "Elsie Hendershot is a 13-year-old United States pro ranked No. 58 in the WPR, with DUPR junior ratings of 4.874 in singles and 5.478 in doubles."
+    },
+    "vi": {
+      "title": "Elsie Hendershot - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Elsie Hendershot là tay vợt chuyên nghiệp 13 tuổi của Hoa Kỳ, xếp hạng 58 WPR, với điểm DUPR trẻ 4.874 ở nội dung đơn và 5.478 ở nội dung đôi."
+    }
+  },
+  "bio": {
+    "en": [
+      "Elsie Hendershot is a 13-year-old professional pickleball player representing the United States and based in Mapleton, Utah. The left-handed player turned pro in 2025 and is ranked No. 58 in the Women's World Pickleball Rankings with 1,200.05 points. Her DUPR junior ratings are 4.874 in singles and 5.478 in doubles.",
+      "Hendershot came to pickleball from club soccer, which she played for two years before choosing pickleball because she loved drilling. She started playing about three and a half years before May 2026 and began drilling every day about two and a half years before that interview. A Christmas gift in 2023 sent her to her first Junior PPA events, where she took silver at the first and won singles gold at the second. She went on to become a two-time Junior PPA Finals champion and won her first Junior PPA Grand Slam title by beating the No. 1 and No. 2 seeds. She now trains with two two-hour drill sessions a day plus an hour of exercise, while staying in traditional school.",
+      "The St. Louis Shock picked Hendershot No. 30 overall for $28,000 in the 2026 MLP Draft, and she made her MLP debut at MLP Dallas. Her rights moved to the Chicago Slice in a trade finalized on June 24, 2026. At the PPA Canada Ottawa 125 in October 2026 she won women's doubles gold with Kelly Goodnow and mixed doubles gold with Andrew Caldarella, and took singles silver after losing the final to Goodnow. She plays the PaddleTek ESQ-C 12.7mm."
+    ],
+    "vi": [
+      "Elsie Hendershot là tay vợt pickleball chuyên nghiệp 13 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Mapleton, Utah. Cô thuận tay trái, chuyển sang thi đấu chuyên nghiệp vào năm 2025 và đang xếp hạng 58 trên bảng xếp hạng WPR nữ với 1.200,05 điểm. Điểm DUPR trẻ của cô là 4.874 ở nội dung đơn và 5.478 ở nội dung đôi.",
+      "Trước khi đến với pickleball, Hendershot chơi bóng đá trong đội trẻ khoảng hai năm rồi chọn pickleball vì cô yêu thích các buổi tập kỹ thuật. Cô bắt đầu chơi pickleball khoảng ba năm rưỡi trước tháng 5 năm 2026 và bắt đầu tập luyện nghiêm túc mỗi ngày khoảng hai năm rưỡi trước thời điểm đó. Món quà Giáng sinh năm 2023 đưa cô đến các giải Junior PPA đầu tiên, nơi cô giành huy chương bạc ở giải đầu tiên và huy chương vàng nội dung đơn ở giải thứ hai. Sau đó cô hai lần vô địch Junior PPA Finals và giành danh hiệu Grand Slam trẻ đầu tiên sau khi đánh bại cả hạt giống số 1 và số 2. Hiện cô tập hai buổi kỹ thuật mỗi buổi hai giờ mỗi ngày cộng thêm một giờ thể lực, đồng thời vẫn học tại trường phổ thông truyền thống.",
+      "St. Louis Shock chọn Hendershot ở lượt số 30 với giá 28.000 đô la tại MLP Draft 2026, và cô ra mắt MLP tại MLP Dallas. Quyền thi đấu của cô chuyển sang Chicago Slice trong một vụ trao đổi chốt ngày 24 tháng 6 năm 2026. Tại PPA Canada Ottawa 125 tháng 10 năm 2026, cô giành huy chương vàng đôi nữ cùng Kelly Goodnow và huy chương vàng đôi nam nữ cùng Andrew Caldarella, đồng thời giành huy chương bạc nội dung đơn sau khi thua Goodnow ở chung kết. Cô sử dụng vợt PaddleTek ESQ-C 12.7mm."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Canada Ottawa 125 Women's Singles",
+        "vi": "Đơn nữ PPA Canada Ottawa 125"
+      },
+      "detail": {
+        "en": "Won silver, losing the final to Kelly Goodnow.",
+        "vi": "Giành huy chương bạc, thua Kelly Goodnow ở chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Canada Ottawa 125 Women's Doubles",
+        "vi": "Đôi nữ PPA Canada Ottawa 125"
+      },
+      "detail": {
+        "en": "Won gold with Kelly Goodnow.",
+        "vi": "Giành huy chương vàng cùng Kelly Goodnow."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Canada Ottawa 125 Mixed Doubles",
+        "vi": "Đôi nam nữ PPA Canada Ottawa 125"
+      },
+      "detail": {
+        "en": "Won gold with Andrew Caldarella.",
+        "vi": "Giành huy chương vàng cùng Andrew Caldarella."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Elsie Hendershot represent?",
+        "a": "Elsie Hendershot represents the United States."
+      },
+      {
+        "q": "What are Elsie Hendershot's DUPR ratings?",
+        "a": "Her DUPR junior ratings are 4.874 in singles and 5.478 in doubles."
+      },
+      {
+        "q": "When did Elsie Hendershot turn pro?",
+        "a": "She turned pro in 2025."
+      },
+      {
+        "q": "Which MLP team drafted Elsie Hendershot?",
+        "a": "The St. Louis Shock drafted her No. 30 overall in the 2026 MLP Draft, and her rights later moved to the Chicago Slice."
+      },
+      {
+        "q": "What did Elsie Hendershot win at the PPA Canada Ottawa 125?",
+        "a": "She won women's doubles gold with Kelly Goodnow and mixed doubles gold with Andrew Caldarella, and took silver in singles."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Elsie Hendershot đại diện quốc gia nào?",
+        "a": "Elsie Hendershot đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Elsie Hendershot là bao nhiêu?",
+        "a": "Điểm DUPR trẻ của cô là 4.874 ở nội dung đơn và 5.478 ở nội dung đôi."
+      },
+      {
+        "q": "Elsie Hendershot chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2025."
+      },
+      {
+        "q": "Đội MLP nào đã chọn Elsie Hendershot?",
+        "a": "St. Louis Shock đã chọn cô ở lượt số 30 tại MLP Draft 2026, sau đó quyền thi đấu của cô chuyển sang Chicago Slice."
+      },
+      {
+        "q": "Elsie Hendershot đã giành gì tại PPA Canada Ottawa 125?",
+        "a": "Cô giành huy chương vàng đôi nữ cùng Kelly Goodnow và huy chương vàng đôi nam nữ cùng Andrew Caldarella, đồng thời giành huy chương bạc nội dung đơn."
+      }
+    ]
+  },
+  "newsSlugToken": "elsie-hendershot",
+  "newsTitleToken": "Elsie Hendershot"
+};
+export const VANSHIK_KAPADIA: PlayerProfile = {
+  "slug": "vanshik-kapadia",
+  "name": "Vanshik Kapadia",
+  "hasVi": true,
+  "country": {
+    "en": "India",
+    "vi": "Ấn Độ"
+  },
+  "countryCode": "in",
+  "tourLabel": "PPA Tour",
+  "dupr": {
+    "singles": "5.493",
+    "note": {
+      "en": "Singles 5.493, ranked No. 21 on the dupr.com Asia men's singles rankings, read Dec 3, 2026. No doubles rating listed on that table.",
+      "vi": "Đơn 5.493, hạng 21 trên bảng đơn nam châu Á của dupr.com, đọc ngày 3 tháng 12 năm 2026. Không có điểm đôi trên bảng này."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Asia 2025 medals",
+        "vi": "Huy chương PPA Tour Asia 2025"
+      },
+      "value": {
+        "en": "3 - 2 gold, 1 silver",
+        "vi": "3 - 2 vàng, 1 bạc"
+      },
+      "sub": {
+        "en": "Panas Malaysia Open, July 2025.",
+        "vi": "Panas Malaysia Open, tháng 7 năm 2025."
+      }
+    }
+  ],
+  "turnedPro": 2020,
+  "residence": {
+    "en": "Mumbai, India",
+    "vi": "Mumbai, Ấn Độ"
+  },
+  "meta": {
+    "en": {
+      "title": "Vanshik Kapadia - Profile, Rankings, Titles and News",
+      "description": "Vanshik Kapadia is an Indian pickleball player who won three medals at the first PPA Tour Asia event in Malaysia in 2025."
+    },
+    "vi": {
+      "title": "Vanshik Kapadia - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Vanshik Kapadia là tay vợt pickleball người Ấn Độ, giành ba huy chương tại giải PPA Tour Asia đầu tiên ở Malaysia năm 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Vanshik Kapadia is an Indian professional pickleball player from Mumbai who represents the All India Pickleball Association (AIPA). Introduced to pickleball in 2018, he turned professional in 2020 and is known on the Asian circuit as 'The Magician' for his anticipation and unconventional shot-making.",
+      "Kapadia made history at the inaugural PPA Tour Asia event, the Panas Malaysia Open in July 2025, winning three medals: men's doubles gold with Harsh Mehta, mixed doubles gold with Nicola Schoeman, and men's singles silver after losing the final to Trinh Linh Giang 12-10, 11-7. He was the first Indian to win three medals at a PPA Tour Asia tournament, and he and Mehta became the first No. 1 pair in the PPA Tour Asia men's doubles rankings.",
+      "In the World Pickleball League, Kapadia led Pune United to the final in the inaugural season and was retained by the team for Season 2. He has also won three titles at the Asian University Games and held the Asia No. 2 ranking in men's singles, men's doubles and mixed doubles. He plays on the PPA Tour Asia circuit, where his game is built around fast hands at the net and a willingness to attempt unconventional shots when matches are on the line."
+    ],
+    "vi": [
+      "Vanshik Kapadia là tay vợt pickleball chuyên nghiệp người Ấn Độ đến từ Mumbai, thi đấu cho Hiệp hội Pickleball Ấn Độ (AIPA). Anh biết đến pickleball năm 2018, chuyển sang thi đấu chuyên nghiệp năm 2020 và được biết đến trên đấu trường châu Á với biệt danh 'The Magician' nhờ khả năng phán đoán và những cú đánh táo bạo.",
+      "Kapadia đã làm nên lịch sử tại giải PPA Tour Asia đầu tiên, Panas Malaysia Open tháng 7 năm 2025, giành ba huy chương: vàng đôi nam cùng Harsh Mehta, vàng đôi nam nữ cùng Nicola Schoeman và bạc đơn nam sau khi thua Trinh Linh Giang 12-10, 11-7 trong trận chung kết. Anh là người Ấn Độ đầu tiên giành ba huy chương tại một giải PPA Tour Asia, và cặp Kapadia - Mehta trở thành cặp đôi số 1 đầu tiên trên bảng xếp hạng đôi nam PPA Tour Asia.",
+      "Tại World Pickleball League, Kapadia đã đưa Pune United vào chung kết mùa giải đầu tiên và được đội giữ lại cho Mùa 2. Anh cũng đã giành ba danh hiệu tại Asian University Games và từng giữ vị trí số 2 châu Á ở cả ba nội dung đơn nam, đôi nam và đôi nam nữ. Anh thi đấu tại hệ thống PPA Tour Asia, nơi lối chơi của anh dựa trên phản xạ nhanh ở lưới và sự sẵn sàng tung ra những cú đánh khác thường khi trận đấu bước vào thời khắc quyết định."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open - Men's Doubles Gold",
+        "vi": "Panas Malaysia Open - Vàng đôi nam"
+      },
+      "detail": {
+        "en": "Beat Zachary Grabovic and George Wall 11-3, 11-6 in the final with Harsh Mehta at 9Pickle, Selangor.",
+        "vi": "Cùng Harsh Mehta đánh bại Zachary Grabovic và George Wall 11-3, 11-6 trong trận chung kết tại 9Pickle, Selangor."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open - Mixed Doubles Gold",
+        "vi": "Panas Malaysia Open - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Beat Zachary Grabovic and Kaitlynn Hart 11-3, 11-4 in the final with Nicola Schoeman.",
+        "vi": "Cùng Nicola Schoeman đánh bại Zachary Grabovic và Kaitlynn Hart 11-3, 11-4 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open - Men's Singles Silver",
+        "vi": "Panas Malaysia Open - Bạc đơn nam"
+      },
+      "detail": {
+        "en": "Lost the final to Trinh Linh Giang 12-10, 11-7.",
+        "vi": "Thua Trinh Linh Giang 12-10, 11-7 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Asia Men's Doubles No. 1",
+        "vi": "Số 1 đôi nam PPA Tour Asia"
+      },
+      "detail": {
+        "en": "First No. 1 pair in the PPA Tour Asia men's doubles rankings with Harsh Mehta after the Panas Malaysia Open; also No. 2 in men's singles with 800 points.",
+        "vi": "Cặp đôi số 1 đầu tiên trên bảng xếp hạng đôi nam PPA Tour Asia cùng Harsh Mehta sau Panas Malaysia Open; đồng thời đứng số 2 đơn nam với 800 điểm."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What country does Vanshik Kapadia represent?",
+        "a": "He represents India. He is based in Mumbai and plays for the All India Pickleball Association (AIPA)."
+      },
+      {
+        "q": "What was Kapadia's biggest result?",
+        "a": "At the inaugural PPA Tour Asia event, the Panas Malaysia Open in July 2025, he won three medals: men's doubles gold with Harsh Mehta, mixed doubles gold with Nicola Schoeman, and men's singles silver."
+      },
+      {
+        "q": "Who are Kapadia's main doubles partners?",
+        "a": "Harsh Mehta in men's doubles, with whom he became the first No. 1 pair in the PPA Tour Asia men's doubles rankings, and Nicola Schoeman in mixed doubles."
+      },
+      {
+        "q": "When did Kapadia start playing pickleball and turn pro?",
+        "a": "He was introduced to pickleball in 2018 and turned professional in 2020."
+      },
+      {
+        "q": "What are Kapadia's DUPR ratings?",
+        "a": "His DUPR singles rating is 5.493, ranked No. 21 on the dupr.com Asia men's singles rankings as read on December 3, 2026. He has no doubles rating listed on that table."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Vanshik Kapadia đại diện cho quốc gia nào?",
+        "a": "Anh đại diện cho Ấn Độ. Anh sinh sống tại Mumbai và thi đấu cho Hiệp hội Pickleball Ấn Độ (AIPA)."
+      },
+      {
+        "q": "Thành tích lớn nhất của Kapadia là gì?",
+        "a": "Tại giải PPA Tour Asia đầu tiên, Panas Malaysia Open tháng 7 năm 2025, anh giành ba huy chương: vàng đôi nam cùng Harsh Mehta, vàng đôi nam nữ cùng Nicola Schoeman và bạc đơn nam."
+      },
+      {
+        "q": "Đối tác đánh đôi chính của Kapadia là ai?",
+        "a": "Harsh Mehta ở nội dung đôi nam, cặp đôi cùng anh trở thành cặp số 1 đầu tiên trên bảng xếp hạng đôi nam PPA Tour Asia, và Nicola Schoeman ở nội dung đôi nam nữ."
+      },
+      {
+        "q": "Kapadia bắt đầu chơi pickleball và chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh biết đến pickleball năm 2018 và chuyển sang thi đấu chuyên nghiệp năm 2020."
+      },
+      {
+        "q": "Điểm DUPR của Kapadia là bao nhiêu?",
+        "a": "Điểm đơn của anh là 5.493, xếp hạng 21 trên bảng đơn nam châu Á của dupr.com theo kết quả đọc ngày 3 tháng 12 năm 2026. Anh không có điểm đôi trên bảng này."
+      }
+    ]
+  },
+  "newsSlugToken": "vanshik-kapadia",
+  "newsTitleToken": "Vanshik Kapadia"
+};
+export const NICOLA_SCHOEMAN: PlayerProfile = {
+  "slug": "nicola-schoeman",
+  "name": "Nicola Schoeman",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour / APP Tour",
+  "dupr": {
+    "note": {
+      "en": "Not listed on the dupr.com public Top Rankings board, read Dec 3, 2026.",
+      "vi": "Không có tên trên bảng xếp hạng công khai dupr.com, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Panas Malaysia Open 2025 medals",
+        "vi": "Huy chương Panas Malaysia Open 2025"
+      },
+      "value": {
+        "en": "2 - 1 gold, 1 silver",
+        "vi": "2 - 1 vàng, 1 bạc"
+      },
+      "sub": {
+        "en": "Panas Malaysia Open, July 2025.",
+        "vi": "Panas Malaysia Open, tháng 7 năm 2025."
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Nicola Schoeman - Profile, Ranking and Titles",
+      "description": "Nicola Schoeman is an Australian pickleball player who won mixed doubles gold at the first PPA Tour Asia event and the 2026 NPL Championship with The Opals."
+    },
+    "vi": {
+      "title": "Nicola Schoeman - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Nicola Schoeman là tay vợt pickleball người Úc, vô địch đôi nam nữ tại giải PPA Tour Asia đầu tiên và vô địch NPL 2026 cùng The Opals."
+    }
+  },
+  "bio": {
+    "en": [
+      "Nicola Schoeman is an Australian professional pickleball player from Queensland. She is the DUPR world No. 1 ranked junior women's doubles player, and she signed with the APP Tour in 2026 after breaking through on the PPA Tour Asia circuit in 2025.",
+      "Schoeman won mixed doubles gold with Vanshik Kapadia and women's singles silver at the inaugural PPA Tour Asia event, the Panas Malaysia Open in July 2025, losing the singles final to Yufei Long 3-11, 12-10, 11-5. She also won women's doubles silver at the Sansan Fukuoka Open with Danni-Elle Townsend, losing the final to Ting Chieh Wei and Yufei Long 6-11, 11-6, 11-4.",
+      "In 2026, Schoeman won the NPL Championship with The Opals in Australia and was named Finals MVP, receiving the Golden Pickle. She also won her first APP Tour gold medal in mixed doubles in Detroit with Richard Livornese Jr., and represented Australia at the Pickleball World Cup, winning women's doubles gold with Selina Turulja."
+    ],
+    "vi": [
+      "Nicola Schoeman là tay vợt pickleball chuyên nghiệp người Úc đến từ Queensland. Cô là tay vợt trẻ nữ số 1 thế giới ở nội dung đôi nữ trên bảng xếp hạng DUPR, và đã ký hợp đồng với APP Tour năm 2026 sau khi bứt phá tại hệ thống PPA Tour Asia năm 2025.",
+      "Schoeman giành vàng đôi nam nữ cùng Vanshik Kapadia và bạc đơn nữ tại giải PPA Tour Asia đầu tiên, Panas Malaysia Open tháng 7 năm 2025, để thua Yufei Long 3-11, 12-10, 11-5 trong trận chung kết đơn nữ. Cô cũng giành bạc đôi nữ tại Sansan Fukuoka Open cùng Danni-Elle Townsend sau khi thua Ting Chieh Wei và Yufei Long 6-11, 11-6, 11-4 trong trận chung kết.",
+      "Năm 2026, Schoeman cùng The Opals vô địch NPL tại Úc và được bầu là MVP trận chung kết, nhận giải Golden Pickle. Cô cũng giành huy chương vàng APP Tour đầu tiên trong sự nghiệp ở nội dung đôi nam nữ tại Detroit cùng Richard Livornese Jr., và đại diện cho Úc tại Pickleball World Cup, giành vàng đôi nữ cùng Selina Turulja."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "NPL Championship - Winner with The Opals",
+        "vi": "NPL Championship - Vô địch cùng The Opals"
+      },
+      "detail": {
+        "en": "Won the 2026 NPL Championship with The Opals and was named Pro Tour Finals MVP, receiving the $5,000 Golden Pickle.",
+        "vi": "Cùng The Opals vô địch NPL 2026 và được bầu là MVP trận chung kết, nhận giải Golden Pickle trị giá 5.000 đô la."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "APP Detroit - Mixed Doubles Gold",
+        "vi": "APP Detroit - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Beat top seeds Megan Fudge and Aidan Schenk 12-10, 11-3 in the final with Richard Livornese Jr. for her first career APP Tour gold medal.",
+        "vi": "Cùng Richard Livornese Jr. đánh bại cặp hạt giống số 1 Megan Fudge và Aidan Schenk 12-10, 11-3 trong trận chung kết, giành huy chương vàng APP Tour đầu tiên trong sự nghiệp."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "APP Chicago - Women's Doubles Bronze",
+        "vi": "APP Chicago - Đồng đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles bronze with Selina Turulja, the pair's first APP medals.",
+        "vi": "Cùng Selina Turulja giành đồng đôi nữ, huy chương APP đầu tiên của cả hai."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Pickleball World Cup - Women's Doubles Gold",
+        "vi": "Pickleball World Cup - Vàng đôi nữ"
+      },
+      "detail": {
+        "en": "Represented Australia and won women's doubles gold with Selina Turulja.",
+        "vi": "Đại diện cho Úc và giành vàng đôi nữ cùng Selina Turulja."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open - Mixed Doubles Gold",
+        "vi": "Panas Malaysia Open - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Beat Zachary Grabovic and Kaitlynn Hart 11-3, 11-4 in the final with Vanshik Kapadia.",
+        "vi": "Cùng Vanshik Kapadia đánh bại Zachary Grabovic và Kaitlynn Hart 11-3, 11-4 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open - Women's Singles Silver",
+        "vi": "Panas Malaysia Open - Bạc đơn nữ"
+      },
+      "detail": {
+        "en": "Lost the final to Yufei Long 3-11, 12-10, 11-5 after winning the first game 11-3.",
+        "vi": "Thua Yufei Long 3-11, 12-10, 11-5 trong trận chung kết sau khi thắng ván đầu 11-3."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Sansan Fukuoka Open - Women's Doubles Silver",
+        "vi": "Sansan Fukuoka Open - Bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Lost the women's doubles final to Ting Chieh Wei and Yufei Long 6-11, 11-6, 11-4 with Danni-Elle Townsend.",
+        "vi": "Thua Ting Chieh Wei và Yufei Long 6-11, 11-6, 11-4 trong trận chung kết đôi nữ cùng Danni-Elle Townsend."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "What country does Nicola Schoeman represent?",
+        "a": "She represents Australia. She is from Queensland and has played for Australia at the Pickleball World Cup."
+      },
+      {
+        "q": "What was Schoeman's breakthrough result?",
+        "a": "At the inaugural PPA Tour Asia event, the Panas Malaysia Open in July 2025, she won mixed doubles gold with Vanshik Kapadia and women's singles silver, losing the final to Yufei Long."
+      },
+      {
+        "q": "What did Schoeman win in 2026?",
+        "a": "She won the NPL Championship with The Opals and was named Finals MVP, receiving the Golden Pickle. She also won her first APP Tour gold medal in mixed doubles in Detroit with Richard Livornese Jr."
+      },
+      {
+        "q": "Who are Schoeman's main partners?",
+        "a": "Vanshik Kapadia in mixed doubles on the PPA Tour Asia circuit, Selina Turulja in women's doubles on the APP Tour and at the Pickleball World Cup, and Richard Livornese Jr. in mixed doubles in Detroit."
+      },
+      {
+        "q": "What are Schoeman's DUPR ratings?",
+        "a": "Schoeman does not appear on the dupr.com public Top Rankings board as read on December 3, 2026, so no DUPR singles or doubles rating is listed here."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Nicola Schoeman đại diện cho quốc gia nào?",
+        "a": "Cô đại diện cho Úc. Cô đến từ Queensland và từng khoác áo Úc tại Pickleball World Cup."
+      },
+      {
+        "q": "Thành tích đột phá của Schoeman là gì?",
+        "a": "Tại giải PPA Tour Asia đầu tiên, Panas Malaysia Open tháng 7 năm 2025, cô giành vàng đôi nam nữ cùng Vanshik Kapadia và bạc đơn nữ sau khi thua Yufei Long trong trận chung kết."
+      },
+      {
+        "q": "Schoeman đã giành được những gì trong năm 2026?",
+        "a": "Cô cùng The Opals vô địch NPL và được bầu là MVP trận chung kết, nhận giải Golden Pickle. Cô cũng giành huy chương vàng APP Tour đầu tiên ở nội dung đôi nam nữ tại Detroit cùng Richard Livornese Jr."
+      },
+      {
+        "q": "Đối tác thi đấu chính của Schoeman là ai?",
+        "a": "Vanshik Kapadia ở nội dung đôi nam nữ tại PPA Tour Asia, Selina Turulja ở nội dung đôi nữ tại APP Tour và Pickleball World Cup, và Richard Livornese Jr. ở nội dung đôi nam nữ tại Detroit."
+      },
+      {
+        "q": "Điểm DUPR của Schoeman là bao nhiêu?",
+        "a": "Schoeman không có tên trên bảng xếp hạng công khai dupr.com theo kết quả đọc ngày 3 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR đơn hay đôi của cô."
+      }
+    ]
+  },
+  "newsSlugToken": "nicola-schoeman",
+  "newsTitleToken": "Nicola Schoeman"
+};
+export const JAY_DEVILLIERS: PlayerProfile = {
+  "slug": "jay-devilliers",
+  "name": "Jay Devilliers",
+  "hasVi": true,
+  "country": {
+    "en": "France",
+    "vi": "Pháp"
+  },
+  "countryCode": "fr",
+  "tourLabel": "PPA Tour",
+  "dupr": {
+    "singles": "5.971",
+    "doubles": "6.483",
+    "note": {
+      "en": "DUPR ratings from the dupr.com continental rankings (Europe), read Dec 3, 2026. The page notes it was updated Oct 28, 2026.",
+      "vi": "DUPR lấy từ bảng xếp hạng châu lục của dupr.com (châu Âu), đọc ngày 3 tháng 12 năm 2026. Trang ghi cập nhật ngày 28 tháng 10 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "APP Tour titles",
+        "vi": "Danh hiệu APP Tour"
+      },
+      "value": {
+        "en": "19",
+        "vi": "19"
+      }
+    }
+  ],
+  "turnedPro": 2020,
+  "heightCm": 191,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Naples, Florida",
+    "vi": "Naples, Florida"
+  },
+  "born": {
+    "en": "December 18, 1994, Rosny-sous-Bois, France",
+    "vi": "18 tháng 12 năm 1994, Rosny-sous-Bois, Pháp"
+  },
+  "birthDateISO": "1994-12-18",
+  "tripleCrowns": 1,
+  "meta": {
+    "en": {
+      "title": "Jay Devilliers - Profile, Rankings, Titles and News",
+      "description": "French pro Jay Devilliers, based in Naples, Florida, is a former APP No. 1, a PPA mixed doubles champion at the 2026 US Open, and the leader of France's first Pickleball World Cup team."
+    },
+    "vi": {
+      "title": "Jay Devilliers - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Tay vợt chuyên nghiệp người Pháp Jay Devilliers, sống tại Naples, Florida, từng đứng số 1 APP, vô địch đôi nam nữ PPA tại US Open 2026 và dẫn dắt đội tuyển Pháp đầu tiên tại Pickleball World Cup."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jocelyn 'Jay' Devilliers, born December 18, 1994 in Rosny-sous-Bois, France, is a French professional pickleball player known as 'the Flying Frenchman'. A former NCAA Division I tennis player at Wichita State University, he played his first professional pickleball event in 2019 and turned pro full time in 2020. The 191 cm right-hander represents France, with DUPR ratings of 5.971 in singles (No. 7 in Europe) and 6.483 in doubles (No. 3 in Europe) from the dupr.com continental rankings, read Dec 3, 2026.",
+      "Devilliers was ranked No. 1 on the APP Tour in 2021 and has won 19 APP Tour titles, including an APP Triple Crown, one of only five men to do so. On the PPA Tour his career-high rankings are No. 2 in men's singles and mixed doubles. His PPA titles are the 2021 Championships in mixed doubles with Jessie Irvine and the 2022 Selkirk Labs Showdown in men's doubles with Ben Johns. In 2026 he won the mixed doubles title at the US Open Pickleball Championships with Anna Leigh Waters, and the mixed doubles title at the APP Arizona Open with Domenika Turkovic.",
+      "Devilliers plays for the Atlanta Bouncers in Major League Pickleball, who acquired him in January 2026. In 2026 he led France's first national pickleball team at the Pickleball World Cup in Da Nang, Vietnam. The same year he became director of The Academy at the USOP National Pickleball Center in Naples, Florida, where he now lives after more than a decade in Wichita, Kansas."
+    ],
+    "vi": [
+      "Jocelyn 'Jay' Devilliers, sinh ngày 18 tháng 12 năm 1994 tại Rosny-sous-Bois, Pháp, là tay vợt pickleball chuyên nghiệp người Pháp với biệt danh 'the Flying Frenchman'. Từng là tay vợt tennis NCAA Division I tại Đại học Wichita State, anh dự giải pickleball chuyên nghiệp đầu tiên năm 2019 và chuyển sang thi đấu chuyên nghiệp toàn thời gian năm 2020. Tay vợt thuận tay phải cao 191 cm này đại diện cho Pháp, với DUPR 5.971 ở nội dung đơn (hạng 7 châu Âu) và 6.483 ở nội dung đôi (hạng 3 châu Âu) theo bảng xếp hạng châu lục của dupr.com, đọc ngày 3 tháng 12 năm 2026.",
+      "Devilliers từng đứng số 1 APP Tour năm 2021 và đã giành 19 danh hiệu APP Tour, trong đó có một APP Triple Crown, một trong chỉ năm nam vận động viên làm được điều này. Trên PPA Tour, thứ hạng cao nhất trong sự nghiệp của anh là số 2 ở nội dung đơn nam và đôi nam nữ. Các danh hiệu PPA của anh gồm chức vô địch đôi nam nữ tại PPA Championships 2021 cùng Jessie Irvine và chức vô địch đôi nam tại Selkirk Labs Showdown 2022 cùng Ben Johns. Năm 2026, anh vô địch đôi nam nữ tại US Open Pickleball Championships cùng Anna Leigh Waters và vô địch đôi nam nữ tại APP Arizona Open cùng Domenika Turkovic.",
+      "Devilliers thi đấu cho Atlanta Bouncers tại Major League Pickleball, đội đã chiêu mộ anh vào tháng 1 năm 2026. Năm 2026, anh dẫn dắt đội tuyển pickleball quốc gia đầu tiên của Pháp tại Pickleball World Cup ở Đà Nẵng, Việt Nam. Cùng năm, anh trở thành giám đốc The Academy tại Trung tâm Pickleball Quốc gia USOP ở Naples, Florida, nơi anh hiện sinh sống sau hơn một thập kỷ ở Wichita, Kansas."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2021,
+      "title": {
+        "en": "PPA Championships mixed doubles",
+        "vi": "Vô địch đôi nam nữ PPA Championships"
+      },
+      "detail": {
+        "en": "Won the mixed doubles title with Jessie Irvine in Las Vegas.",
+        "vi": "Vô địch đôi nam nữ cùng Jessie Irvine tại Las Vegas."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "Selkirk Labs Showdown men's doubles",
+        "vi": "Vô địch đôi nam Selkirk Labs Showdown"
+      },
+      "detail": {
+        "en": "Won the men's doubles title with Ben Johns.",
+        "vi": "Vô địch đôi nam cùng Ben Johns."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Monsoon Pickleball Championship 2.0 men's doubles",
+        "vi": "Vô địch đôi nam Monsoon Pickleball Championship 2.0"
+      },
+      "detail": {
+        "en": "Won the men's doubles title with Quang Duong in Mumbai.",
+        "vi": "Vô địch đôi nam cùng Quang Duong tại Mumbai."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "US Open mixed doubles",
+        "vi": "Vô địch đôi nam nữ US Open"
+      },
+      "detail": {
+        "en": "Won the mixed doubles title with Anna Leigh Waters in Naples on April 18, beating Casey Diamond and Sofia Sewing 10-12, 11-2, 11-9.",
+        "vi": "Vô địch đôi nam nữ cùng Anna Leigh Waters tại Naples ngày 18 tháng 4, thắng Casey Diamond và Sofia Sewing 10-12, 11-2, 11-9."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "APP Arizona Open mixed doubles",
+        "vi": "Vô địch đôi nam nữ APP Arizona Open"
+      },
+      "detail": {
+        "en": "Won the mixed doubles title with Domenika Turkovic in Mesa in November.",
+        "vi": "Vô địch đôi nam nữ cùng Domenika Turkovic tại Mesa vào tháng 11."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Jay Devilliers represent?",
+        "a": "He represents France."
+      },
+      {
+        "q": "What are his DUPR ratings?",
+        "a": "His singles DUPR is 5.971 (No. 7 in Europe) and his doubles DUPR is 6.483 (No. 3 in Europe), from the dupr.com continental rankings read Dec 3, 2026."
+      },
+      {
+        "q": "What is his highest PPA ranking?",
+        "a": "His career-high PPA rankings are No. 2 in men's singles and mixed doubles."
+      },
+      {
+        "q": "How many APP titles has he won?",
+        "a": "He has won 19 APP Tour titles, including an APP Triple Crown."
+      },
+      {
+        "q": "Which MLP team does he play for?",
+        "a": "He plays for the Atlanta Bouncers in Major League Pickleball."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jay Devilliers đại diện cho quốc gia nào?",
+        "a": "Anh đại diện cho Pháp."
+      },
+      {
+        "q": "DUPR của anh là bao nhiêu?",
+        "a": "DUPR đơn của anh là 5.971 (hạng 7 châu Âu) và DUPR đôi là 6.483 (hạng 3 châu Âu), theo bảng xếp hạng châu lục của dupr.com đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng PPA cao nhất của anh là gì?",
+        "a": "Thứ hạng PPA cao nhất trong sự nghiệp của anh là số 2 ở nội dung đơn nam và đôi nam nữ."
+      },
+      {
+        "q": "Anh đã giành bao nhiêu danh hiệu APP?",
+        "a": "Anh đã giành 19 danh hiệu APP Tour, trong đó có một APP Triple Crown."
+      },
+      {
+        "q": "Anh thi đấu cho đội MLP nào?",
+        "a": "Anh thi đấu cho Atlanta Bouncers tại Major League Pickleball."
+      }
+    ]
+  },
+  "newsSlugToken": "jay-devilliers",
+  "newsTitleToken": "Jay Devilliers"
+};
+export const MEGAN_FUDGE: PlayerProfile = {
+  "slug": "megan-fudge",
+  "name": "Megan Fudge",
+  "hasVi": true,
+  "country": {
+    "en": "United Kingdom",
+    "vi": "Vương quốc Anh"
+  },
+  "countryCode": "gb",
+  "tourLabel": "APP Tour",
+  "dupr": {
+    "doubles": "5.967",
+    "note": {
+      "en": "Doubles DUPR from the dupr.com continental rankings (Europe), read Dec 3, 2026. The page notes it was updated Oct 28, 2026. No singles DUPR appears on the public Europe women's singles board.",
+      "vi": "DUPR đôi lấy từ bảng xếp hạng châu lục của dupr.com (châu Âu), đọc ngày 3 tháng 12 năm 2026. Trang ghi cập nhật ngày 28 tháng 10 năm 2026. Không có DUPR đơn trên bảng công khai đơn nữ châu Âu."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "APP career medals",
+        "vi": "Huy chương APP trong sự nghiệp"
+      },
+      "value": {
+        "en": "96",
+        "vi": "96"
+      },
+      "sub": {
+        "en": "All-time APP medals leader, as of Nov 2026",
+        "vi": "Dẫn đầu mọi thời đại về huy chương APP, tính đến tháng 11 năm 2026"
+      }
+    }
+  ],
+  "turnedPro": 2021,
+  "residence": {
+    "en": "Travels full-time in an RV (formerly based in Florida)",
+    "vi": "Di chuyển toàn thời gian bằng xe RV (trước đây sống tại Florida)"
+  },
+  "born": {
+    "en": "Dusseldorf, Germany",
+    "vi": "Dusseldorf, Đức"
+  },
+  "meta": {
+    "en": {
+      "title": "Megan Fudge - Profile, Rankings, Titles and News",
+      "description": "English pro Megan Fudge is the APP Tour's all-time career medals leader with 96 medals and the joint record holder for women's pro gold medals."
+    },
+    "vi": {
+      "title": "Megan Fudge - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Tay vợt chuyên nghiệp người Anh Megan Fudge là người dẫn đầu mọi thời đại về huy chương APP với 96 huy chương và đồng giữ kỷ lục vàng của nữ ở APP."
+    }
+  },
+  "bio": {
+    "en": [
+      "Megan Fudge is an English professional pickleball player who competes mainly on the APP Tour, where she is the all-time career medals leader with 96 medals. Born in Dusseldorf, Germany, to an English mother and a New Zealand-born tennis coach father, she moved to England at 15 to attend Millfield School in Somerset, then played tennis at the University of Illinois, earning All Big Ten selection in all four years, four team MVP awards and the 2010 NCAA Regional Sportsmanship award. Her doubles DUPR is 5.967, No. 4 in Europe, from the dupr.com continental rankings read Dec 3, 2026; no singles DUPR appears on the public Europe women's singles board.",
+      "Fudge turned pro in pickleball in 2021 after taking up the sport during the COVID-19 pandemic with her husband, former ATP professional Ryler DeHeart. She became APP No. 1 in women's singles and doubles at the start of 2025, won mixed doubles gold at the 2024 English Open with Jack Munro and two golds at the 2024 Monsoon Pickleball Championship 2.0 in Mumbai (women's doubles with Naimi Mehta and mixed doubles with Armaan Bhatia), and took silver at the US Open in 2023 and 2024. In 2025 she became the APP Tour's all-time career medals leader at the Vlasic Classic in Cincinnati, winning her 69th and 70th medals. At the 2026 APP Dillons Overland Park Open she won the women's doubles title with Katerina Stewart 11-2, 11-0, her 33rd career gold, tying Simone Jardim's record for the most women's pro gold medals in APP history.",
+      "Fudge played for Team England at the 2026 Pickleball World Cup in Da Nang, Vietnam. She and DeHeart, with their children Lily and JR, sold their Florida home and now travel full time in an RV, home-schooling the children on the road. She plays an aggressive baseline game with precise net play."
+    ],
+    "vi": [
+      "Megan Fudge là tay vợt pickleball chuyên nghiệp người Anh, thi đấu chủ yếu tại APP Tour, nơi cô là người dẫn đầu mọi thời đại về huy chương trong sự nghiệp với 96 huy chương. Sinh tại Dusseldorf, Đức, với mẹ là người Anh và cha là huấn luyện viên tennis sinh tại New Zealand, cô chuyển sang Anh năm 15 tuổi để học tại Trường Millfield ở Somerset, rồi chơi tennis tại Đại học Illinois, giành danh hiệu All Big Ten cả bốn năm, bốn lần là cầu thủ xuất sắc nhất đội và giải NCAA Regional Sportsmanship năm 2010. DUPR đôi của cô là 5.967, hạng 4 châu Âu, theo bảng xếp hạng châu lục của dupr.com đọc ngày 3 tháng 12 năm 2026; không có DUPR đơn trên bảng công khai đơn nữ châu Âu.",
+      "Fudge chuyển sang thi đấu pickleball chuyên nghiệp năm 2021 sau khi bắt đầu chơi môn này trong đại dịch COVID-19 cùng chồng, cựu tay vợt ATP Ryler DeHeart. Cô vươn lên số 1 APP ở nội dung đơn nữ và đôi nữ vào đầu năm 2025, vô địch đôi nam nữ tại English Open 2024 cùng Jack Munro và giành hai huy chương vàng tại Monsoon Pickleball Championship 2.0 năm 2024 ở Mumbai (đôi nữ cùng Naimi Mehta và đôi nam nữ cùng Armaan Bhatia), đồng thời giành huy chương bạc tại US Open năm 2023 và 2024. Năm 2025, cô trở thành người dẫn đầu mọi thời đại về huy chương trong sự nghiệp của APP Tour tại giải Vlasic Classic ở Cincinnati, giành huy chương thứ 69 và 70. Tại APP Dillons Overland Park Open 2026, cô vô địch đôi nữ cùng Katerina Stewart với tỷ số 11-2, 11-0, huy chương vàng thứ 33 trong sự nghiệp, cân bằng kỷ lục của Simone Jardim về số huy chương vàng của nữ ở APP.",
+      "Fudge thi đấu cho đội tuyển Anh tại Pickleball World Cup 2026 ở Đà Nẵng, Việt Nam. Cô và DeHeart cùng hai con Lily và JR đã bán nhà ở Florida và hiện di chuyển toàn thời gian bằng xe RV, cho các con học tại nhà trên đường đi. Cô chơi lối đánh cuối sân tấn công với những cú đánh lưới chính xác."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "US Open silver medal",
+        "vi": "Huy chương bạc US Open"
+      },
+      "detail": {
+        "en": "Silver medal at the US Open Pickleball Championships.",
+        "vi": "Huy chương bạc tại US Open Pickleball Championships."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "US Open silver medal",
+        "vi": "Huy chương bạc US Open"
+      },
+      "detail": {
+        "en": "Silver medal at the US Open Pickleball Championships.",
+        "vi": "Huy chương bạc tại US Open Pickleball Championships."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "English Open mixed doubles",
+        "vi": "Vô địch đôi nam nữ English Open"
+      },
+      "detail": {
+        "en": "Won the mixed doubles title with Jack Munro in Telford, beating Erik Lange and Allison Harris 11-5, 11-8.",
+        "vi": "Vô địch đôi nam nữ cùng Jack Munro tại Telford, thắng Erik Lange và Allison Harris 11-5, 11-8."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Monsoon Pickleball Championship 2.0 women's doubles",
+        "vi": "Vô địch đôi nữ Monsoon Pickleball Championship 2.0"
+      },
+      "detail": {
+        "en": "Won the pro women's doubles title with Naimi Mehta in Mumbai.",
+        "vi": "Vô địch đôi nữ chuyên nghiệp cùng Naimi Mehta tại Mumbai."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Monsoon Pickleball Championship 2.0 mixed doubles",
+        "vi": "Vô địch đôi nam nữ Monsoon Pickleball Championship 2.0"
+      },
+      "detail": {
+        "en": "Won the pro mixed doubles title with Armaan Bhatia in Mumbai.",
+        "vi": "Vô địch đôi nam nữ chuyên nghiệp cùng Armaan Bhatia tại Mumbai."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "APP all-time career medals leader",
+        "vi": "Người dẫn đầu mọi thời đại về huy chương APP"
+      },
+      "detail": {
+        "en": "Became the APP Tour's all-time career medals leader at the Vlasic Classic in Cincinnati, winning her 69th and 70th medals.",
+        "vi": "Trở thành người dẫn đầu mọi thời đại về huy chương trong sự nghiệp của APP Tour tại giải Vlasic Classic ở Cincinnati, giành huy chương thứ 69 và 70."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "APP Dillons Overland Park Open women's doubles",
+        "vi": "Vô địch đôi nữ APP Dillons Overland Park Open"
+      },
+      "detail": {
+        "en": "Won the women's doubles title with Katerina Stewart, 11-2, 11-0; her 33rd career gold, tying Simone Jardim's record for the most women's pro gold medals in APP history.",
+        "vi": "Vô địch đôi nữ cùng Katerina Stewart, 11-2, 11-0; huy chương vàng thứ 33 trong sự nghiệp, cân bằng kỷ lục của Simone Jardim về số huy chương vàng của nữ ở APP."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Megan Fudge represent?",
+        "a": "She represents the United Kingdom and plays for Team England."
+      },
+      {
+        "q": "What is her doubles DUPR?",
+        "a": "Her doubles DUPR is 5.967, No. 4 in Europe, from the dupr.com continental rankings read Dec 3, 2026."
+      },
+      {
+        "q": "How many APP medals has she won?",
+        "a": "She has won 96 career APP medals, the all-time APP record as of Nov 2026, including 33 career golds, tied with Simone Jardim for the women's record."
+      },
+      {
+        "q": "What was her biggest result in 2026?",
+        "a": "She won the women's doubles title at the APP Dillons Overland Park Open with Katerina Stewart, 11-2, 11-0."
+      },
+      {
+        "q": "Where does she live?",
+        "a": "She travels full time in an RV with her husband Ryler DeHeart and their two children, after selling their home in Florida."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Megan Fudge đại diện cho quốc gia nào?",
+        "a": "Cô đại diện cho Vương quốc Anh và thi đấu cho đội tuyển Anh."
+      },
+      {
+        "q": "DUPR đôi của cô là bao nhiêu?",
+        "a": "DUPR đôi của cô là 5.967, hạng 4 châu Âu, theo bảng xếp hạng châu lục của dupr.com đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Cô đã giành bao nhiêu huy chương APP?",
+        "a": "Cô đã giành 96 huy chương APP trong sự nghiệp, kỷ lục mọi thời đại của APP tính đến tháng 11 năm 2026, trong đó có 33 huy chương vàng, ngang kỷ lục của Simone Jardim ở nội dung nữ."
+      },
+      {
+        "q": "Kết quả lớn nhất của cô trong năm 2026 là gì?",
+        "a": "Cô vô địch đôi nữ tại APP Dillons Overland Park Open cùng Katerina Stewart, 11-2, 11-0."
+      },
+      {
+        "q": "Cô sống ở đâu?",
+        "a": "Cô di chuyển toàn thời gian bằng xe RV cùng chồng Ryler DeHeart và hai con, sau khi bán nhà ở Florida."
+      }
+    ]
+  },
+  "newsSlugToken": "megan-fudge",
+  "newsTitleToken": "Megan Fudge"
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -21076,6 +22650,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "lina-padegimaite", name: "Lina Padegimaite", countryCode: "lt", status: "live", hasVi: true },
   { slug: "carlota-trevino", name: "Carlota Trevino", countryCode: "mx", status: "live", hasVi: true },
   { slug: "rafa-hewett", name: "Rafa Hewett", countryCode: "us", status: "live", hasVi: true },
+  { slug: "angie-walker", name: "Angie Walker", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "hannah-blatt", name: "Hannah Blatt", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "james-delgado", name: "James Delgado", countryCode: "us", status: "live", hasVi: true },
+  { slug: "elliott-schupp", name: "Elliott Schupp", countryCode: "us", status: "live", hasVi: true },
+  { slug: "clayton-powell", name: "Clayton Powell", countryCode: "us", status: "live", hasVi: true },
+  { slug: "elsie-hendershot", name: "Elsie Hendershot", countryCode: "us", status: "live", hasVi: true },
+  { slug: "vanshik-kapadia", name: "Vanshik Kapadia", countryCode: "in", status: "live", hasVi: true },
+  { slug: "nicola-schoeman", name: "Nicola Schoeman", countryCode: "au", status: "live", hasVi: true },
+  { slug: "jay-devilliers", name: "Jay Devilliers", countryCode: "fr", status: "live", hasVi: true },
+  { slug: "megan-fudge", name: "Megan Fudge", countryCode: "gb", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -21207,6 +22791,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [LINA_PADEGIMAITE.slug]: LINA_PADEGIMAITE,
   [CARLOTA_TREVINO.slug]: CARLOTA_TREVINO,
   [RAFA_HEWETT.slug]: RAFA_HEWETT,
+  [ANGIE_WALKER.slug]: ANGIE_WALKER,
+  [HANNAH_BLATT.slug]: HANNAH_BLATT,
+  [JAMES_DELGADO.slug]: JAMES_DELGADO,
+  [ELLIOTT_SCHUPP.slug]: ELLIOTT_SCHUPP,
+  [CLAYTON_POWELL.slug]: CLAYTON_POWELL,
+  [ELSIE_HENDERSHOT.slug]: ELSIE_HENDERSHOT,
+  [VANSHIK_KAPADIA.slug]: VANSHIK_KAPADIA,
+  [NICOLA_SCHOEMAN.slug]: NICOLA_SCHOEMAN,
+  [JAY_DEVILLIERS.slug]: JAY_DEVILLIERS,
+  [MEGAN_FUDGE.slug]: MEGAN_FUDGE,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
@@ -21454,5 +23048,6 @@ export const PLAYERS_HUB_COPY = {
     lt: { en: "Lithuania", vi: "Litva" },
     mx: { en: "Mexico", vi: "Mexico" },
     ly: { en: "Libya", vi: "Libya" },
+    gb: { en: "United Kingdom", vi: "Vương quốc Anh" },
   },
 } as const;

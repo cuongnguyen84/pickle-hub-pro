@@ -1,3 +1,4 @@
+// v200 - 2026-12-03: player-profiles round 14 - 10 new bilingual profiles (Angie Walker, Hannah Blatt, James Delgado, Elliott Schupp, Clayton Powell, Elsie Hendershot, Vanshik Kapadia, Nicola Schoeman, Jay Devilliers, Megan Fudge), hub now lists 138 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v199 shell.
 // v199 - 2026-12-03: player-profiles round 13 - 10 new bilingual profiles (Genie Erokhina, Will Mackinnon, Mohaned Alhouni, Jamie Haas, Mya Bui, Adam Harvey, Alex Walker, Lina Padegimaite, Carlota Trevino, Rafa Hewett), all with solo heroes except 9 without a usable solo photo; hub now lists 128 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v198 shell.
 // v198 - 2026-12-03: SEO rankings cluster - hub /rankings + /vi/rankings gains a "DUPR World Top 25" tab/link to /rankings/dupr (EN) and /vi/rankings/dupr (VI); the new page shipped orphaned with no hub link on either surface (React tab bar is client-only, SSR layer had no link). Bump so both hub routes re-render instead of serving the v197 shell.
 // v197 - 2026-12-03: player country pages - new indexed landing page for Japan (EN /players/country/japan, VI /vi/van-dong-vien/quoc-gia/nhat-ban) with bilingual intro and profile grid; hub chip for jp now links to this page; bump so the new routes and hub SSR re-render instead of serving the v196 shell.
@@ -38,5 +39,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v199:${human ? "human:" : ""}${pathname}`;
+  return `pr:v200:${human ? "human:" : ""}${pathname}`;
 }
