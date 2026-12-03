@@ -176,12 +176,20 @@
     "element": "<ProPlayerCountry code=\"vn\" />"
   },
   {
+    "path": "/players/country/japan",
+    "element": "<ProPlayerCountry code=\"jp\" />"
+  },
+  {
     "path": "/vi/van-dong-vien/quoc-gia/hoa-ky",
     "element": "<ViLanguageWrapper><ProPlayerCountry code=\"us\" lang=\"vi\" /></ViLanguageWrapper>"
   },
   {
     "path": "/vi/van-dong-vien/quoc-gia/viet-nam",
     "element": "<ViLanguageWrapper><ProPlayerCountry code=\"vn\" lang=\"vi\" /></ViLanguageWrapper>"
+  },
+  {
+    "path": "/vi/van-dong-vien/quoc-gia/nhat-ban",
+    "element": "<ViLanguageWrapper><ProPlayerCountry code=\"jp\" lang=\"vi\" /></ViLanguageWrapper>"
   },
   {
     "path": "/match",
