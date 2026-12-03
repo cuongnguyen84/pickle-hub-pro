@@ -16927,6 +16927,39 @@ export const PLAYERS_COUNTRY_PAGES = {
       ],
     },
   },
+  japan: {
+    code: "jp",
+    pathSegments: {
+      en: "japan",
+      vi: "nhat-ban",
+    },
+    meta: {
+      en: {
+        title: "Japanese Pickleball Players | ThePickleHub",
+        description:
+          "Meet Japanese pickleball pros, including Yuta Funemizu and Rika Fujiwara. Explore player rankings, titles, DUPR ratings and news in one place.",
+      },
+      vi: {
+        title: "Vận động viên Pickleball Nhật Bản | ThePickleHub",
+        description:
+          "Khám phá các tay vợt pickleball Nhật Bản như Yuta Funemizu, Rika Fujiwara cùng thứ hạng, danh hiệu, điểm DUPR và tin tức tại ThePickleHub.",
+      },
+    },
+    h1: {
+      en: "Japanese Pickleball Players",
+      vi: "Vận động viên Pickleball Nhật Bản",
+    },
+    intro: {
+      en: [
+        "Japan is one of the fastest-growing stops on the PPA Tour Asia, and its home players are breaking through internationally. Yuta Funemizu, a soft tennis world champion, became the first Japanese player to compete in MLP. Rika Fujiwara brings a WTA doubles career-high of No. 13 to pickleball, while Kenta Miyoshi, Aiko Yoshitomi and Kei Sawaki complete the Japanese lineup featured here.",
+        "In December 2026 the PJ Tokyo Challenger brings the PPA Tour Asia to Ariake, Tokyo, where Ben Johns makes his Japan debut alongside Funemizu. ThePickleHub brings together the Japanese player profiles in one place. Find their rankings, titles, DUPR ratings and news, and follow the players putting Japan on the pickleball map.",
+      ],
+      vi: [
+        "Nhật Bản là một trong những điểm đến phát triển nhanh nhất của PPA Tour Asia, và các tay vợt chủ nhà đang vươn ra đấu trường quốc tế. Yuta Funemizu, nhà vô địch thế giới soft tennis, là tay vợt Nhật Bản đầu tiên thi đấu tại MLP. Rika Fujiwara mang theo thành tích hạng 13 đôi nữ WTA vào pickleball, trong khi Kenta Miyoshi, Aiko Yoshitomi và Kei Sawaki hoàn thiện đội hình Nhật Bản được giới thiệu tại đây.",
+        "Tháng 12 năm 2026, PJ Tokyo Challenger đưa PPA Tour Asia tới Ariake, Tokyo, nơi Ben Johns lần đầu thi đấu tại Nhật Bản cùng Funemizu. ThePickleHub tập hợp các hồ sơ vận động viên Nhật Bản tại một nơi. Tìm thứ hạng, danh hiệu, điểm DUPR và tin tức của họ, và theo dõi những tay vợt đưa Nhật Bản lên bản đồ pickleball.",
+      ],
+    },
+  },
 } as const;
 
 export function playerCountryPath(code: string, lang: "en" | "vi"): string {
