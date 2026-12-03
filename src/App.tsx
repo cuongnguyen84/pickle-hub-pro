@@ -844,8 +844,10 @@ const App = () => (
                     <Route path="/vi/van-dong-vien/:slug" element={<ViLanguageWrapper><ProPlayerProfile lang="vi" /></ViLanguageWrapper>} />
                     <Route path="/players/country/united-states" element={<ProPlayerCountry code="us" />} />
                     <Route path="/players/country/vietnam" element={<ProPlayerCountry code="vn" />} />
+                    <Route path="/players/country/australia" element={<ProPlayerCountry code="au" />} />
                     <Route path="/vi/van-dong-vien/quoc-gia/hoa-ky" element={<ViLanguageWrapper><ProPlayerCountry code="us" lang="vi" /></ViLanguageWrapper>} />
                     <Route path="/vi/van-dong-vien/quoc-gia/viet-nam" element={<ViLanguageWrapper><ProPlayerCountry code="vn" lang="vi" /></ViLanguageWrapper>} />
+                    <Route path="/vi/van-dong-vien/quoc-gia/uc" element={<ViLanguageWrapper><ProPlayerCountry code="au" lang="vi" /></ViLanguageWrapper>} />
                     <Route path="/match" element={<RequireAuth><MatchSubmitPage /></RequireAuth>} />
                     <Route path="/match/new" element={<RequireAuth><MatchNewPage /></RequireAuth>} />
                     <Route path="/match/confirm" element={<RequireAuth><MatchConfirm /></RequireAuth>} />
