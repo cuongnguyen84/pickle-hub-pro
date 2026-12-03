@@ -16860,6 +16860,95 @@ export function playerProfilePath(slug: string, lang: "en" | "vi"): string {
   return lang === "vi" ? `/vi/van-dong-vien/${slug}` : `/players/${slug}`;
 }
 
+export const PLAYERS_COUNTRY_PAGES = {
+  "united-states": {
+    code: "us",
+    pathSegments: {
+      en: "united-states",
+      vi: "hoa-ky",
+    },
+    meta: {
+      en: {
+        title: "US Pickleball Players | ThePickleHub",
+        description:
+          "Explore more than 40 US pickleball player profiles, with rankings, titles, DUPR ratings and news on ThePickleHub.",
+      },
+      vi: {
+        title: "Vận động viên Pickleball Mỹ | ThePickleHub",
+        description:
+          "Khám phá hơn 40 hồ sơ vận động viên pickleball Mỹ cùng thứ hạng, danh hiệu, điểm DUPR và tin tức trên ThePickleHub.",
+      },
+    },
+    h1: {
+      en: "US Pickleball Players",
+      vi: "Vận động viên Pickleball Mỹ",
+    },
+    intro: {
+      en: [
+        "The United States is the home of pickleball and the PPA Tour, and US players hold most of the top world rankings. Anna Leigh Waters is world No. 1 and has 46 PPA triple crowns. Other headliners include Ben Johns, JW Johnson, Collin Johns, Tyson McGuffin, Christian Alshon, Parris Todd and former tennis pro Jack Sock.",
+        "ThePickleHub brings together more than 40 US player profiles. Find their rankings, titles, DUPR ratings and news in one place. Explore the players shaping the US pickleball scene.",
+      ],
+      vi: [
+        "Hoa Kỳ là quê hương của pickleball và PPA Tour, đồng thời các vận động viên Mỹ nắm giữ phần lớn thứ hạng hàng đầu thế giới. Anna Leigh Waters là số 1 thế giới và có 46 danh hiệu triple crown tại PPA. Những tên tuổi nổi bật khác gồm Ben Johns, JW Johnson, Collin Johns, Tyson McGuffin, Christian Alshon, Parris Todd và cựu tay vợt chuyên nghiệp Jack Sock.",
+        "ThePickleHub tập hợp hơn 40 hồ sơ vận động viên pickleball Mỹ. Tìm thứ hạng, danh hiệu, điểm DUPR và tin tức của họ tại một nơi. Khám phá những vận động viên góp phần tạo nên pickleball Mỹ.",
+      ],
+    },
+  },
+  vietnam: {
+    code: "vn",
+    pathSegments: {
+      en: "vietnam",
+      vi: "viet-nam",
+    },
+    meta: {
+      en: {
+        title: "Vietnamese Pickleball Players | ThePickleHub",
+        description:
+          "Meet Vietnamese pickleball pros, including Quang Duong and Ly Hoang Nam. Explore player rankings, titles, DUPR ratings and news in one place.",
+      },
+      vi: {
+        title: "Tay vợt Pickleball Việt Nam | ThePickleHub",
+        description:
+          "Khám phá các tay vợt pickleball Việt Nam như Quang Duong, Ly Hoang Nam cùng thứ hạng, danh hiệu, điểm DUPR và tin tức tại ThePickleHub.",
+      },
+    },
+    h1: {
+      en: "Vietnamese Pickleball Players",
+      vi: "Tay vợt Pickleball Việt Nam",
+    },
+    intro: {
+      en: [
+        "Vietnam's pro pickleball scene is growing fast through the PPA Tour Asia, APP Asia and the Viet Panthers in MLP Asia. Players featured here include Quang Duong, Ly Hoang Nam, Phuc Huynh, Trinh Linh Giang and Do Minh Quan. The page also features Sophia Phuong Anh, Dan Linh Huong, Ho Tam and Truong Vinh Hien. Find their rankings, titles, DUPR ratings and news in one place.",
+        "Pickleball is scheduled to become an official medal sport at Vietnam's National Games for the first time in December 2026. At home, the D-Joy Tour runs a season-long pro circuit. Follow the featured players through their profiles and updates. This page brings their rankings, titles, DUPR ratings and news together for fans of Vietnamese pickleball.",
+      ],
+      vi: [
+        "Pickleball chuyên nghiệp tại Việt Nam đang phát triển nhanh qua PPA Tour Asia, APP Asia và Viet Panthers tại MLP Asia. Các tay vợt được giới thiệu tại đây gồm Quang Duong, Ly Hoang Nam, Phuc Huynh, Trinh Linh Giang và Do Minh Quan. Trang này còn có Sophia Phuong Anh, Dan Linh Huong, Ho Tam và Truong Vinh Hien. Tìm thứ hạng, danh hiệu, điểm DUPR và tin tức của họ tại một nơi.",
+        "Pickleball dự kiến lần đầu trở thành môn tranh huy chương chính thức tại Đại hội Thể thao Toàn quốc Việt Nam vào tháng 12 năm 2026. Trong nước, D-Joy Tour tổ chức một hệ thống thi đấu chuyên nghiệp xuyên suốt mùa giải. Người hâm mộ có thể theo dõi hồ sơ và cập nhật của các tay vợt. Trang này tổng hợp thứ hạng, danh hiệu, điểm DUPR và tin tức về pickleball Việt Nam.",
+      ],
+    },
+  },
+} as const;
+
+export function playerCountryPath(code: string, lang: "en" | "vi"): string {
+  const page = Object.values(PLAYERS_COUNTRY_PAGES).find(
+    (countryPage) => countryPage.code === code,
+  );
+
+  if (!page) {
+    return lang === "vi" ? "/vi/van-dong-vien" : "/players";
+  }
+
+  return lang === "vi"
+    ? `/vi/van-dong-vien/quoc-gia/${page.pathSegments.vi}`
+    : `/players/country/${page.pathSegments.en}`;
+}
+
+export function getCountryPageByPathSegment(segment: string) {
+  return Object.values(PLAYERS_COUNTRY_PAGES).find(
+    (page) => page.pathSegments.en === segment || page.pathSegments.vi === segment,
+  );
+}
+
 export const PLAYERS_HUB_COPY = {
   meta: {
     en: {
