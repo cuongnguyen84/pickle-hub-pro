@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T23:29:19.995Z",
+  "generatedAt": "2026-12-03T00:13:54.320Z",
   "players": [
     {
       "slug": "anna-leigh-waters",
@@ -12587,6 +12587,1532 @@
           {
             "q": "Pablo Tellez có nền tảng quần vợt như thế nào?",
             "a": "Anh chơi quần vợt đại học tại University of West Florida và là thành viên đội vô địch quốc gia NCAA Division II của trường năm 2017."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "jade-kawamoto",
+      "name": "Jade Kawamoto",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / MLP",
+      "dupr": {
+        "doubles": "6.138",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2021,
+      "heightCm": 160,
+      "plays": {
+        "en": "Left-handed",
+        "vi": "Tay trái"
+      },
+      "residence": {
+        "en": "Indianapolis, Indiana",
+        "vi": "Indianapolis, Indiana"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/jade-kawamoto-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/jade-kawamoto-hero-768.webp",
+      "heroAlt": {
+        "en": "Jade Kawamoto is pictured alone mid-forehand in a grey Selkirk tank top and visor, with her paddle cocked back in her left hand.",
+        "vi": "Jade Kawamoto xuất hiện một mình trong động tác đánh thuận tay, mặc áo ba lỗ Selkirk màu xám, đội mũ lưỡi trai hở đỉnh và cầm vợt đưa ra sau bằng tay trái."
+      },
+      "bio": {
+        "en": [
+          "Jade Kawamoto is a left-handed professional pickleball player who represents the United States and lives in Indianapolis, Indiana. She is 160 cm tall, turned pro in 2021 and has a DUPR doubles rating of 6.138.",
+          "Kawamoto and her twin sister, Jackie Kawamoto, won their first PPA Tour titles at the Veolia Cincinnati Showcase presented by Six Zero in September 2025. They beat top seeds Anna Leigh Waters and Anna Bright in the semifinal, then came back from 0-2 down against Tyra Black and Jorja Johnson in the final. Jade is the only left-handed woman to win a PPA Tour title. Further women's doubles finals with Jackie followed at the Veolia Lakeland Open presented by Six Zero in November 2025 and the Carvana Masters Powered by Invited in January 2026, both ending in defeat to Anna Bright and Anna Leigh Waters. She also won MLP Dallas with the Los Angeles Mad Drops in 2026.",
+          "Kawamoto grew up in Maui, Hawaii, and played Division 1 tennis at the University of Dayton alongside Jackie before their father introduced her to pickleball in 2019. She works full-time for the NCAA, and the sisters help host tournaments in Indianapolis to raise money for Alzheimer's research. Alongside those commitments, she continues to partner with Jackie on the PPA Tour and Catherine Parenteau in women's doubles for the Los Angeles Mad Drops."
+        ],
+        "vi": [
+          "Jade Kawamoto là tay vợt pickleball chuyên nghiệp thuận tay trái, đại diện cho Hoa Kỳ và sinh sống tại Indianapolis, Indiana. Cô cao 160 cm, chuyển sang thi đấu chuyên nghiệp năm 2021 và có điểm DUPR đôi 6.138.",
+          "Kawamoto cùng người chị em sinh đôi Jackie Kawamoto giành danh hiệu PPA Tour đầu tiên của mỗi người tại Veolia Cincinnati Showcase presented by Six Zero vào tháng 9 năm 2025. Họ đánh bại cặp hạt giống hàng đầu Anna Leigh Waters và Anna Bright ở bán kết, rồi lội ngược dòng sau khi bị Tyra Black và Jorja Johnson dẫn 0-2 trong trận chung kết. Jade là tay vợt nữ thuận tay trái duy nhất từng giành danh hiệu PPA Tour. Cô cùng Jackie tiếp tục vào chung kết đôi nữ tại Veolia Lakeland Open presented by Six Zero vào tháng 11 năm 2025 và Carvana Masters Powered by Invited vào tháng 1 năm 2026, nhưng đều thua Anna Bright và Anna Leigh Waters. Cô còn cùng Los Angeles Mad Drops vô địch MLP Dallas năm 2026.",
+          "Kawamoto lớn lên ở Maui, Hawaii, và từng thi đấu quần vợt ở hạng 1 tại University of Dayton cùng Jackie trước khi được cha giới thiệu môn pickleball vào năm 2019. Cô làm việc toàn thời gian cho NCAA, đồng thời cùng Jackie hỗ trợ tổ chức các giải đấu tại Indianapolis để gây quỹ nghiên cứu bệnh Alzheimer. Song song với những công việc đó, cô tiếp tục đánh đôi cùng Jackie trên PPA Tour và cùng Catherine Parenteau ở nội dung đôi nữ cho Los Angeles Mad Drops."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2025,
+          "title": {
+            "en": "Veolia Cincinnati Showcase presented by Six Zero - Women's doubles title",
+            "vi": "Veolia Cincinnati Showcase presented by Six Zero - Vô địch đôi nữ"
+          },
+          "detail": {
+            "en": "On September 14, 2025, Jade and Jackie Kawamoto won their first PPA Tour titles. After beating top seeds Anna Leigh Waters and Anna Bright in the semifinal, they recovered from 0-2 down against Tyra Black and Jorja Johnson to win the final 8-11, 7-11, 11-6, 11-8, 11-7.",
+            "vi": "Ngày 14 tháng 9 năm 2025, Jade và Jackie Kawamoto giành danh hiệu PPA Tour đầu tiên của mỗi người. Sau khi đánh bại cặp hạt giống hàng đầu Anna Leigh Waters và Anna Bright ở bán kết, họ lội ngược dòng từ thế bị Tyra Black và Jorja Johnson dẫn 0-2 để thắng chung kết với tỷ số 8-11, 7-11, 11-6, 11-8, 11-7."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "MLP Dallas - Team title",
+            "vi": "MLP Dallas - Vô địch đồng đội"
+          },
+          "detail": {
+            "en": "Kawamoto won MLP Dallas with the Los Angeles Mad Drops, who beat the Columbus Sliders 3-1 in the final. She and Ben Johns secured the title in mixed doubles.",
+            "vi": "Kawamoto cùng Los Angeles Mad Drops vô địch MLP Dallas sau chiến thắng 3-1 trước Columbus Sliders ở chung kết. Cô và Ben Johns mang về chiến thắng quyết định ở nội dung đôi nam nữ."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Carvana Masters Powered by Invited - Women's doubles silver",
+            "vi": "Carvana Masters Powered by Invited - Huy chương bạc đôi nữ"
+          },
+          "detail": {
+            "en": "On January 18, 2026, she and Jackie Kawamoto earned women's doubles silver in Rancho Mirage, California, losing the final to Anna Bright and Anna Leigh Waters.",
+            "vi": "Ngày 18 tháng 1 năm 2026, cô và Jackie Kawamoto giành huy chương bạc đôi nữ tại Rancho Mirage, California, sau khi thua Anna Bright và Anna Leigh Waters ở chung kết."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Veolia Lakeland Open presented by Six Zero - Women's doubles silver",
+            "vi": "Veolia Lakeland Open presented by Six Zero - Huy chương bạc đôi nữ"
+          },
+          "detail": {
+            "en": "On November 23, 2025, she and Jackie Kawamoto finished as women's doubles runners-up, losing the final to Anna Bright and Anna Leigh Waters.",
+            "vi": "Ngày 23 tháng 11 năm 2025, cô và Jackie Kawamoto giành huy chương bạc đôi nữ sau khi thua Anna Bright và Anna Leigh Waters ở chung kết."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Who is Jade Kawamoto's doubles partner?",
+            "a": "Her regular women's doubles partner is her twin sister, Jackie Kawamoto. They won their first PPA Tour titles together at the Veolia Cincinnati Showcase presented by Six Zero in 2025."
+          },
+          {
+            "q": "Is Jade Kawamoto left-handed?",
+            "a": "Yes, Kawamoto plays left-handed. She is the only left-handed woman to have won a PPA Tour title."
+          },
+          {
+            "q": "What is Jade Kawamoto's DUPR doubles rating?",
+            "a": "Her DUPR doubles rating is 6.138."
+          },
+          {
+            "q": "How did the Kawamoto sisters win their first PPA Tour title?",
+            "a": "At the Veolia Cincinnati Showcase presented by Six Zero in 2025, they beat top seeds Anna Leigh Waters and Anna Bright in the semifinal. They then came back from 0-2 down in the final to beat Tyra Black and Jorja Johnson."
+          },
+          {
+            "q": "Which MLP team does Jade Kawamoto play for?",
+            "a": "She plays for the Los Angeles Mad Drops, where her women's doubles partner is Catherine Parenteau. The team won MLP Dallas in 2026."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Ai là người đánh đôi cùng Jade Kawamoto?",
+            "a": "Người thường xuyên đánh đôi nữ cùng cô là Jackie Kawamoto, người chị em sinh đôi của cô. Họ cùng giành danh hiệu PPA Tour đầu tiên tại Veolia Cincinnati Showcase presented by Six Zero năm 2025."
+          },
+          {
+            "q": "Jade Kawamoto có thuận tay trái không?",
+            "a": "Có, Kawamoto thi đấu bằng tay trái. Cô là tay vợt nữ thuận tay trái duy nhất từng giành danh hiệu PPA Tour."
+          },
+          {
+            "q": "Điểm DUPR đôi của Jade Kawamoto là bao nhiêu?",
+            "a": "Điểm DUPR đôi của cô là 6.138."
+          },
+          {
+            "q": "Hai chị em Kawamoto đã giành danh hiệu PPA Tour đầu tiên như thế nào?",
+            "a": "Tại Veolia Cincinnati Showcase presented by Six Zero năm 2025, họ đánh bại cặp hạt giống hàng đầu Anna Leigh Waters và Anna Bright ở bán kết. Sau đó, họ lội ngược dòng từ thế bị dẫn 0-2 để thắng Tyra Black và Jorja Johnson ở chung kết."
+          },
+          {
+            "q": "Jade Kawamoto thi đấu cho đội MLP nào?",
+            "a": "Cô thi đấu cho Los Angeles Mad Drops, nơi Catherine Parenteau là đồng đội của cô ở nội dung đôi nữ. Đội vô địch MLP Dallas năm 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "jackie-kawamoto",
+      "name": "Jackie Kawamoto",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / MLP",
+      "dupr": {
+        "doubles": "6.189",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2021,
+      "heightCm": 160,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Indianapolis, Indiana",
+        "vi": "Indianapolis, Indiana"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/jackie-kawamoto-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/jackie-kawamoto-hero-768.webp",
+      "heroAlt": {
+        "en": "Jackie Kawamoto smiles alone on court with her paddle resting over her right shoulder.",
+        "vi": "Jackie Kawamoto mỉm cười một mình trên sân với cây vợt tựa trên vai phải."
+      },
+      "bio": {
+        "en": [
+          "Jackie Kawamoto is a professional pickleball player representing the United States, with a current DUPR doubles rating of 6.189. Based in Indianapolis, Indiana, she is right-handed, stands 160 cm and turned professional in 2021. Her regular women's doubles partner is her twin sister, Jade Kawamoto.",
+          "Her earlier PPA finals included appearances with Lea Jansen and Jessie Irvine, and she reached the Veolia Milwaukee Open final with Jade in 2024. The sisters won their first PPA Tour titles at the Veolia Cincinnati Showcase in September 2025, beating top seeds Anna Bright and Anna Leigh Waters in the semifinals before coming back from 0-2 down against Tyra Black and Jorja Johnson in the final. They followed that title with women's doubles finals at the Veolia Lakeland Open in November 2025 and The Carvana Masters in January 2026, losing both to Bright and Waters.",
+          "Kawamoto grew up in Maui, Hawaii, and played college tennis at the University of Dayton alongside Jade. Their father introduced them to pickleball in 2019. Away from competition, she works for the NCAA and volunteers with Jade to host tournaments supporting Alzheimer's research. Alongside her PPA Tour career, she is listed on Brooklyn Pickleball Team's 2026 MLP Pro Roster."
+        ],
+        "vi": [
+          "Jackie Kawamoto là tay vợt pickleball chuyên nghiệp đại diện Hoa Kỳ, hiện có điểm DUPR đôi là 6.189. Cô sống tại Indianapolis, Indiana, thuận tay phải, cao 160 cm và chuyển sang thi đấu chuyên nghiệp năm 2021. Cô thường xuyên thi đấu đôi nữ cùng người chị em sinh đôi Jade Kawamoto.",
+          "Trước đó, Kawamoto từng vào chung kết PPA cùng các bạn đánh đôi như Lea Jansen và Jessie Irvine, đồng thời cùng Jade góp mặt ở chung kết Veolia Milwaukee Open năm 2024. Hai chị em giành những danh hiệu PPA Tour đầu tiên tại Veolia Cincinnati Showcase vào tháng 9 năm 2025, sau khi đánh bại cặp hạt giống hàng đầu Anna Bright và Anna Leigh Waters ở bán kết rồi lội ngược dòng từ thế bị dẫn 0-2 trước Tyra Black và Jorja Johnson trong trận chung kết. Sau chức vô địch này, họ tiếp tục vào chung kết đôi nữ tại Veolia Lakeland Open vào tháng 11 năm 2025 và The Carvana Masters vào tháng 1 năm 2026, đều thua Bright và Waters.",
+          "Kawamoto lớn lên ở Maui, Hawaii, và từng chơi quần vợt đại học tại University of Dayton cùng Jade. Cha của họ giới thiệu môn pickleball cho hai chị em vào năm 2019. Ngoài thi đấu, cô làm việc tại NCAA và cùng Jade tình nguyện tổ chức các giải đấu hỗ trợ nghiên cứu bệnh Alzheimer. Bên cạnh việc thi đấu trên PPA Tour, cô còn có tên trong danh sách vận động viên chuyên nghiệp năm 2026 của Brooklyn Pickleball Team tại MLP."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2025,
+          "title": {
+            "en": "Veolia Cincinnati Showcase - Women's doubles champion",
+            "vi": "Veolia Cincinnati Showcase - Vô địch đôi nữ"
+          },
+          "detail": {
+            "en": "Jackie and Jade Kawamoto won their first PPA Tour titles on September 14, 2025. They beat top seeds Anna Bright and Anna Leigh Waters in the semifinals, then came back from 0-2 down to defeat Tyra Black and Jorja Johnson in the final.",
+            "vi": "Jackie và Jade Kawamoto giành những danh hiệu PPA Tour đầu tiên vào ngày 14 tháng 9 năm 2025. Họ đánh bại cặp hạt giống hàng đầu Anna Bright và Anna Leigh Waters ở bán kết, rồi lội ngược dòng từ thế bị dẫn 0-2 để thắng Tyra Black và Jorja Johnson trong trận chung kết."
+          }
+        },
+        {
+          "year": 2023,
+          "title": {
+            "en": "MLP Dallas - Champion",
+            "vi": "MLP Dallas - Vô địch"
+          },
+          "detail": {
+            "en": "Won the 2023 MLP Dallas event.",
+            "vi": "Cô giành chức vô địch tại sự kiện MLP Dallas năm 2023."
+          }
+        },
+        {
+          "year": 2022,
+          "title": {
+            "en": "MLP Newport - Champion",
+            "vi": "MLP Newport - Vô địch"
+          },
+          "detail": {
+            "en": "Won the 2022 MLP Newport event.",
+            "vi": "Cô giành chức vô địch tại sự kiện MLP Newport năm 2022."
+          }
+        },
+        {
+          "year": 2023,
+          "title": {
+            "en": "Beer City Open - Women's doubles champion",
+            "vi": "Beer City Open - Vô địch đôi nữ"
+          },
+          "detail": {
+            "en": "Won women's doubles gold with Jade Kawamoto, defeating Lacy Schneemann and Tyra Black in the final. The event was not a PPA Tour tournament.",
+            "vi": "Cô cùng Jade Kawamoto giành huy chương vàng đôi nữ sau khi thắng Lacy Schneemann và Tyra Black trong trận chung kết. Giải đấu này không thuộc PPA Tour."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "The Carvana Masters - Women's doubles finalist",
+            "vi": "The Carvana Masters - Á quân đôi nữ"
+          },
+          "detail": {
+            "en": "Finished runner-up with Jade Kawamoto on January 18, 2026, losing to Anna Bright and Anna Leigh Waters in the final.",
+            "vi": "Cô cùng Jade Kawamoto giành ngôi á quân vào ngày 18 tháng 1 năm 2026, sau khi thua Anna Bright và Anna Leigh Waters trong trận chung kết."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Veolia Lakeland Open - Women's doubles finalist",
+            "vi": "Veolia Lakeland Open - Á quân đôi nữ"
+          },
+          "detail": {
+            "en": "Earned women's doubles silver with Jade Kawamoto on November 23, 2025, losing the final to Anna Bright and Anna Leigh Waters.",
+            "vi": "Cô cùng Jade Kawamoto giành huy chương bạc đôi nữ vào ngày 23 tháng 11 năm 2025, sau khi thua Anna Bright và Anna Leigh Waters trong trận chung kết."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Who is Jackie Kawamoto's regular doubles partner?",
+            "a": "Her regular doubles partner on the PPA Tour is her twin sister, Jade Kawamoto."
+          },
+          {
+            "q": "When did Jackie Kawamoto win her first PPA Tour title?",
+            "a": "She won her first PPA Tour title on September 14, 2025, taking women's doubles with Jade Kawamoto at the Veolia Cincinnati Showcase. They beat top seeds Anna Bright and Anna Leigh Waters in the semifinals and came back from 0-2 down against Tyra Black and Jorja Johnson in the final."
+          },
+          {
+            "q": "What is Jackie Kawamoto's DUPR doubles rating?",
+            "a": "Her DUPR doubles rating is 6.189, according to the DUPR North America women's doubles table read on December 2, 2026."
+          },
+          {
+            "q": "Which hand does Jackie Kawamoto play with?",
+            "a": "She plays right-handed."
+          },
+          {
+            "q": "Where did Jackie Kawamoto play college tennis?",
+            "a": "She played college tennis at the University of Dayton alongside her twin sister, Jade Kawamoto."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Bạn đánh đôi thường xuyên của Jackie Kawamoto là ai?",
+            "a": "Bạn đánh đôi thường xuyên của cô trên PPA Tour là Jade Kawamoto, người chị em sinh đôi của cô."
+          },
+          {
+            "q": "Jackie Kawamoto giành danh hiệu PPA Tour đầu tiên khi nào?",
+            "a": "Cô giành danh hiệu PPA Tour đầu tiên vào ngày 14 tháng 9 năm 2025 khi vô địch đôi nữ cùng Jade Kawamoto tại Veolia Cincinnati Showcase. Họ đánh bại cặp hạt giống hàng đầu Anna Bright và Anna Leigh Waters ở bán kết, rồi lội ngược dòng từ thế bị dẫn 0-2 trước Tyra Black và Jorja Johnson trong trận chung kết."
+          },
+          {
+            "q": "Điểm DUPR đôi của Jackie Kawamoto là bao nhiêu?",
+            "a": "Điểm DUPR đôi của cô là 6.189, theo bảng xếp hạng đôi nữ khu vực Bắc Mỹ của DUPR được tra cứu vào ngày 2 tháng 12 năm 2026."
+          },
+          {
+            "q": "Jackie Kawamoto thuận tay nào?",
+            "a": "Cô thuận tay phải."
+          },
+          {
+            "q": "Jackie Kawamoto từng chơi quần vợt đại học ở đâu?",
+            "a": "Cô chơi quần vợt đại học tại University of Dayton cùng người chị em sinh đôi Jade Kawamoto."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "nicolas-acevedo",
+      "name": "Nicolas Acevedo",
+      "hasVi": true,
+      "country": {
+        "en": "Chile",
+        "vi": "Chile"
+      },
+      "countryCode": "cl",
+      "tourLabel": "PPA Tour / MLP",
+      "dupr": {
+        "doubles": "6.663",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Albuquerque, New Mexico",
+        "vi": "Albuquerque, New Mexico"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/nicolas-acevedo-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/nicolas-acevedo-hero-768.webp",
+      "heroAlt": {
+        "en": "Nicolas Acevedo stands alone in a ready stance at dusk, wearing a white Selkirk polo and a cap, with his paddle held low in front of him.",
+        "vi": "Nicolas Acevedo đứng một mình trong tư thế sẵn sàng lúc chạng vạng, mặc áo polo Selkirk trắng, đội mũ và cầm vợt thấp phía trước người."
+      },
+      "bio": {
+        "en": [
+          "Nicolas Acevedo, known as \"Nico\", is a right-handed professional pickleball player who represents Chile and is based in Albuquerque, New Mexico. As of December 2, 2026, his DUPR doubles rating is 6.663.",
+          "His breakout 2026 season brought three men's doubles finals: the Veolia Arizona Open with Yuta Funemizu, the Veolia Chicago Cup with Jaume Martinez Vich and the PPA 500 during the PPA Finals weekend with Clayton Powell. In Arizona, he and Funemizu beat top seeds Ben Johns and Federico Staksrud on the way to the final. At the PPA 500, he also won mixed doubles gold with Isabella Dunlap.",
+          "Originally from Concepcion, Chile, Acevedo moved to the United States to play Division I tennis at Wichita State University, then completed his college career at Florida Atlantic University. After graduation, he coached tennis while playing pickleball part-time. Pickleball is now his full-time focus. Drafted by the Miami Pickleball Club in 2026 and traded that year, he finished the MLP season with the Texas Ranchers, partnering Eric Oncins in men's doubles."
+        ],
+        "vi": [
+          "Nicolas Acevedo, còn được gọi là \"Nico\", là tay vợt pickleball chuyên nghiệp thuận tay phải, đại diện cho Chile và hiện sinh sống tại Albuquerque, New Mexico. Tính đến ngày 2 tháng 12 năm 2026, điểm DUPR đôi của anh là 6.663.",
+          "Năm 2026 là mùa giải đột phá của Acevedo với 3 trận chung kết đôi nam: Veolia Arizona Open cùng Yuta Funemizu, Veolia Chicago Cup cùng Jaume Martinez Vich và PPA 500 cùng Clayton Powell vào cuối tuần diễn ra PPA Finals. Trên đường vào chung kết ở Arizona, anh và Funemizu đánh bại cặp hạt giống hàng đầu Ben Johns và Federico Staksrud. Tại PPA 500, anh còn giành huy chương vàng đôi nam nữ cùng Isabella Dunlap.",
+          "Đến từ Concepcion, Chile, Acevedo chuyển đến Hoa Kỳ để chơi quần vợt đại học Division I tại Wichita State University, rồi hoàn tất sự nghiệp thi đấu đại học tại Florida Atlantic University. Sau khi tốt nghiệp, anh huấn luyện quần vợt và chơi pickleball bán thời gian. Hiện anh theo đuổi pickleball toàn thời gian. Được Miami Pickleball Club tuyển chọn trong năm 2026 rồi chuyển nhượng cùng năm, anh khép lại mùa giải MLP cùng Texas Ranchers, đánh cặp với Eric Oncins ở nội dung đôi nam."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "PPA 500 mixed doubles gold",
+            "vi": "Huy chương vàng đôi nam nữ PPA 500"
+          },
+          "detail": {
+            "en": "Won mixed doubles gold with Isabella Dunlap at the PPA 500 during the PPA Finals weekend in San Clemente, defeating Layne Sleeth and Tyler Loong in the final.",
+            "vi": "Giành huy chương vàng đôi nam nữ cùng Isabella Dunlap tại PPA 500 vào cuối tuần diễn ra PPA Finals ở San Clemente, đánh bại Layne Sleeth và Tyler Loong trong trận chung kết."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Veolia Arizona Open men's doubles final",
+            "vi": "Chung kết đôi nam Veolia Arizona Open"
+          },
+          "detail": {
+            "en": "Reached the men's doubles final with Yuta Funemizu after beating top seeds Ben Johns and Federico Staksrud on the way. They finished runner-up to Christian Alshon and Andrei Daescu.",
+            "vi": "Vào chung kết đôi nam cùng Yuta Funemizu sau hành trình có chiến thắng trước cặp hạt giống hàng đầu Ben Johns và Federico Staksrud. Họ giành ngôi á quân sau khi thua Christian Alshon và Andrei Daescu trong trận chung kết."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Veolia Chicago Cup men's doubles final",
+            "vi": "Chung kết đôi nam Veolia Chicago Cup"
+          },
+          "detail": {
+            "en": "Reached the men's doubles final with Jaume Martinez Vich, finishing runner-up to Federico Staksrud and Hayden Patriquin.",
+            "vi": "Vào chung kết đôi nam cùng Jaume Martinez Vich và giành ngôi á quân sau khi thua Federico Staksrud và Hayden Patriquin."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "PPA 500 men's doubles silver",
+            "vi": "Huy chương bạc đôi nam PPA 500"
+          },
+          "detail": {
+            "en": "Won men's doubles silver with Clayton Powell at the PPA 500 during the PPA Finals weekend, losing the final to Tama Shimabukuro and Yuta Funemizu.",
+            "vi": "Giành huy chương bạc đôi nam cùng Clayton Powell tại PPA 500 vào cuối tuần diễn ra PPA Finals, sau khi thua Tama Shimabukuro và Yuta Funemizu trong trận chung kết."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "MLP Nations Cup runner-up",
+            "vi": "Á quân MLP Nations Cup"
+          },
+          "detail": {
+            "en": "Played for Team Latin America at the first MLP Nations Cup in Farmers Branch, Texas, where the team lost the final 3-0 to Team USA.",
+            "vi": "Thi đấu cho Team Latin America tại kỳ MLP Nations Cup đầu tiên ở Farmers Branch, Texas; đội thua Team USA với tỷ số 3-0 trong trận chung kết."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Where is Nicolas Acevedo from?",
+            "a": "Nicolas Acevedo is from Concepcion, Chile, and represents Chile in competition."
+          },
+          {
+            "q": "What is Nicolas Acevedo's DUPR doubles rating?",
+            "a": "His DUPR doubles rating is 6.663 as of December 2, 2026."
+          },
+          {
+            "q": "How many PPA Tour finals has Nicolas Acevedo reached?",
+            "a": "He reached three men's doubles finals in 2026: the PPA 500 during the PPA Finals weekend, the Veolia Arizona Open and the Veolia Chicago Cup. He also won PPA 500 mixed doubles gold with Isabella Dunlap."
+          },
+          {
+            "q": "Who did Acevedo partner with in his two fall 2026 PPA men's doubles finals?",
+            "a": "He partnered Yuta Funemizu at the Veolia Arizona Open and Jaume Martinez Vich at the Veolia Chicago Cup."
+          },
+          {
+            "q": "Which MLP teams has Nicolas Acevedo played for?",
+            "a": "He was drafted by the Miami Pickleball Club on February 27, 2026, then traded to the Texas Ranchers on June 2, 2026."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Nicolas Acevedo đến từ đâu?",
+            "a": "Nicolas Acevedo đến từ Concepcion, Chile, và đại diện cho Chile khi thi đấu."
+          },
+          {
+            "q": "Điểm DUPR đôi của Nicolas Acevedo là bao nhiêu?",
+            "a": "Tính đến ngày 2 tháng 12 năm 2026, điểm DUPR đôi của anh là 6.663."
+          },
+          {
+            "q": "Nicolas Acevedo đã vào bao nhiêu trận chung kết PPA Tour?",
+            "a": "Anh vào 3 trận chung kết đôi nam trong năm 2026: PPA 500 vào cuối tuần diễn ra PPA Finals, Veolia Arizona Open và Veolia Chicago Cup. Anh cũng giành huy chương vàng đôi nam nữ PPA 500 cùng Isabella Dunlap."
+          },
+          {
+            "q": "Acevedo đánh cặp với ai trong hai trận chung kết đôi nam PPA vào mùa thu năm 2026?",
+            "a": "Anh đánh cặp với Yuta Funemizu tại Veolia Arizona Open và Jaume Martinez Vich tại Veolia Chicago Cup."
+          },
+          {
+            "q": "Nicolas Acevedo đã thi đấu cho những đội MLP nào?",
+            "a": "Anh được Miami Pickleball Club tuyển chọn vào ngày 27 tháng 2 năm 2026, rồi được chuyển nhượng sang Texas Ranchers vào ngày 2 tháng 6 năm 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "luc-pham",
+      "name": "Luc Pham",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / PPA Tour Asia / MLP",
+      "wprRank": 33,
+      "wprPoints": "2,073",
+      "wprAsOf": {
+        "en": "November 25, 2026",
+        "vi": "Ngày 25 tháng 11 năm 2026"
+      },
+      "dupr": {
+        "singles": "5.973",
+        "doubles": "5.880",
+        "note": {
+          "en": "DUPR singles rating from the dupr.com rankings and doubles rating shown on the player's official pickleball.com profile, read Dec 2, 2026.",
+          "vi": "Điểm DUPR đơn theo bảng xếp hạng dupr.com và điểm đôi hiển thị trên hồ sơ chính thức của vận động viên tại pickleball.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2025,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Los Angeles, California",
+        "vi": "Los Angeles, California"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/luc-pham-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/luc-pham-hero-768.webp",
+      "heroAlt": {
+        "en": "A head-and-shoulders portrait of Luc Pham alone.",
+        "vi": "Ảnh chân dung Luc Pham một mình với khuôn hình từ đầu đến vai."
+      },
+      "bio": {
+        "en": [
+          "Luc Pham is a professional pickleball player who represents the United States and lives in Los Angeles, California. The November 25, 2026 World Pickleball Rankings (WPR) snapshot places him No. 33 among men with 2,073 points. His DUPR ratings are 5.973 in singles and 5.880 in doubles.",
+          "Pham turned professional in 2025 and signed with the PPA Tour late that year after reaching the Rate Vegas Cup men's doubles quarterfinals with Will MacKinnon in October 2025. His only pro title came in July 2026, when he and Jaeda Minniefield won mixed doubles gold at the Leapmotor Singapore Open, a PPA Tour Asia 500 event, in their first tournament together. He added men's singles silver at the MB Ho Chi Minh City Open in August 2026 after beating Hong Kit Wong in the semifinal, then upset top seed Christopher Haworth at the Rate Las Vegas Open in October 2026. At the Opendoor Pickleball World Championships, he beat No. 10 seed Zane Ford in the round of 32 before losing to Roscoe Bellamy in the round of 16.",
+          "A Vietnamese-American originally from Vietnam, Pham plays right-handed. He graduated from the University of Southern California in May 2025 with a degree in human biology. He heads into the next stage of his career with 1 pro title from 2 finals."
+        ],
+        "vi": [
+          "Luc Pham là tay vợt pickleball chuyên nghiệp đại diện Hoa Kỳ và sống tại Los Angeles, California. Dữ liệu World Pickleball Rankings (WPR) ngày 25 tháng 11 năm 2026 ghi nhận anh ở vị trí 33 trên bảng xếp hạng nam với 2,073 điểm. Điểm DUPR của anh là 5.973 ở nội dung đơn và 5.880 ở nội dung đôi.",
+          "Pham chuyển sang thi đấu chuyên nghiệp năm 2025 và ký hợp đồng với PPA Tour vào cuối năm đó, sau khi vào tứ kết đôi nam tại Rate Vegas Cup cùng Will MacKinnon vào tháng 10 năm 2025. Danh hiệu chuyên nghiệp duy nhất của anh đến vào tháng 7 năm 2026, khi anh cùng Jaeda Minniefield giành huy chương vàng đôi nam nữ tại Leapmotor Singapore Open, một sự kiện PPA Tour Asia 500, ngay trong giải đầu tiên họ thi đấu cùng nhau. Anh giành thêm huy chương bạc đơn nam tại MB Ho Chi Minh City Open vào tháng 8 năm 2026 sau khi thắng Hong Kit Wong ở bán kết, rồi đánh bại hạt giống hàng đầu Christopher Haworth tại Rate Las Vegas Open vào tháng 10 năm 2026. Tại Opendoor Pickleball World Championships, anh thắng hạt giống số 10 Zane Ford ở vòng 32 tay vợt trước khi thua Roscoe Bellamy ở vòng 16 tay vợt.",
+          "Là người Mỹ gốc Việt, vốn đến từ Việt Nam, Pham thi đấu thuận tay phải. Anh tốt nghiệp University of Southern California vào tháng 5 năm 2025 với bằng chuyên ngành sinh học người. Anh bước vào chặng tiếp theo của sự nghiệp với 1 danh hiệu chuyên nghiệp sau 2 lần vào chung kết."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Mixed doubles gold at the Leapmotor Singapore Open",
+            "vi": "Huy chương vàng đôi nam nữ tại Leapmotor Singapore Open"
+          },
+          "detail": {
+            "en": "On July 26, 2026, Pham claimed his first and only pro title alongside Jaeda Minniefield at this PPA Tour Asia 500 event, in their first tournament together. They beat Xiao Yi Wang-Beckvall and Robert Stirling 11-9, 7-11, 11-5 in the final.",
+            "vi": "Ngày 26 tháng 7 năm 2026, Pham giành danh hiệu chuyên nghiệp đầu tiên và duy nhất cùng Jaeda Minniefield tại sự kiện PPA Tour Asia 500 này, ngay trong giải đầu tiên họ thi đấu cùng nhau. Họ thắng Xiao Yi Wang-Beckvall và Robert Stirling 11-9, 7-11, 11-5 ở chung kết."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Men's singles silver at the MB Ho Chi Minh City Open",
+            "vi": "Huy chương bạc đơn nam tại MB Ho Chi Minh City Open"
+          },
+          "detail": {
+            "en": "He earned silver on August 9, 2026, after beating Hong Kit Wong 5-11, 11-7, 11-9 in the semifinal. Adam Harvey won the final 11-4, 11-4.",
+            "vi": "Anh giành huy chương bạc ngày 9 tháng 8 năm 2026 sau khi thắng Hong Kit Wong 5-11, 11-7, 11-9 ở bán kết. Adam Harvey thắng trận chung kết với tỷ số 11-4, 11-4."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Men's singles quarterfinals at the Rate Las Vegas Open",
+            "vi": "Tứ kết đơn nam tại Rate Las Vegas Open"
+          },
+          "detail": {
+            "en": "On October 1, 2026, he upset No. 1 seed Christopher Haworth 4-11, 11-7, 11-8 in the round of 16 to reach the quarterfinals.",
+            "vi": "Ngày 1 tháng 10 năm 2026, anh thắng hạt giống số 1 Christopher Haworth 4-11, 11-7, 11-8 ở vòng 16 tay vợt để vào tứ kết."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Singles and doubles round of 16 at the Opendoor Pickleball World Championships",
+            "vi": "Vòng 16 ở nội dung đơn nam và đôi nam tại Opendoor Pickleball World Championships"
+          },
+          "detail": {
+            "en": "He beat No. 10 seed Zane Ford 11-1, 11-3 in the men's singles round of 32 before losing to Roscoe Bellamy in the round of 16. He also reached the men's doubles round of 16 with Rafa Hewett.",
+            "vi": "Anh thắng hạt giống số 10 Zane Ford 11-1, 11-3 ở vòng 32 tay vợt đơn nam trước khi thua Roscoe Bellamy ở vòng 16 tay vợt. Anh cũng cùng Rafa Hewett vào vòng 16 cặp ở nội dung đôi nam."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Men's doubles quarterfinals at the Rate Vegas Cup",
+            "vi": "Tứ kết đôi nam tại Rate Vegas Cup"
+          },
+          "detail": {
+            "en": "He reached the quarterfinals with Will MacKinnon in October 2025 and signed with the PPA Tour late that year.",
+            "vi": "Anh vào tứ kết cùng Will MacKinnon vào tháng 10 năm 2025 và ký hợp đồng với PPA Tour vào cuối năm đó."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "How many pro titles has Luc Pham won?",
+            "a": "He has won 1 pro title: mixed doubles gold at the Leapmotor Singapore Open in July 2026, a PPA Tour Asia 500 event, with Jaeda Minniefield. It was their first event together, and his career finals record is 1-1."
+          },
+          {
+            "q": "Which MLP team drafted Luc Pham in 2026?",
+            "a": "The Bay Area Breakers selected him with pick 49 in the 2026 MLP Draft on February 27, 2026. He was traded to Miami Pickleball Club on June 23, 2026 and waived the same day."
+          },
+          {
+            "q": "What is Luc Pham's DUPR singles rating?",
+            "a": "His DUPR singles rating is 5.973, placing him No. 47 on the DUPR men's singles top rankings table."
+          },
+          {
+            "q": "Where does Luc Pham live and which hand does he play with?",
+            "a": "He lives in Los Angeles, California, and plays right-handed."
+          },
+          {
+            "q": "What was Luc Pham's best result at the 2026 Opendoor Pickleball World Championships?",
+            "a": "He reached the men's singles round of 16, beating No. 10 seed Zane Ford 11-1, 11-3 in the round of 32 before losing to Roscoe Bellamy. He also reached the men's doubles round of 16 with Rafa Hewett."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Luc Pham đã giành bao nhiêu danh hiệu chuyên nghiệp?",
+            "a": "Anh đã giành 1 danh hiệu chuyên nghiệp: huy chương vàng đôi nam nữ tại Leapmotor Singapore Open vào tháng 7 năm 2026, một sự kiện PPA Tour Asia 500, cùng Jaeda Minniefield. Đây là giải đầu tiên họ thi đấu cùng nhau, và thành tích chung kết trong sự nghiệp của anh là 1-1."
+          },
+          {
+            "q": "Đội MLP nào đã chọn Luc Pham trong kỳ tuyển chọn năm 2026?",
+            "a": "Bay Area Breakers chọn anh ở lượt 49 tại 2026 MLP Draft ngày 27 tháng 2 năm 2026. Anh được trao đổi sang Miami Pickleball Club vào ngày 23 tháng 6 năm 2026 rồi bị loại khỏi danh sách đội trong cùng ngày."
+          },
+          {
+            "q": "Điểm DUPR nội dung đơn của Luc Pham là bao nhiêu?",
+            "a": "Điểm DUPR nội dung đơn của anh là 5.973, đưa anh lên vị trí 47 trên bảng xếp hạng đơn nam hàng đầu của DUPR."
+          },
+          {
+            "q": "Luc Pham sống ở đâu và thi đấu thuận tay nào?",
+            "a": "Anh sống tại Los Angeles, California và thi đấu thuận tay phải."
+          },
+          {
+            "q": "Thành tích tốt nhất của Luc Pham tại Opendoor Pickleball World Championships năm 2026 là gì?",
+            "a": "Anh vào vòng 16 tay vợt đơn nam, thắng hạt giống số 10 Zane Ford 11-1, 11-3 ở vòng 32 tay vợt trước khi thua Roscoe Bellamy. Anh cũng cùng Rafa Hewett vào vòng 16 cặp ở nội dung đôi nam."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "genie-bouchard",
+      "name": "Genie Bouchard",
+      "hasVi": true,
+      "country": {
+        "en": "Canada",
+        "vi": "Canada"
+      },
+      "countryCode": "ca",
+      "tourLabel": "PPA Tour",
+      "dupr": {
+        "singles": "5.541",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "Tennis career high",
+            "vi": "Hạng quần vợt cao nhất sự nghiệp"
+          },
+          "value": {
+            "en": "WTA No. 5",
+            "vi": "Số 5 WTA"
+          },
+          "sub": {
+            "en": "2014 Wimbledon finalist before switching to pickleball",
+            "vi": "Vào chung kết Wimbledon 2014 trước khi chuyển sang pickleball"
+          }
+        }
+      ],
+      "turnedPro": 2024,
+      "heightCm": 178,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Miami, Florida",
+        "vi": "Miami, Florida"
+      },
+      "born": {
+        "en": "February 25, 1994, Montreal, Canada",
+        "vi": "Ngày 25 tháng 2 năm 1994, Montreal, Canada"
+      },
+      "birthDateISO": "1994-02-25",
+      "heroImage": "https://www.thepicklehub.net/images/players/genie-bouchard-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/genie-bouchard-hero-768.webp",
+      "heroAlt": {
+        "en": "Genie Bouchard appears alone in frame mid-rally at a PPA event, wearing an all-white kit with her paddle behind her back.",
+        "vi": "Genie Bouchard xuất hiện một mình trong khung hình giữa một pha bóng tại sự kiện PPA, mặc trang phục toàn trắng với vợt ở sau lưng."
+      },
+      "bio": {
+        "en": [
+          "Eugenie Bouchard, known as Genie Bouchard, represents Canada on the PPA Tour. As of December 2, 2026, she has a DUPR singles rating of 5.541 and is No. 17 on the DUPR North America continental women's singles table.",
+          "Her move to full-time pickleball for the 2024 season was announced on September 7, 2023. She went winless at her Hyundai Masters debut in January 2024 before recording her first professional pickleball wins at the North Carolina Cup in April 2024, where she reached the singles quarterfinals. Her first PPA Tour women's singles final came at the Sacramento Vintage Open in September 2025, where she lost to Kate Fahey. At the Rate Vegas Cup in October 2025, she beat Catherine Parenteau and Kate Fahey before losing her second final to Anna Leigh Waters. Both runs ended in silver, and she has not yet won a PPA title.",
+          "Born on February 25, 1994, in Montreal, Bouchard lives in Miami, Florida. She is 178 cm tall and plays right-handed. In tennis, she reached the 2014 Wimbledon women's singles final and a career-high WTA singles ranking of No. 5. A first PPA title would mark the next step beyond her pickleball singles silver medals."
+        ],
+        "vi": [
+          "Eugenie Bouchard, thường được biết đến với tên Genie Bouchard, đại diện Canada thi đấu trên PPA Tour. Tính đến ngày 2 tháng 12 năm 2026, cô có điểm DUPR đơn 5.541 và đứng thứ 17 trên bảng đơn nữ khu vực Bắc Mỹ của DUPR.",
+          "Việc cô chuyển sang thi đấu pickleball toàn thời gian từ mùa giải 2024 được công bố ngày 7 tháng 9 năm 2023. Sau khi không thắng trận nào ở lần ra mắt tại Hyundai Masters vào tháng 1 năm 2024, cô có những chiến thắng pickleball chuyên nghiệp đầu tiên tại North Carolina Cup vào tháng 4 năm 2024 và vào tứ kết đơn nữ. Trận chung kết đơn nữ PPA Tour đầu tiên của cô diễn ra tại Sacramento Vintage Open vào tháng 9 năm 2025, nơi cô thua Kate Fahey. Tại Rate Vegas Cup vào tháng 10 năm 2025, cô vượt qua Catherine Parenteau và Kate Fahey trước khi thua Anna Leigh Waters trong trận chung kết thứ hai. Cô giành huy chương bạc ở cả hai giải và chưa có danh hiệu PPA nào.",
+          "Sinh ngày 25 tháng 2 năm 1994 tại Montreal, Bouchard hiện sống ở Miami, Florida. Cô cao 178 cm và thuận tay phải. Trong quần vợt, cô vào chung kết đơn nữ Wimbledon năm 2014 và đạt thứ hạng đơn WTA cao nhất sự nghiệp là hạng 5. Giành danh hiệu PPA đầu tiên sẽ là bước tiến tiếp theo sau những tấm huy chương bạc đơn nữ pickleball."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2025,
+          "title": {
+            "en": "Rate Vegas Cup - women's singles silver",
+            "vi": "Rate Vegas Cup - huy chương bạc đơn nữ"
+          },
+          "detail": {
+            "en": "Reached her second PPA Tour women's singles final on October 26, 2025, after beating Catherine Parenteau and Kate Fahey, then lost to Anna Leigh Waters 11-5, 11-5.",
+            "vi": "Vào ngày 26 tháng 10 năm 2025, cô vào chung kết đơn nữ PPA Tour lần thứ hai sau khi thắng Catherine Parenteau và Kate Fahey, rồi thua Anna Leigh Waters 11-5, 11-5."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Sacramento Vintage Open - women's singles silver",
+            "vi": "Sacramento Vintage Open - huy chương bạc đơn nữ"
+          },
+          "detail": {
+            "en": "Reached her first PPA Tour women's singles final in September 2025, beating Lea Jansen in the semifinal before losing to Kate Fahey.",
+            "vi": "Vào tháng 9 năm 2025, cô lần đầu vào chung kết đơn nữ PPA Tour sau khi thắng Lea Jansen ở bán kết, rồi thua Kate Fahey."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "PPA women's singles semifinal in Las Vegas",
+            "vi": "Bán kết đơn nữ PPA tại Las Vegas"
+          },
+          "detail": {
+            "en": "Reached a women's singles semifinal in Las Vegas in October 2024, her career-best PPA result until 2025.",
+            "vi": "Cô vào bán kết đơn nữ tại Las Vegas vào tháng 10 năm 2024, thành tích PPA tốt nhất trong sự nghiệp của cô cho đến năm 2025."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "North Carolina Cup - first professional wins",
+            "vi": "North Carolina Cup - những chiến thắng chuyên nghiệp đầu tiên"
+          },
+          "detail": {
+            "en": "Recorded her first professional pickleball wins in April 2024, including a women's singles victory over Lauren Stratman, and reached the singles quarterfinals.",
+            "vi": "Cô có những chiến thắng pickleball chuyên nghiệp đầu tiên vào tháng 4 năm 2024, trong đó có trận thắng đơn nữ trước Lauren Stratman, và vào tứ kết đơn nữ."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "When did Genie Bouchard turn pro in pickleball?",
+            "a": "She turned to full-time pickleball for the 2024 PPA Tour season, a move announced on September 7, 2023. This was separate from her earlier tennis career."
+          },
+          {
+            "q": "What is Genie Bouchard's best PPA Tour result?",
+            "a": "She reached two women's singles finals in 2025, at the Sacramento Vintage Open and the Rate Vegas Cup, earning silver at both. She has not yet won a PPA title."
+          },
+          {
+            "q": "When did Genie Bouchard get her first pro pickleball win?",
+            "a": "Her first professional pickleball wins came at the North Carolina Cup in April 2024, including a women's singles victory over Lauren Stratman. They followed a winless debut at the Hyundai Masters in January 2024."
+          },
+          {
+            "q": "What is Genie Bouchard's DUPR singles rating?",
+            "a": "Her DUPR singles rating is 5.541, and she is No. 17 on the DUPR North America continental women's singles table as checked on December 2, 2026."
+          },
+          {
+            "q": "What was Genie Bouchard's best tennis achievement?",
+            "a": "She reached the 2014 Wimbledon women's singles final and a career-high WTA singles ranking of No. 5 in October 2014."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Genie Bouchard chuyển sang thi đấu pickleball chuyên nghiệp khi nào?",
+            "a": "Cô chuyển sang thi đấu pickleball toàn thời gian từ mùa giải PPA Tour 2024, theo thông báo ngày 7 tháng 9 năm 2023. Mốc này tách biệt với sự nghiệp quần vợt trước đó của cô."
+          },
+          {
+            "q": "Thành tích tốt nhất của Genie Bouchard trên PPA Tour là gì?",
+            "a": "Cô vào hai trận chung kết đơn nữ năm 2025, tại Sacramento Vintage Open và Rate Vegas Cup, và đều giành huy chương bạc. Cô chưa giành danh hiệu PPA nào."
+          },
+          {
+            "q": "Genie Bouchard có chiến thắng pickleball chuyên nghiệp đầu tiên khi nào?",
+            "a": "Cô có những chiến thắng pickleball chuyên nghiệp đầu tiên tại North Carolina Cup vào tháng 4 năm 2024, trong đó có trận thắng đơn nữ trước Lauren Stratman. Trước đó, cô không thắng trận nào khi ra mắt tại Hyundai Masters vào tháng 1 năm 2024."
+          },
+          {
+            "q": "Điểm DUPR đơn của Genie Bouchard là bao nhiêu?",
+            "a": "Theo dữ liệu tra cứu ngày 2 tháng 12 năm 2026, cô có điểm DUPR đơn 5.541 và đứng thứ 17 trên bảng đơn nữ khu vực Bắc Mỹ của DUPR."
+          },
+          {
+            "q": "Thành tích quần vợt nổi bật nhất của Genie Bouchard là gì?",
+            "a": "Cô vào chung kết đơn nữ Wimbledon năm 2014 và đạt hạng 5 đơn nữ WTA vào tháng 10 năm 2014, thứ hạng cao nhất trong sự nghiệp quần vợt của cô."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "isabella-dunlap",
+      "name": "Isabella Dunlap",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / MLP",
+      "dupr": {
+        "singles": "5.624",
+        "doubles": "5.796",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "turnedPro": 2026,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Oklahoma City, Oklahoma",
+        "vi": "Oklahoma City, Oklahoma"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/isabella-dunlap-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/isabella-dunlap-hero-768.webp",
+      "heroAlt": {
+        "en": "Isabella Dunlap, alone in a pink long-sleeve dress, hits a two-handed backhand.",
+        "vi": "Isabella Dunlap một mình thực hiện cú trái tay bằng hai tay trong chiếc váy dài tay màu hồng."
+      },
+      "bio": {
+        "en": [
+          "Isabella Dunlap is a right-handed professional pickleball player who represents the United States and is based in Oklahoma City, Oklahoma. As recorded on December 2, 2026, her DUPR ratings are 5.624 in singles and 5.796 in doubles. She stands at No. 14 in singles and No. 33 in doubles on the DUPR North America continental women's tables.",
+          "Dunlap won her first PPA Challenger title in women's singles at the Rock City Rally PPA Challenger in October 2025. She turned pro in 2026 and claimed her first PPA Tour title that May, winning mixed doubles with Nicolas Acevedo at the PPA 500 held alongside the PPA Finals in San Clemente. The pair later reached the mixed doubles semifinal at the Rate Las Vegas Open. At the Proton Daytona Beach Open in November 2026, Dunlap and Will Howells lost to Ben Johns and Anna Leigh Waters in the mixed doubles round of 16.",
+          "Her sporting background includes collegiate tennis at Iowa State University. In MLP, the Miami Pickleball Club acquired her from the Carolina Hogs on March 14, 2026. She moves into the next stage of her career with PPA Tour and PPA Challenger titles on her record, alongside MLP experience with Miami."
+        ],
+        "vi": [
+          "Isabella Dunlap là tay vợt pickleball chuyên nghiệp thuận tay phải, đại diện Hoa Kỳ và sinh sống tại Oklahoma City, Oklahoma. Theo dữ liệu ghi nhận ngày 2 tháng 12 năm 2026, cô có điểm DUPR đơn 5.624 và điểm đôi 5.796. Trên các bảng xếp hạng nữ khu vực Bắc Mỹ của DUPR, cô đứng thứ 14 ở nội dung đơn và thứ 33 ở nội dung đôi.",
+          "Dunlap giành danh hiệu PPA Challenger đầu tiên ở nội dung đơn nữ tại Rock City Rally PPA Challenger vào tháng 10 năm 2025. Cô chuyển sang thi đấu chuyên nghiệp năm 2026 và giành danh hiệu PPA Tour đầu tiên vào tháng 5 cùng năm, vô địch đôi nam nữ với Nicolas Acevedo tại PPA 500 diễn ra cùng thời điểm với PPA Finals ở San Clemente. Sau đó, cặp đôi vào bán kết đôi nam nữ tại Rate Las Vegas Open. Tại Proton Daytona Beach Open vào tháng 11 năm 2026, Dunlap và Will Howells thua Ben Johns và Anna Leigh Waters ở vòng 1/8 nội dung đôi nam nữ.",
+          "Nền tảng thể thao của Dunlap bao gồm thời gian thi đấu quần vợt đại học tại Iowa State University. Ở MLP, Miami Pickleball Club đã chiêu mộ cô từ Carolina Hogs vào ngày 14 tháng 3 năm 2026. Bước sang chặng tiếp theo của sự nghiệp, cô đã có các danh hiệu PPA Tour và PPA Challenger cùng kinh nghiệm thi đấu MLP với Miami."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "PPA 500 mixed doubles champion",
+            "vi": "Vô địch đôi nam nữ tại PPA 500"
+          },
+          "detail": {
+            "en": "Won her first PPA Tour title with Nicolas Acevedo in San Clemente in May 2026, at the PPA 500 held alongside the PPA Finals.",
+            "vi": "Giành danh hiệu PPA Tour đầu tiên cùng Nicolas Acevedo tại San Clemente vào tháng 5 năm 2026, ở PPA 500 diễn ra cùng thời điểm với PPA Finals."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Rock City Rally PPA Challenger women's singles champion",
+            "vi": "Vô địch đơn nữ tại Rock City Rally PPA Challenger"
+          },
+          "detail": {
+            "en": "Claimed her first PPA Challenger title in Little Rock, Arkansas, beating Zoey Weil 11-8, 9-11, 11-3 in the women's singles final in October 2025.",
+            "vi": "Giành danh hiệu PPA Challenger đầu tiên tại Little Rock, Arkansas, sau khi thắng Zoey Weil 11-8, 9-11, 11-3 trong trận chung kết đơn nữ vào tháng 10 năm 2025."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Macon PPA Challenger women's doubles champion",
+            "vi": "Vô địch đôi nữ tại Macon PPA Challenger"
+          },
+          "detail": {
+            "en": "Won women's doubles gold with Lina Padegimaite at the Macon PPA Challenger in Macon, Georgia, in July 2026.",
+            "vi": "Giành HCV đôi nữ cùng Lina Padegimaite tại Macon PPA Challenger ở Macon, Georgia, vào tháng 7 năm 2026."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Rate Las Vegas Open mixed doubles semifinalist",
+            "vi": "Vào bán kết đôi nam nữ tại Rate Las Vegas Open"
+          },
+          "detail": {
+            "en": "Reached the semifinal with Nicolas Acevedo, beating Eric Oncins and Catherine Parenteau 11-4, 11-5 in the quarterfinals before losing to Ben Johns and Anna Leigh Waters.",
+            "vi": "Cùng Nicolas Acevedo vào bán kết sau khi thắng Eric Oncins và Catherine Parenteau 11-4, 11-5 ở tứ kết, rồi thua Ben Johns và Anna Leigh Waters."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Seattle PPA Challenger mixed doubles silver",
+            "vi": "HCB đôi nam nữ tại Seattle PPA Challenger"
+          },
+          "detail": {
+            "en": "Earned mixed doubles silver with James Delgado at the Seattle PPA Challenger in August 2026.",
+            "vi": "Giành HCB đôi nam nữ cùng James Delgado tại Seattle PPA Challenger vào tháng 8 năm 2026."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "When did Isabella Dunlap turn pro?",
+            "a": "She turned pro in 2026, according to her PPA Tour athlete page."
+          },
+          {
+            "q": "What was Isabella Dunlap's first PPA Tour title?",
+            "a": "She won mixed doubles at the PPA 500 in San Clemente in May 2026 with Nicolas Acevedo."
+          },
+          {
+            "q": "What are Isabella Dunlap's DUPR ratings?",
+            "a": "Her DUPR ratings are 5.624 in singles and 5.796 in doubles on the DUPR North America continental tables, read on December 2, 2026."
+          },
+          {
+            "q": "Which MLP team does Isabella Dunlap play for?",
+            "a": "She plays for the Miami Pickleball Club, which acquired her from the Carolina Hogs in a March 2026 trade."
+          },
+          {
+            "q": "Where is Isabella Dunlap based?",
+            "a": "She is based in Oklahoma City, Oklahoma, according to her PPA Tour athlete page."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Isabella Dunlap chuyển sang thi đấu chuyên nghiệp khi nào?",
+            "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2026, theo hồ sơ vận động viên của PPA Tour."
+          },
+          {
+            "q": "Danh hiệu PPA Tour đầu tiên của Isabella Dunlap là gì?",
+            "a": "Cô giành danh hiệu đôi nam nữ tại PPA 500 ở San Clemente vào tháng 5 năm 2026 cùng Nicolas Acevedo."
+          },
+          {
+            "q": "Điểm DUPR của Isabella Dunlap là bao nhiêu?",
+            "a": "Cô có điểm DUPR 5.624 ở nội dung đơn và 5.796 ở nội dung đôi trên các bảng xếp hạng châu lục Bắc Mỹ của DUPR, ghi nhận ngày 2 tháng 12 năm 2026."
+          },
+          {
+            "q": "Isabella Dunlap thi đấu cho đội MLP nào?",
+            "a": "Cô thi đấu cho Miami Pickleball Club sau khi được chuyển đến từ Carolina Hogs qua một vụ trao đổi vào tháng 3 năm 2026."
+          },
+          {
+            "q": "Isabella Dunlap sinh sống ở đâu?",
+            "a": "Cô sinh sống tại Oklahoma City, Oklahoma, theo hồ sơ vận động viên của PPA Tour."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "joey-wild",
+      "name": "Joey Wild",
+      "hasVi": true,
+      "country": {
+        "en": "Australia",
+        "vi": "Úc"
+      },
+      "countryCode": "au",
+      "tourLabel": "PPA Tour / PPA Tour Australia / MLP",
+      "dupr": {
+        "note": {
+          "en": "No current DUPR rating was available from the public dupr.com rankings as of Dec 2, 2026.",
+          "vi": "Chưa có điểm DUPR hiện tại trên bảng xếp hạng công khai của dupr.com tính đến ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "Australian national ranking",
+            "vi": "Xếp hạng quốc gia Úc"
+          },
+          "value": {
+            "en": "No. 1 men's doubles",
+            "vi": "Số 1 đôi nam"
+          },
+          "sub": {
+            "en": "Pickleball Australia rankings (not a DUPR rating)",
+            "vi": "Bảng xếp hạng Pickleball Australia (không phải điểm DUPR)"
+          }
+        }
+      ],
+      "heroImage": "https://www.thepicklehub.net/images/players/joey-wild-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/joey-wild-hero-768.webp",
+      "heroAlt": {
+        "en": "Joey Wild volleys alone at the net on an outdoor blue court, wearing a navy Franklin shirt.",
+        "vi": "Joey Wild mặc áo Franklin màu xanh lam đậm, một mình đánh vô lê sát lưới trên sân ngoài trời màu xanh dương."
+      },
+      "bio": {
+        "en": [
+          "Joseph Wild competes as Joey Wild and represents Australia. He leads Pickleball Australia's national men's doubles and mixed doubles rankings, which use its own points system rather than DUPR.",
+          "The PPA Tour credits him with one career doubles title from his 2023 season. In 2025, he won PPA Tour Australia men's doubles gold with George Wall at the Tweed Heads Pickleball Cup, and mixed doubles gold with Danni-Elle Townsend at the New Zealand Pickleball Cup, Melbourne Pickleball Cup and QLD Pickleball Slam. At Tweed Heads in 2026, he won men's doubles gold with Mitchell Hargreaves and mixed doubles gold with Selina Turulja.",
+          "Wild played soccer for more than 20 years before taking up pickleball in Austin, Texas, in 2020 while studying for a master's degree. He played early pickleball alongside Jared Paul and returned to Australia in 2023. His team career includes a place on the California Black Bears roster for the 2026 MLP season."
+        ],
+        "vi": [
+          "Joseph Wild thi đấu với tên Joey Wild và đại diện cho Australia. Anh dẫn đầu bảng xếp hạng quốc gia của Pickleball Australia ở nội dung đôi nam và đôi nam nữ, theo hệ thống điểm riêng chứ không phải DUPR.",
+          "Hồ sơ của PPA Tour ghi nhận một danh hiệu đôi trong sự nghiệp của Wild, thuộc mùa giải 2023. Tại PPA Tour Australia năm 2025, anh giành huy chương vàng đôi nam cùng George Wall ở Tweed Heads Pickleball Cup, đồng thời giành huy chương vàng đôi nam nữ cùng Danni-Elle Townsend ở New Zealand Pickleball Cup, Melbourne Pickleball Cup và QLD Pickleball Slam. Tại Tweed Heads năm 2026, anh giành huy chương vàng đôi nam cùng Mitchell Hargreaves và huy chương vàng đôi nam nữ cùng Selina Turulja.",
+          "Wild từng chơi bóng đá hơn 20 năm trước khi bắt đầu chơi pickleball tại Austin, Texas, vào năm 2020 trong thời gian học thạc sĩ. Anh chơi pickleball cùng Jared Paul trong giai đoạn đầu và trở về Australia vào năm 2023. Ở nội dung thi đấu đồng đội, anh có tên trong đội hình California Black Bears ở mùa giải MLP 2026."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2023,
+          "title": {
+            "en": "PPA Tour - Doubles title",
+            "vi": "PPA Tour - Danh hiệu đôi"
+          },
+          "detail": {
+            "en": "The PPA Tour athlete page credits Wild with one career doubles title, recorded in his 2023 season.",
+            "vi": "Hồ sơ vận động viên của PPA Tour ghi nhận Wild có một danh hiệu đôi trong sự nghiệp, thuộc mùa giải 2023."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Tweed Heads - Men's and mixed doubles gold",
+            "vi": "Tweed Heads - Huy chương vàng đôi nam và đôi nam nữ"
+          },
+          "detail": {
+            "en": "Won men's doubles gold with Mitchell Hargreaves and mixed doubles gold with Selina Turulja at this PPA Tour Australia stop.",
+            "vi": "Giành huy chương vàng đôi nam cùng Mitchell Hargreaves và huy chương vàng đôi nam nữ cùng Selina Turulja tại chặng đấu thuộc PPA Tour Australia."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "New Zealand Pickleball Cup - Mixed doubles gold",
+            "vi": "New Zealand Pickleball Cup - Huy chương vàng đôi nam nữ"
+          },
+          "detail": {
+            "en": "Won mixed doubles gold with Danni-Elle Townsend in Auckland and men's doubles silver with Kim Eunggwon.",
+            "vi": "Giành huy chương vàng đôi nam nữ cùng Danni-Elle Townsend tại Auckland và huy chương bạc đôi nam cùng Kim Eunggwon."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "QLD Pickleball Slam - Mixed doubles gold",
+            "vi": "QLD Pickleball Slam - Huy chương vàng đôi nam nữ"
+          },
+          "detail": {
+            "en": "Won mixed doubles gold with Danni-Elle Townsend, beating Roos van Reek and George Wall 11-5, 11-9 in the final; also reached the men's doubles final with George Wall.",
+            "vi": "Giành huy chương vàng đôi nam nữ cùng Danni-Elle Townsend sau khi thắng Roos van Reek và George Wall 11-5, 11-9 ở chung kết; anh cũng vào chung kết đôi nam cùng George Wall."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Tweed Heads Pickleball Cup - Men's doubles gold",
+            "vi": "Tweed Heads Pickleball Cup - Huy chương vàng đôi nam"
+          },
+          "detail": {
+            "en": "Won men's doubles gold with George Wall on PPA Tour Australia.",
+            "vi": "Giành huy chương vàng đôi nam cùng George Wall tại chặng đấu thuộc PPA Tour Australia."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Melbourne Pickleball Cup - Mixed doubles gold",
+            "vi": "Melbourne Pickleball Cup - Huy chương vàng đôi nam nữ"
+          },
+          "detail": {
+            "en": "Won mixed doubles gold with Danni-Elle Townsend, beating Nicola Schoeman and Mitchell Hargreaves 11-5, 11-7 in the final.",
+            "vi": "Giành huy chương vàng đôi nam nữ cùng Danni-Elle Townsend sau khi thắng Nicola Schoeman và Mitchell Hargreaves 11-5, 11-7 ở chung kết."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Is Joey Wild the same player as Joseph Wild?",
+            "a": "Yes. He competes as Joey Wild, while Joseph Wild is his full name and appears in Australian ranking records."
+          },
+          {
+            "q": "How many PPA Tour titles has Joey Wild won?",
+            "a": "His PPA Tour athlete page credits him with 1 career doubles title from the 2023 season. His PPA Tour Australia titles are separate from that count."
+          },
+          {
+            "q": "Which MLP team does Joey Wild play for?",
+            "a": "He is on the California Black Bears roster for the 2026 MLP season."
+          },
+          {
+            "q": "Where did Joey Wild first play pickleball?",
+            "a": "He first played in Austin, Texas, in 2020 while studying for a master's degree. He returned to Australia in 2023."
+          },
+          {
+            "q": "What is Joey Wild's DUPR rating?",
+            "a": "No DUPR rating is available in the current profile data. He leads Pickleball Australia's national men's doubles and mixed doubles rankings, which use a separate points system, not DUPR."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Joey Wild và Joseph Wild có phải là cùng một vận động viên không?",
+            "a": "Có. Anh thi đấu với tên Joey Wild, còn Joseph Wild là tên đầy đủ được dùng trong hồ sơ xếp hạng của Australia."
+          },
+          {
+            "q": "Joey Wild đã giành bao nhiêu danh hiệu PPA Tour?",
+            "a": "Theo hồ sơ vận động viên của PPA Tour, anh có 1 danh hiệu đôi trong sự nghiệp, được ghi nhận ở mùa giải 2023. Các danh hiệu tại PPA Tour Australia được tính riêng."
+          },
+          {
+            "q": "Joey Wild thi đấu cho đội MLP nào?",
+            "a": "Anh có tên trong đội hình California Black Bears ở mùa giải MLP 2026."
+          },
+          {
+            "q": "Joey Wild bắt đầu chơi pickleball ở đâu?",
+            "a": "Anh bắt đầu chơi tại Austin, Texas, vào năm 2020 khi đang theo học thạc sĩ. Anh trở về Australia vào năm 2023."
+          },
+          {
+            "q": "Chỉ số DUPR của Joey Wild là bao nhiêu?",
+            "a": "Dữ liệu hiện có cho hồ sơ này không có chỉ số DUPR của anh. Anh dẫn đầu bảng xếp hạng quốc gia của Pickleball Australia ở nội dung đôi nam và đôi nam nữ, dựa trên hệ thống điểm riêng chứ không phải DUPR."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cailyn-campbell",
+      "name": "Cailyn Campbell",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour",
+      "dupr": {
+        "singles": "5.523",
+        "doubles": "5.702",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/cailyn-campbell-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/cailyn-campbell-hero-768.webp",
+      "heroAlt": {
+        "en": "Cailyn Campbell is alone at the net in a navy dress and reflective sunglasses, winding up a two-handed backhand.",
+        "vi": "Cailyn Campbell đứng một mình bên lưới, mặc váy xanh nước biển đậm và đeo kính râm phản quang, lấy đà cho cú đánh trái tay bằng hai tay."
+      },
+      "bio": {
+        "en": [
+          "Cailyn Campbell is a professional pickleball player representing the United States. Her DUPR ratings are 5.523 in singles and 5.702 in doubles, according to the North America continental tables checked on December 2, 2026.",
+          "In 2025, Campbell beat defending women's singles champion Mary Brascia at the Black Desert Resort Red Rock Open. She earned her first PPA Tour medal with women's doubles bronze alongside Tina Pisnik at the Fasenra Sacramento Open in April 2026, then added mixed doubles bronze with Blaine Hovenier at the PPA 500 in San Clemente in May 2026. Her Rate Las Vegas Open run later in 2026 took her to the women's singles semifinal, with wins over Isabella Dunlap and No. 4 seed Chao Yi Wang before a loss to Kiora Kunimoto.",
+          "Campbell first picked up pickleball as a practice partner for her older brother, PPA Tour pro Cason Campbell. She plays for the SoCal Hard Eights in MLP and signed with Six Zero Pickleball in 2026. She uses the Six Zero Coral Pro Hybrid. The available information does not identify her next tournament."
+        ],
+        "vi": [
+          "Cailyn Campbell là vận động viên pickleball chuyên nghiệp đại diện cho Hoa Kỳ. Điểm DUPR của cô là 5.523 ở nội dung đơn và 5.702 ở nội dung đôi, theo các bảng xếp hạng khu vực Bắc Mỹ được tra cứu ngày 2 tháng 12 năm 2026.",
+          "Năm 2025, Campbell đánh bại Mary Brascia, đương kim vô địch đơn nữ, tại Black Desert Resort Red Rock Open. Cô giành huy chương đầu tiên trên PPA Tour với tấm đồng đôi nữ cùng Tina Pisnik tại Fasenra Sacramento Open vào tháng 4 năm 2026, rồi giành thêm huy chương đồng đôi nam nữ cùng Blaine Hovenier tại PPA 500 ở San Clemente vào tháng 5 năm 2026. Tại Rate Las Vegas Open diễn ra sau đó trong năm 2026, cô vào bán kết đơn nữ sau khi thắng Isabella Dunlap và hạt giống số 4 Chao Yi Wang, trước khi thua Kiora Kunimoto.",
+          "Campbell bắt đầu chơi pickleball khi làm bạn tập cho anh trai Cason Campbell, cũng là vận động viên chuyên nghiệp trên PPA Tour. Cô thi đấu cho SoCal Hard Eights tại MLP và ký hợp đồng với Six Zero Pickleball vào năm 2026. Cô sử dụng vợt Six Zero Coral Pro Hybrid. Thông tin hiện có chưa nêu giải đấu tiếp theo của cô."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2026,
+          "title": {
+            "en": "Rate Las Vegas Open women's singles semifinal",
+            "vi": "Bán kết đơn nữ tại Rate Las Vegas Open"
+          },
+          "detail": {
+            "en": "Beat Isabella Dunlap 11-6, 11-8 and No. 4 seed Chao Yi Wang 11-6, 11-3 before losing to Kiora Kunimoto in the semifinal.",
+            "vi": "Đánh bại Isabella Dunlap 11-6, 11-8 và hạt giống số 4 Chao Yi Wang 11-6, 11-3 trước khi thua Kiora Kunimoto ở bán kết."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Fasenra Sacramento Open women's doubles bronze",
+            "vi": "Huy chương đồng đôi nữ tại Fasenra Sacramento Open"
+          },
+          "detail": {
+            "en": "Her first PPA Tour medal was women's doubles bronze with Tina Pisnik, decided when Catherine Parenteau and Meghan Dizon withdrew mid-match.",
+            "vi": "Đây là huy chương đầu tiên của cô trên PPA Tour, tấm đồng đôi nữ cùng Tina Pisnik, được xác định khi Catherine Parenteau và Meghan Dizon rút lui giữa trận."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "PPA 500 mixed doubles bronze",
+            "vi": "Huy chương đồng đôi nam nữ tại PPA 500"
+          },
+          "detail": {
+            "en": "Won mixed doubles bronze with Blaine Hovenier in San Clemente, California, in May 2026, at the event held alongside the PPA Finals.",
+            "vi": "Giành huy chương đồng đôi nam nữ cùng Blaine Hovenier tại San Clemente, California, vào tháng 5 năm 2026, ở giải đấu diễn ra song song với PPA Finals."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "Win over Mary Brascia at the Black Desert Resort Red Rock Open",
+            "vi": "Thắng Mary Brascia tại Black Desert Resort Red Rock Open"
+          },
+          "detail": {
+            "en": "Beat the defending women's singles champion 13-11, 11-6 in the women's singles draw in Utah.",
+            "vi": "Đánh bại đương kim vô địch đơn nữ với tỷ số 13-11, 11-6 ở nội dung đơn nữ tại Utah."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "What was Cailyn Campbell's breakthrough result?",
+            "a": "She reached the women's singles semifinal at the Rate Las Vegas Open in 2026 after beating Isabella Dunlap and No. 4 seed Chao Yi Wang, then lost to Kiora Kunimoto."
+          },
+          {
+            "q": "What was Cailyn Campbell's first PPA Tour medal?",
+            "a": "Her first PPA Tour medal was women's doubles bronze with Tina Pisnik at the Fasenra Sacramento Open in April 2026."
+          },
+          {
+            "q": "Which MLP team does Cailyn Campbell play for?",
+            "a": "She plays for the SoCal Hard Eights."
+          },
+          {
+            "q": "What are Cailyn Campbell's DUPR ratings?",
+            "a": "Her ratings were 5.523 in singles and 5.702 in doubles on the DUPR North America continental tables checked on December 2, 2026."
+          },
+          {
+            "q": "Is Cailyn Campbell related to Cason Campbell?",
+            "a": "Yes - she is his younger sister and first picked up pickleball as his practice partner."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Thành tích đột phá của Cailyn Campbell là gì?",
+            "a": "Cô vào bán kết đơn nữ tại Rate Las Vegas Open năm 2026 sau khi thắng Isabella Dunlap và hạt giống số 4 Chao Yi Wang, rồi thua Kiora Kunimoto."
+          },
+          {
+            "q": "Huy chương PPA Tour đầu tiên của Cailyn Campbell là gì?",
+            "a": "Đó là huy chương đồng đôi nữ cùng Tina Pisnik tại Fasenra Sacramento Open vào tháng 4 năm 2026."
+          },
+          {
+            "q": "Cailyn Campbell thi đấu cho đội MLP nào?",
+            "a": "Cô thi đấu cho SoCal Hard Eights."
+          },
+          {
+            "q": "Điểm DUPR của Cailyn Campbell là bao nhiêu?",
+            "a": "Cô có điểm đơn 5.523 và điểm đôi 5.702 trên các bảng xếp hạng khu vực Bắc Mỹ của DUPR được tra cứu ngày 2 tháng 12 năm 2026."
+          },
+          {
+            "q": "Cailyn Campbell có phải là người thân của Cason Campbell không?",
+            "a": "Có - cô là em gái của Cason Campbell và bắt đầu chơi pickleball khi làm bạn tập cho anh."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "julian-arnold",
+      "name": "Julian Arnold",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / MLP",
+      "dupr": {
+        "doubles": "6.080",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "MLP highlight",
+            "vi": "Dấu ấn MLP"
+          },
+          "value": {
+            "en": "Event champion and MVP, 2023",
+            "vi": "Vô địch giải và giành danh hiệu vận động viên xuất sắc nhất, 2023"
+          },
+          "sub": {
+            "en": "With the LA Mad Drops at MLP Mesa",
+            "vi": "Cùng LA Mad Drops tại MLP Mesa"
+          }
+        }
+      ],
+      "turnedPro": 2022,
+      "heightCm": 177,
+      "plays": {
+        "en": "Right-handed",
+        "vi": "Tay phải"
+      },
+      "residence": {
+        "en": "Nashville, Tennessee",
+        "vi": "Nashville, Tennessee"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/julian-arnold-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/julian-arnold-hero-768.webp",
+      "heroAlt": {
+        "en": "Julian Arnold appears alone in a backwards cap, lunging for a dink at the net with the ball on his paddle face.",
+        "vi": "Julian Arnold xuất hiện một mình, đội ngược mũ lưỡi trai và vươn người thực hiện cú bỏ nhỏ ở lưới, với bóng trên mặt vợt."
+      },
+      "bio": {
+        "en": [
+          "Julian Arnold is a professional pickleball player who represents the United States and lives in Nashville, Tennessee. He plays right-handed, stands 177 cm tall and has a DUPR doubles rating of 6.080, recorded on December 2, 2026.",
+          "Arnold started playing pickleball in April 2021 and turned pro in 2022, less than a year later. His results include three PPA Tour finals: men's singles at the PPA Peachtree Open and Margaritaville USA Pickleball National Championships in 2022, and men's doubles with Thomas Wilson at the Red Clay Hot Sauce Florida Open in 2023. He took silver at both singles events, finishing behind Ben Johns at the national championships. In February 2023, he won the Major League Pickleball event in Mesa with the LA Mad Drops and was named event MVP.",
+          "Arnold grew up in San Luis Obispo, California, played NCAA Division 1 tennis at UCLA and taught tennis professionally for 9 years. His on-court signature is \"Andiamo!\", Italian for \"let's go\", which he shouts after big points. His men's doubles partnership with Hunter Johnson in later PPA Tour seasons provides another thread to follow beyond those early results."
+        ],
+        "vi": [
+          "Julian Arnold là tay vợt pickleball chuyên nghiệp đại diện Hoa Kỳ và sống tại Nashville, Tennessee. Anh thuận tay phải, cao 177 cm và có điểm DUPR đôi 6.080, ghi nhận ngày 2 tháng 12 năm 2026.",
+          "Arnold bắt đầu chơi pickleball vào tháng 4 năm 2021 và chuyển sang thi đấu chuyên nghiệp năm 2022, chưa đầy một năm sau đó. Anh có ba lần vào chung kết PPA Tour: đơn nam tại PPA Peachtree Open và Margaritaville USA Pickleball National Championships năm 2022, cùng đôi nam với Thomas Wilson tại Red Clay Hot Sauce Florida Open năm 2023. Anh giành huy chương bạc ở cả hai giải đơn nam, trong đó xếp sau Ben Johns tại giải vô địch quốc gia. Vào tháng 2 năm 2023, anh cùng LA Mad Drops vô địch sự kiện Major League Pickleball tại Mesa và được vinh danh là vận động viên xuất sắc nhất của sự kiện.",
+          "Arnold lớn lên tại San Luis Obispo, California, thi đấu quần vợt ở hạng I NCAA cho UCLA và làm nghề dạy quần vợt trong 9 năm. Câu hô đặc trưng của anh trên sân là \"Andiamo!\", có nghĩa là \"tiến lên\" trong tiếng Ý; anh hô vang câu này sau những điểm số quan trọng. Việc anh đánh đôi nam cùng Hunter Johnson trong các mùa PPA Tour sau đó cũng là một khía cạnh đáng theo dõi bên cạnh những thành tích ban đầu ấy."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2023,
+          "title": {
+            "en": "Major League Pickleball - Mesa champion and MVP",
+            "vi": "Major League Pickleball - Vô địch tại Mesa và giành danh hiệu vận động viên xuất sắc nhất"
+          },
+          "detail": {
+            "en": "Won the February 2023 event in Mesa with the LA Mad Drops and was named event MVP.",
+            "vi": "Cùng LA Mad Drops vô địch sự kiện tại Mesa vào tháng 2 năm 2023 và được vinh danh là vận động viên xuất sắc nhất của sự kiện."
+          }
+        },
+        {
+          "year": 2022,
+          "title": {
+            "en": "Margaritaville USA Pickleball National Championships - Men's singles silver",
+            "vi": "Margaritaville USA Pickleball National Championships - Huy chương bạc đơn nam"
+          },
+          "detail": {
+            "en": "Won men's singles silver behind Ben Johns at Indian Wells, California, in November 2022.",
+            "vi": "Giành huy chương bạc đơn nam sau Ben Johns tại Indian Wells, California vào tháng 11 năm 2022."
+          }
+        },
+        {
+          "year": 2022,
+          "title": {
+            "en": "PPA Peachtree Open - Men's singles silver",
+            "vi": "PPA Peachtree Open - Huy chương bạc đơn nam"
+          },
+          "detail": {
+            "en": "Reached the men's singles final and earned silver at the PPA Peachtree Open.",
+            "vi": "Vào chung kết đơn nam và giành huy chương bạc tại PPA Peachtree Open."
+          }
+        },
+        {
+          "year": 2023,
+          "title": {
+            "en": "Red Clay Hot Sauce Florida Open - Men's doubles finalist",
+            "vi": "Red Clay Hot Sauce Florida Open - Vào chung kết đôi nam"
+          },
+          "detail": {
+            "en": "Reached the men's doubles final with Thomas Wilson on March 12, 2023, losing to Ben Johns and Collin Johns.",
+            "vi": "Cùng Thomas Wilson vào chung kết đôi nam ngày 12 tháng 3 năm 2023 và thua Ben Johns cùng Collin Johns."
+          }
+        },
+        {
+          "year": 2023,
+          "title": {
+            "en": "Takeya Showcase - Men's doubles bronze",
+            "vi": "Takeya Showcase - Huy chương đồng đôi nam"
+          },
+          "detail": {
+            "en": "Won men's doubles bronze with Thomas Wilson on August 6, 2023.",
+            "vi": "Giành huy chương đồng đôi nam cùng Thomas Wilson ngày 6 tháng 8 năm 2023."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "Why is Julian Arnold called \"Andiamo\"?",
+            "a": "\"Andiamo\" is Italian for \"let's go\" and is his signature on-court catchphrase, shouted after big points."
+          },
+          {
+            "q": "When did Julian Arnold turn pro?",
+            "a": "He turned pro in 2022, less than a year after first playing pickleball in April 2021."
+          },
+          {
+            "q": "What was Julian Arnold's biggest Major League Pickleball moment?",
+            "a": "He won the February 2023 MLP event in Mesa with the LA Mad Drops and was named the event's MVP."
+          },
+          {
+            "q": "How tall is Julian Arnold?",
+            "a": "He is 5'10\" (177 cm) tall, according to his pickleball.com profile."
+          },
+          {
+            "q": "What is Julian Arnold's DUPR doubles rating?",
+            "a": "His DUPR doubles rating is 6.080 on the DUPR North America continental men's doubles table, as read on December 2, 2026."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Vì sao Julian Arnold được gọi là \"Andiamo\"?",
+            "a": "\"Andiamo\" có nghĩa là \"tiến lên\" trong tiếng Ý và là câu hô đặc trưng của anh trên sân sau những điểm số quan trọng."
+          },
+          {
+            "q": "Julian Arnold chuyển sang thi đấu chuyên nghiệp khi nào?",
+            "a": "Anh chuyển sang thi đấu chuyên nghiệp năm 2022, chưa đầy một năm sau khi bắt đầu chơi pickleball vào tháng 4 năm 2021."
+          },
+          {
+            "q": "Dấu mốc nổi bật nhất của Julian Arnold tại Major League Pickleball là gì?",
+            "a": "Anh cùng LA Mad Drops vô địch sự kiện MLP tại Mesa vào tháng 2 năm 2023 và được vinh danh là vận động viên xuất sắc nhất của sự kiện."
+          },
+          {
+            "q": "Julian Arnold cao bao nhiêu?",
+            "a": "Theo hồ sơ trên pickleball.com, anh cao 5'10\" (177 cm)."
+          },
+          {
+            "q": "Điểm DUPR đôi của Julian Arnold là bao nhiêu?",
+            "a": "Điểm DUPR đôi của anh là 6.080 trên bảng đôi nam khu vực Bắc Mỹ của DUPR, ghi nhận ngày 2 tháng 12 năm 2026."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "will-howells",
+      "name": "Will Howells",
+      "hasVi": true,
+      "country": {
+        "en": "United States",
+        "vi": "Hoa Kỳ"
+      },
+      "countryCode": "us",
+      "tourLabel": "PPA Tour / APP Tour / MLP",
+      "dupr": {
+        "doubles": "6.448",
+        "note": {
+          "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+          "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+        }
+      },
+      "extraStats": [
+        {
+          "label": {
+            "en": "APP Tour highlight",
+            "vi": "Dấu ấn APP Tour"
+          },
+          "value": {
+            "en": "Triple Crown, Fort Lauderdale 2025",
+            "vi": "Cú ăn ba, Fort Lauderdale 2025"
+          },
+          "sub": {
+            "en": "Singles, men's doubles and mixed doubles at one event",
+            "vi": "Đơn, đôi nam và đôi nam nữ trong cùng một giải"
+          }
+        }
+      ],
+      "residence": {
+        "en": "Boynton Beach, Florida",
+        "vi": "Boynton Beach, Florida"
+      },
+      "heroImage": "https://www.thepicklehub.net/images/players/will-howells-hero.webp",
+      "heroImage768": "https://www.thepicklehub.net/images/players/will-howells-hero-768.webp",
+      "heroAlt": {
+        "en": "Will Howells, alone in an all-white kit, reaches for a backhand dink at the net.",
+        "vi": "Will Howells xuất hiện một mình trong trang phục toàn màu trắng, vươn người đón bóng để thực hiện cú dink trái tay sát lưới."
+      },
+      "bio": {
+        "en": [
+          "Will Howells is a professional pickleball player representing the United States and based in Boynton Beach, Florida. His DUPR doubles rating is 6.448, placing him No. 10 on the DUPR North America continental men's doubles table.",
+          "His early APP results included men's doubles gold with CJ Klinger at the APP Punta Gorda Open and men's singles gold at the APP Sacramento Open in 2024. At the APP Fort Lauderdale Open in 2025, he completed a triple crown with singles gold, men's doubles gold alongside Jack Munro and mixed doubles gold with Bobbi Oshiro. At the Proton Daytona Beach Open in 2026, he reached the men's doubles semifinal with AJ Koller after upsetting No. 4 seeds Federico Staksrud and Pablo Tellez. In mixed doubles at that event, he and Isabella Dunlap lost to Ben Johns and Anna Leigh Waters in the round of 16.",
+          "Howells grew up in Richmond, Virginia, trained at the Saviano Tennis Academy in South Florida and played Division 1 tennis at the University of Notre Dame, where he studied finance. An ankle injury ended his professional tennis ambitions, and he began playing pickleball in 2023. Alongside his tournament career, team competition remains part of his work: he has been a New Jersey 5s regular from 2024 to 2026, compiling a 15-6 mixed doubles record with Jorja Johnson."
+        ],
+        "vi": [
+          "Will Howells là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ, hiện sinh sống tại Boynton Beach, Florida. Anh có chỉ số DUPR đôi 6.448, xếp thứ 10 trên bảng đôi nam khu vực Bắc Mỹ của DUPR.",
+          "Những thành tích đầu tiên của anh tại APP bao gồm huy chương vàng đôi nam cùng CJ Klinger tại APP Punta Gorda Open và huy chương vàng đơn nam tại APP Sacramento Open năm 2024. Tại APP Fort Lauderdale Open năm 2025, anh giành cú ăn ba với huy chương vàng đơn nam, đôi nam cùng Jack Munro và đôi nam nữ cùng Bobbi Oshiro. Tại Proton Daytona Beach Open năm 2026, anh cùng AJ Koller vào bán kết đôi nam sau khi đánh bại cặp hạt giống số 4 Federico Staksrud và Pablo Tellez. Ở nội dung đôi nam nữ tại giải này, anh cùng Isabella Dunlap thua Ben Johns và Anna Leigh Waters tại vòng 16 đội.",
+          "Howells lớn lên tại Richmond, Virginia, tập luyện ở Saviano Tennis Academy tại Nam Florida và thi đấu quần vợt đại học hạng I cho University of Notre Dame, nơi anh theo học tài chính. Chấn thương mắt cá chân khiến anh phải từ bỏ tham vọng thi đấu quần vợt chuyên nghiệp, và anh bắt đầu chơi pickleball vào năm 2023. Bên cạnh việc tham gia các giải đấu, anh vẫn gắn bó với thi đấu đồng đội: anh thường xuyên góp mặt trong đội hình New Jersey 5s từ năm 2024 đến năm 2026, đạt thành tích 15-6 ở nội dung đôi nam nữ cùng Jorja Johnson."
+        ]
+      },
+      "titles": [
+        {
+          "year": 2025,
+          "title": {
+            "en": "APP Fort Lauderdale Open triple crown",
+            "vi": "Cú ăn ba tại APP Fort Lauderdale Open"
+          },
+          "detail": {
+            "en": "Won gold in men's singles, men's doubles with Jack Munro and mixed doubles with Bobbi Oshiro at the same event, recording the 14th triple crown in APP history.",
+            "vi": "Giành huy chương vàng đơn nam, đôi nam cùng Jack Munro và đôi nam nữ cùng Bobbi Oshiro tại cùng một giải, ghi dấu cú ăn ba thứ 14 trong lịch sử APP."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "APP Sacramento Open singles gold",
+            "vi": "Huy chương vàng đơn nam tại APP Sacramento Open"
+          },
+          "detail": {
+            "en": "Beat Jack Foster in the men's singles final and also won men's doubles silver with JW Johnson.",
+            "vi": "Đánh bại Jack Foster trong trận chung kết đơn nam, đồng thời giành huy chương bạc đôi nam cùng JW Johnson."
+          }
+        },
+        {
+          "year": 2024,
+          "title": {
+            "en": "APP Punta Gorda Open men's doubles gold",
+            "vi": "Huy chương vàng đôi nam tại APP Punta Gorda Open"
+          },
+          "detail": {
+            "en": "Won men's doubles gold with CJ Klinger.",
+            "vi": "Giành huy chương vàng đôi nam cùng CJ Klinger."
+          }
+        },
+        {
+          "year": 2026,
+          "title": {
+            "en": "Proton Daytona Beach Open men's doubles semifinal",
+            "vi": "Bán kết đôi nam tại Proton Daytona Beach Open"
+          },
+          "detail": {
+            "en": "Reached the semifinal with AJ Koller as the No. 13 seeds, upsetting No. 4 seeds Federico Staksrud and Pablo Tellez before losing to No. 2 seeds JW Johnson and Augustus Ge.",
+            "vi": "Cùng AJ Koller vào bán kết với tư cách hạt giống số 13, đánh bại cặp hạt giống số 4 Federico Staksrud và Pablo Tellez trước khi thua cặp hạt giống số 2 JW Johnson và Augustus Ge."
+          }
+        },
+        {
+          "year": 2025,
+          "title": {
+            "en": "APP Newport Beach Open doubles silvers",
+            "vi": "Huy chương bạc đôi nam và đôi nam nữ tại APP Newport Beach Open"
+          },
+          "detail": {
+            "en": "Won men's doubles silver with Patrick Kawka and mixed doubles silver with Bobbi Oshiro.",
+            "vi": "Giành huy chương bạc đôi nam cùng Patrick Kawka và huy chương bạc đôi nam nữ cùng Bobbi Oshiro."
+          }
+        }
+      ],
+      "faq": {
+        "en": [
+          {
+            "q": "What is Will Howells best known for?",
+            "a": "He won a triple crown at the APP Fort Lauderdale Open in April 2025, taking gold in singles, men's doubles and mixed doubles at the same event. It was the 14th triple crown in APP history."
+          },
+          {
+            "q": "Which MLP team does Will Howells play for?",
+            "a": "He plays for the New Jersey 5s and has been a regular across the 2024, 2025 and 2026 seasons."
+          },
+          {
+            "q": "What is Will Howells's DUPR doubles rating?",
+            "a": "His DUPR doubles rating is 6.448, listed at No. 10 on the DUPR North America continental men's doubles table when checked on December 2, 2026."
+          },
+          {
+            "q": "Where did Will Howells play college tennis?",
+            "a": "He played at the University of Notre Dame, where he studied finance and went 45-18 in singles over his first two years."
+          },
+          {
+            "q": "When did Will Howells start playing pickleball?",
+            "a": "He began playing pickleball in 2023. Before that, he played Division 1 tennis, but an ankle injury ended his professional tennis ambitions."
+          }
+        ],
+        "vi": [
+          {
+            "q": "Will Howells được biết đến nhiều nhất nhờ thành tích nào?",
+            "a": "Anh giành cú ăn ba tại APP Fort Lauderdale Open vào tháng 4 năm 2025, đoạt huy chương vàng đơn nam, đôi nam và đôi nam nữ tại cùng một giải. Đây là cú ăn ba thứ 14 trong lịch sử APP."
+          },
+          {
+            "q": "Will Howells thi đấu cho đội MLP nào?",
+            "a": "Anh thi đấu cho New Jersey 5s và thường xuyên góp mặt trong đội hình trong các mùa giải 2024, 2025 và 2026."
+          },
+          {
+            "q": "Chỉ số DUPR đôi của Will Howells là bao nhiêu?",
+            "a": "Chỉ số DUPR đôi của anh là 6.448, xếp thứ 10 trên bảng đôi nam khu vực Bắc Mỹ của DUPR khi được kiểm tra vào ngày 2 tháng 12 năm 2026."
+          },
+          {
+            "q": "Will Howells từng thi đấu quần vợt đại học ở đâu?",
+            "a": "Anh thi đấu cho University of Notre Dame, nơi anh theo học tài chính và đạt thành tích 45-18 ở nội dung đơn trong hai năm đầu."
+          },
+          {
+            "q": "Will Howells bắt đầu chơi pickleball khi nào?",
+            "a": "Anh bắt đầu chơi pickleball vào năm 2023. Trước đó, anh thi đấu quần vợt đại học hạng I, nhưng chấn thương mắt cá chân khiến anh phải từ bỏ tham vọng thi đấu quần vợt chuyên nghiệp."
           }
         ]
       }
