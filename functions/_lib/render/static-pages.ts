@@ -252,16 +252,24 @@ export function render404(path: string, siteUrl: string, accept = ""): Response 
 <meta name="twitter:title" content="${escapeHtml(title)}"/>
 <meta name="twitter:description" content="${escapeHtml(description)}"/>
 <style>
-body{max-width:48rem;margin:0 auto;padding:2rem 1.25rem;font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1f2937;background:#fff}
+html{background:#f6f8fa}
+*{box-sizing:border-box}
+body{max-width:42rem;margin:3rem auto;padding:2.5rem 2rem;border:1px solid #e5e7eb;border-radius:1rem;background:#fff;box-shadow:0 4px 12px rgba(16,24,40,.06);text-align:center;font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1f2937}
 header{padding-bottom:1.5rem;border-bottom:1px solid #e5e7eb}
-.wordmark{font-size:1.5rem;font-weight:700}
+.wordmark{font-size:1.5rem;font-weight:700;color:#0e2240;text-decoration:none}
+header p{color:#667085}
 main{padding-top:1.5rem}
+.code{font-size:clamp(4.5rem,18vw,7.5rem);font-weight:800;color:#0e2240;line-height:1}
 h1{font-size:clamp(1.5rem,5vw,2rem);line-height:1.25}
-h2{font-size:1.125rem}
-a{color:#087044;text-underline-offset:.2em}
-li{margin:.5rem 0}
-.resources{margin-top:2rem;padding-top:1rem;border-top:1px solid #e5e7eb;color:#667085;font-size:.875rem}
-.resources a{color:inherit}
+nav h2{margin:2rem 0 1rem;font-size:.875rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#667085}
+nav ul{display:flex;flex-direction:column;max-width:22rem;margin:0 auto;padding:0;gap:.75rem;list-style:none}
+nav li{margin:0}
+nav a{display:block;padding:.8rem 1.25rem;border:1px solid #d0d5dd;border-radius:.75rem;color:#0e2240;font-weight:600;text-decoration:none;transition:background-color .15s,border-color .15s,color .15s}
+nav li:first-child a{border-color:#087044;background:#087044;color:#fff}
+nav li:first-child a:hover{border-color:#065b39;background:#065b39}
+nav li:not(:first-child) a:hover{border-color:#98a2b3;background:#f9fafb}
+nav a:focus-visible{outline:3px solid #0e2240;outline-offset:2px}
+@media(max-width:36rem){body{margin:1rem;padding:2rem 1.25rem}}
 </style>
 </head>
 <body>
@@ -270,6 +278,7 @@ li{margin:.5rem 0}
 <p>${escapeHtml(isVi ? "Giải đấu, livestream, tin tức và cộng đồng pickleball tại Việt Nam và châu Á." : "Tournaments, livestreams, news and community for pickleball in Vietnam and Asia.")}</p>
 </header>
 <main>
+<div class="code" aria-hidden="true">404</div>
 <h1>${escapeHtml(title)}</h1>
 <p>${escapeHtml(description)}</p>
 <nav aria-labelledby="helpful-links">
@@ -282,14 +291,6 @@ li{margin:.5rem 0}
 <li><a href="${escapeHtml(isVi ? `${siteUrl}/vi/tournaments` : `${siteUrl}/tournaments`)}">${escapeHtml(isVi ? "Giải đấu" : "Tournaments")}</a></li>
 </ul>
 </nav>
-<section class="resources" aria-labelledby="technical-resources">
-<h2 id="technical-resources">${escapeHtml(isVi ? "Tài nguyên kỹ thuật" : "Technical resources")}</h2>
-<ul>
-<li><a href="${escapeHtml(siteUrl)}/llms.txt">AI agent guide</a></li>
-<li><a href="${escapeHtml(siteUrl)}/openapi.json">OpenAPI specification</a></li>
-<li><a href="${escapeHtml(siteUrl)}/sitemap.xml">Sitemap</a></li>
-</ul>
-</section>
 </main>
 </body>
 </html>`;

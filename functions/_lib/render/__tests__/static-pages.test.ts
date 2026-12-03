@@ -22,8 +22,8 @@ describe("static bot pages", () => {
     expect(response.status).toBe(404);
     expect(html).toContain(`href="${SITE}/vi"`);
     expect(html).not.toContain(`href="${SITE}/vi/"`);
-    expect(html).toContain(`${SITE}/llms.txt`);
-    expect(html).toContain(`${SITE}/sitemap.xml`);
+    expect(html).not.toContain(`${SITE}/llms.txt`);
+    expect(html).not.toContain(`${SITE}/sitemap.xml`);
   });
 
   it("negotiates an agent-friendly markdown 404 without changing its status", async () => {
