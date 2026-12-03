@@ -40,11 +40,16 @@ export async function renderRankings(
   // NOTE: keep these in sync with src/pages/Rankings.tsx (TheLineLayout
   // title/description). They diverged until CTR-01: SSR served "Vietnam DUPR
   // Pickleball Rankings", the hydrated SPA overwrote it with "DUPR Rankings".
+  // SEO rankings refresh (2026-12-03): the VI title/description were
+  // retitled at the "bảng xếp hạng pickleball thế giới" intent (title 58
+  // bytes, description within the 160-byte clamp); EN strings unchanged.
+  // The VI body also gains a static two-system layer (PPA + DUPR blocks)
+  // around the live board below.
   const titleVn = lang === "vi"
-    ? "Bảng xếp hạng DUPR Việt Nam | ThePickleHub"
+    ? "Bảng xếp hạng pickleball thế giới | ThePickleHub"
     : "DUPR Pickleball Rankings: Vietnam & World | ThePickleHub";
   const descriptionVn = lang === "vi"
-    ? "Bảng xếp hạng DUPR pickleball: bảng Việt Nam cập nhật trực tiếp từ DUPR, kèm Open, Junior và 5 châu lục. Xem cách để có tên."
+    ? "Bảng xếp hạng pickleball thế giới 2026 mới nhất: điểm PPA Tour và rating DUPR của các tay vợt, cập nhật hằng tuần kèm nguồn."
     : "DUPR pickleball rankings: the Vietnam board updated live from DUPR, plus Open, Junior and five continental boards. See how to get listed.";
 
   // Fetch live data. RPC is SECURITY DEFINER + whitelist columns so any
@@ -77,6 +82,10 @@ export async function renderRankings(
   const heading = n === 0
     ? (lang === "vi" ? "Bảng xếp hạng đôi — Việt Nam" : "Doubles rankings — Vietnam")
     : (lang === "vi" ? `Top ${n} đôi — Việt Nam` : `Top ${n} Doubles — Vietnam`);
+  const pageHeading = lang === "vi"
+    ? "Bảng xếp hạng pickleball thế giới mới nhất"
+    : heading;
+  const introVn = "Trang này tổng hợp hai hệ thống xếp hạng lớn nhất của pickleball thế giới. Bảng xếp hạng PPA Tour xếp các tay vợt chuyên nghiệp theo điểm tour giành được trong 52 tuần gần nhất ở 5 nội dung: đơn nam, đơn nữ, đôi nam, đôi nữ và đôi nam nữ. Bảng xếp hạng DUPR xếp người chơi theo rating từ 2.000 đến 8.000, tính từ kết quả các trận đã ghi nhận. ThePickleHub cập nhật cả hai bảng theo nhịp snapshot hằng tuần từ nguồn chính thức của PPA Tour và bảng công khai của DUPR.";
   const subhead = lang === "vi"
     ? "Đọc trực tiếp từ profile VĐV đã kết nối DUPR và bật chế độ công khai."
     : "Live from profiles of players linked to DUPR with public visibility on.";
@@ -178,6 +187,19 @@ export async function renderRankings(
     .map((g) => `<li><a href="${guidesBlogBase}/${g.s}">${escapeHtml(g.t)}</a></li>`)
     .join("")}</ul></nav>`;
 
+  const duprBlockHead = lang === "vi"
+    ? `<h2>Bảng xếp hạng DUPR</h2><p>Các tay vợt có rating DUPR cao nhất ở nội dung đơn và đôi, đọc từ bảng công khai của DUPR. Rating DUPR thay đổi sau mỗi trận được ghi nhận, nên số liệu là ảnh chụp tại ngày đọc ghi ở dòng nguồn.</p><h3>${escapeHtml(heading)}</h3>`
+    : "";
+  const ppaBlock = lang === "vi"
+    ? `<h2>Bảng xếp hạng PPA Tour</h2><p>Các tay vợt dẫn đầu PPA Tour theo điểm xếp hạng ở từng nội dung. Xem bảng đầy đủ và phần giải thích cách tính điểm PPA tại trang PPA Tour rankings bản tiếng Anh, liên kết ở cuối trang.</p><p><a href="${siteUrl}/vi/rankings/ppa-tour">Bảng xếp hạng PPA Tour đầy đủ</a></p>`
+    : `<p><a href="${siteUrl}/rankings/ppa-tour">See more: PPA Tour world rankings (WPR)</a></p>`;
+  const viClosing = lang === "vi"
+    ? `<h2>Bảng xếp hạng pickleball thế giới là gì?</h2><p>Pickleball không có một bảng xếp hạng thế giới duy nhất cho mọi hệ thống giải. PPA Tour dùng World Pickleball Ranking để xếp các tay vợt chuyên nghiệp theo điểm tour, còn DUPR là hệ thống rating toàn cầu dùng cho mọi cấp độ người chơi. Hai con số này đo hai thứ khác nhau và không thay thế cho nhau.</p>`
+    : "";
+  const viSourceLine = lang === "vi"
+    ? `<p>Nguồn: bảng xếp hạng chính thức PPA Tour (ppatour.com) và bảng công khai DUPR (dupr.com).</p>`
+    : "";
+
   return htmlResponse(buildHtml({
     title: titleVn,
     description: descriptionVn,
@@ -187,14 +209,18 @@ export async function renderRankings(
     extraMeta: rankingsHreflang,
     bodyContent: `
       <header>
-        <h1>${escapeHtml(heading)}</h1>
+        <h1>${escapeHtml(pageHeading)}</h1>
+        ${lang === "vi" ? `<p>${escapeHtml(introVn)}</p>` : ""}
         <p>${escapeHtml(lead)}</p>
         <p>${escapeHtml(subhead)}</p>
       </header>
+      ${duprBlockHead}
       ${listItems}
-      <p><a href="${siteUrl}${lang === "vi" ? "/vi/rankings/ppa-tour" : "/rankings/ppa-tour"}">${lang === "vi" ? "Xem thêm: bảng xếp hạng PPA Tour (WPR) thế giới" : "See more: PPA Tour world rankings (WPR)"}</a></p>
+      ${ppaBlock}
       ${explainer}
+      ${viClosing}
       ${guidesNav}
+      ${viSourceLine}
       ${itemListJsonLd}
     `,
     // The body already opens with its own <h1>; without this the shared
