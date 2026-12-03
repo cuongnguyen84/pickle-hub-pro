@@ -1830,14 +1830,16 @@ const countryMatch = lang === "vi"
   : path.match(/^\/players\/country\/([^/]+)$/);
 
 if (countryMatch) {
-  let countryCode: "us" | "vn" | undefined;
+  let countryCode: "us" | "vn" | "jp" | undefined;
 
   if (lang === "vi") {
     if (countryMatch[1] === "hoa-ky") countryCode = "us";
     if (countryMatch[1] === "viet-nam") countryCode = "vn";
+    if (countryMatch[1] === "nhat-ban") countryCode = "jp";
   } else {
     if (countryMatch[1] === "united-states") countryCode = "us";
     if (countryMatch[1] === "vietnam") countryCode = "vn";
+    if (countryMatch[1] === "japan") countryCode = "jp";
   }
 
   if (countryCode) {
