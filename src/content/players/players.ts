@@ -17680,7 +17680,10 @@ export const KEI_SAWAKI: PlayerProfile = {
     "en": "Tokyo, Japan",
     "vi": "Tokyo, Nhật Bản"
   },
-  "born": "August 3, 2010",
+  "born": {
+    "en": "August 3, 2010, Shibuya, Tokyo",
+    "vi": "Ngày 3 tháng 8 năm 2010, tại Shibuya, Tokyo"
+  },
   "birthDateISO": "2010-08-03",
   "heroImage": "/images/players/kei-sawaki-hero.webp",
   "heroImage768": "/images/players/kei-sawaki-hero-768.webp",
@@ -17840,7 +17843,10 @@ export const YU_CHIEH_HSIEH: PlayerProfile = {
     "en": "Taipei City, Taiwan",
     "vi": "Đài Bắc, Đài Loan"
   },
-  "born": "July 23, 1993",
+  "born": {
+    "en": "July 23, 1993, Hsinchu, Taiwan",
+    "vi": "Ngày 23 tháng 7 năm 1993, tại Tân Trúc, Đài Loan"
+  },
   "birthDateISO": "1993-07-23",
   "heroImage": "/images/players/yu-chieh-hsieh-hero.webp",
   "heroImage768": "/images/players/yu-chieh-hsieh-hero-768.webp",
