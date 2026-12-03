@@ -22,9 +22,34 @@ import {
 export default function ProPlayersHub({ lang = "en" }: { lang?: "en" | "vi" }) {
   const c = PLAYERS_HUB_COPY;
   const [query, setQuery] = useState("");
+  const [selectedCountry, setSelectedCountry] = useState<string | null>(null);
   const visibleIndex = lang === "vi" ? PLAYER_INDEX.filter((entry) => entry.hasVi) : PLAYER_INDEX;
-  const filteredPlayers = searchPlayers(visibleIndex, query, lang);
+  const countryLabel = (code: string) => {
+    const country = c.countryNames[code as keyof typeof c.countryNames];
+    return country?.[lang] ?? code.toUpperCase();
+  };
+  const countryCounts = new Map<string, number>();
+  visibleIndex.forEach((entry) => {
+    countryCounts.set(entry.countryCode, (countryCounts.get(entry.countryCode) ?? 0) + 1);
+  });
+  const countryChips = Array.from(countryCounts, ([code, count]) => ({
+    code,
+    count,
+    label: countryLabel(code),
+  })).sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, lang));
+  const countryFilteredIndex =
+    selectedCountry === null
+      ? visibleIndex
+      : visibleIndex.filter((entry) => entry.countryCode === selectedCountry);
+  const filteredPlayers = searchPlayers(countryFilteredIndex, query, lang);
   const hasQuery = query.length > 0;
+  const showNoResults =
+    filteredPlayers.length === 0 && (hasQuery || selectedCountry !== null);
+  const noResultsName = hasQuery
+    ? query
+    : selectedCountry !== null
+      ? countryLabel(selectedCountry)
+      : "";
 
   return (
     <TheLineLayout title={c.meta[lang].title} description={c.meta[lang].description}>
@@ -59,16 +84,45 @@ export default function ProPlayersHub({ lang = "en" }: { lang?: "en" | "vi" }) {
           )}
         </div>
 
-        {hasQuery && filteredPlayers.length === 0 ? (
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Button
+            type="button"
+            variant={selectedCountry === null ? "default" : "outline"}
+            size="sm"
+            className="rounded-full"
+            aria-pressed={selectedCountry === null}
+            onClick={() => setSelectedCountry(null)}
+          >
+            {c.allCountries[lang]}
+          </Button>
+          {countryChips.map(({ code, count, label }) => (
+            <Button
+              key={code}
+              type="button"
+              variant={selectedCountry === code ? "default" : "outline"}
+              size="sm"
+              className="rounded-full"
+              aria-pressed={selectedCountry === code}
+              onClick={() => setSelectedCountry(selectedCountry === code ? null : code)}
+            >
+              {label} ({count})
+            </Button>
+          ))}
+        </div>
+
+        {showNoResults ? (
           <div className="mt-8 rounded-lg border border-dashed p-8 text-center">
             <p role="status" className="text-muted-foreground">
-              {c.noResults[lang].replace("{name}", () => query)}
+              {c.noResults[lang].replace("{name}", () => noResultsName)}
             </p>
             <Button
               type="button"
               variant="outline"
               className="mt-4"
-              onClick={() => setQuery("")}
+              onClick={() => {
+                setQuery("");
+                setSelectedCountry(null);
+              }}
             >
               {c.clearSearch[lang]}
             </Button>

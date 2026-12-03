@@ -1,13 +1,17 @@
 /**
  * /sitemap-news.xml
  *
- * A regular <urlset> of /vi/news/* URLs — NOT a Google News sitemap (no
- * news: namespace, no publication_date). Since C3 (2026-08-25) it is VI-only:
- * EN news pages are noindex (they duplicate the original publisher), so they
- * must not be listed. Each VI URL self-references with vi + x-default.
+ * A regular <urlset> of news URLs - NOT a Google News sitemap (no
+ * news: namespace, no publication_date). Since C3 (2026-08-25), EN news
+ * pages were omitted because they were noindex. The selective-indexing trial
+ * (2026-12-02) now also lists EN articles approved by isIndexableEnNews from
+ * ./_lib/news-indexing. That shared rule requires published_at >= 2026-12-01
+ * and at least 300 words in content_html. All VI articles in the window stay
+ * listed. A VI article joins hreflang with its EN parent only when that
+ * parent qualifies; otherwise VI self-references.
  *
  * Only articles published in the last NEWS_SITEMAP_WINDOW_DAYS (90) are
- * listed — a crawl-budget throttle, not an index boundary. Older articles
+ * listed - a crawl-budget throttle, not an index boundary. Older articles
  * stay 200 and linked; they are just no longer advertised.
  *
  * Rows are fetched in pages of 1000 (PostgREST's hard cap) via
@@ -25,6 +29,7 @@ import {
   today,
   wrapUrlset,
 } from "./_lib/sitemap-helpers";
+import { isIndexableEnNews } from "./_lib/news-indexing";
 
 interface Env {
   SUPABASE_URL: string;
@@ -47,6 +52,7 @@ interface NewsRow {
   updated_at: string | null;
   published_at: string | null;
   parent_news_id: string | null;
+  content_html: string | null;
 }
 
 export const onRequest: PagesFunction<Env> = async (context) => {
@@ -85,7 +91,7 @@ export const onRequest: PagesFunction<Env> = async (context) => {
     const rows = await fetchAllRows<NewsRow>((from, to) =>
       supabase
         .from("news_items")
-        .select("id, slug, language, updated_at, published_at, parent_news_id")
+        .select("id, slug, language, updated_at, published_at, parent_news_id, content_html")
         .eq("status", "published")
         .not("slug", "is", null)
         .gte("published_at", windowStart)
@@ -96,28 +102,88 @@ export const onRequest: PagesFunction<Env> = async (context) => {
 
     const entries: string[] = [];
 
-    // C3 (2026-08-25) — VI only. The EN feed is noindex (see the block in
-    // functions/_lib/render/news.ts), and a sitemap must not advertise URLs
-    // that carry a noindex: it asks Google to spend crawl budget confirming a
-    // directive we already know the answer to, and it is a contradictory
-    // signal on its face.
-    //
-    // Every VI row is emitted, whether or not it has an EN parent, and it
-    // self-references in hreflang. Pairing with the EN URL would put a
-    // noindexed page in the cluster, which is the one thing hreflang must
-    // never do — so the EN/VI pairing index this loop used to need is gone.
-    for (const vi of rows) {
-      if (vi.language !== "vi" || !vi.slug) continue;
+    const enById = new Map<string, NewsRow>();
+    const viByParentId = new Map<string, NewsRow>();
+
+    // C3 (2026-08-25) omitted EN URLs while the EN feed was noindex. The
+    // 2026-12-02 selective-indexing trial restores only EN rows approved by
+    // the shared isIndexableEnNews rule. Pair VI children only with qualifying
+    // EN parents; otherwise VI keeps its self-reference. Maps use only rows
+    // in this 90-day result set, so an EN hreflang includes a VI child only
+    // when it is also in the sitemap.
+    for (const row of rows) {
+      if (
+        row.language === "en" &&
+        row.slug &&
+        isIndexableEnNews(row.published_at, row.content_html)
+      ) {
+        enById.set(row.id, row);
+      }
+      if (
+        row.language === "vi" &&
+        row.slug &&
+        row.parent_news_id &&
+        !viByParentId.has(row.parent_news_id)
+      ) {
+        // Rows arrive newest first, so the first child seen per parent wins.
+        viByParentId.set(row.parent_news_id, row);
+      }
+    }
+
+    for (const row of rows) {
+      if (!row.slug) continue;
+
+      if (row.language === "vi") {
+        const viUrl = `${siteUrl}/vi/news/${row.slug}`;
+        const enParent = row.parent_news_id
+          ? enById.get(row.parent_news_id)
+          : undefined;
+        const enUrl = enParent
+          ? `${siteUrl}/news/${enParent.slug}`
+          : null;
+
+        entries.push(
+          buildUrlEntry({
+            loc: viUrl,
+            lastmod: toLastmod(row.updated_at ?? row.published_at, TODAY),
+            changefreq: "weekly",
+            priority: "0.6",
+            hreflang: enUrl
+              ? [
+                  { lang: "en", href: enUrl },
+                  { lang: "vi", href: viUrl },
+                  { lang: "x-default", href: enUrl },
+                ]
+              : [
+                  { lang: "vi", href: viUrl },
+                  { lang: "x-default", href: viUrl },
+                ],
+          })
+        );
+        continue;
+      }
+
+      const en = enById.get(row.id);
+      if (!en) continue;
+
+      const enUrl = `${siteUrl}/news/${en.slug}`;
+      const viChild = viByParentId.get(en.id);
+      const hreflang = [{ lang: "en", href: enUrl }];
+      if (viChild?.slug) {
+        hreflang.push({
+          lang: "vi",
+          href: `${siteUrl}/vi/news/${viChild.slug}`,
+        });
+      }
+      hreflang.push({ lang: "x-default", href: enUrl });
+
       entries.push(
         buildUrlEntry({
-          loc: `${siteUrl}/vi/news/${vi.slug}`,
-          lastmod: toLastmod(vi.updated_at ?? vi.published_at, TODAY),
+          loc: enUrl,
+          lastmod: toLastmod(en.updated_at ?? en.published_at, TODAY),
           changefreq: "weekly",
           priority: "0.6",
-          hreflang: [
-            { lang: "vi", href: `${siteUrl}/vi/news/${vi.slug}` },
-            { lang: "x-default", href: `${siteUrl}/vi/news/${vi.slug}` },
-          ],
+          hreflang,
         })
       );
     }

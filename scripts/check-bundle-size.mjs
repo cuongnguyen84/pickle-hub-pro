@@ -45,6 +45,62 @@ import { gzipSync } from "node:zlib";
 import { join, dirname, resolve } from "node:path";
 
 const BUDGETS = {
+  // 2095 -> 2115 (2026-12-03): the player profiles round 8 -
+  // 10 more bilingual profiles (Rika Fujiwara, Thomas Yu,
+  // Kenta Miyoshi, Daniel Moore, Matt Wright, Kiora Kunimoto,
+  // Callie Smith, Lucy Kovalova, Dekel Bar and Pablo Tellez)
+  // grow the hub from 70 to 80 profiles. Measured CODE gz at
+  // 2095.0/2095 KB on a pristine tree (main at the round-7
+  // merge plus this change) - exactly at the old ceiling, so
+  // the budget moves with the data. INITIAL remains inside
+  // its budget.
+  // 2075 -> 2095 (2026-12-03): the player profiles round 7 -
+  // 10 more bilingual profiles (Layne Sleeth, Milan Rane,
+  // Truong Vinh Hien, Yufei Long, Andie Dikosavljevic, Yuta
+  // Funemizu, Roos van Reek, Grayson Goldin, Ho Tam and
+  // Lingwei Kong) grow the hub from 60 to 70 profiles. Measured
+  // CODE gz at 2079.5/2075 KB on a pristine tree (main at the
+  // round-6 merge plus this change), so the budget moves with
+  // the data. INITIAL remains inside its budget.
+  // 2055 -> 2075 (2026-12-03): the player profiles round 6 -
+  // 10 more bilingual profiles (Meghan Dizon, Len Yang, Brooke
+  // Buckner, Augustus Ge, Riley Newman, Ting Chieh Wei, Judit
+  // Castillo, Armaan Bhatia, Eunggwon Kim and Danni-Elle
+  // Townsend) grow the hub from 50 to 60 profiles. Measured
+  // CODE gz at 2062.9/2055 KB on a pristine tree (main at the
+  // round-5 merge plus this change), so the budget moves with
+  // the data. INITIAL remains inside its budget.
+  // 2035 -> 2055 (2026-12-02): the player profiles round 5 -
+  // 10 more bilingual profiles (Sofia Sewing, Roscoe Bellamy,
+  // Chao Yi Wang, Sahra Dennehy, CJ Klinger, Noe Khlif,
+  // Dylan Frazier, Lacy Schneemann, Jessie Irvine,
+  // Jaume Martinez Vich) grow the shared players data module
+  // from 40 to 50 profiles. Measured CODE gz at 2046.5/2035 KB
+  // on a pristine build with every other quality step green.
+  // +20 KB restores about 8.5 KB of headroom.
+  // 2015 -> 2035 (2026-12-02): the player profiles round 4 -
+  // 10 more bilingual profiles (Jack Sock, Andrei Daescu, Parris
+  // Todd, Rachel Rohrabacher, Lea Jansen, Tina Pisnik, Tyra Black,
+  // Kate Fahey, Eric Oncins and Mari Humberg; shared players data
+  // module grows from 30 to 40 profiles) measured CODE gz at
+  // 2030.0/2015 KB on a pristine build with every other quality
+  // step green. +20 KB restores 5 KB of headroom, a double step
+  // because the round added the same data mass as round 3 on top
+  // of a budget that had only 1.2 KB spare.
+  // 2005 -> 2015 (2026-12-02): the player profiles round 3 -
+  // 10 more bilingual profiles (Jorja Johnson, Collin Johns,
+  // Christian Alshon, Tyson McGuffin, Kaitlyn Christian, Connor
+  // Garnett, Trinh Linh Giang, Sophia Phuong Anh, Sophia Nhi
+  // Huynh and Do Minh Quan; shared players data module grows from
+  // 20 to 30 profiles) pushed CI CODE to 2013.8/2005 KB with every
+  // other quality step green. +10 KB restores 1.2 KB of headroom,
+  // the same step as the previous raises.
+  // 1995 -> 2005 (2026-12-02): the round-robin landing goes
+  // bilingual - a full Vietnamese copy twin in
+  // src/content/tools/round-robin-copy.ts ships in the bundle;
+  // measured CODE gz 1995.7/1995 KB on the PR with every other
+  // quality step green. +10 KB restores ~9.3 KB of headroom,
+  // the same step as the previous raises.
   // 1985 -> 1995 (2026-12-01): the player profiles round 2 (10 new
   // bilingual profiles + the VI backfill for the 5 round-1
   // profiles; shared players data module grows from 10 to 20
@@ -102,7 +158,7 @@ const BUDGETS = {
   // batch (2 posts) needed +1.3 KB of metadata headroom.
   // 1800 -> 1900 (2026-10-01, DEBT-09, owner-approved): the blog metadata chunk grows
   // with every post and held CODE at 1799.7/1800. Paid back when /blog stops shipping it whole.
-  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 1995),
+  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 2115),
   initial: Number(process.env.BUNDLE_INITIAL_BUDGET_KB || 280),
   contentChunk: Number(process.env.BUNDLE_CONTENT_CHUNK_KB || 20),
 };

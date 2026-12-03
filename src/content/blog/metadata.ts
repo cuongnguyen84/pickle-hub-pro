@@ -12,7 +12,7 @@ export const blogMetadata: BlogPostMetadata[] = [
   {
     "slug": "djoy-tour-2026-season-review",
     "publishedDate": "2026-12-01",
-    "updatedDate": "2026-12-01",
+    "updatedDate": "2026-12-03",
     "author": "The PickleHub Team",
     "tags": [
       "results",

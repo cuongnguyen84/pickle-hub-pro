@@ -171,6 +171,7 @@ struct AppTabView: View {
                     case .shop: ShopHomeView()
                     case .tournaments: TournamentsView()
                     case .rankings: RankingsView()
+                    case .players: PlayersHubView()
                     case .notifications: AuthenticationRequiredView { NotificationsView() }
                     case .search: SearchView()
                     case .profile: AuthenticationRequiredView { ProfileView() }
@@ -235,6 +236,10 @@ struct AppTabView: View {
 
             secondaryIcon("chart.bar.fill", label: String(localized: "Bảng xếp hạng")) {
                 homePath.append(HomeRoute.rankings)
+            }
+
+            secondaryIcon("person.2.fill", label: String(localized: "players.title", defaultValue: "Vận động viên")) {
+                homePath.append(HomeRoute.players)
             }
 
             Spacer(minLength: 6)

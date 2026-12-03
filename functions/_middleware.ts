@@ -1794,7 +1794,7 @@ async function routeAndRender(pathname: string, env: Env, siteUrl: string, accep
   if (path === "/tools/team-match") return renderToolPage("team-match", siteUrl, rawPath, lang);
   if (path === "/tools/doubles-elimination") return renderToolPage("doubles-elimination", siteUrl, rawPath, lang);
   if (path === "/tools/flex-tournament") return renderToolPage("flex-tournament", siteUrl, rawPath, lang);
-  if (path === "/tools/round-robin" && lang === "en") return renderRoundRobinPage(siteUrl, rawPath);
+  if (path === "/tools/round-robin") return renderRoundRobinPage(siteUrl, rawPath, lang);
 
   // Tools hub — exact match, plus the /tools/* routes the SPA genuinely
   // owns but that have no dedicated renderer above (quick-tables parent /

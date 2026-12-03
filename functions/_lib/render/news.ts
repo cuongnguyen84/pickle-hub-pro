@@ -18,6 +18,7 @@ import {
   sanitizeBlogHtml,
 } from "../utils";
 import { buildListJsonLd } from "./shared";
+import { isIndexableEnNews } from "../news-indexing";
 import { render404 } from "./static-pages";
 
 export async function renderNews(supabase: SupabaseClient, siteUrl: string, rawPath = "/news", lang: "en" | "vi" = "en"): Promise<Response> {
@@ -104,21 +105,73 @@ async function renderNewsArticleByLang(
   // hub should still pass equity, and Google has to keep crawling these to
   // keep seeing the directive — which is also why /news/ must stay OUT of
   // robots.txt. Disallow would freeze the current indexed state instead.
-  const robotsMeta =
-    language === "en" ? `<meta name="robots" content="noindex, follow"/>` : "";
+  // C3 baseline: noindexed URLs must not sit in hreflang clusters because
+  // Google may mishandle or drop the whole cluster. Nonqualifying EN stays
+  // noindex with no hreflang; VI without a qualifying EN parent stays
+  // self-referencing. Avoid sibling lookups for nonqualifying EN.
+  //
+  // 2026-12-02 trial: selectively index recent, full-length EN news and give
+  // it and its VI sibling the full bilingual cluster. ../news-indexing holds
+  // the shared eligibility rule used by sitemap-news.xml.ts, so meta and
+  // sitemap agree.
+  const parent =
+    language === "vi" && r.parent_news_id
+      ? (
+          await supabase
+            .from("news_items")
+            .select("slug, published_at, content_html")
+            .eq("id", r.parent_news_id)
+            .eq("status", "published")
+            .maybeSingle()
+        ).data
+      : null;
 
-  // A noindexed URL must not sit in an hreflang cluster: Google mishandles or
-  // drops the whole cluster when one member is unindexable. The VI page
-  // therefore self-references, and the EN page emits no hreflang at all. This
-  // also removes the sibling lookup that used to run on every news render —
-  // one fewer Supabase round trip per page.
-  const hreflangs =
-    language === "vi"
-      ? [
-          `<link rel="alternate" hreflang="vi" href="${siteUrl}${canonicalPath}"/>`,
-          `<link rel="alternate" hreflang="x-default" href="${siteUrl}${canonicalPath}"/>`,
-        ]
-      : [];
+  const enIndexable =
+    language === "en"
+      ? isIndexableEnNews(r.published_at, r.content_html)
+      : language === "vi" && parent
+        ? isIndexableEnNews(parent.published_at, parent.content_html)
+        : false;
+
+  const robotsMeta =
+    language === "en" && !enIndexable
+      ? `<meta name="robots" content="noindex, follow"/>`
+      : "";
+
+  let hreflangs: string[] = [];
+  if (language === "en" && enIndexable) {
+    const { data: children } = await supabase
+      .from("news_items")
+      .select("slug")
+      .eq("parent_news_id", r.id)
+      .eq("language", "vi")
+      .eq("status", "published")
+      .order("published_at", { ascending: false })
+      .order("id", { ascending: true })
+      .limit(1);
+    const child = children?.[0] ?? null;
+
+    hreflangs = child
+      ? bilingualHreflang(
+          `${siteUrl}/news/${r.slug}`,
+          `${siteUrl}/vi/news/${child.slug}`,
+        ).split("\n")
+      : [
+          `<link rel="alternate" hreflang="en" href="${siteUrl}/news/${r.slug}"/>`,
+          `<link rel="alternate" hreflang="x-default" href="${siteUrl}/news/${r.slug}"/>`,
+        ];
+  } else if (language === "vi" && enIndexable && parent) {
+    hreflangs = bilingualHreflang(
+      `${siteUrl}/news/${parent.slug}`,
+      `${siteUrl}${canonicalPath}`,
+    ).split("\n");
+  } else if (language === "vi") {
+    hreflangs = [
+      `<link rel="alternate" hreflang="vi" href="${siteUrl}${canonicalPath}"/>`,
+      `<link rel="alternate" hreflang="x-default" href="${siteUrl}${canonicalPath}"/>`,
+    ];
+  }
+
   const extraMeta = [robotsMeta, ...hreflangs].filter(Boolean).join("\n");
 
   const title = buildTitle(r.title, " | ThePickleHub");

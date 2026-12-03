@@ -402,9 +402,12 @@ export function renderToolNewPage(toolSlug: string, siteUrl: string, rawPath: st
 // create-by-chat landing: copy shared with the React page
 // (src/pages/RoundRobin.tsx) via src/content/tools/round-robin-copy.ts.
 // FAQ answers rendered in the body match the FAQPage JSON-LD verbatim.
-export function renderRoundRobinPage(siteUrl: string, _rawPath: string): Response {
-  const c = ROUND_ROBIN_COPY;
-  const canonical = `${siteUrl}${ROUND_ROBIN_PATH}`;
+export function renderRoundRobinPage(siteUrl: string, _rawPath: string, lang: "en" | "vi" = "en"): Response {
+  const vi = lang === "vi";
+  const c = ROUND_ROBIN_COPY[lang];
+  const enUrl = `${siteUrl}${ROUND_ROBIN_PATH}`;
+  const viUrl = `${siteUrl}/vi${ROUND_ROBIN_PATH}`;
+  const canonical = `${siteUrl}${vi ? "/vi" : ""}${ROUND_ROBIN_PATH}`;
   const esc = escapeHtml;
   const inline = (t: string) =>
     esc(t).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_m, text: string, path: string) =>
@@ -414,8 +417,9 @@ export function renderRoundRobinPage(siteUrl: string, _rawPath: string): Respons
     description: c.metaDescription,
     url: canonical,
     siteUrl,
-    lang: "en",
+    lang,
     omitAutoHeader: true,
+    extraMeta: bilingualHreflang(enUrl, viUrl),
     jsonLd: {
       "@context": "https://schema.org",
       "@graph": [
@@ -424,7 +428,7 @@ export function renderRoundRobinPage(siteUrl: string, _rawPath: string): Respons
           "@id": `${canonical}#app`,
           name: c.h1,
           url: canonical,
-          inLanguage: "en",
+          inLanguage: lang,
           applicationCategory: "SportsApplication",
           operatingSystem: "Web",
           offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -443,9 +447,9 @@ export function renderRoundRobinPage(siteUrl: string, _rawPath: string): Respons
           "@type": "BreadcrumbList",
           "@id": `${canonical}#breadcrumb`,
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
-            { "@type": "ListItem", position: 2, name: "Tools", item: `${siteUrl}/tools` },
-            { "@type": "ListItem", position: 3, name: "Round Robin Generator", item: canonical },
+            { "@type": "ListItem", position: 1, name: vi ? "Trang chủ" : "Home", item: `${siteUrl}${vi ? "/vi" : ""}` },
+            { "@type": "ListItem", position: 2, name: vi ? "Công cụ" : "Tools", item: `${siteUrl}${vi ? "/vi/tools" : "/tools"}` },
+            { "@type": "ListItem", position: 3, name: vi ? "Tạo lịch vòng tròn pickleball" : "Round Robin Generator", item: canonical },
           ],
         },
       ],
@@ -453,7 +457,7 @@ export function renderRoundRobinPage(siteUrl: string, _rawPath: string): Respons
     bodyContent: `<h1>${esc(c.h1)}</h1>
 <h2>${esc(c.tagline)}</h2>
 <p>${inline(c.lead)}</p>
-<p><a href="${siteUrl}/tools/quick-tables">${esc(c.ctaPrimary)}</a> · <a href="${siteUrl}/tools/create-by-chat">${esc(c.ctaSecondary)}</a></p>
+<p><a href="${siteUrl}${vi ? "/vi/tools/quick-tables" : "/tools/quick-tables"}">${esc(c.ctaPrimary)}</a> · <a href="${siteUrl}${vi ? "/vi/tools/tao-giai-bang-chat" : "/tools/create-by-chat"}">${esc(c.ctaSecondary)}</a></p>
 <h2>${esc(c.definitionHeading)}</h2>
 ${c.definition.map((para) => `<p>${inline(para)}</p>`).join("\n")}
 <h2>${esc(c.stepsHeading)}</h2>
@@ -482,7 +486,7 @@ ${c.faq.map(([q, a]) => `<p><strong>${esc(q)}</strong> ${inline(a)}</p>`).join("
 <ul>
 ${c.explore.map(([text, path]) => `  <li><a href="${siteUrl}${path}">${esc(text)}</a></li>`).join("\n")}
 </ul>
-<p><a href="${siteUrl}/tools">${esc(c.backLabel)}</a></p>`,
+<p><a href="${siteUrl}${vi ? "/vi/tools" : "/tools"}">${esc(c.backLabel)}</a></p>`,
   }));
 }
 
