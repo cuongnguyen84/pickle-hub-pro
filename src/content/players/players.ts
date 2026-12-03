@@ -22521,6 +22521,1301 @@ export const MEGAN_FUDGE: PlayerProfile = {
   "newsTitleToken": "Megan Fudge"
 };
 
+export const CHRISTOPHER_CROUCH: PlayerProfile = {
+  "slug": "christopher-crouch",
+  "name": "Christopher Crouch",
+  "hasVi": true,
+  "country": {
+    "en": "",
+    "vi": ""
+  },
+  "countryCode": "",
+  "tourLabel": "PPA Tour",
+  "wprRank": 71,
+  "wprPoints": "975.075",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.967",
+    "note": {
+      "en": "DUPR singles rating from the Open men's singles rankings on dupr.com, read Dec 3, 2026. His doubles rating is not on the public top-50 table.",
+      "vi": "Điểm DUPR đơn lấy từ bảng 'Open men's singles rankings' trên dupr.com, đọc ngày 3 tháng 12 năm 2026. Điểm đôi của anh không nằm trong top 50 công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour record (since June 2023)",
+        "vi": "Thành tích PPA Tour (từ tháng 6 năm 2023)"
+      },
+      "value": {
+        "en": "86-78 (52%)",
+        "vi": "86-78 (52%)"
+      },
+      "sub": {
+        "en": "41-48 in 2026",
+        "vi": "41-48 trong năm 2026"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "St. Petersburg, Florida",
+    "vi": "St. Petersburg, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Christopher Crouch - Profile, Ranking and Titles",
+      "description": "Christopher Crouch profile: WPR world No. 71 with 975.075 points, PPA Tour and MLP Florida Smash pro based in St. Petersburg, Florida, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Christopher Crouch - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Christopher Crouch: số 71 thế giới WPR với 975,075 điểm, tay vợt PPA Tour và MLP Florida Smash sống tại St. Petersburg, Florida, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Christopher Crouch is a professional pickleball player based in St. Petersburg, Florida. As of December 3, 2026, he is ranked No. 71 in the men's World Pickleball Rankings with 975.075 points, and he plays on the PPA Tour and in Major League Pickleball with the Florida Smash.",
+      "Crouch played tennis for more than 15 years and beach volleyball at the University of Florida before discovering pickleball in 2022 through Club Pickleball at UF. He has competed in professional tournaments since late 2023, earned his PPA Tour contract in November 2025, and co-founded the All Florida Pro League, playing for the Sarasota Manatees in its first season.",
+      "His 2026 highlights include the men's singles round of 16 at the Veolia Pickleball National Championships in Cary and the men's doubles round of 16 at the Opendoor Pickleball World Championships with Anouar Braham. His PPA Tour record since June 2023 is 86-78, including 41-48 in 2026, and his DUPR singles rating is 5.967."
+    ],
+    "vi": [
+      "Christopher Crouch là vận động viên pickleball chuyên nghiệp sống tại St. Petersburg, Florida. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 71 trên bảng xếp hạng WPR nam với 975,075 điểm, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Florida Smash.",
+      "Crouch chơi quần vợt hơn 15 năm và bóng chuyền bãi biển tại Đại học Florida trước khi biết đến pickleball vào năm 2022 qua Câu lạc bộ Pickleball của trường. Anh thi đấu chuyên nghiệp từ cuối năm 2023, nhận hợp đồng PPA Tour vào tháng 11 năm 2025 và đồng sáng lập All Florida Pro League, thi đấu cho Sarasota Manatees trong mùa giải đầu tiên.",
+      "Dấu ấn năm 2026 của anh gồm vòng 16 đơn nam tại Veolia Pickleball National Championships ở Cary và vòng 16 đôi nam tại Opendoor Pickleball World Championships cùng Anouar Braham. Thành tích PPA Tour của anh từ tháng 6 năm 2023 là 86-78, trong đó 41-48 trong năm 2026, và điểm DUPR đơn của anh là 5,967."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2022,
+      "title": {
+        "en": "Started playing pickleball",
+        "vi": "Bắt đầu chơi pickleball"
+      },
+      "detail": {
+        "en": "Discovered pickleball through Club Pickleball at the University of Florida after more than 15 years of tennis and beach volleyball at UF.",
+        "vi": "Biết đến pickleball qua Câu lạc bộ Pickleball tại Đại học Florida sau hơn 15 năm chơi quần vợt và bóng chuyền bãi biển ở trường."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "Began competing in professional tournaments",
+        "vi": "Bắt đầu thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Competed in professional tournaments from late 2023.",
+        "vi": "Thi đấu tại các giải chuyên nghiệp từ cuối năm 2023."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Columbia PPA Challenger men's doubles champion",
+        "vi": "Vô địch đôi nam Columbia PPA Challenger"
+      },
+      "detail": {
+        "en": "Won with Jhonnatan Medina Alvarez, beating Sanil Jagtiani and Oscar Serra 11-9, 11-8 in the final on March 30, 2025.",
+        "vi": "Vô địch cùng Jhonnatan Medina Alvarez, đánh bại Sanil Jagtiani và Oscar Serra với tỷ số 11-9, 11-8 trong trận chung kết ngày 30 tháng 3 năm 2025."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Challenger Showdown men's doubles champion",
+        "vi": "Vô địch đôi nam PPA Challenger Showdown"
+      },
+      "detail": {
+        "en": "Won with Anouar Braham at the World Championships, earning his PPA Tour contract in November 2025. The pair also beat AJ Koller and Dekel Bar in the round of 32.",
+        "vi": "Vô địch cùng Anouar Braham tại World Championships, qua đó nhận hợp đồng PPA Tour vào tháng 11 năm 2025. Cặp đôi này cũng thắng AJ Koller và Dekel Bar ở vòng 32 đội."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Christopher Crouch?",
+        "a": "Christopher Crouch is a professional pickleball player based in St. Petersburg, Florida, on the PPA Tour and with the Florida Smash in Major League Pickleball."
+      },
+      {
+        "q": "What is Christopher Crouch's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 71 in the men's WPR with 975.075 points."
+      },
+      {
+        "q": "When did Christopher Crouch turn professional?",
+        "a": "He started playing pickleball in 2022, competed in professional tournaments from late 2023, and earned his PPA Tour contract in November 2025."
+      },
+      {
+        "q": "What is Christopher Crouch's DUPR rating?",
+        "a": "His DUPR singles rating is 5.967 on the public dupr.com table read on December 3, 2026. His doubles rating is not on the public top-50 table, so no doubles rating is listed for him."
+      },
+      {
+        "q": "Which Major League Pickleball team does Christopher Crouch play for?",
+        "a": "He was on the Florida Smash roster in the 2026 MLP season."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Christopher Crouch là ai?",
+        "a": "Christopher Crouch là vận động viên pickleball chuyên nghiệp sống tại St. Petersburg, Florida, thi đấu trên PPA Tour và trong màu áo Florida Smash tại Major League Pickleball."
+      },
+      {
+        "q": "Christopher Crouch xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 71 trên bảng WPR nam với 975,075 điểm."
+      },
+      {
+        "q": "Christopher Crouch chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh bắt đầu chơi pickleball vào năm 2022, thi đấu chuyên nghiệp từ cuối năm 2023 và nhận hợp đồng PPA Tour vào tháng 11 năm 2025."
+      },
+      {
+        "q": "Điểm DUPR của Christopher Crouch là bao nhiêu?",
+        "a": "Điểm DUPR đơn của anh là 5,967 trên bảng công khai dupr.com đọc ngày 3 tháng 12 năm 2026. Điểm đôi của anh không nằm trong top 50 công khai, nên hồ sơ không ghi điểm đôi."
+      },
+      {
+        "q": "Christopher Crouch thi đấu cho đội Major League Pickleball nào?",
+        "a": "Anh nằm trong đội hình Florida Smash ở mùa giải MLP 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "crouch",
+  "newsTitleToken": "Crouch"
+};
+
+export const VICTORIA_DIMUZIO: PlayerProfile = {
+  "slug": "victoria-dimuzio",
+  "name": "Victoria DiMuzio",
+  "hasVi": true,
+  "country": {
+    "en": "Canada",
+    "vi": "Canada"
+  },
+  "countryCode": "ca",
+  "tourLabel": "PPA Tour",
+  "wprRank": 64,
+  "wprPoints": "1,059.375",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2025 MLP Draft",
+        "vi": "MLP Draft 2025"
+      },
+      "value": {
+        "en": "No. 11 overall, Atlanta Bouncers",
+        "vi": "Lượt chọn số 11, Atlanta Bouncers"
+      }
+    },
+    {
+      "label": {
+        "en": "CNPL 2024",
+        "vi": "CNPL 2024"
+      },
+      "value": {
+        "en": "Top Canadian woman",
+        "vi": "Nữ vận động viên Canada xuất sắc nhất"
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "residence": {
+    "en": "Delray Beach, Florida",
+    "vi": "Delray Beach, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Victoria DiMuzio - Profile, Rankings, Titles and News",
+      "description": "Victoria DiMuzio is a Canadian pro ranked No. 64 in the WPR who turned pro in 2025 after finishing as the top Canadian woman in the Canadian National Pickleball League."
+    },
+    "vi": {
+      "title": "Victoria DiMuzio - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Victoria DiMuzio là tay vợt chuyên nghiệp người Canada, xếp hạng 64 WPR, chuyển sang thi đấu chuyên nghiệp năm 2025 sau khi trở thành nữ vận động viên Canada xuất sắc nhất tại Canadian National Pickleball League."
+    }
+  },
+  "bio": {
+    "en": [
+      "Victoria DiMuzio is a professional pickleball player representing Canada and based in Delray Beach, Florida. A former Canadian National tennis player, she transitioned to pickleball and officially turned pro in 2025. She is ranked No. 64 in the Women's World Pickleball Rankings with 1,059.375 points.",
+      "DiMuzio broke through in the Canadian National Pickleball League in 2024, when the Southwestern Ontario Brewers drafted her and she won 67 percent of her games, was named Player of the Match eight times and finished as the top Canadian woman, while her team placed second in the playoffs. Her DUPR rating climbed from 4.33 at the time of the CNPL draft into the world top 25, and in November 2025 DUPR named her the month's top singles riser after she climbed 22 spots to No. 24 in the women's singles rankings. She signed exclusively with the PPA Tour in early 2025 and was selected 11th overall by the Atlanta Bouncers in the 2025 MLP Draft.",
+      "Born and raised in Toronto, DiMuzio prefers the left side of the court in doubles. She moved to Delray Beach to train full-time and was named head coach of the York Yeti for the 2026 CNPL season while staying active as a pro."
+    ],
+    "vi": [
+      "Victoria DiMuzio là tay vợt pickleball chuyên nghiệp đại diện Canada, hiện sinh sống tại Delray Beach, Florida. Từng là vận động viên quần vợt đội tuyển quốc gia Canada, cô chuyển sang pickleball và chính thức thi đấu chuyên nghiệp vào năm 2025. Cô đang xếp hạng 64 trên bảng xếp hạng WPR nữ với 1.059,375 điểm.",
+      "DiMuzio bứt phá tại Canadian National Pickleball League năm 2024, khi đội Southwestern Ontario Brewers chọn cô và cô thắng 67 phần trăm số game, tám lần được bầu là Vận động viên xuất sắc nhất trận và kết thúc với vị trí nữ vận động viên Canada xuất sắc nhất, trong khi đội của cô về nhì ở vòng play-off. Điểm DUPR của cô tăng từ 4,33 tại thời điểm dự CNPL lên nhóm 25 tay vợt hàng đầu thế giới, và tháng 11 năm 2025 DUPR bầu cô là tay vợt đơn tiến bộ nhất tháng sau khi cô tăng 22 bậc lên hạng 24 đơn nữ. Cô ký hợp đồng độc quyền với PPA Tour đầu năm 2025 và được Atlanta Bouncers chọn ở lượt số 11 tại MLP Draft 2025.",
+      "Sinh ra và lớn lên tại Toronto, DiMuzio thích đánh ở phía trái sân trong nội dung đôi. Cô chuyển đến Delray Beach để tập luyện toàn thời gian và được bổ nhiệm làm huấn luyện viên trưởng của York Yeti cho mùa giải CNPL 2026 trong khi vẫn thi đấu chuyên nghiệp."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Victoria DiMuzio represent?",
+        "a": "Victoria DiMuzio represents Canada."
+      },
+      {
+        "q": "What are Victoria DiMuzio's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026. In November 2025, DUPR named her the month's top singles riser at No. 24 in women's singles."
+      },
+      {
+        "q": "When did Victoria DiMuzio turn pro?",
+        "a": "She turned pro in 2025."
+      },
+      {
+        "q": "What did Victoria DiMuzio achieve in the CNPL in 2024?",
+        "a": "She finished as the top Canadian woman with a 67 percent game win rate and eight Player of the Match awards, and her team placed second in the playoffs."
+      },
+      {
+        "q": "Which MLP team drafted Victoria DiMuzio?",
+        "a": "The Atlanta Bouncers selected her 11th overall in the 2025 MLP Draft."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Victoria DiMuzio đại diện quốc gia nào?",
+        "a": "Victoria DiMuzio đại diện Canada."
+      },
+      {
+        "q": "Điểm DUPR của Victoria DiMuzio là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026. Tháng 11 năm 2025, DUPR bầu cô là tay vợt đơn tiến bộ nhất tháng ở hạng 24 đơn nữ."
+      },
+      {
+        "q": "Victoria DiMuzio chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2025."
+      },
+      {
+        "q": "Victoria DiMuzio đã đạt được gì tại CNPL năm 2024?",
+        "a": "Cô kết thúc với vị trí nữ vận động viên Canada xuất sắc nhất, thắng 67 phần trăm số game và tám lần được bầu là Vận động viên xuất sắc nhất trận, đội của cô về nhì ở vòng play-off."
+      },
+      {
+        "q": "Đội MLP nào đã chọn Victoria DiMuzio?",
+        "a": "Atlanta Bouncers đã chọn cô ở lượt số 11 tại MLP Draft 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "victoria-dimuzio",
+  "newsTitleToken": "Victoria DiMuzio"
+};
+
+export const EDUARDO_SANTINI_AYON: PlayerProfile = {
+  "slug": "eduardo-santini-ayon",
+  "name": "Eduardo Santini Ayon",
+  "hasVi": true,
+  "country": {
+    "en": "Mexico",
+    "vi": "Mexico"
+  },
+  "countryCode": "mx",
+  "tourLabel": "PPA Tour",
+  "wprRank": 77,
+  "wprPoints": "834.825",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Ottawa 125 2026",
+        "vi": "PPA Ottawa 125 năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles silver",
+        "vi": "Huy chương bạc đôi nam"
+      },
+      "sub": {
+        "en": "With Wil Shaffer",
+        "vi": "Cùng Wil Shaffer"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "meta": {
+    "en": {
+      "title": "Eduardo Santini Ayon - Profile, Ranking and Titles",
+      "description": "Eduardo Santini Ayon profile: Mexican pro ranked WPR world No. 77 with 834.825 points, PPA Ottawa 125 men's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Eduardo Santini Ayon - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Eduardo Santini Ayon: tay vợt Mexico xếp hạng 77 thế giới WPR với 834,825 điểm, huy chương bạc đôi nam PPA Ottawa 125, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Eduardo Santini Ayon is a professional pickleball player representing Mexico on the PPA Tour. As of December 3, 2026, he is ranked No. 77 in the men's World Pickleball Rankings with 834.825 points, and he partners Joel Poland, with the pair competing as the Twins.",
+      "Santini Ayon picked up pickleball in February 2023 and was hooked after the first time he played. Within a month he had decided to go pro and was training five to six hours a day, working his way to better results and better partners.",
+      "In October 2026 he won the men's doubles silver medal at the PPA Ottawa 125 with Wil Shaffer, behind champions Braden Jacobson and Andrew Caldarella. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Eduardo Santini Ayon là vận động viên pickleball chuyên nghiệp đại diện Mexico trên PPA Tour. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 77 trên bảng xếp hạng WPR nam với 834,825 điểm và đánh cặp cùng Joel Poland, cặp đôi thi đấu với biệt danh Twins.",
+      "Santini Ayon bắt đầu chơi pickleball vào tháng 2 năm 2023 và mê môn này ngay từ lần đầu ra sân. Chỉ trong vòng một tháng, anh đã quyết định thi đấu chuyên nghiệp và tập luyện năm đến sáu giờ mỗi ngày để cải thiện thành tích và tìm bạn đánh cặp tốt hơn.",
+      "Tháng 10 năm 2026, anh giành huy chương bạc đôi nam tại PPA Ottawa 125 cùng Wil Shaffer, xếp sau nhà vô địch Braden Jacobson và Andrew Caldarella. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Started pickleball and decided to go pro",
+        "vi": "Bắt đầu chơi pickleball và quyết định thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Picked up pickleball in February 2023 and decided within a month to go pro, training five to six hours a day.",
+        "vi": "Bắt đầu chơi pickleball vào tháng 2 năm 2023 và chỉ trong vòng một tháng đã quyết định thi đấu chuyên nghiệp, tập luyện năm đến sáu giờ mỗi ngày."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Ottawa 125 men's doubles silver",
+        "vi": "Huy chương bạc đôi nam PPA Ottawa 125"
+      },
+      "detail": {
+        "en": "Finished second with Wil Shaffer, behind champions Braden Jacobson and Andrew Caldarella.",
+        "vi": "Về nhì cùng Wil Shaffer, xếp sau nhà vô địch Braden Jacobson và Andrew Caldarella."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Eduardo Santini Ayon?",
+        "a": "Eduardo Santini Ayon is a Mexican professional pickleball player on the PPA Tour who partners Joel Poland, with the pair competing as the Twins."
+      },
+      {
+        "q": "What is Eduardo Santini Ayon's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 77 in the men's WPR with 834.825 points."
+      },
+      {
+        "q": "When did Eduardo Santini Ayon start playing pickleball?",
+        "a": "He picked up pickleball in February 2023 and decided within a month to go pro."
+      },
+      {
+        "q": "What are Eduardo Santini Ayon's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Eduardo Santini Ayon achieve at the PPA Ottawa 125?",
+        "a": "He won the men's doubles silver medal with Wil Shaffer in October 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Eduardo Santini Ayon là ai?",
+        "a": "Eduardo Santini Ayon là vận động viên pickleball chuyên nghiệp người Mexico trên PPA Tour, đánh cặp cùng Joel Poland với biệt danh Twins."
+      },
+      {
+        "q": "Eduardo Santini Ayon xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 77 trên bảng WPR nam với 834,825 điểm."
+      },
+      {
+        "q": "Eduardo Santini Ayon bắt đầu chơi pickleball khi nào?",
+        "a": "Anh bắt đầu chơi pickleball vào tháng 2 năm 2023 và chỉ trong vòng một tháng đã quyết định thi đấu chuyên nghiệp."
+      },
+      {
+        "q": "Điểm DUPR của Eduardo Santini Ayon là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Eduardo Santini Ayon đã đạt được gì tại PPA Ottawa 125?",
+        "a": "Anh giành huy chương bạc đôi nam cùng Wil Shaffer vào tháng 10 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "santini",
+  "newsTitleToken": "Santini"
+};
+
+export const MARCELA_AGUILA_AMPON: PlayerProfile = {
+  "slug": "marcela-aguila-ampon",
+  "name": "Marcela Aguila Ampon",
+  "hasVi": true,
+  "country": {
+    "en": "Philippines",
+    "vi": "Philippines"
+  },
+  "countryCode": "ph",
+  "tourLabel": "PPA Tour",
+  "wprRank": 77,
+  "wprPoints": "836.325",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Major League Pickleball 2025",
+        "vi": "Major League Pickleball năm 2025"
+      },
+      "value": {
+        "en": "MLP champion",
+        "vi": "Vô địch MLP"
+      },
+      "sub": {
+        "en": "With the Columbus Sliders",
+        "vi": "Cùng Columbus Sliders"
+      }
+    }
+  ],
+  "turnedPro": 2024,
+  "meta": {
+    "en": {
+      "title": "Marcela Aguila Ampon - Profile, Ranking and Titles",
+      "description": "Marcela Aguila Ampon profile: Filipina pro ranked WPR world No. 77 with 836.325 points, 2025 MLP champion with the Columbus Sliders, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Marcela Aguila Ampon - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Marcela Aguila Ampon: tay vợt Philippines xếp hạng 77 thế giới WPR với 836,325 điểm, vô địch MLP 2025 cùng Columbus Sliders, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Marcela Aguila Ampon is a professional pickleball player representing the Philippines on the PPA Tour, where she competes in women's singles, women's doubles and mixed doubles. As of December 3, 2026, she is ranked No. 77 in the women's World Pickleball Rankings with 836.325 points.",
+      "Originally from Chicago, she grew up in a tennis family: her father was the top-ranked junior and the youngest Davis Cup player in the Philippines. She played junior tennis for seven years, earned a business degree from DePaul University, then worked in sales, human resources and philanthropy in San Diego before becoming a tennis teaching pro, where a coworker introduced her to pickleball.",
+      "She made her official debut as a touring pro on the PPA circuit in 2024. In 2025 she was drafted by the Columbus Sliders in Major League Pickleball and won the MLP championship with the team, and in 2026 she was a member of the Texas Ranchers. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Marcela Aguila Ampon là vận động viên pickleball chuyên nghiệp đại diện Philippines trên PPA Tour, thi đấu đơn nữ, đôi nữ và đôi nam nữ. Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 77 trên bảng xếp hạng WPR nữ với 836,325 điểm.",
+      "Cô đến từ Chicago và lớn lên trong một gia đình quần vợt: cha cô từng là tay vợt trẻ số một và là vận động viên Davis Cup trẻ nhất của Philippines. Cô chơi quần vợt trẻ trong bảy năm, tốt nghiệp ngành kinh doanh tại Đại học DePaul, sau đó làm việc trong lĩnh vực bán hàng, nhân sự và từ thiện tại San Diego trước khi trở thành huấn luyện viên quần vợt, nơi một đồng nghiệp đã giới thiệu pickleball cho cô.",
+      "Cô chính thức ra mắt với tư cách vận động viên chuyên nghiệp lưu diễn trên hệ thống PPA vào năm 2024. Năm 2025, cô được Columbus Sliders chọn tại Major League Pickleball và cùng đội vô địch MLP, còn năm 2026 cô là thành viên của Texas Ranchers. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "PPA Tour pro debut",
+        "vi": "Ra mắt chuyên nghiệp trên PPA Tour"
+      },
+      "detail": {
+        "en": "Made her official debut as a touring pro on the PPA circuit in 2024.",
+        "vi": "Chính thức ra mắt với tư cách vận động viên chuyên nghiệp lưu diễn trên hệ thống PPA vào năm 2024."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Major League Pickleball champion",
+        "vi": "Vô địch Major League Pickleball"
+      },
+      "detail": {
+        "en": "Drafted by the Columbus Sliders in 2025 and won the MLP championship with the team.",
+        "vi": "Được Columbus Sliders chọn vào năm 2025 và cùng đội giành chức vô địch MLP."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Marcela Aguila Ampon?",
+        "a": "Marcela Aguila Ampon is a professional pickleball player representing the Philippines on the PPA Tour, competing in women's singles, women's doubles and mixed doubles."
+      },
+      {
+        "q": "What is Marcela Aguila Ampon's world ranking?",
+        "a": "As of December 3, 2026, she is ranked No. 77 in the women's WPR with 836.325 points."
+      },
+      {
+        "q": "When did Marcela Aguila Ampon turn professional?",
+        "a": "She made her official debut as a touring pro on the PPA circuit in 2024."
+      },
+      {
+        "q": "What are Marcela Aguila Ampon's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Marcela Aguila Ampon win in Major League Pickleball?",
+        "a": "She won the 2025 MLP championship with the Columbus Sliders, and in 2026 she was a member of the Texas Ranchers."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Marcela Aguila Ampon là ai?",
+        "a": "Marcela Aguila Ampon là vận động viên pickleball chuyên nghiệp đại diện Philippines trên PPA Tour, thi đấu đơn nữ, đôi nữ và đôi nam nữ."
+      },
+      {
+        "q": "Marcela Aguila Ampon xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 77 trên bảng WPR nữ với 836,325 điểm."
+      },
+      {
+        "q": "Marcela Aguila Ampon chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chính thức ra mắt với tư cách vận động viên chuyên nghiệp lưu diễn trên hệ thống PPA vào năm 2024."
+      },
+      {
+        "q": "Điểm DUPR của Marcela Aguila Ampon là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Marcela Aguila Ampon đã giành được gì tại Major League Pickleball?",
+        "a": "Cô vô địch MLP năm 2025 cùng Columbus Sliders, và năm 2026 cô là thành viên của Texas Ranchers."
+      }
+    ]
+  },
+  "newsSlugToken": "ampon",
+  "newsTitleToken": "Ampon"
+};
+
+export const BRADEN_JACOBSON: PlayerProfile = {
+  "slug": "braden-jacobson",
+  "name": "Braden Jacobson",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 78,
+  "wprPoints": "815.65",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Ottawa 125 2026",
+        "vi": "PPA Ottawa 125 năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles gold",
+        "vi": "Huy chương vàng đôi nam"
+      },
+      "sub": {
+        "en": "With Andrew Caldarella; men's singles bronze",
+        "vi": "Cùng Andrew Caldarella; huy chương đồng đơn nam"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Spanish Fork, Utah",
+    "vi": "Spanish Fork, Utah"
+  },
+  "meta": {
+    "en": {
+      "title": "Braden Jacobson - Profile, Ranking and Titles",
+      "description": "Braden Jacobson profile: American teen pro ranked WPR world No. 78 with 815.65 points, PPA Ottawa 125 men's doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Braden Jacobson - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Braden Jacobson: tay vợt trẻ Hoa Kỳ xếp hạng 78 thế giới WPR với 815,65 điểm, vô địch đôi nam PPA Ottawa 125, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Braden Jacobson is a professional pickleball player from the United States competing on the PPA Tour in men's singles, men's doubles and mixed doubles. As of December 3, 2026, he is ranked No. 78 in the men's World Pickleball Rankings with 815.65 points, and he lives in Spanish Fork, Utah.",
+      "Jacobson began playing pickleball in 2020 with his dad. By 2023 he was competing with a local 5.0+ moneyball group, and in 2024 he became the first Pay it 4rth Scholarship athlete, training under Allyce Jones and capturing the PPA Junior Mixed Finals title. He also claimed titles in the Best of Utah, the Sundance League and the Utah State Championship.",
+      "In 2025 he qualified for several PPA main draws, including the Fukuoka Open with Andrew Caldarella, where they reached the quarterfinals. In October 2026 he won the men's doubles gold medal at the PPA Ottawa 125 with Caldarella and took bronze in men's singles. His DUPR ratings are not listed in the open top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Braden Jacobson là vận động viên pickleball chuyên nghiệp người Hoa Kỳ thi đấu trên PPA Tour ở các nội dung đơn nam, đôi nam và đôi nam nữ. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 78 trên bảng xếp hạng WPR nam với 815,65 điểm và sinh sống tại Spanish Fork, Utah.",
+      "Jacobson bắt đầu chơi pickleball vào năm 2020 cùng cha mình. Đến năm 2023, anh đã thi đấu cùng nhóm moneyball 5.0+ tại địa phương, và năm 2024 anh trở thành vận động viên đầu tiên nhận học bổng Pay it 4rth, tập luyện dưới sự dẫn dắt của Allyce Jones và giành danh hiệu PPA Junior Mixed Finals. Anh cũng giành các danh hiệu tại Best of Utah, Sundance League và giải vô địch bang Utah.",
+      "Năm 2025, anh giành quyền vào vòng đấu chính của nhiều giải PPA, trong đó có Fukuoka Open cùng Andrew Caldarella, nơi hai người vào tới tứ kết. Tháng 10 năm 2026, anh giành huy chương vàng đôi nam tại PPA Ottawa 125 cùng Caldarella và huy chương đồng đơn nam. Điểm DUPR của anh không có trong các bảng top 50 mở trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "PPA Junior Mixed Finals title",
+        "vi": "Danh hiệu PPA Junior Mixed Finals"
+      },
+      "detail": {
+        "en": "Became the first Pay it 4rth Scholarship athlete in 2024, training under Allyce Jones, and captured the PPA Junior Mixed Finals title.",
+        "vi": "Trở thành vận động viên đầu tiên nhận học bổng Pay it 4rth vào năm 2024, tập luyện dưới sự dẫn dắt của Allyce Jones và giành danh hiệu PPA Junior Mixed Finals."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Ottawa 125 men's doubles gold",
+        "vi": "Huy chương vàng đôi nam PPA Ottawa 125"
+      },
+      "detail": {
+        "en": "Won men's doubles gold with Andrew Caldarella and took bronze in men's singles in October 2026.",
+        "vi": "Giành huy chương vàng đôi nam cùng Andrew Caldarella và huy chương đồng đơn nam vào tháng 10 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Braden Jacobson?",
+        "a": "Braden Jacobson is an American professional pickleball player from Spanish Fork, Utah, competing on the PPA Tour in men's singles, men's doubles and mixed doubles."
+      },
+      {
+        "q": "What is Braden Jacobson's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 78 in the men's WPR with 815.65 points."
+      },
+      {
+        "q": "When did Braden Jacobson start playing pickleball?",
+        "a": "He began playing pickleball in 2020 with his dad, and by 2023 he was competing with a local 5.0+ moneyball group."
+      },
+      {
+        "q": "What are Braden Jacobson's DUPR ratings?",
+        "a": "His DUPR ratings are not listed in the open top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Braden Jacobson achieve at the PPA Ottawa 125?",
+        "a": "He won the men's doubles gold medal with Andrew Caldarella and took bronze in men's singles in October 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Braden Jacobson là ai?",
+        "a": "Braden Jacobson là vận động viên pickleball chuyên nghiệp người Hoa Kỳ đến từ Spanish Fork, Utah, thi đấu trên PPA Tour ở các nội dung đơn nam, đôi nam và đôi nam nữ."
+      },
+      {
+        "q": "Braden Jacobson xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 78 trên bảng WPR nam với 815,65 điểm."
+      },
+      {
+        "q": "Braden Jacobson bắt đầu chơi pickleball khi nào?",
+        "a": "Anh bắt đầu chơi pickleball vào năm 2020 cùng cha mình, và đến năm 2023 anh đã thi đấu cùng nhóm moneyball 5.0+ tại địa phương."
+      },
+      {
+        "q": "Điểm DUPR của Braden Jacobson là bao nhiêu?",
+        "a": "Điểm DUPR của anh không có trong các bảng top 50 mở trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Braden Jacobson đã đạt được gì tại PPA Ottawa 125?",
+        "a": "Anh giành huy chương vàng đôi nam cùng Andrew Caldarella và huy chương đồng đơn nam vào tháng 10 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "jacobson",
+  "newsTitleToken": "Jacobson"
+};
+
+export const NAOMI_NGUYEN: PlayerProfile = {
+  "slug": "naomi-nguyen",
+  "name": "Naomi Nguyen",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 78,
+  "wprPoints": "788.35",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "UC San Diego tennis",
+        "vi": "Quần vợt UC San Diego"
+      },
+      "value": {
+        "en": "40 women's doubles wins",
+        "vi": "40 trận thắng đôi nữ"
+      },
+      "sub": {
+        "en": "Most in the program's Division I era",
+        "vi": "Nhiều nhất trong kỷ nguyên Division I của chương trình"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Naomi Nguyen - Profile, Ranking and Titles",
+      "description": "Naomi Nguyen profile: American pro and former UC San Diego tennis standout ranked WPR world No. 78 with 788.35 points, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Naomi Nguyen - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Naomi Nguyen: tay vợt Hoa Kỳ, cựu ngôi sao quần vợt UC San Diego, xếp hạng 78 thế giới WPR với 788,35 điểm, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Naomi Nguyen is a professional pickleball player from the United States competing on the Carvana PPA Tour. As of December 3, 2026, she is ranked No. 78 in the women's World Pickleball Rankings with 788.35 points.",
+      "Nguyen came to pickleball from tennis. She played for the UC San Diego Tritons from 2021 to 2025 and won 40 women's doubles matches, more than anyone else in the program's Division I era. She first picked up pickleball in the summer before her senior year, when her mother got her on court and the UC San Diego club pickleball team invited her to a tournament, where her team finished third of 16.",
+      "She now plays professionally on the PPA Tour and was drafted by the SoCal Hard Eights of Major League Pickleball after signing with the PPA in 2026. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Naomi Nguyen là vận động viên pickleball chuyên nghiệp người Hoa Kỳ thi đấu trên Carvana PPA Tour. Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 78 trên bảng xếp hạng WPR nữ với 788,35 điểm.",
+      "Nguyen đến với pickleball từ quần vợt. Cô thi đấu cho đội UC San Diego Tritons từ năm 2021 đến năm 2025 và thắng 40 trận đôi nữ, nhiều hơn bất kỳ ai khác trong kỷ nguyên Division I của chương trình. Cô lần đầu chơi pickleball vào mùa hè trước năm cuối đại học, khi mẹ cô đưa cô ra sân và đội pickleball của UC San Diego mời cô dự một giải đấu, nơi đội của cô về thứ ba trong số 16 đội.",
+      "Hiện cô thi đấu chuyên nghiệp trên PPA Tour và được SoCal Hard Eights của Major League Pickleball chọn sau khi ký hợp đồng với PPA vào năm 2026. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Naomi Nguyen?",
+        "a": "Naomi Nguyen is an American professional pickleball player on the Carvana PPA Tour and a former UC San Diego tennis standout."
+      },
+      {
+        "q": "What is Naomi Nguyen's world ranking?",
+        "a": "As of December 3, 2026, she is ranked No. 78 in the women's WPR with 788.35 points."
+      },
+      {
+        "q": "What did Naomi Nguyen achieve in college tennis?",
+        "a": "Playing for UC San Diego from 2021 to 2025, she won 40 women's doubles matches, more than anyone else in the program's Division I era."
+      },
+      {
+        "q": "What are Naomi Nguyen's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "Which Major League Pickleball team drafted Naomi Nguyen?",
+        "a": "She was drafted by the SoCal Hard Eights after signing with the PPA in 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Naomi Nguyen là ai?",
+        "a": "Naomi Nguyen là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên Carvana PPA Tour và là cựu ngôi sao quần vợt của UC San Diego."
+      },
+      {
+        "q": "Naomi Nguyen xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 78 trên bảng WPR nữ với 788,35 điểm."
+      },
+      {
+        "q": "Naomi Nguyen đã đạt được gì trong quần vợt đại học?",
+        "a": "Thi đấu cho UC San Diego từ năm 2021 đến năm 2025, cô thắng 40 trận đôi nữ, nhiều hơn bất kỳ ai khác trong kỷ nguyên Division I của chương trình."
+      },
+      {
+        "q": "Điểm DUPR của Naomi Nguyen là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Đội Major League Pickleball nào đã chọn Naomi Nguyen?",
+        "a": "Cô được SoCal Hard Eights chọn sau khi ký hợp đồng với PPA vào năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "nguyen",
+  "newsTitleToken": "Nguyen"
+};
+
+export const JOEL_POLAND: PlayerProfile = {
+  "slug": "joel-poland",
+  "name": "Joel Poland",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 79,
+  "wprPoints": "809.375",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA pro challengers (past year)",
+        "vi": "Các giải challenger chuyên nghiệp PPA (một năm qua)"
+      },
+      "value": {
+        "en": "3 gold, 1 silver, 1 bronze",
+        "vi": "3 vàng, 1 bạc, 1 đồng"
+      },
+      "sub": {
+        "en": "Across six pro challengers",
+        "vi": "Trong sáu giải challenger chuyên nghiệp"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Phoenix, Arizona",
+    "vi": "Phoenix, Arizona"
+  },
+  "meta": {
+    "en": {
+      "title": "Joel Poland - Profile, Ranking and Titles",
+      "description": "Joel Poland profile: American pro ranked WPR world No. 79 with 809.375 points, three-time PPA pro challenger gold medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Joel Poland - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Joel Poland: tay vợt Hoa Kỳ xếp hạng 79 thế giới WPR với 809,375 điểm, ba lần giành huy chương vàng challenger chuyên nghiệp PPA, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Joel Poland is a professional pickleball player from the United States competing on the PPA Tour. As of December 3, 2026, he is ranked No. 79 in the men's World Pickleball Rankings with 809.375 points, and he is based in Phoenix, Arizona.",
+      "Poland started playing pickleball recreationally in Nebraska before moving to Phoenix, where he began taking the sport seriously alongside a full-time sales job. He played local cash games every weekend, then moved into PPA Tour qualifiers and began making main draws consistently.",
+      "Across six pro challengers in the past year he has won three gold medals, one silver and one bronze, and in October 2026 he took men's doubles bronze at the PPA Ottawa 125 with Armaan Jiwa Mawji. He regularly partners Eduardo Santini Ayon in men's doubles. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Joel Poland là vận động viên pickleball chuyên nghiệp người Hoa Kỳ thi đấu trên PPA Tour. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 79 trên bảng xếp hạng WPR nam với 809,375 điểm và sinh sống tại Phoenix, Arizona.",
+      "Poland bắt đầu chơi pickleball giải trí tại Nebraska trước khi chuyển đến Phoenix, nơi anh bắt đầu tập luyện nghiêm túc bên cạnh công việc bán hàng toàn thời gian. Anh chơi các trận tiền mặt tại địa phương vào mỗi cuối tuần, sau đó bước vào vòng loại PPA Tour và bắt đầu thường xuyên giành quyền vào vòng đấu chính.",
+      "Trong sáu giải challenger chuyên nghiệp một năm qua, anh đã giành ba huy chương vàng, một bạc và một đồng, và tháng 10 năm 2026 anh giành huy chương đồng đôi nam tại PPA Ottawa 125 cùng Armaan Jiwa Mawji. Anh thường xuyên đánh cặp cùng Eduardo Santini Ayon ở nội dung đôi nam. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Three PPA pro challenger gold medals",
+        "vi": "Ba huy chương vàng challenger chuyên nghiệp PPA"
+      },
+      "detail": {
+        "en": "Won three gold medals, one silver and one bronze across six pro challengers in the past year, per his PPA Tour profile.",
+        "vi": "Giành ba huy chương vàng, một bạc và một đồng trong sáu giải challenger chuyên nghiệp một năm qua, theo hồ sơ PPA Tour của anh."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Ottawa 125 men's doubles bronze",
+        "vi": "Huy chương đồng đôi nam PPA Ottawa 125"
+      },
+      "detail": {
+        "en": "Finished third with Armaan Jiwa Mawji in October 2026.",
+        "vi": "Về thứ ba cùng Armaan Jiwa Mawji vào tháng 10 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Joel Poland?",
+        "a": "Joel Poland is an American professional pickleball player based in Phoenix, Arizona, competing on the PPA Tour."
+      },
+      {
+        "q": "What is Joel Poland's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 79 in the men's WPR with 809.375 points."
+      },
+      {
+        "q": "How did Joel Poland reach the PPA Tour?",
+        "a": "He started playing recreationally in Nebraska, moved to Phoenix and played local cash games while working a full-time sales job, then came through PPA Tour qualifiers into main draws."
+      },
+      {
+        "q": "What are Joel Poland's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "Who is Joel Poland's men's doubles partner?",
+        "a": "He regularly partners Eduardo Santini Ayon in men's doubles."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Joel Poland là ai?",
+        "a": "Joel Poland là vận động viên pickleball chuyên nghiệp người Hoa Kỳ sinh sống tại Phoenix, Arizona, thi đấu trên PPA Tour."
+      },
+      {
+        "q": "Joel Poland xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 79 trên bảng WPR nam với 809,375 điểm."
+      },
+      {
+        "q": "Joel Poland đã đến với PPA Tour như thế nào?",
+        "a": "Anh bắt đầu chơi giải trí tại Nebraska, chuyển đến Phoenix và chơi các trận tiền mặt tại địa phương trong khi làm công việc bán hàng toàn thời gian, sau đó vượt qua vòng loại PPA Tour để vào vòng đấu chính."
+      },
+      {
+        "q": "Điểm DUPR của Joel Poland là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Bạn đánh cặp đôi nam của Joel Poland là ai?",
+        "a": "Anh thường xuyên đánh cặp cùng Eduardo Santini Ayon ở nội dung đôi nam."
+      }
+    ]
+  },
+  "newsSlugToken": "poland",
+  "newsTitleToken": "Poland"
+};
+
+export const SELINA_TURULJA: PlayerProfile = {
+  "slug": "selina-turulja",
+  "name": "Selina Turulja",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Australia"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 79,
+  "wprPoints": "736.25",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.435",
+    "note": {
+      "en": "DUPR singles rating from the Open women's singles rankings on dupr.com, read Dec 3, 2026. Her doubles rating is not on the public top-50 table.",
+      "vi": "Điểm DUPR đơn lấy từ bảng đơn nữ mở trên dupr.com, đọc ngày 3 tháng 12 năm 2026. Điểm đôi của cô không nằm trong top 50 công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Pickleball World Cup 2026",
+        "vi": "Pickleball World Cup năm 2026"
+      },
+      "value": {
+        "en": "Women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ"
+      },
+      "sub": {
+        "en": "For Australia with Nicola Schoeman",
+        "vi": "Cho Australia cùng Nicola Schoeman"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Sydney, New South Wales",
+    "vi": "Sydney, New South Wales"
+  },
+  "meta": {
+    "en": {
+      "title": "Selina Turulja - Profile, Ranking and Titles",
+      "description": "Selina Turulja profile: Australian pro ranked WPR world No. 79 with 736.25 points, 2026 Pickleball World Cup women's doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Selina Turulja - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Selina Turulja: tay vợt Australia xếp hạng 79 thế giới WPR với 736,25 điểm, vô địch đôi nữ Pickleball World Cup 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Selina Turulja is a professional pickleball player representing Australia. As of December 3, 2026, she is ranked No. 79 in the women's World Pickleball Rankings with 736.25 points, and she is based in Sydney, New South Wales.",
+      "A former NCAA Division 1 college tennis athlete, Turulja transitioned into pickleball and became one of Australia's leading players. She has played three seasons in the ahm National Pickleball League, all with the Heat.",
+      "In 2026 she captained the Heat to silver at the NPL Finals, won four round MVP awards and took the women's singles and women's doubles titles at the Mid-Season Festival. In September 2026 she won women's doubles gold for Australia at the Pickleball World Cup with Nicola Schoeman."
+    ],
+    "vi": [
+      "Selina Turulja là vận động viên pickleball chuyên nghiệp đại diện Australia. Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 79 trên bảng xếp hạng WPR nữ với 736,25 điểm và sinh sống tại Sydney, New South Wales.",
+      "Từng là vận động viên quần vợt đại học NCAA Division 1, Turulja chuyển sang pickleball và trở thành một trong những tay vợt hàng đầu của Australia. Cô đã thi đấu ba mùa tại National Pickleball League, tất cả đều trong màu áo Heat.",
+      "Năm 2026, cô làm đội trưởng đưa Heat giành huy chương bạc tại vòng chung kết NPL, bốn lần được bầu là vận động viên xuất sắc nhất vòng và giành danh hiệu đơn nữ cùng đôi nữ tại Mid-Season Festival. Tháng 9 năm 2026, cô giành huy chương vàng đôi nữ cho Australia tại Pickleball World Cup cùng Nicola Schoeman."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Pickleball World Cup women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ Pickleball World Cup"
+      },
+      "detail": {
+        "en": "Won women's doubles gold for Australia with Nicola Schoeman in September 2026.",
+        "vi": "Giành huy chương vàng đôi nữ cho Australia cùng Nicola Schoeman vào tháng 9 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "NPL Mid-Season Festival singles and doubles titles",
+        "vi": "Danh hiệu đơn và đôi tại NPL Mid-Season Festival"
+      },
+      "detail": {
+        "en": "Took the women's singles and women's doubles titles at the 2026 Mid-Season Festival and captained the Heat to silver at the NPL Finals.",
+        "vi": "Giành danh hiệu đơn nữ và đôi nữ tại Mid-Season Festival 2026 và làm đội trưởng đưa Heat giành huy chương bạc tại vòng chung kết NPL."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Selina Turulja?",
+        "a": "Selina Turulja is an Australian professional pickleball player based in Sydney, New South Wales, and a former NCAA Division 1 college tennis athlete."
+      },
+      {
+        "q": "What is Selina Turulja's world ranking?",
+        "a": "As of December 3, 2026, she is ranked No. 79 in the women's WPR with 736.25 points."
+      },
+      {
+        "q": "What are Selina Turulja's DUPR ratings?",
+        "a": "Her DUPR singles rating is 5.435 from the Open women's singles rankings on dupr.com read on December 3, 2026. Her doubles rating is not on the public top-50 table."
+      },
+      {
+        "q": "What did Selina Turulja win at the Pickleball World Cup?",
+        "a": "She won women's doubles gold for Australia with Nicola Schoeman in September 2026."
+      },
+      {
+        "q": "Which NPL team does Selina Turulja play for?",
+        "a": "She captains the Heat in the ahm National Pickleball League and led them to silver at the 2026 Finals."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Selina Turulja là ai?",
+        "a": "Selina Turulja là vận động viên pickleball chuyên nghiệp người Australia sinh sống tại Sydney, New South Wales, từng là vận động viên quần vợt đại học NCAA Division 1."
+      },
+      {
+        "q": "Selina Turulja xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 79 trên bảng WPR nữ với 736,25 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Selina Turulja là bao nhiêu?",
+        "a": "Điểm DUPR đơn của cô là 5,435 lấy từ bảng đơn nữ mở trên dupr.com đọc ngày 3 tháng 12 năm 2026. Điểm đôi của cô không nằm trong top 50 công khai."
+      },
+      {
+        "q": "Selina Turulja đã giành được gì tại Pickleball World Cup?",
+        "a": "Cô giành huy chương vàng đôi nữ cho Australia cùng Nicola Schoeman vào tháng 9 năm 2026."
+      },
+      {
+        "q": "Selina Turulja thi đấu cho đội NPL nào?",
+        "a": "Cô làm đội trưởng của Heat tại National Pickleball League và đưa đội giành huy chương bạc tại vòng chung kết năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "turulja",
+  "newsTitleToken": "Turulja"
+};
+
+export const WIL_SHAFFER: PlayerProfile = {
+  "slug": "wil-shaffer",
+  "name": "Wil Shaffer",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 80,
+  "wprPoints": "790",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Ottawa 125 2026",
+        "vi": "PPA Ottawa 125 năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles silver",
+        "vi": "Huy chương bạc đôi nam"
+      },
+      "sub": {
+        "en": "With Eduardo Santini Ayon",
+        "vi": "Cùng Eduardo Santini Ayon"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Wil Shaffer - Profile, Ranking and Titles",
+      "description": "Wil Shaffer profile: American teen pro ranked WPR world No. 80 with 790 points, PPA Ottawa 125 men's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Wil Shaffer - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Wil Shaffer: tay vợt trẻ Hoa Kỳ xếp hạng 80 thế giới WPR với 790 điểm, huy chương bạc đôi nam PPA Ottawa 125, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Wil Shaffer is a professional pickleball player from the United States competing on the PPA Tour. As of December 3, 2026, he is ranked No. 80 in the men's World Pickleball Rankings with 790 points.",
+      "Shaffer first tried pickleball with his family during the pandemic, playing on the pavement in their backyard when he was 13. A gymnast for 10 years who won three state championships, he chose pickleball over gymnastics and rose quickly through the Arizona pickleball scene, training with the area's top players.",
+      "In October 2026 he won the men's doubles silver medal at the PPA Ottawa 125 with Eduardo Santini Ayon, and he also reached the men's singles semifinals at the Panas Kuala Lumpur Open 2026 on the PPA Tour Asia. His DUPR ratings are not listed in the open top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Wil Shaffer là vận động viên pickleball chuyên nghiệp người Hoa Kỳ thi đấu trên PPA Tour. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 80 trên bảng xếp hạng WPR nam với 790 điểm.",
+      "Shaffer lần đầu chơi pickleball cùng gia đình trong thời kỳ đại dịch, đánh trên mặt sân sau nhà khi mới 13 tuổi. Từng là vận động viên thể dục dụng cụ trong 10 năm và giành ba chức vô địch bang, anh chọn pickleball thay vì thể dục dụng cụ và tiến bộ nhanh chóng trong cộng đồng pickleball Arizona, tập luyện cùng các tay vợt hàng đầu của khu vực.",
+      "Tháng 10 năm 2026, anh giành huy chương bạc đôi nam tại PPA Ottawa 125 cùng Eduardo Santini Ayon, và anh cũng vào tới bán kết đơn nam tại Panas Kuala Lumpur Open 2026 trên PPA Tour Asia. Điểm DUPR của anh không có trong các bảng top 50 mở trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Ottawa 125 men's doubles silver",
+        "vi": "Huy chương bạc đôi nam PPA Ottawa 125"
+      },
+      "detail": {
+        "en": "Finished second with Eduardo Santini Ayon, behind champions Braden Jacobson and Andrew Caldarella.",
+        "vi": "Về nhì cùng Eduardo Santini Ayon, xếp sau nhà vô địch Braden Jacobson và Andrew Caldarella."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Wil Shaffer?",
+        "a": "Wil Shaffer is an American professional pickleball player competing on the PPA Tour who came to the sport from gymnastics."
+      },
+      {
+        "q": "What is Wil Shaffer's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 80 in the men's WPR with 790 points."
+      },
+      {
+        "q": "How did Wil Shaffer start playing pickleball?",
+        "a": "He first tried pickleball with his family during the pandemic, playing in their backyard at age 13, after 10 years as a gymnast."
+      },
+      {
+        "q": "What are Wil Shaffer's DUPR ratings?",
+        "a": "His DUPR ratings are not listed in the open top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Wil Shaffer achieve at the PPA Ottawa 125?",
+        "a": "He won the men's doubles silver medal with Eduardo Santini Ayon in October 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Wil Shaffer là ai?",
+        "a": "Wil Shaffer là vận động viên pickleball chuyên nghiệp người Hoa Kỳ thi đấu trên PPA Tour, đến với môn này từ thể dục dụng cụ."
+      },
+      {
+        "q": "Wil Shaffer xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 80 trên bảng WPR nam với 790 điểm."
+      },
+      {
+        "q": "Wil Shaffer bắt đầu chơi pickleball như thế nào?",
+        "a": "Anh lần đầu chơi pickleball cùng gia đình trong thời kỳ đại dịch, đánh tại sân sau nhà ở tuổi 13, sau 10 năm tập thể dục dụng cụ."
+      },
+      {
+        "q": "Điểm DUPR của Wil Shaffer là bao nhiêu?",
+        "a": "Điểm DUPR của anh không có trong các bảng top 50 mở trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Wil Shaffer đã đạt được gì tại PPA Ottawa 125?",
+        "a": "Anh giành huy chương bạc đôi nam cùng Eduardo Santini Ayon vào tháng 10 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "shaffer",
+  "newsTitleToken": "Shaffer"
+};
+
+export const ASHLEY_GRIFFITH: PlayerProfile = {
+  "slug": "ashley-griffith",
+  "name": "Ashley Griffith",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 80,
+  "wprPoints": "709.425",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "All Florida Pro League Season 2",
+        "vi": "All Florida Pro League mùa 2"
+      },
+      "value": {
+        "en": "Two individual stop wins",
+        "vi": "Hai lần thắng chặng cá nhân"
+      },
+      "sub": {
+        "en": "With the Lakeland Palms",
+        "vi": "Cùng Lakeland Palms"
+      }
+    }
+  ],
+  "turnedPro": 2024,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Wesley Chapel, Florida",
+    "vi": "Wesley Chapel, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Ashley Griffith - Profile, Ranking and Titles",
+      "description": "Ashley Griffith profile: American pro ranked WPR world No. 80 with 709.425 points, based in Wesley Chapel, Florida, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ashley Griffith - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ashley Griffith: tay vợt Hoa Kỳ xếp hạng 80 thế giới WPR với 709,425 điểm, sinh sống tại Wesley Chapel, Florida, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ashley Griffith is a professional pickleball player from the United States competing on the Carvana PPA Tour in women's doubles, mixed doubles and women's singles. As of December 3, 2026, she is ranked No. 80 in the women's World Pickleball Rankings with 709.425 points.",
+      "Griffith came to pickleball from a tennis background and turned pro in 2024. Based in Wesley Chapel, Florida, she plays right-handed. She has competed consistently on the PPA Challenger and PPA Tour circuits and signed with the PPA Tour in the fall of 2025.",
+      "In Season 2 of the All Florida Pro League she competed for the Lakeland Palms, winning two individual stops as the team finished fourth overall. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Ashley Griffith là vận động viên pickleball chuyên nghiệp người Hoa Kỳ thi đấu trên Carvana PPA Tour ở các nội dung đôi nữ, đôi nam nữ và đơn nữ. Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 80 trên bảng xếp hạng WPR nữ với 709,425 điểm.",
+      "Griffith đến với pickleball từ nền tảng quần vợt và chuyển sang thi đấu chuyên nghiệp vào năm 2024. Sinh sống tại Wesley Chapel, Florida, cô chơi bằng tay phải. Cô thi đấu thường xuyên trên hệ thống PPA Challenger và PPA Tour và ký hợp đồng với PPA Tour vào mùa thu năm 2025.",
+      "Tại mùa 2 của All Florida Pro League, cô thi đấu cho Lakeland Palms, giành hai lần thắng chặng cá nhân khi đội về thứ tư chung cuộc. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Two All Florida Pro League stop wins",
+        "vi": "Hai lần thắng chặng All Florida Pro League"
+      },
+      "detail": {
+        "en": "Won two individual stops for the Lakeland Palms in Season 2 of the All Florida Pro League.",
+        "vi": "Giành hai lần thắng chặng cá nhân cho Lakeland Palms tại mùa 2 của All Florida Pro League."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ashley Griffith?",
+        "a": "Ashley Griffith is an American professional pickleball player from Wesley Chapel, Florida, competing on the Carvana PPA Tour."
+      },
+      {
+        "q": "What is Ashley Griffith's world ranking?",
+        "a": "As of December 3, 2026, she is ranked No. 80 in the women's WPR with 709.425 points."
+      },
+      {
+        "q": "When did Ashley Griffith turn professional?",
+        "a": "She turned pro in 2024 and signed with the PPA Tour in the fall of 2025."
+      },
+      {
+        "q": "What are Ashley Griffith's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Ashley Griffith achieve in the All Florida Pro League?",
+        "a": "She won two individual stops for the Lakeland Palms in Season 2 of the All Florida Pro League."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ashley Griffith là ai?",
+        "a": "Ashley Griffith là vận động viên pickleball chuyên nghiệp người Hoa Kỳ đến từ Wesley Chapel, Florida, thi đấu trên Carvana PPA Tour."
+      },
+      {
+        "q": "Ashley Griffith xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 80 trên bảng WPR nữ với 709,425 điểm."
+      },
+      {
+        "q": "Ashley Griffith chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2024 và ký hợp đồng với PPA Tour vào mùa thu năm 2025."
+      },
+      {
+        "q": "Điểm DUPR của Ashley Griffith là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Ashley Griffith đã đạt được gì tại All Florida Pro League?",
+        "a": "Cô giành hai lần thắng chặng cá nhân cho Lakeland Palms tại mùa 2 của All Florida Pro League."
+      }
+    ]
+  },
+  "newsSlugToken": "griffith",
+  "newsTitleToken": "Griffith"
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -22660,6 +23955,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "nicola-schoeman", name: "Nicola Schoeman", countryCode: "au", status: "live", hasVi: true },
   { slug: "jay-devilliers", name: "Jay Devilliers", countryCode: "fr", status: "live", hasVi: true },
   { slug: "megan-fudge", name: "Megan Fudge", countryCode: "gb", status: "live", hasVi: true },
+  { slug: "christopher-crouch", name: "Christopher Crouch", countryCode: "", status: "live", hasVi: true },
+  { slug: "victoria-dimuzio", name: "Victoria DiMuzio", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "eduardo-santini-ayon", name: "Eduardo Santini Ayon", countryCode: "mx", status: "live", hasVi: true },
+  { slug: "marcela-aguila-ampon", name: "Marcela Aguila Ampon", countryCode: "ph", status: "live", hasVi: true },
+  { slug: "braden-jacobson", name: "Braden Jacobson", countryCode: "us", status: "live", hasVi: true },
+  { slug: "naomi-nguyen", name: "Naomi Nguyen", countryCode: "us", status: "live", hasVi: true },
+  { slug: "joel-poland", name: "Joel Poland", countryCode: "us", status: "live", hasVi: true },
+  { slug: "selina-turulja", name: "Selina Turulja", countryCode: "au", status: "live", hasVi: true },
+  { slug: "wil-shaffer", name: "Wil Shaffer", countryCode: "us", status: "live", hasVi: true },
+  { slug: "ashley-griffith", name: "Ashley Griffith", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -22801,6 +24106,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [NICOLA_SCHOEMAN.slug]: NICOLA_SCHOEMAN,
   [JAY_DEVILLIERS.slug]: JAY_DEVILLIERS,
   [MEGAN_FUDGE.slug]: MEGAN_FUDGE,
+  [CHRISTOPHER_CROUCH.slug]: CHRISTOPHER_CROUCH,
+  [VICTORIA_DIMUZIO.slug]: VICTORIA_DIMUZIO,
+  [EDUARDO_SANTINI_AYON.slug]: EDUARDO_SANTINI_AYON,
+  [MARCELA_AGUILA_AMPON.slug]: MARCELA_AGUILA_AMPON,
+  [BRADEN_JACOBSON.slug]: BRADEN_JACOBSON,
+  [NAOMI_NGUYEN.slug]: NAOMI_NGUYEN,
+  [JOEL_POLAND.slug]: JOEL_POLAND,
+  [SELINA_TURULJA.slug]: SELINA_TURULJA,
+  [WIL_SHAFFER.slug]: WIL_SHAFFER,
+  [ASHLEY_GRIFFITH.slug]: ASHLEY_GRIFFITH,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
@@ -23047,6 +24362,7 @@ export const PLAYERS_HUB_COPY = {
     tn: { en: "Tunisia", vi: "Tunisia" },
     lt: { en: "Lithuania", vi: "Litva" },
     mx: { en: "Mexico", vi: "Mexico" },
+    ph: { en: "Philippines", vi: "Philippines" },
     ly: { en: "Libya", vi: "Libya" },
     gb: { en: "United Kingdom", vi: "Vương quốc Anh" },
   },
