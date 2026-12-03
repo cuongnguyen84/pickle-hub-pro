@@ -20702,7 +20702,7 @@ export const CARLOTA_TREVINO: PlayerProfile = {
         en: "Began competing professionally in 2024 after living and working in Los Cabos, Mexico.",
         vi: "Bắt đầu thi đấu chuyên nghiệp vào năm 2024 sau thời gian sống và làm việc tại Los Cabos, Mexico.",
       },
-    },,
+    },
     {
       year: 2026,
       title: {
