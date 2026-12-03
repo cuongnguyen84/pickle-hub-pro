@@ -15363,6 +15363,1279 @@ export const WILL_HOWELLS: PlayerProfile = {
   "newsTitleToken": "Will Howells"
 };
 
+export const LIZ_TRULUCK: PlayerProfile = {
+  "slug": "liz-truluck",
+  "name": "Liz Truluck",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / PPA Tour Asia",
+  "dupr": {
+    "singles": "5.502",
+    "doubles": "5.777",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2023,
+  "heightCm": 173,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Charlotte, North Carolina",
+    "vi": "Charlotte, North Carolina"
+  },
+  "heroImage": "/images/players/liz-truluck-hero.webp",
+  "heroImage768": "/images/players/liz-truluck-hero-768.webp",
+  "heroAlt": {
+    "en": "Liz Truluck is alone mid-forehand on a blue court, wearing a two-tone red skirt and a white visor, with a purple PPA Tour backdrop behind her.",
+    "vi": "Liz Truluck một mình thực hiện cú thuận tay trên sân màu xanh dương, mặc váy đỏ hai tông màu và đội mũ nửa đầu màu trắng, phía sau là phông nền PPA Tour màu tím."
+  },
+  "meta": {
+    "en": {
+      "title": "Liz Truluck - Profile, Rankings, Titles and News",
+      "description": "Liz Truluck represents the United States and has DUPR ratings of 5.502 in singles and 5.777 in doubles."
+    },
+    "vi": {
+      "title": "Liz Truluck - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Liz Truluck đại diện cho Hoa Kỳ và có điểm DUPR 5.502 ở nội dung đơn, 5.777 ở nội dung đôi."
+    }
+  },
+  "bio": {
+    "en": [
+      "Liz Truluck is a professional pickleball player representing the United States. Based in Charlotte, North Carolina, she is right-handed and 173 cm tall. Her current DUPR ratings are 5.502 in singles and 5.777 in doubles, placing her No. 32 in the DUPR women's singles rankings and No. 49 in the DUPR women's doubles rankings.",
+      "Truluck turned pro in 2023 and played her first PPA Tour event in May 2023. She earned her first PPA Tour medal with women's singles bronze at The Carvana Masters Powered by Invited in January 2026, beating Brooke Buckner in the quarterfinals and Kaitlyn Christian in the bronze medal match. In July 2026, she won mixed doubles gold with Anouar Braham and women's doubles bronze with Estee Widdershoven at the Macon PPA Challenger.",
+      "Truluck grew up in Myrtle Beach, South Carolina, and played Division I tennis at Davidson College, where she earned a degree in studio art. Her professional pickleball career also includes Major League Pickleball, where she plays for the Las Vegas Night Owls."
+    ],
+    "vi": [
+      "Liz Truluck là tay vợt pickleball chuyên nghiệp đại diện cho Hoa Kỳ. Cô sinh sống tại Charlotte, North Carolina, thuận tay phải và cao 173 cm. Điểm DUPR hiện tại của cô là 5.502 ở nội dung đơn và 5.777 ở nội dung đôi, tương ứng với vị trí 32 trên bảng xếp hạng đơn nữ DUPR và vị trí 49 trên bảng xếp hạng đôi nữ DUPR.",
+      "Truluck chuyển sang thi đấu chuyên nghiệp vào năm 2023 và dự giải PPA Tour đầu tiên vào tháng 5 năm 2023. Cô giành huy chương PPA Tour đầu tiên với tấm đồng đơn nữ tại The Carvana Masters Powered by Invited vào tháng 1 năm 2026, đánh bại Brooke Buckner ở tứ kết và Kaitlyn Christian trong trận tranh huy chương đồng. Tại Macon PPA Challenger vào tháng 7 năm 2026, cô giành huy chương vàng đôi nam nữ cùng Anouar Braham và huy chương đồng đôi nữ cùng Estee Widdershoven.",
+      "Truluck lớn lên tại Myrtle Beach, South Carolina, và thi đấu quần vợt Division I cho Davidson College, nơi cô tốt nghiệp ngành mỹ thuật thực hành. Bên cạnh sự nghiệp trên PPA Tour, cô còn thi đấu tại Major League Pickleball trong màu áo Las Vegas Night Owls."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "The Carvana Masters Powered by Invited - Women's singles bronze",
+        "vi": "The Carvana Masters Powered by Invited - Huy chương đồng đơn nữ"
+      },
+      "detail": {
+        "en": "Earned her first PPA Tour medal in January 2026, beating Brooke Buckner in the quarterfinals and Kaitlyn Christian in the bronze medal match.",
+        "vi": "Giành huy chương PPA Tour đầu tiên vào tháng 1 năm 2026, đánh bại Brooke Buckner ở tứ kết và Kaitlyn Christian trong trận tranh huy chương đồng."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macon PPA Challenger - Mixed doubles gold",
+        "vi": "Macon PPA Challenger - Huy chương vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won mixed doubles gold with Anouar Braham in July 2026, beating Isabella Dunlap and Rafa Hewett in the final.",
+        "vi": "Cùng Anouar Braham giành huy chương vàng đôi nam nữ vào tháng 7 năm 2026, đánh bại Isabella Dunlap và Rafa Hewett trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "MB Vietnam Cup 2025 - Women's singles medal",
+        "vi": "MB Vietnam Cup 2025 - Huy chương đơn nữ"
+      },
+      "detail": {
+        "en": "Earned a women's singles medal at the PPA Tour Asia event in October 2025, beating Kaitlyn Christian in the semifinal 11-5, 8-11, 11-9.",
+        "vi": "Giành huy chương đơn nữ tại giải thuộc PPA Tour Asia vào tháng 10 năm 2025, đánh bại Kaitlyn Christian ở bán kết với tỷ số 11-5, 8-11, 11-9."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macon PPA Challenger - Women's doubles bronze",
+        "vi": "Macon PPA Challenger - Huy chương đồng đôi nữ"
+      },
+      "detail": {
+        "en": "Won women's doubles bronze with Estee Widdershoven in July 2026.",
+        "vi": "Giành huy chương đồng đôi nữ cùng Estee Widdershoven vào tháng 7 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Liz Truluck?",
+        "a": "Liz Truluck is a professional pickleball player representing the United States. She lives in Charlotte, North Carolina, and turned pro in 2023."
+      },
+      {
+        "q": "What is Liz Truluck's DUPR rating?",
+        "a": "Her DUPR ratings are 5.502 in singles and 5.777 in doubles."
+      },
+      {
+        "q": "When did Liz Truluck win her first PPA Tour medal?",
+        "a": "She won her first PPA Tour medal in January 2026, taking women's singles bronze at The Carvana Masters Powered by Invited."
+      },
+      {
+        "q": "Where did Liz Truluck play college tennis?",
+        "a": "She played Division I tennis at Davidson College, where she earned a degree in studio art."
+      },
+      {
+        "q": "Which MLP team does Liz Truluck play for?",
+        "a": "She plays Major League Pickleball for the Las Vegas Night Owls."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Liz Truluck là ai?",
+        "a": "Liz Truluck là tay vợt pickleball chuyên nghiệp đại diện cho Hoa Kỳ. Cô sinh sống tại Charlotte, North Carolina, và chuyển sang thi đấu chuyên nghiệp vào năm 2023."
+      },
+      {
+        "q": "Điểm DUPR của Liz Truluck là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 5.502 ở nội dung đơn và 5.777 ở nội dung đôi."
+      },
+      {
+        "q": "Liz Truluck giành huy chương PPA Tour đầu tiên khi nào?",
+        "a": "Cô giành huy chương PPA Tour đầu tiên vào tháng 1 năm 2026, với tấm đồng đơn nữ tại The Carvana Masters Powered by Invited."
+      },
+      {
+        "q": "Liz Truluck thi đấu quần vợt đại học ở đâu?",
+        "a": "Cô thi đấu quần vợt Division I cho Davidson College, nơi cô tốt nghiệp ngành mỹ thuật thực hành."
+      },
+      {
+        "q": "Liz Truluck thi đấu cho đội MLP nào?",
+        "a": "Cô thi đấu tại Major League Pickleball trong màu áo Las Vegas Night Owls."
+      }
+    ]
+  },
+  "newsSlugToken": "liz-truluck",
+  "newsTitleToken": "Liz Truluck"
+};
+
+export const ETTA_TUIONETOA: PlayerProfile = {
+  "slug": "etta-tuionetoa",
+  "name": "Etta Tuionetoa",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "singles": "5.384",
+    "doubles": "6.014",
+    "note": {
+      "en": "DUPR doubles rating from the dupr.com rankings and singles rating shown on the player's official pickleball.com profile, read Dec 2, 2026.",
+      "vi": "Điểm DUPR đôi theo bảng xếp hạng dupr.com và điểm đơn hiển thị trên hồ sơ chính thức của vận động viên tại pickleball.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2022,
+  "heightCm": 178,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "American Fork, Utah",
+    "vi": "American Fork, Utah"
+  },
+  "heroImage": "/images/players/etta-tuionetoa-hero.webp",
+  "heroImage768": "/images/players/etta-tuionetoa-hero-768.webp",
+  "heroAlt": {
+    "en": "Etta Tuionetoa appears alone in a head-and-shoulders studio portrait, wearing a white top against a plain gray background.",
+    "vi": "Etta Tuionetoa xuất hiện một mình trong ảnh chân dung chụp từ vai trở lên tại phòng chụp, mặc áo trắng trước phông nền xám trơn."
+  },
+  "meta": {
+    "en": {
+      "title": "Etta Tuionetoa - Profile, Rankings, Titles and News",
+      "description": "Etta Tuionetoa represents the United States and won women's doubles silver with Callie Smith at the 2025 CIBC Texas Open."
+    },
+    "vi": {
+      "title": "Etta Tuionetoa - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Etta Tuionetoa đại diện Hoa Kỳ và giành huy chương bạc đôi nữ cùng Callie Smith tại CIBC Texas Open năm 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Etta Tuionetoa, whose full name is Marietta Tuionetoa, is a professional pickleball player representing the United States. She has a DUPR doubles rating of 6.014 and is No. 19 in DUPR's public women's doubles rankings; her singles rating is 5.384.",
+      "She turned professional in 2022 and earned her first PPA medal that November, taking mixed doubles bronze at the PPA Baird Wealth Management Texas Open with Travis Rettenmaier. She signed as a full-time PPA Tour pro in 2023 and won women's doubles silver with Callie Smith at the CIBC Texas Open in March 2025. In their first tournament together, they defeated top seeds Anna Leigh Waters and Catherine Parenteau in the quarterfinals, handing them their first loss of 2025.",
+      "Originally from New Zealand and of Tongan heritage, Tuionetoa grew up in Menlo Park, California. She played Division II tennis at BYU-Hawaii and later served as an assistant coach for the team. Based in American Fork, Utah, she is right-handed and stands 178 cm. She competed as Etta Wright through 2024 and now plays under her maiden name, Tuionetoa, which she restored in early 2025."
+    ],
+    "vi": [
+      "Etta Tuionetoa, tên đầy đủ là Marietta Tuionetoa, là tay vợt pickleball chuyên nghiệp đại diện Hoa Kỳ. Cô có điểm DUPR đôi 6.014, đứng thứ 19 trên bảng xếp hạng đôi nữ công khai của DUPR; điểm DUPR đơn của cô là 5.384.",
+      "Cô chuyển sang thi đấu chuyên nghiệp năm 2022 và giành huy chương PPA đầu tiên vào tháng 11 năm 2022, khi đoạt huy chương đồng đôi nam nữ cùng Travis Rettenmaier tại PPA Baird Wealth Management Texas Open. Cô ký hợp đồng thi đấu toàn thời gian với PPA Tour năm 2023, rồi giành huy chương bạc đôi nữ cùng Callie Smith tại CIBC Texas Open vào tháng 3 năm 2025. Ngay ở giải đầu tiên đánh cặp, họ đánh bại cặp hạt giống hàng đầu Anna Leigh Waters và Catherine Parenteau tại tứ kết, khiến cặp đôi này nhận trận thua đầu tiên trong năm 2025.",
+      "Tuionetoa đến từ New Zealand, có nguồn gốc Tonga và lớn lên tại Menlo Park, California. Cô từng thi đấu quần vợt ở hạng II tại BYU-Hawaii, sau đó làm trợ lý huấn luyện viên cho đội. Hiện sống tại American Fork, Utah, cô thuận tay phải và cao 178 cm. Cô thi đấu với tên Etta Wright đến hết năm 2024 và hiện thi đấu với họ thời con gái là Tuionetoa, sau khi lấy lại họ này vào đầu năm 2025."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "CIBC Texas Open women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ tại CIBC Texas Open"
+      },
+      "detail": {
+        "en": "Won silver with Callie Smith in March 2025, their first tournament as a pair. They beat top seeds Anna Leigh Waters and Catherine Parenteau in the quarterfinals, handing them their first loss of 2025.",
+        "vi": "Giành huy chương bạc cùng Callie Smith vào tháng 3 năm 2025, ngay ở giải đầu tiên đánh cặp. Họ đánh bại cặp hạt giống hàng đầu Anna Leigh Waters và Catherine Parenteau tại tứ kết, khiến cặp đôi này nhận trận thua đầu tiên trong năm 2025."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "First PPA medal - mixed doubles bronze",
+        "vi": "Huy chương PPA đầu tiên - đồng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Earned her first PPA pro medal with Travis Rettenmaier at the PPA Baird Wealth Management Texas Open in November 2022, taking mixed doubles bronze.",
+        "vi": "Giành huy chương PPA chuyên nghiệp đầu tiên khi đoạt huy chương đồng đôi nam nữ cùng Travis Rettenmaier tại PPA Baird Wealth Management Texas Open vào tháng 11 năm 2022."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "APP Mesa Open women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ tại APP Mesa Open"
+      },
+      "detail": {
+        "en": "Partnered Susannah Barr to take silver in December 2022, finishing runners-up to Simone Jardim and Jorja Johnson.",
+        "vi": "Cùng Susannah Barr giành huy chương bạc vào tháng 12 năm 2022, sau khi thua Simone Jardim và Jorja Johnson ở trận chung kết."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "Full-time PPA Tour signing",
+        "vi": "Ký hợp đồng thi đấu toàn thời gian với PPA Tour"
+      },
+      "detail": {
+        "en": "Signed as a full-time touring professional for the 2023 PPA Tour season.",
+        "vi": "Ký hợp đồng trở thành tay vợt chuyên nghiệp thi đấu toàn thời gian trên PPA Tour cho mùa giải 2023."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Texas Ranchers Premier Level playoff roster",
+        "vi": "Góp mặt trong đội hình Texas Ranchers dự vòng loại trực tiếp hạng Premier"
+      },
+      "detail": {
+        "en": "Listed on the Texas Ranchers roster for the Major League Pickleball Premier Level playoffs in Orlando in November 2024, under her former tour name Etta Wright.",
+        "vi": "Có tên trong đội hình Texas Ranchers dự vòng loại trực tiếp hạng Premier của Major League Pickleball tại Orlando vào tháng 11 năm 2024, với tên thi đấu trước đây là Etta Wright."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Etta Tuionetoa and why did she used to play as Etta Wright?",
+        "a": "Etta Tuionetoa is an American professional pickleball player whose full name is Marietta Tuionetoa. She competed as Etta Wright through 2024 before restoring her maiden name, Tuionetoa, in early 2025."
+      },
+      {
+        "q": "What is Etta Tuionetoa's DUPR rating?",
+        "a": "Her DUPR doubles rating is 6.014 and her singles rating is 5.384. She is No. 19 in DUPR's public women's doubles rankings."
+      },
+      {
+        "q": "What was Etta Tuionetoa's biggest result on the PPA Tour?",
+        "a": "She won women's doubles silver with Callie Smith at the CIBC Texas Open in March 2025. In the quarterfinals, they beat top seeds Anna Leigh Waters and Catherine Parenteau, handing them their first loss of 2025."
+      },
+      {
+        "q": "Which MLP team has Etta Tuionetoa played for?",
+        "a": "She was listed on the Texas Ranchers roster for the Major League Pickleball Premier Level playoffs in Orlando in November 2024, under her former tour name Etta Wright."
+      },
+      {
+        "q": "Where is Etta Tuionetoa from?",
+        "a": "She is originally from New Zealand, grew up in Menlo Park, California, and lives in American Fork, Utah. She has Tongan heritage and represents the United States in competition."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Etta Tuionetoa là ai và vì sao trước đây cô thi đấu với tên Etta Wright?",
+        "a": "Etta Tuionetoa là tay vợt pickleball chuyên nghiệp người Mỹ, có tên đầy đủ là Marietta Tuionetoa. Cô thi đấu với tên Etta Wright đến hết năm 2024, rồi trở lại dùng họ thời con gái Tuionetoa vào đầu năm 2025."
+      },
+      {
+        "q": "Điểm DUPR của Etta Tuionetoa là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 6.014 ở nội dung đôi và 5.384 ở nội dung đơn. Cô đứng thứ 19 trên bảng xếp hạng đôi nữ công khai của DUPR."
+      },
+      {
+        "q": "Thành tích nổi bật nhất của Etta Tuionetoa trên PPA Tour là gì?",
+        "a": "Cô giành huy chương bạc đôi nữ cùng Callie Smith tại CIBC Texas Open vào tháng 3 năm 2025. Ở tứ kết, họ đánh bại cặp hạt giống hàng đầu Anna Leigh Waters và Catherine Parenteau, khiến cặp đôi này nhận trận thua đầu tiên trong năm 2025."
+      },
+      {
+        "q": "Etta Tuionetoa từng thi đấu cho đội MLP nào?",
+        "a": "Cô có tên trong đội hình Texas Ranchers dự vòng loại trực tiếp hạng Premier của Major League Pickleball tại Orlando vào tháng 11 năm 2024, với tên thi đấu trước đây là Etta Wright."
+      },
+      {
+        "q": "Etta Tuionetoa đến từ đâu?",
+        "a": "Cô đến từ New Zealand, lớn lên tại Menlo Park, California và hiện sống tại American Fork, Utah. Cô có nguồn gốc Tonga và đại diện Hoa Kỳ khi thi đấu."
+      }
+    ]
+  },
+  "newsSlugToken": "etta-tuionetoa",
+  "newsTitleToken": "Etta Tuionetoa"
+};
+
+export const BLAINE_HOVENIER: PlayerProfile = {
+  "slug": "blaine-hovenier",
+  "name": "Blaine Hovenier",
+  "hasVi": true,
+  "country": {
+    "en": "Canada",
+    "vi": "Canada"
+  },
+  "countryCode": "ca",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "singles": "5.636",
+    "doubles": "6.267",
+    "note": {
+      "en": "DUPR doubles rating from the dupr.com rankings and singles rating shown on the player's official pickleball.com profile, read Dec 2, 2026.",
+      "vi": "Điểm DUPR đôi theo bảng xếp hạng dupr.com và điểm đơn hiển thị trên hồ sơ chính thức của vận động viên tại pickleball.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2024,
+  "heightCm": 193,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Dallas, Texas",
+    "vi": "Dallas, Texas"
+  },
+  "heroImage": "/images/players/blaine-hovenier-hero.webp",
+  "heroImage768": "/images/players/blaine-hovenier-hero-768.webp",
+  "heroAlt": {
+    "en": "Blaine Hovenier lunges for a forehand alone on an indoor blue court, wearing a neon pink shirt and neon yellow shoes.",
+    "vi": "Blaine Hovenier vươn người đánh thuận tay, một mình trên sân màu xanh dương trong nhà, mặc áo hồng neon và đi giày vàng neon."
+  },
+  "meta": {
+    "en": {
+      "title": "Blaine Hovenier - Profile, Rankings, Titles and News",
+      "description": "Blaine Hovenier represents Canada, holds a DUPR doubles rating of 6.267 and won PPA 500 mixed doubles bronze with Cailyn Campbell."
+    },
+    "vi": {
+      "title": "Blaine Hovenier - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Blaine Hovenier đại diện Canada, có điểm DUPR đôi 6.267 và giành huy chương đồng đôi nam nữ PPA 500 cùng Cailyn Campbell."
+    }
+  },
+  "bio": {
+    "en": [
+      "Blaine Hovenier represents Canada in professional pickleball and lives in Dallas, Texas. He is No. 27 in the DUPR men's doubles rankings, with a doubles rating of 6.267 and a singles rating of 5.636.",
+      "Hovenier took up pickleball in summer 2023 after his collegiate tennis career and turned pro in 2024. As captain of the SoCal Hard Eights, he was named DUPR's Most Improved Player for the 2025 MLP season and led the league in underdog wins. In May 2026, he won PPA 500 mixed doubles bronze with Cailyn Campbell in San Clemente.",
+      "A Los Angeles native, Hovenier is right-handed and stands 193 cm tall. He won the Pac-12 tennis championship with UCLA in 2019 and the American Conference tennis championship with SMU in 2023. His international commitments include selection to Team Canada for the 2026 MLP Nations Cup in Dallas."
+    ],
+    "vi": [
+      "Blaine Hovenier đại diện Canada thi đấu pickleball chuyên nghiệp và sinh sống tại Dallas, Texas. Anh đứng hạng 27 trong bảng xếp hạng đôi nam của DUPR, với điểm đôi 6.267 và điểm đơn 5.636.",
+      "Hovenier bắt đầu chơi pickleball vào mùa hè năm 2023 sau khi kết thúc sự nghiệp quần vợt đại học và chuyển sang thi đấu chuyên nghiệp năm 2024. Trên cương vị đội trưởng SoCal Hard Eights, anh nhận danh hiệu Vận động viên tiến bộ nhất của DUPR cho mùa giải MLP 2025 và dẫn đầu giải về số trận thắng khi bị đánh giá thấp hơn đối thủ. Vào tháng 5 năm 2026, anh giành huy chương đồng đôi nam nữ PPA 500 cùng Cailyn Campbell tại San Clemente.",
+      "Hovenier là người gốc Los Angeles, thuận tay phải và cao 193 cm. Anh giành chức vô địch quần vợt Pac-12 cùng UCLA năm 2019 và American Conference cùng SMU năm 2023. Ở đấu trường quốc tế, anh được chọn vào Team Canada tham dự MLP Nations Cup 2026 tại Dallas."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA 500 mixed doubles bronze",
+        "vi": "Huy chương đồng đôi nam nữ PPA 500"
+      },
+      "detail": {
+        "en": "Won bronze with Cailyn Campbell in San Clemente in May 2026 at the PPA 500 held alongside the PPA Finals.",
+        "vi": "Giành huy chương đồng cùng Cailyn Campbell tại San Clemente vào tháng 5 năm 2026, ở giải PPA 500 diễn ra cùng PPA Finals."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "DUPR's Most Improved Player",
+        "vi": "Danh hiệu Vận động viên tiến bộ nhất của DUPR"
+      },
+      "detail": {
+        "en": "Named DUPR's Most Improved Player for the 2025 MLP season while captaining the SoCal Hard Eights and leading the league in underdog wins.",
+        "vi": "Nhận danh hiệu Vận động viên tiến bộ nhất của DUPR cho mùa giải MLP 2025 khi làm đội trưởng SoCal Hard Eights và dẫn đầu giải về số trận thắng khi bị đánh giá thấp hơn đối thủ."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Team Canada selection for MLP Nations Cup",
+        "vi": "Được chọn vào Team Canada dự MLP Nations Cup"
+      },
+      "detail": {
+        "en": "Named to Team Canada's roster for the 2026 MLP Nations Cup in Dallas.",
+        "vi": "Có tên trong đội hình Team Canada tham dự MLP Nations Cup 2026 tại Dallas."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Sacramento Open men's doubles win",
+        "vi": "Chiến thắng đôi nam tại Sacramento Open"
+      },
+      "detail": {
+        "en": "Partnered with Jaume Martinez Vich to beat Len Yang and Collin Johns 11-6, 14-12, 11-5 in the men's doubles round of 16.",
+        "vi": "Cùng Jaume Martinez Vich đánh bại Len Yang và Collin Johns với tỷ số 11-6, 14-12, 11-5 ở vòng 16 đội nội dung đôi nam."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "American Conference tennis championship",
+        "vi": "Vô địch quần vợt American Conference"
+      },
+      "detail": {
+        "en": "Won the American Conference tennis championship with SMU.",
+        "vi": "Giành chức vô địch quần vợt American Conference cùng SMU."
+      }
+    },
+    {
+      "year": 2019,
+      "title": {
+        "en": "Pac-12 tennis championship",
+        "vi": "Vô địch quần vợt Pac-12"
+      },
+      "detail": {
+        "en": "Won the Pac-12 tennis championship with UCLA.",
+        "vi": "Giành chức vô địch quần vợt Pac-12 cùng UCLA."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Blaine Hovenier?",
+        "a": "Blaine Hovenier is a professional pickleball player who represents Canada, lives in Dallas, Texas, and turned pro in 2024."
+      },
+      {
+        "q": "What is Blaine Hovenier's DUPR rating?",
+        "a": "His DUPR doubles rating is 6.267, placing him No. 27 in the DUPR men's doubles rankings, and his singles rating is 5.636."
+      },
+      {
+        "q": "Which country does Blaine Hovenier represent in pickleball?",
+        "a": "He represents Canada and was named to Team Canada for the 2026 MLP Nations Cup."
+      },
+      {
+        "q": "Where did Blaine Hovenier play college tennis?",
+        "a": "He played collegiate tennis at UCLA and SMU, winning the Pac-12 championship with UCLA in 2019 and the American Conference championship with SMU in 2023."
+      },
+      {
+        "q": "What MLP teams has Blaine Hovenier played for?",
+        "a": "He played for the Los Angeles Mad Drops in 2024 and captained the SoCal Hard Eights during the 2025 MLP season."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Blaine Hovenier là ai?",
+        "a": "Blaine Hovenier là vận động viên pickleball chuyên nghiệp đại diện Canada, sinh sống tại Dallas, Texas, và chuyển sang thi đấu chuyên nghiệp năm 2024."
+      },
+      {
+        "q": "Điểm DUPR của Blaine Hovenier là bao nhiêu?",
+        "a": "Anh có điểm DUPR đôi 6.267, đứng hạng 27 trong bảng xếp hạng đôi nam của DUPR, và điểm đơn 5.636."
+      },
+      {
+        "q": "Blaine Hovenier đại diện quốc gia nào trong môn pickleball?",
+        "a": "Anh đại diện Canada và được chọn vào Team Canada tham dự MLP Nations Cup 2026."
+      },
+      {
+        "q": "Blaine Hovenier từng chơi quần vợt đại học ở đâu?",
+        "a": "Anh từng chơi quần vợt đại học tại UCLA và SMU, giành chức vô địch Pac-12 cùng UCLA năm 2019 và American Conference cùng SMU năm 2023."
+      },
+      {
+        "q": "Blaine Hovenier từng thi đấu cho những đội MLP nào?",
+        "a": "Anh thi đấu cho Los Angeles Mad Drops năm 2024 và làm đội trưởng SoCal Hard Eights trong mùa giải MLP 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "blaine-hovenier",
+  "newsTitleToken": "Blaine Hovenier"
+};
+
+export const MAX_FREEMAN: PlayerProfile = {
+  "slug": "max-freeman",
+  "name": "Max Freeman",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "singles": "5.805",
+    "doubles": "6.219",
+    "note": {
+      "en": "DUPR doubles rating from the dupr.com rankings and singles rating shown on the player's official pickleball.com profile, read Dec 2, 2026.",
+      "vi": "Điểm DUPR đôi theo bảng xếp hạng dupr.com và điểm đơn hiển thị trên hồ sơ chính thức của vận động viên tại pickleball.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2024,
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Delray Beach, Florida",
+    "vi": "Delray Beach, Florida"
+  },
+  "heroImage": "/images/players/max-freeman-hero.webp",
+  "heroImage768": "/images/players/max-freeman-hero-768.webp",
+  "heroAlt": {
+    "en": "Max Freeman alone in a two-handed backhand ready stance, wearing a white Nike tee and teal shorts.",
+    "vi": "Max Freeman đứng một mình trong tư thế sẵn sàng đánh trái tay bằng hai tay, mặc áo thun Nike trắng và quần soóc màu xanh mòng két."
+  },
+  "meta": {
+    "en": {
+      "title": "Max Freeman - Profile, Rankings, Titles and News",
+      "description": "Max Freeman is a United States pro with DUPR ratings of 6.219 in doubles and 5.805 in singles."
+    },
+    "vi": {
+      "title": "Max Freeman - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Max Freeman là vận động viên chuyên nghiệp đại diện Hoa Kỳ, có điểm DUPR đôi 6.219 và đơn 5.805."
+    }
+  },
+  "bio": {
+    "en": [
+      "Maxwell Freeman competes as Max Freeman for the United States. His current DUPR ratings are 6.219 in doubles and 5.805 in singles.",
+      "He made his professional pickleball debut at the APP Delray Beach Open in April 2024. At the Veolia Cape Coral Open in March 2025, he reached the men's singles semifinal after beating Jack Sock in the quarterfinal. At the Veolia Bristol Open in August 2025, he upset No. 5 seed Ben Johns in the men's singles round of 32 and reached the men's doubles semifinal with Tyson McGuffin.",
+      "Freeman grew up in Ashland, Massachusetts, and played five years of Division I tennis at Vanderbilt University. He ranked as high as No. 112 in NCAA singles and No. 19 in doubles, beat future ATP star Ben Shelton in straight sets, and completed a master's degree in marketing in 2022. His next chapter is the continuation of his professional pickleball career."
+    ],
+    "vi": [
+      "Maxwell Freeman thi đấu với tên Max Freeman, đại diện Hoa Kỳ. Điểm DUPR hiện tại của anh là 6.219 ở nội dung đôi và 5.805 ở nội dung đơn.",
+      "Anh ra mắt pickleball chuyên nghiệp tại APP Delray Beach Open vào tháng 4 năm 2024. Tại Veolia Cape Coral Open vào tháng 3 năm 2025, anh vào bán kết đơn nam sau khi thắng Jack Sock ở tứ kết. Tại Veolia Bristol Open vào tháng 8 năm 2025, anh gây bất ngờ khi thắng hạt giống số 5 Ben Johns ở vòng 32 tay vợt ở nội dung đơn nam và vào bán kết đôi nam cùng Tyson McGuffin.",
+      "Freeman lớn lên ở Ashland, Massachusetts, và thi đấu quần vợt hạng I tại Vanderbilt University trong năm năm. Anh từng đạt thứ hạng cao nhất là số 112 ở nội dung đơn NCAA và số 19 ở nội dung đôi, đánh bại Ben Shelton, ngôi sao ATP tương lai, mà không để thua ván nào, và nhận bằng thạc sĩ tiếp thị vào năm 2022. Trong chặng đường tiếp theo, anh sẽ tiếp tục sự nghiệp pickleball chuyên nghiệp."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Veolia Bristol Open men's singles upset",
+        "vi": "Chiến thắng bất ngờ ở đơn nam Veolia Bristol Open"
+      },
+      "detail": {
+        "en": "Upset No. 5 seed Ben Johns in the men's singles round of 32 and reached the men's doubles semifinal with Tyson McGuffin.",
+        "vi": "Thắng hạt giống số 5 Ben Johns ở vòng 32 tay vợt ở nội dung đơn nam và vào bán kết đôi nam cùng Tyson McGuffin."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Veolia Cape Coral Open men's singles semifinal",
+        "vi": "Bán kết đơn nam Veolia Cape Coral Open"
+      },
+      "detail": {
+        "en": "Reached the men's singles semifinal after beating Jack Sock in the quarterfinal.",
+        "vi": "Vào bán kết đơn nam sau khi thắng Jack Sock ở tứ kết."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "PPA Virginia Beach Open men's doubles quarterfinal",
+        "vi": "Tứ kết đôi nam PPA Virginia Beach Open"
+      },
+      "detail": {
+        "en": "Reached the quarterfinal with Casey Diamond, beating Jaume Martinez Vich and Tyson McGuffin 11-5, 11-2.",
+        "vi": "Vào tứ kết cùng Casey Diamond, thắng Jaume Martinez Vich và Tyson McGuffin với tỷ số 11-5, 11-2."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "APP Delray Beach Open professional debut",
+        "vi": "Ra mắt chuyên nghiệp tại APP Delray Beach Open"
+      },
+      "detail": {
+        "en": "Made his professional pickleball debut at the APP Delray Beach Open.",
+        "vi": "Ra mắt pickleball chuyên nghiệp tại APP Delray Beach Open."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Max Freeman?",
+        "a": "Max Freeman is the competition name of Maxwell Freeman, a pro pickleball player representing the United States."
+      },
+      {
+        "q": "What is Max Freeman's DUPR rating?",
+        "a": "His DUPR rating is 6.219 in doubles and 5.805 in singles."
+      },
+      {
+        "q": "Is Max Freeman left-handed?",
+        "a": "Yes, he is left-handed."
+      },
+      {
+        "q": "When did Max Freeman beat Ben Johns?",
+        "a": "He beat Ben Johns at the Veolia Bristol Open in August 2025, in the men's singles round of 32."
+      },
+      {
+        "q": "Where did Max Freeman play college tennis?",
+        "a": "He played Division I tennis at Vanderbilt University."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Max Freeman là ai?",
+        "a": "Max Freeman là tên thi đấu của Maxwell Freeman, vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Max Freeman là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 6.219 ở nội dung đôi và 5.805 ở nội dung đơn."
+      },
+      {
+        "q": "Max Freeman có thuận tay trái không?",
+        "a": "Có, anh thuận tay trái."
+      },
+      {
+        "q": "Max Freeman thắng Ben Johns khi nào?",
+        "a": "Anh thắng Ben Johns tại Veolia Bristol Open vào tháng 8 năm 2025, ở vòng 32 tay vợt ở nội dung đơn nam."
+      },
+      {
+        "q": "Max Freeman chơi quần vợt đại học ở đâu?",
+        "a": "Anh chơi quần vợt Division I tại Vanderbilt University."
+      }
+    ]
+  },
+  "newsSlugToken": "max-freeman",
+  "newsTitleToken": "Max Freeman"
+};
+
+export const TRANG_HUYNH: PlayerProfile = {
+  "slug": "trang-huynh",
+  "name": "Trang Huynh",
+  "hasVi": true,
+  "country": {
+    "en": "Vietnam",
+    "vi": "Việt Nam"
+  },
+  "countryCode": "vn",
+  "tourLabel": "PPA Tour Asia / PPA Tour",
+  "dupr": {
+    "singles": "5.57",
+    "doubles": "5.60",
+    "note": {
+      "en": "DUPR ratings from the dupr.com rankings, read Dec 2, 2026.",
+      "vi": "Điểm DUPR theo bảng xếp hạng dupr.com, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2023,
+  "residence": {
+    "en": "Orange County, California",
+    "vi": "Orange County, California"
+  },
+  "heroImage": "/images/players/trang-huynh-hero.webp",
+  "heroImage768": "/images/players/trang-huynh-hero-768.webp",
+  "heroAlt": {
+    "en": "Trang Huynh alone hits a forehand dink at the kitchen line in a white shirt and black cap, with the ball just off her paddle.",
+    "vi": "Trang Huynh một mình thực hiện cú bỏ nhỏ thuận tay tại vạch giới hạn khu vực cấm vô-lê, mặc áo trắng và đội mũ đen; quả bóng vừa rời khỏi vợt."
+  },
+  "meta": {
+    "en": {
+      "title": "Trang Huynh - Profile, Rankings, Titles and News",
+      "description": "Trang Huynh represents Vietnam, with DUPR ratings of 5.57 in singles and 5.60 in doubles."
+    },
+    "vi": {
+      "title": "Trang Huynh - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Trang Huynh đại diện Việt Nam, với điểm DUPR 5.57 ở đơn và 5.60 ở đôi."
+    }
+  },
+  "bio": {
+    "en": [
+      "Trang Huynh-McClain, who competes as Trang Huynh, represents Vietnam and is based in Orange County, California, United States. In the DUPR Asia tables, she is No. 1 in women's singles with a 5.57 rating and No. 3 in women's doubles with a 5.60 rating.",
+      "Competing as a pro since 2023, Huynh and Len Yang beat Andre Agassi and Anna Leigh Waters in pro mixed doubles at the 2025 US Open Pickleball Championships. In August 2026, she won the women's singles silver at the MB Ho Chi Minh City Open, reaching her first PPA Tour Asia singles final after beating Ho Tam in the quarterfinal. In September 2026, she won the D-Joy Pickleball Tour Leg 3 Pro Women's Singles title, reported as the first Vietnamese player to win that title on the circuit.",
+      "Before pickleball, Huynh was Vietnam's No. 1 women's tennis player for six consecutive years, had WTA career rankings of 380 in doubles and 880 in singles, and played college tennis at Washington State University. She captained Vietnam in its first Fed Cup appearance in 2013 and competed at the Asian Games and the SEA Games. At the November 2026 Vietnam Masters, she beat Aaliya Ebrahim in the women's singles quarterfinal; she had entered the event as the highest-placed Vietnamese woman in the D-Joy race standings, with 1,050 points."
+    ],
+    "vi": [
+      "Trang Huynh-McClain thi đấu với tên Trang Huynh, đại diện Việt Nam và hiện sống tại Orange County, California, Hoa Kỳ. Trong các bảng DUPR châu Á, cô xếp hạng 1 ở đơn nữ với điểm 5.57 và hạng 3 ở đôi nữ với điểm 5.60.",
+      "Bắt đầu thi đấu chuyên nghiệp từ năm 2023, Huynh cùng Len Yang đánh bại Andre Agassi và Anna Leigh Waters ở nội dung đôi nam nữ chuyên nghiệp tại US Open Pickleball Championships năm 2025. Tháng 8 năm 2026, cô giành huy chương bạc đơn nữ tại MB Ho Chi Minh City Open, vào chung kết đơn PPA Tour Asia lần đầu tiên sau khi đánh bại Ho Tam ở tứ kết. Tháng 9 năm 2026, cô vô địch nội dung đơn nữ chuyên nghiệp tại D-Joy Pickleball Tour Leg 3, được đưa tin là tay vợt Việt Nam đầu tiên giành danh hiệu này trên hệ thống D-Joy.",
+      "Trước khi chơi pickleball, Huynh là vận động viên quần vợt nữ số 1 Việt Nam trong 6 năm liên tiếp, từng xếp hạng 380 ở nội dung đôi và 880 ở nội dung đơn trên bảng xếp hạng WTA, và từng thi đấu quần vợt ở bậc đại học tại Washington State University. Cô làm đội trưởng tuyển Việt Nam trong lần đầu đội tuyển tham dự Fed Cup năm 2013 và tranh tài tại Asian Games cùng SEA Games. Tại Vietnam Masters tháng 11 năm 2026, cô đánh bại Aaliya Ebrahim ở tứ kết đơn nữ; cô bước vào giải với tư cách tay vợt nữ Việt Nam có thứ hạng cao nhất trên bảng xếp hạng tích điểm D-Joy, với 1,050 điểm."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "D-Joy Pickleball Tour Leg 3, Petrolimex Saigon Cup",
+        "vi": "D-Joy Pickleball Tour Leg 3, Petrolimex Saigon Cup"
+      },
+      "detail": {
+        "en": "Won the Pro Women's Singles title, reported as the first Vietnamese player to win that title on the D-Joy circuit.",
+        "vi": "Vô địch nội dung đơn nữ chuyên nghiệp, được đưa tin là tay vợt Việt Nam đầu tiên giành danh hiệu này trên hệ thống D-Joy."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MB Ho Chi Minh City Open",
+        "vi": "MB Ho Chi Minh City Open"
+      },
+      "detail": {
+        "en": "Won the women's singles silver and reached her first PPA Tour Asia singles final, beating Ho Tam in the quarterfinal.",
+        "vi": "Giành huy chương bạc đơn nữ và lần đầu vào chung kết đơn PPA Tour Asia, sau khi đánh bại Ho Tam ở tứ kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "US Open Pickleball Championships",
+        "vi": "US Open Pickleball Championships"
+      },
+      "detail": {
+        "en": "With Len Yang, beat Andre Agassi and Anna Leigh Waters in pro mixed doubles.",
+        "vi": "Cùng Len Yang đánh bại Andre Agassi và Anna Leigh Waters ở nội dung đôi nam nữ chuyên nghiệp."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Vietnam Masters",
+        "vi": "Vietnam Masters"
+      },
+      "detail": {
+        "en": "Beat Aaliya Ebrahim in the women's singles quarterfinal and entered the event as the highest-placed Vietnamese woman in the D-Joy race standings, with 1,050 points.",
+        "vi": "Đánh bại Aaliya Ebrahim ở tứ kết đơn nữ và bước vào giải với tư cách tay vợt nữ Việt Nam có thứ hạng cao nhất trên bảng xếp hạng tích điểm D-Joy, với 1,050 điểm."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Trang Huynh?",
+        "a": "Trang Huynh-McClain competes as Trang Huynh and represents Vietnam in pickleball. She is based in Orange County, California, and has been competing as a pro since 2023."
+      },
+      {
+        "q": "What is Trang Huynh's DUPR rating?",
+        "a": "Her DUPR Asia ratings are 5.57 in singles and 5.60 in doubles."
+      },
+      {
+        "q": "Did Trang Huynh really beat Andre Agassi and Anna Leigh Waters?",
+        "a": "Yes. At the 2025 US Open Pickleball Championships, she and Len Yang beat Andre Agassi and Anna Leigh Waters in pro mixed doubles, 7-11, 11-4, 11-7."
+      },
+      {
+        "q": "What is Trang Huynh's best result on the PPA Tour Asia?",
+        "a": "Her best result is the women's singles silver at the MB Ho Chi Minh City Open in August 2026, her first PPA Tour Asia singles final."
+      },
+      {
+        "q": "What did Trang Huynh achieve in tennis before pickleball?",
+        "a": "She was Vietnam's No. 1 women's tennis player for six consecutive years, had WTA career rankings of 380 in doubles and 880 in singles, and played college tennis at Washington State University."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Trang Huynh là ai?",
+        "a": "Trang Huynh-McClain thi đấu với tên Trang Huynh và đại diện Việt Nam trong môn pickleball. Cô sống tại Orange County, California và thi đấu chuyên nghiệp từ năm 2023."
+      },
+      {
+        "q": "Điểm DUPR của Trang Huynh là bao nhiêu?",
+        "a": "Điểm DUPR châu Á của cô là 5.57 ở nội dung đơn và 5.60 ở nội dung đôi."
+      },
+      {
+        "q": "Trang Huynh có thật sự đánh bại Andre Agassi và Anna Leigh Waters không?",
+        "a": "Có. Tại US Open Pickleball Championships năm 2025, cô cùng Len Yang đánh bại Andre Agassi và Anna Leigh Waters ở nội dung đôi nam nữ chuyên nghiệp với tỷ số 7-11, 11-4, 11-7."
+      },
+      {
+        "q": "Thành tích tốt nhất của Trang Huynh tại PPA Tour Asia là gì?",
+        "a": "Thành tích tốt nhất của cô là huy chương bạc đơn nữ tại MB Ho Chi Minh City Open vào tháng 8 năm 2026, nơi cô lần đầu vào chung kết đơn PPA Tour Asia."
+      },
+      {
+        "q": "Trang Huynh đạt thành tích gì trong quần vợt trước khi chơi pickleball?",
+        "a": "Cô là vận động viên quần vợt nữ số 1 Việt Nam trong 6 năm liên tiếp, từng xếp hạng 380 ở nội dung đôi và 880 ở nội dung đơn trên bảng xếp hạng WTA, và từng thi đấu quần vợt ở bậc đại học tại Washington State University."
+      }
+    ]
+  },
+  "newsSlugToken": "trang-huynh",
+  "newsTitleToken": "Trang Huynh"
+};
+
+export const ANOUAR_BRAHAM: PlayerProfile = {
+  "slug": "anouar-braham",
+  "name": "Anouar Braham",
+  "hasVi": true,
+  "country": {
+    "en": "Tunisia",
+    "vi": "Tunisia"
+  },
+  "countryCode": "tn",
+  "tourLabel": "PPA Tour / MLP",
+  "dupr": {
+    "note": {
+      "en": "No current DUPR rating was available from the public dupr.com rankings as of Dec 2, 2026.",
+      "vi": "Chưa có điểm DUPR hiện tại trên bảng xếp hạng công khai của dupr.com tính đến ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP draft",
+        "vi": "Kỳ tuyển chọn MLP"
+      },
+      "value": {
+        "en": "No. 28 overall, 2026",
+        "vi": "Lượt chọn thứ 28 toàn kỳ năm 2026"
+      },
+      "sub": {
+        "en": "California Black Bears, later traded to Miami",
+        "vi": "California Black Bears, sau đó được trao đổi sang Miami"
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "heroImage": "/images/players/anouar-braham-hero.webp",
+  "heroImage768": "/images/players/anouar-braham-hero-768.webp",
+  "heroAlt": {
+    "en": "Anouar Braham stands alone at the net in a ready stance, holding his paddle with both hands and wearing a white Selkirk shirt and black cap.",
+    "vi": "Anouar Braham đứng một mình bên lưới trong tư thế sẵn sàng, cầm vợt bằng cả hai tay, mặc áo Selkirk trắng và đội mũ lưỡi trai đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Anouar Braham - Profile, Rankings, Titles and News",
+      "description": "Anouar Braham represents Tunisia and won the 2026 Macon PPA Challenger mixed doubles title with Liz Truluck."
+    },
+    "vi": {
+      "title": "Anouar Braham - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Anouar Braham đại diện Tunisia và vô địch đôi nam nữ tại Macon PPA Challenger năm 2026 cùng Liz Truluck."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mohamed Anouar Braham, who competes as Anouar Braham, represents Tunisia in professional pickleball. He turned pro in 2025 and was selected No. 28 by the California Black Bears in the February 2026 Major League Pickleball draft before being traded to the Miami Pickleball Club in July 2026.",
+      "He earned a Selkirk Sparta contract at the first-ever Selkirk Pickleball Combine in September 2025. In 2026, he won the Macon PPA Challenger mixed doubles title with Liz Truluck and reached the men's doubles quarterfinal with Clayton Powell at the Proton Daytona Beach Open. At Daytona, he reached the round of 16 in all three events and beat No. 9 seed Adam Harvey in singles.",
+      "Originally from Sousse, Tunisia, Braham moved to the United States in 2019 and played college tennis for Montreat College before discovering pickleball. He has since earned a PPA Tour contract, marking the next stage of his transition from college tennis to professional pickleball."
+    ],
+    "vi": [
+      "Mohamed Anouar Braham là tay vợt pickleball chuyên nghiệp đại diện Tunisia, thi đấu dưới tên Anouar Braham. Anh chuyển sang thi đấu chuyên nghiệp năm 2025 và được California Black Bears chọn ở lượt thứ 28 trong kỳ tuyển chọn Major League Pickleball tháng 2 năm 2026, trước khi được trao đổi sang Miami Pickleball Club vào tháng 7 năm 2026.",
+      "Anh giành hợp đồng Selkirk Sparta tại kỳ Selkirk Pickleball Combine đầu tiên, diễn ra vào tháng 9 năm 2025. Năm 2026, anh vô địch đôi nam nữ cùng Liz Truluck tại Macon PPA Challenger và vào tứ kết đôi nam cùng Clayton Powell tại Proton Daytona Beach Open. Tại Daytona, anh góp mặt ở vòng 1/8 của cả ba nội dung và đánh bại hạt giống số 9 Adam Harvey ở nội dung đơn nam.",
+      "Braham đến từ Sousse, Tunisia, chuyển đến Hoa Kỳ năm 2019 và từng thi đấu quần vợt đại học cho Montreat College trước khi biết đến pickleball. Hợp đồng với PPA Tour mà anh giành được sau đó đánh dấu bước tiếp theo trong quá trình chuyển từ quần vợt đại học sang pickleball chuyên nghiệp."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macon PPA Challenger mixed doubles title",
+        "vi": "Vô địch đôi nam nữ tại Macon PPA Challenger"
+      },
+      "detail": {
+        "en": "Won the mixed doubles title with Liz Truluck at the Macon PPA Challenger in Macon, Georgia.",
+        "vi": "Giành chức vô địch đôi nam nữ cùng Liz Truluck tại Macon PPA Challenger ở Macon, Georgia."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Proton Daytona Beach Open men's doubles quarterfinal",
+        "vi": "Tứ kết đôi nam tại Proton Daytona Beach Open"
+      },
+      "detail": {
+        "en": "Reached the men's doubles quarterfinal with Clayton Powell, made the round of 16 in all three events and beat No. 9 seed Adam Harvey in singles.",
+        "vi": "Vào tứ kết đôi nam cùng Clayton Powell, góp mặt ở vòng 1/8 của cả ba nội dung và đánh bại hạt giống số 9 Adam Harvey ở nội dung đơn nam."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Challenger Showdown title in Dallas",
+        "vi": "Vô địch Challenger Showdown tại Dallas"
+      },
+      "detail": {
+        "en": "Won the Challenger Showdown in Dallas during PPA Worlds week in November 2026.",
+        "vi": "Giành chức vô địch Challenger Showdown tại Dallas trong tuần lễ PPA Worlds vào tháng 11 năm 2026."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "The Kitchen Open Atlanta Open Division finalist",
+        "vi": "Á quân nội dung mở tại The Kitchen Open Atlanta"
+      },
+      "detail": {
+        "en": "Reached the Open Division final with Matthew Barlow, losing to Luca Mack and Juan Varon.",
+        "vi": "Cùng Matthew Barlow vào chung kết nội dung mở, nhưng thua Luca Mack và Juan Varon."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Where is Anouar Braham from?",
+        "a": "He is originally from Sousse, Tunisia, and represents Tunisia in professional pickleball."
+      },
+      {
+        "q": "How did Anouar Braham become a professional pickleball player?",
+        "a": "After moving to the United States in 2019 and playing college tennis for Montreat College, he discovered pickleball and turned pro in 2025. He earned a Selkirk Sparta contract at the first-ever Selkirk Pickleball Combine in September 2025, followed by a PPA Tour contract."
+      },
+      {
+        "q": "Which Major League Pickleball teams has Anouar Braham played for?",
+        "a": "The California Black Bears selected him No. 28 in the February 2026 draft. He was traded to the Miami Pickleball Club in July 2026."
+      },
+      {
+        "q": "What is Anouar Braham's best result on the PPA Tour?",
+        "a": "He reached the men's doubles quarterfinal with Clayton Powell at the 2026 Proton Daytona Beach Open. He also reached the round of 16 in all three events there and beat No. 9 seed Adam Harvey in singles."
+      },
+      {
+        "q": "What has Anouar Braham won on the PPA Challenger circuit?",
+        "a": "He won mixed doubles with Liz Truluck at the 2026 Macon PPA Challenger. He also won the Challenger Showdown in Dallas during PPA Worlds week in November 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Anouar Braham đến từ đâu?",
+        "a": "Anh đến từ Sousse, Tunisia và đại diện Tunisia thi đấu pickleball chuyên nghiệp."
+      },
+      {
+        "q": "Anouar Braham trở thành vận động viên pickleball chuyên nghiệp như thế nào?",
+        "a": "Sau khi chuyển đến Hoa Kỳ năm 2019 và thi đấu quần vợt đại học cho Montreat College, anh biết đến pickleball rồi chuyển sang thi đấu chuyên nghiệp năm 2025. Anh giành hợp đồng Selkirk Sparta tại kỳ Selkirk Pickleball Combine đầu tiên, diễn ra vào tháng 9 năm 2025, sau đó có hợp đồng với PPA Tour."
+      },
+      {
+        "q": "Anouar Braham đã thi đấu cho những đội nào tại Major League Pickleball?",
+        "a": "California Black Bears chọn anh ở lượt thứ 28 trong kỳ tuyển chọn tháng 2 năm 2026. Anh được trao đổi sang Miami Pickleball Club vào tháng 7 năm 2026."
+      },
+      {
+        "q": "Thành tích tốt nhất của Anouar Braham tại PPA Tour là gì?",
+        "a": "Anh vào tứ kết đôi nam cùng Clayton Powell tại Proton Daytona Beach Open năm 2026. Tại giải này, anh cũng góp mặt ở vòng 1/8 của cả ba nội dung và đánh bại hạt giống số 9 Adam Harvey ở nội dung đơn nam."
+      },
+      {
+        "q": "Anouar Braham đã giành những danh hiệu nào trên hệ thống PPA Challenger?",
+        "a": "Anh vô địch đôi nam nữ cùng Liz Truluck tại Macon PPA Challenger năm 2026. Anh cũng giành chức vô địch Challenger Showdown tại Dallas trong tuần lễ PPA Worlds vào tháng 11 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "anouar-braham",
+  "newsTitleToken": "Anouar Braham"
+};
+
+export const HARRISON_BROWN: PlayerProfile = {
+  "slug": "harrison-brown",
+  "name": "Harrison Brown",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour Australia / PPA Tour",
+  "dupr": {
+    "singles": "5.646",
+    "doubles": "5.650",
+    "note": {
+      "en": "DUPR ratings shown on the player's official National Pickleball League player profile, read Dec 2, 2026.",
+      "vi": "Điểm DUPR hiển thị trên hồ sơ chính thức của vận động viên tại National Pickleball League, đọc ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Australian ranking",
+        "vi": "Xếp hạng tại Úc"
+      },
+      "value": {
+        "en": "Year-end No. 1 singles, 2025",
+        "vi": "Số 1 đơn cuối năm 2025"
+      },
+      "sub": {
+        "en": "Pickleball Australia year-end rankings",
+        "vi": "Bảng xếp hạng cuối năm của Pickleball Australia"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Gold Coast, Queensland",
+    "vi": "Gold Coast, Queensland"
+  },
+  "heroImage": "/images/players/harrison-brown-hero.webp",
+  "heroImage768": "/images/players/harrison-brown-hero-768.webp",
+  "heroAlt": {
+    "en": "Harrison Brown smiles in a green team shirt in a solo head-and-shoulders portrait.",
+    "vi": "Harrison Brown xuất hiện một mình trong ảnh chân dung từ đầu đến vai, mỉm cười và mặc áo của đội màu xanh lá."
+  },
+  "meta": {
+    "en": {
+      "title": "Harrison Brown - Profile, Rankings, Titles and News",
+      "description": "Harrison Brown represents Australia and won singles and mixed doubles gold at the 2025 Australian Pickleball Championships."
+    },
+    "vi": {
+      "title": "Harrison Brown - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Harrison Brown đại diện Australia, giành HCV đơn nam và đôi nam nữ tại Australian Pickleball Championships năm 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Harrison Brown is a professional pickleball player representing Australia and based on the Gold Coast, Queensland. His official National Pickleball League profile lists DUPR ratings of 5.646 in singles and 5.650 in doubles. He finished 2025 as Pickleball Australia's year-end No. 1 in men's singles.",
+      "Brown took up pickleball in 2024 and reached the men's singles final at that year's Australian National Championships. At the 2025 Australian Pickleball Championships, he won Open Men's Singles and partnered with Sarah Burr to win Open Mixed Doubles. He also captained Outback to the NPL Season 3 championship and earned Finals MVP. At the January 2026 Carvana PPA Masters, he beat Armaan Bhatia before taking a game off No. 10 seed John Lucian Goins in defeat.",
+      "Known as Harry in NPL coverage, Brown trained at the Smith Stearns Tennis Academy in South Carolina, United States, before playing four seasons of NCAA Division I tennis at the University of Michigan, where he compiled a 45-31 doubles record. His team career also includes selection as the first overall pick in the 2026 MLP Australia Premier Draft, with captain Joey Wild choosing him for the Brisbane Breakers."
+    ],
+    "vi": [
+      "Harrison Brown là tay vợt pickleball chuyên nghiệp đại diện Australia, sinh sống tại Gold Coast, Queensland. Hồ sơ chính thức của anh trên National Pickleball League ghi nhận điểm DUPR đơn là 5.646 và đôi là 5.650. Anh kết thúc năm 2025 ở vị trí số 1 trên bảng xếp hạng đơn nam cuối năm của Pickleball Australia.",
+      "Brown bắt đầu chơi pickleball vào năm 2024 và lọt vào chung kết đơn nam tại Australian National Championships ngay trong năm đó. Tại Australian Pickleball Championships năm 2025, anh vô địch đơn nam mở rộng và cùng Sarah Burr giành chức vô địch đôi nam nữ mở rộng. Anh cũng dẫn dắt Outback giành chức vô địch mùa giải thứ 3 của NPL với vai trò đội trưởng và nhận danh hiệu vận động viên xuất sắc nhất vòng chung kết. Tại Carvana PPA Masters vào tháng 1 năm 2026, anh đánh bại Armaan Bhatia rồi thắng một ván trước hạt giống số 10 John Lucian Goins nhưng thua chung cuộc.",
+      "Được NPL gọi bằng biệt danh Harry, Brown từng tập luyện tại Smith Stearns Tennis Academy ở South Carolina, Hoa Kỳ, trước khi thi đấu bốn mùa quần vợt NCAA Division I cho University of Michigan, nơi anh có thành tích đánh đôi 45-31. Sự nghiệp thi đấu đồng đội của anh còn có dấu mốc được đội trưởng Joey Wild chọn đầu tiên tại 2026 MLP Australia Premier Draft để khoác áo Brisbane Breakers."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Australian Pickleball Championships - Open Men's Singles",
+        "vi": "Australian Pickleball Championships - vô địch đơn nam mở rộng"
+      },
+      "detail": {
+        "en": "Won the Open Men's Singles title on the Gold Coast.",
+        "vi": "Giành chức vô địch đơn nam mở rộng tại Gold Coast."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Australian Pickleball Championships - Open Mixed Doubles",
+        "vi": "Australian Pickleball Championships - vô địch đôi nam nữ mở rộng"
+      },
+      "detail": {
+        "en": "Partnered with Sarah Burr to win Open Mixed Doubles on the Gold Coast.",
+        "vi": "Cùng Sarah Burr giành chức vô địch đôi nam nữ mở rộng tại Gold Coast."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "National Pickleball League Season 3 - team title",
+        "vi": "National Pickleball League mùa giải thứ 3 - vô địch đồng đội"
+      },
+      "detail": {
+        "en": "Captained Outback to the championship and was named Finals MVP.",
+        "vi": "Dẫn dắt Outback giành chức vô địch với vai trò đội trưởng và nhận danh hiệu vận động viên xuất sắc nhất vòng chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "AO Pickleball Slam - team title",
+        "vi": "AO Pickleball Slam - vô địch đồng đội"
+      },
+      "detail": {
+        "en": "Won with Hosier - Pink alongside Joseph Wild, Michaela Haet and Nicola Schoeman at the Australian Open invitational in Melbourne.",
+        "vi": "Là thành viên đội vô địch Hosier - Pink cùng Joseph Wild, Michaela Haet và Nicola Schoeman tại giải mời thuộc Australian Open ở Melbourne."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "NPL Mid-Season Festival - mixed doubles",
+        "vi": "NPL Mid-Season Festival - vô địch đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won the mixed doubles title with Katy Hart.",
+        "vi": "Cùng Katy Hart giành chức vô địch đôi nam nữ."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Harrison Brown?",
+        "a": "Harrison Brown is a professional pickleball player representing Australia and based on the Gold Coast, Queensland. He finished 2025 as Pickleball Australia's year-end No. 1 in men's singles."
+      },
+      {
+        "q": "What is Harrison Brown's DUPR rating?",
+        "a": "His official National Pickleball League profile lists a singles DUPR of 5.646 and a doubles DUPR of 5.650."
+      },
+      {
+        "q": "What titles has Harrison Brown won in Australia?",
+        "a": "He won Open Men's Singles and Open Mixed Doubles with Sarah Burr at the 2025 Australian Pickleball Championships. He also captained Outback to the NPL Season 3 title and won the 2026 NPL Mid-Season Festival mixed doubles title with Katy Hart."
+      },
+      {
+        "q": "How did Harrison Brown perform at the PPA Masters in California?",
+        "a": "At the January 2026 Carvana PPA Masters, he beat Armaan Bhatia 11-6, 7-11, 11-5 in the men's singles round of 128. He then took a game off No. 10 seed John Lucian Goins before losing 3-11, 11-5, 4-11."
+      },
+      {
+        "q": "What is Harrison Brown's tennis background?",
+        "a": "He trained at the Smith Stearns Tennis Academy in South Carolina before playing four seasons of NCAA Division I tennis at the University of Michigan. His doubles record there was 45-31."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Harrison Brown là ai?",
+        "a": "Harrison Brown là tay vợt pickleball chuyên nghiệp đại diện Australia, sinh sống tại Gold Coast, Queensland. Anh kết thúc năm 2025 ở vị trí số 1 trên bảng xếp hạng đơn nam cuối năm của Pickleball Australia."
+      },
+      {
+        "q": "Điểm DUPR của Harrison Brown là bao nhiêu?",
+        "a": "Hồ sơ chính thức của anh trên National Pickleball League ghi nhận điểm DUPR đơn là 5.646 và đôi là 5.650."
+      },
+      {
+        "q": "Harrison Brown đã giành những danh hiệu nào tại Australia?",
+        "a": "Anh vô địch đơn nam mở rộng và cùng Sarah Burr giành chức vô địch đôi nam nữ mở rộng tại Australian Pickleball Championships năm 2025. Anh cũng dẫn dắt Outback giành chức vô địch mùa giải thứ 3 của NPL với vai trò đội trưởng và cùng Katy Hart vô địch đôi nam nữ tại NPL Mid-Season Festival năm 2026."
+      },
+      {
+        "q": "Harrison Brown thi đấu thế nào tại PPA Masters ở California?",
+        "a": "Tại Carvana PPA Masters vào tháng 1 năm 2026, anh đánh bại Armaan Bhatia với tỷ số 11-6, 7-11, 11-5 ở vòng 128 nội dung đơn nam. Sau đó, anh thắng một ván trước hạt giống số 10 John Lucian Goins nhưng thua chung cuộc với tỷ số 3-11, 11-5, 4-11."
+      },
+      {
+        "q": "Harrison Brown có nền tảng quần vợt như thế nào?",
+        "a": "Anh từng tập luyện tại Smith Stearns Tennis Academy ở South Carolina trước khi thi đấu bốn mùa quần vợt NCAA Division I cho University of Michigan. Thành tích đánh đôi của anh tại đây là 45-31."
+      }
+    ]
+  },
+  "newsSlugToken": "harrison-brown",
+  "newsTitleToken": "Harrison Brown"
+};
+
+export const MIHAE_KWON: PlayerProfile = {
+  "slug": "mihae-kwon",
+  "name": "Mihae Kwon",
+  "hasVi": true,
+  "country": {
+    "en": "South Korea",
+    "vi": "Hàn Quốc"
+  },
+  "countryCode": "kr",
+  "tourLabel": "PPA Tour Asia / MLP Asia",
+  "dupr": {
+    "note": {
+      "en": "No current DUPR rating was available from the public dupr.com rankings as of Dec 2, 2026.",
+      "vi": "Chưa có điểm DUPR hiện tại trên bảng xếp hạng công khai của dupr.com tính đến ngày 2 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "UPA Asia",
+        "vi": "UPA Asia"
+      },
+      "value": {
+        "en": "Trailblazers Class of 2026",
+        "vi": "Khóa Trailblazers 2026"
+      },
+      "sub": {
+        "en": "Two-year UPA Asia pro contract",
+        "vi": "Hợp đồng chuyên nghiệp UPA Asia thời hạn 2 năm"
+      }
+    }
+  ],
+  "heroImage": "/images/players/mihae-kwon-hero.webp",
+  "heroImage768": "/images/players/mihae-kwon-hero-768.webp",
+  "heroAlt": {
+    "en": "Mihae Kwon, wearing a white dress, hits a two-handed backhand alone at the net on an outdoor pickleball court.",
+    "vi": "Mihae Kwon mặc váy trắng, một mình thực hiện cú trái tay bằng hai tay ở sát lưới trên sân pickleball ngoài trời."
+  },
+  "meta": {
+    "en": {
+      "title": "Mihae Kwon - Profile, Rankings, Titles and News",
+      "description": "Mihae Kwon represents South Korea and won women's doubles silver at the Panas Malaysia Open 2025 and Macao Open 2026."
+    },
+    "vi": {
+      "title": "Mihae Kwon - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Mihae Kwon đại diện Hàn Quốc và giành huy chương bạc đôi nữ tại Panas Malaysia Open 2025 và Macao Open 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mihae Kwon is a professional pickleball player representing South Korea. Her PPA Tour Asia results include medals in women's singles, women's doubles and mixed doubles.",
+      "Kwon won women's doubles silver with Yufei Long at the Panas Malaysia Open 2025, the first event PPA Tour Asia ever staged. At the Panas Kuala Lumpur Open 2026, she earned women's singles bronze after beating No. 3 seed Yufei Long in the quarterfinals, marking her first singles run beyond the round of 16. She also won women's doubles silver with Ho Tam at the Macao Open 2026 and mixed doubles silver with Julian Chow at the Tomaz Cup 2026.",
+      "Her team-league background includes a substitute role with the Melbourne Mavericks in 2024 and a place on Mumbai Pickle Power in World Pickleball League Season 1, where match coverage called her the \"Ice Queen\". She was named to the UPA Asia Trailblazers Class of 2026 on a two-year UPA Asia Pro Contract and drafted by THE DOTS TOKYO in MLP Asia."
+    ],
+    "vi": [
+      "Mihae Kwon là vận động viên pickleball chuyên nghiệp đại diện Hàn Quốc. Cô đã giành huy chương ở các nội dung đơn nữ, đôi nữ và đôi nam nữ trên PPA Tour Asia.",
+      "Kwon giành huy chương bạc đôi nữ cùng Yufei Long tại Panas Malaysia Open 2025, giải đấu đầu tiên do PPA Tour Asia tổ chức. Tại Panas Kuala Lumpur Open 2026, cô giành huy chương đồng đơn nữ sau khi đánh bại hạt giống số 3 Yufei Long ở tứ kết, đánh dấu lần đầu vượt qua vòng 16 tay vợt ở nội dung đơn. Cô cũng giành huy chương bạc đôi nữ cùng Ho Tam tại Macao Open 2026 và huy chương bạc đôi nam nữ cùng Julian Chow tại Tomaz Cup 2026.",
+      "Kwon từng giữ vai trò dự bị cho Melbourne Mavericks vào năm 2024 và góp mặt trong đội hình Mumbai Pickle Power ở mùa giải đầu tiên của World Pickleball League. Trong phần tường thuật trận đấu tại giải, cô được gọi là \"Ice Queen\". Cô được chọn vào khóa 2026 của chương trình UPA Asia Trailblazers và nhận hợp đồng thi đấu chuyên nghiệp có thời hạn hai năm với UPA Asia, đồng thời được THE DOTS TOKYO tuyển chọn tại MLP Asia."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open 2025 - Women's doubles silver",
+        "vi": "Panas Malaysia Open 2025 - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Kwon partnered with Yufei Long to win silver at the first event PPA Tour Asia ever staged.",
+        "vi": "Kwon cùng Yufei Long giành huy chương bạc tại giải đấu đầu tiên do PPA Tour Asia tổ chức."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macao Open 2026 - Women's doubles silver",
+        "vi": "Macao Open 2026 - Huy chương bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Kwon won women's doubles silver alongside Ho Tam.",
+        "vi": "Kwon giành huy chương bạc đôi nữ cùng Ho Tam."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Panas Kuala Lumpur Open 2026 - Women's singles bronze",
+        "vi": "Panas Kuala Lumpur Open 2026 - Huy chương đồng đơn nữ"
+      },
+      "detail": {
+        "en": "Kwon beat No. 3 seed Yufei Long in the quarterfinals and earned bronze in her first singles run beyond the round of 16.",
+        "vi": "Kwon đánh bại hạt giống số 3 Yufei Long ở tứ kết và giành huy chương đồng trong lần đầu vượt qua vòng 16 tay vợt ở nội dung đơn."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Tomaz Cup 2026 - Mixed doubles silver",
+        "vi": "Tomaz Cup 2026 - Huy chương bạc đôi nam nữ"
+      },
+      "detail": {
+        "en": "Kwon partnered with Julian Chow to win mixed doubles silver.",
+        "vi": "Kwon cùng Julian Chow giành huy chương bạc đôi nam nữ."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Mihae Kwon represent in professional pickleball?",
+        "a": "Mihae Kwon represents South Korea."
+      },
+      {
+        "q": "What is Mihae Kwon's best result on PPA Tour Asia?",
+        "a": "Her best results include women's doubles silver at the Panas Malaysia Open 2025 with Yufei Long and at the Macao Open 2026 with Ho Tam. She also won women's singles bronze at the Panas Kuala Lumpur Open 2026."
+      },
+      {
+        "q": "Who did Mihae Kwon upset at the Panas Kuala Lumpur Open 2026?",
+        "a": "She defeated No. 3 seed Yufei Long of China 8-11, 11-8, 11-9 in the women's singles quarterfinals."
+      },
+      {
+        "q": "Which MLP Asia team drafted Mihae Kwon?",
+        "a": "THE DOTS TOKYO selected her in Round 2 with pick 11 of the inaugural MLP Asia International Draft."
+      },
+      {
+        "q": "Is Mihae Kwon part of the UPA Asia Trailblazers Program?",
+        "a": "Yes. She was named to the Class of 2026 on 14 January 2026 and received a two-year UPA Asia Pro Contract."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mihae Kwon đại diện quốc gia nào khi thi đấu pickleball chuyên nghiệp?",
+        "a": "Mihae Kwon đại diện Hàn Quốc."
+      },
+      {
+        "q": "Thành tích tốt nhất của Mihae Kwon trên PPA Tour Asia là gì?",
+        "a": "Các thành tích tốt nhất của cô gồm huy chương bạc đôi nữ tại Panas Malaysia Open 2025 cùng Yufei Long và Macao Open 2026 cùng Ho Tam. Cô cũng giành huy chương đồng đơn nữ tại Panas Kuala Lumpur Open 2026."
+      },
+      {
+        "q": "Mihae Kwon đã gây bất ngờ khi đánh bại ai tại Panas Kuala Lumpur Open 2026?",
+        "a": "Cô đánh bại Yufei Long của Trung Quốc, hạt giống số 3, với tỷ số 8-11, 11-8, 11-9 ở tứ kết đơn nữ."
+      },
+      {
+        "q": "Đội MLP Asia nào đã tuyển chọn Mihae Kwon?",
+        "a": "THE DOTS TOKYO chọn cô ở vòng 2, lượt chọn 11 tại MLP Asia International Draft đầu tiên."
+      },
+      {
+        "q": "Mihae Kwon có thuộc UPA Asia Trailblazers Program không?",
+        "a": "Có. Cô được chọn vào khóa 2026 của chương trình UPA Asia Trailblazers vào ngày 14 tháng 1 năm 2026 và nhận hợp đồng thi đấu chuyên nghiệp có thời hạn hai năm với UPA Asia."
+      }
+    ]
+  },
+  "newsSlugToken": "mihae-kwon",
+  "newsTitleToken": "Mihae Kwon"
+};
+
 export interface PlayerIndexEntry {
   slug: string;
   name: string;
@@ -15463,6 +16736,14 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "cailyn-campbell", name: "Cailyn Campbell", countryCode: "us", status: "live", hasVi: true },
   { slug: "julian-arnold", name: "Julian Arnold", countryCode: "us", status: "live", hasVi: true },
   { slug: "will-howells", name: "Will Howells", countryCode: "us", status: "live", hasVi: true },
+  { slug: "liz-truluck", name: "Liz Truluck", countryCode: "us", status: "live", hasVi: true },
+  { slug: "etta-tuionetoa", name: "Etta Tuionetoa", countryCode: "us", status: "live", hasVi: true },
+  { slug: "blaine-hovenier", name: "Blaine Hovenier", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "max-freeman", name: "Max Freeman", countryCode: "us", status: "live", hasVi: true },
+  { slug: "trang-huynh", name: "Trang Huynh", countryCode: "vn", status: "live", hasVi: true },
+  { slug: "anouar-braham", name: "Anouar Braham", countryCode: "tn", status: "live", hasVi: true },
+  { slug: "harrison-brown", name: "Harrison Brown", countryCode: "au", status: "live", hasVi: true },
+  { slug: "mihae-kwon", name: "Mihae Kwon", countryCode: "kr", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -15556,6 +16837,14 @@ const PROFILES: Record<string, PlayerProfile> = {
   [CAILYN_CAMPBELL.slug]: CAILYN_CAMPBELL,
   [JULIAN_ARNOLD.slug]: JULIAN_ARNOLD,
   [WILL_HOWELLS.slug]: WILL_HOWELLS,
+  [LIZ_TRULUCK.slug]: LIZ_TRULUCK,
+  [ETTA_TUIONETOA.slug]: ETTA_TUIONETOA,
+  [BLAINE_HOVENIER.slug]: BLAINE_HOVENIER,
+  [MAX_FREEMAN.slug]: MAX_FREEMAN,
+  [TRANG_HUYNH.slug]: TRANG_HUYNH,
+  [ANOUAR_BRAHAM.slug]: ANOUAR_BRAHAM,
+  [HARRISON_BROWN.slug]: HARRISON_BROWN,
+  [MIHAE_KWON.slug]: MIHAE_KWON,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
@@ -15569,95 +16858,6 @@ export const PLAYERS_HUB_PATHS = {
 
 export function playerProfilePath(slug: string, lang: "en" | "vi"): string {
   return lang === "vi" ? `/vi/van-dong-vien/${slug}` : `/players/${slug}`;
-}
-
-export const PLAYERS_COUNTRY_PAGES = {
-  "united-states": {
-    code: "us",
-    pathSegments: {
-      en: "united-states",
-      vi: "hoa-ky",
-    },
-    meta: {
-      en: {
-        title: "US Pickleball Players | ThePickleHub",
-        description:
-          "Explore more than 40 US pickleball player profiles, with rankings, titles, DUPR ratings and news on ThePickleHub.",
-      },
-      vi: {
-        title: "Vận động viên Pickleball Mỹ | ThePickleHub",
-        description:
-          "Khám phá hơn 40 hồ sơ vận động viên pickleball Mỹ cùng thứ hạng, danh hiệu, điểm DUPR và tin tức trên ThePickleHub.",
-      },
-    },
-    h1: {
-      en: "US Pickleball Players",
-      vi: "Vận động viên Pickleball Mỹ",
-    },
-    intro: {
-      en: [
-        "The United States is the home of pickleball and the PPA Tour, and US players hold most of the top world rankings. Anna Leigh Waters is world No. 1 and has 46 PPA triple crowns. Other headliners include Ben Johns, JW Johnson, Collin Johns, Tyson McGuffin, Christian Alshon, Parris Todd and former tennis pro Jack Sock.",
-        "ThePickleHub brings together more than 40 US player profiles. Find their rankings, titles, DUPR ratings and news in one place. Explore the players shaping the US pickleball scene.",
-      ],
-      vi: [
-        "Hoa Kỳ là quê hương của pickleball và PPA Tour, đồng thời các vận động viên Mỹ nắm giữ phần lớn thứ hạng hàng đầu thế giới. Anna Leigh Waters là số 1 thế giới và có 46 danh hiệu triple crown tại PPA. Những tên tuổi nổi bật khác gồm Ben Johns, JW Johnson, Collin Johns, Tyson McGuffin, Christian Alshon, Parris Todd và cựu tay vợt chuyên nghiệp Jack Sock.",
-        "ThePickleHub tập hợp hơn 40 hồ sơ vận động viên pickleball Mỹ. Tìm thứ hạng, danh hiệu, điểm DUPR và tin tức của họ tại một nơi. Khám phá những vận động viên góp phần tạo nên pickleball Mỹ.",
-      ],
-    },
-  },
-  vietnam: {
-    code: "vn",
-    pathSegments: {
-      en: "vietnam",
-      vi: "viet-nam",
-    },
-    meta: {
-      en: {
-        title: "Vietnamese Pickleball Players | ThePickleHub",
-        description:
-          "Meet Vietnamese pickleball pros, including Quang Duong and Ly Hoang Nam. Explore player rankings, titles, DUPR ratings and news in one place.",
-      },
-      vi: {
-        title: "Tay vợt Pickleball Việt Nam | ThePickleHub",
-        description:
-          "Khám phá các tay vợt pickleball Việt Nam như Quang Duong, Ly Hoang Nam cùng thứ hạng, danh hiệu, điểm DUPR và tin tức tại ThePickleHub.",
-      },
-    },
-    h1: {
-      en: "Vietnamese Pickleball Players",
-      vi: "Tay vợt Pickleball Việt Nam",
-    },
-    intro: {
-      en: [
-        "Vietnam's pro pickleball scene is growing fast through the PPA Tour Asia, APP Asia and the Viet Panthers in MLP Asia. Players featured here include Quang Duong, Ly Hoang Nam, Phuc Huynh, Trinh Linh Giang and Do Minh Quan. The page also features Sophia Phuong Anh, Dan Linh Huong, Ho Tam and Truong Vinh Hien. Find their rankings, titles, DUPR ratings and news in one place.",
-        "Pickleball is scheduled to become an official medal sport at Vietnam's National Games for the first time in December 2026. At home, the D-Joy Tour runs a season-long pro circuit. Follow the featured players through their profiles and updates. This page brings their rankings, titles, DUPR ratings and news together for fans of Vietnamese pickleball.",
-      ],
-      vi: [
-        "Pickleball chuyên nghiệp tại Việt Nam đang phát triển nhanh qua PPA Tour Asia, APP Asia và Viet Panthers tại MLP Asia. Các tay vợt được giới thiệu tại đây gồm Quang Duong, Ly Hoang Nam, Phuc Huynh, Trinh Linh Giang và Do Minh Quan. Trang này còn có Sophia Phuong Anh, Dan Linh Huong, Ho Tam và Truong Vinh Hien. Tìm thứ hạng, danh hiệu, điểm DUPR và tin tức của họ tại một nơi.",
-        "Pickleball dự kiến lần đầu trở thành môn tranh huy chương chính thức tại Đại hội Thể thao Toàn quốc Việt Nam vào tháng 12 năm 2026. Trong nước, D-Joy Tour tổ chức một hệ thống thi đấu chuyên nghiệp xuyên suốt mùa giải. Người hâm mộ có thể theo dõi hồ sơ và cập nhật của các tay vợt. Trang này tổng hợp thứ hạng, danh hiệu, điểm DUPR và tin tức về pickleball Việt Nam.",
-      ],
-    },
-  },
-} as const;
-
-export function playerCountryPath(code: string, lang: "en" | "vi"): string {
-  const page = Object.values(PLAYERS_COUNTRY_PAGES).find(
-    (countryPage) => countryPage.code === code,
-  );
-
-  if (!page) {
-    return lang === "vi" ? "/vi/van-dong-vien" : "/players";
-  }
-
-  return lang === "vi"
-    ? `/vi/van-dong-vien/quoc-gia/${page.pathSegments.vi}`
-    : `/players/country/${page.pathSegments.en}`;
-}
-
-export function getCountryPageByPathSegment(segment: string) {
-  return Object.values(PLAYERS_COUNTRY_PAGES).find(
-    (page) => page.pathSegments.en === segment || page.pathSegments.vi === segment,
-  );
 }
 
 export const PLAYERS_HUB_COPY = {
