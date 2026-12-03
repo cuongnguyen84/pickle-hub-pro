@@ -168,6 +168,22 @@
     "element": "<ViLanguageWrapper><ProPlayerProfile lang=\"vi\" /></ViLanguageWrapper>"
   },
   {
+    "path": "/players/country/united-states",
+    "element": "<ProPlayerCountry code=\"us\" />"
+  },
+  {
+    "path": "/players/country/vietnam",
+    "element": "<ProPlayerCountry code=\"vn\" />"
+  },
+  {
+    "path": "/vi/van-dong-vien/quoc-gia/hoa-ky",
+    "element": "<ViLanguageWrapper><ProPlayerCountry code=\"us\" lang=\"vi\" /></ViLanguageWrapper>"
+  },
+  {
+    "path": "/vi/van-dong-vien/quoc-gia/viet-nam",
+    "element": "<ViLanguageWrapper><ProPlayerCountry code=\"vn\" lang=\"vi\" /></ViLanguageWrapper>"
+  },
+  {
     "path": "/match",
     "element": "<RequireAuth><MatchSubmitPage /></RequireAuth>"
   },

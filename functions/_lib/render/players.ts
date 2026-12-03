@@ -11,8 +11,10 @@ import { bilingualHreflang, escapeHtml } from "../utils";
 import type { SupabaseClient } from "../supabase";
 import {
   PLAYER_INDEX,
+  PLAYERS_COUNTRY_PAGES,
   PLAYERS_HUB_COPY,
   getPlayerProfile,
+  playerCountryPath,
   playerProfilePath,
 } from "../../../src/content/players/players";
 
@@ -259,6 +261,68 @@ ${profile.faq[lang]
         ],
       },
       bodyContent,
+    }),
+  );
+}
+
+type PlayerCountryCode =
+  (typeof PLAYERS_COUNTRY_PAGES)[keyof typeof PLAYERS_COUNTRY_PAGES]["code"];
+
+export function renderPlayerCountry(
+  siteUrl: string,
+  _rawPath: string,
+  lang: Lang,
+  code: PlayerCountryCode,
+): Response {
+  const c = PLAYERS_HUB_COPY;
+  const page = Object.values(PLAYERS_COUNTRY_PAGES).find((entry) => entry.code === code);
+
+  if (!page) return new Response("Not Found", { status: 404 });
+
+  const canonical = `${siteUrl}${playerCountryPath(code, lang)}`;
+  const hubUrl = hubCanonical(siteUrl, lang);
+  const countryName = c.countryNames[code][lang];
+  const visibleIndex = PLAYER_INDEX.filter(
+    (entry) => entry.countryCode === code && (lang !== "vi" || entry.hasVi),
+  );
+  const cards = visibleIndex.map((entry) => {
+    const name = lang === "vi" && entry.nameVi ? entry.nameVi : entry.name;
+    if (entry.status === "live") {
+      const href = `${siteUrl}${playerProfilePath(entry.slug, lang)}`;
+      return `<article><h2><a href="${href}">${esc(name)}</a></h2><p>${esc(c.liveBadge[lang])} - ${esc(c.viewProfile[lang])}</p></article>`;
+    }
+    return `<article><h2>${esc(name)}</h2><p>${esc(c.comingSoon[lang])}</p></article>`;
+  }).join("\n");
+
+  return htmlResponse(
+    buildHtml({
+      title: page.meta[lang].title,
+      description: page.meta[lang].description,
+      url: canonical,
+      siteUrl,
+      lang,
+      omitAutoHeader: true,
+      extraMeta: bilingualHreflang(
+        `${siteUrl}${playerCountryPath(code, "en")}`,
+        `${siteUrl}${playerCountryPath(code, "vi")}`,
+      ),
+      jsonLd: {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: page.h1[lang],
+        url: canonical,
+        inLanguage: lang,
+        itemListElement: visibleIndex.filter((entry) => entry.status === "live").map((entry, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: entry.name,
+          url: `${siteUrl}${playerProfilePath(entry.slug, lang)}`,
+        })),
+      },
+      bodyContent: `<p><a href="${hubUrl}">${esc(c.h1[lang])}</a> / ${esc(countryName)}</p>
+<h1>${esc(page.h1[lang])}</h1>
+${page.intro[lang].map((paragraph) => `<p>${esc(paragraph)}</p>`).join("\n")}
+${cards}`,
     }),
   );
 }

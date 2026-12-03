@@ -11,8 +11,11 @@ import {
   PLAYER_INDEX,
   PLAYERS_HUB_COPY,
   getPlayerProfile,
+  playerCountryPath,
   playerProfilePath,
 } from "@/content/players/players";
+
+const LINKED_COUNTRY_CODES = new Set(["us", "vn"]);
 
 /**
  * Pro player profiles hub (SEO expansion round 2, 2026-12-01).
@@ -95,19 +98,27 @@ export default function ProPlayersHub({ lang = "en" }: { lang?: "en" | "vi" }) {
           >
             {c.allCountries[lang]}
           </Button>
-          {countryChips.map(({ code, count, label }) => (
-            <Button
-              key={code}
-              type="button"
-              variant={selectedCountry === code ? "default" : "outline"}
-              size="sm"
-              className="rounded-full"
-              aria-pressed={selectedCountry === code}
-              onClick={() => setSelectedCountry(selectedCountry === code ? null : code)}
-            >
-              {label} ({count})
-            </Button>
-          ))}
+          {countryChips.map(({ code, count, label }) =>
+            LINKED_COUNTRY_CODES.has(code) ? (
+              <Button key={code} asChild variant="outline" size="sm" className="rounded-full">
+                <Link to={playerCountryPath(code, lang)}>
+                  {label} ({count})
+                </Link>
+              </Button>
+            ) : (
+              <Button
+                key={code}
+                type="button"
+                variant={selectedCountry === code ? "default" : "outline"}
+                size="sm"
+                className="rounded-full"
+                aria-pressed={selectedCountry === code}
+                onClick={() => setSelectedCountry(selectedCountry === code ? null : code)}
+              >
+                {label} ({count})
+              </Button>
+            ),
+          )}
         </div>
 
         {showNoResults ? (
