@@ -178,7 +178,10 @@ export default function ProPlayerProfile({ lang = "en" }: { lang?: Lang }) {
     );
   }
 
-  const facts: [string, string][] = [[t.country, profile.country[lang]]];
+  const facts: [string, string][] = [];
+  if (profile.country[lang]) {
+    facts.push([t.country, profile.country[lang]]);
+  }
 
   if (profile.born) {
     facts.push([t.born, profile.born[lang]]);
