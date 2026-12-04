@@ -567,24 +567,69 @@ export function divisionDraft(d: Draft, names: string[], name = d.name): Draft {
   return applyPatch({ ...nextDivisionDraft(d, name ?? "", false), name }, { entries, ...(doubles ? { is_doubles: true } : {}) });
 }
 
-// Tiêu đề bảng đứng đầu một danh sách đội: "Bảng A", "BẢNG B", "Group A", "bảng 1", "Pool 2".
-const GROUP_HEAD = /^\s*((?:bảng|bang|group|pool)\s+(?:[a-z]|\d{1,2}))\b\s*(?:\([^)]*\))?\s*[:：\-–]?\s*(.*)$/i;
+// Tiêu đề bảng: "Bảng A", "BẢNG B (6 đội)", "• Bảng 1", "1. Group A", "Pool 2".
+const GROUP_WORD = /^(bảng|bang|group|pool)\s+([a-z]|\d{1,2})\b([\s\S]*)$/i;
+const GROUP_COUNT_WORD = "đội|doi|teams?|players?|người|nguoi|vđv|vdv";
+const GROUP_PAREN_COUNT = new RegExp(`^\\s*[\\(（]\\s*\\d{1,2}\\s*(?:${GROUP_COUNT_WORD})?\\s*[\\)）]`, "i");
+const GROUP_DASH_COUNT = new RegExp(`^\\s*[-–—:：]\\s*\\d{1,2}\\s*(?:${GROUP_COUNT_WORD})\\b`, "i");
+const GROUP_ONLY_COUNT = new RegExp(`^\\d{1,2}\\s*(?:${GROUP_COUNT_WORD})\\s*$`, "i");
+
+/** Bỏ emoji, gạch đầu dòng, markdown và "1." đứng trước tiêu đề. */
+function lineForGroup(line: string): string {
+  return line.normalize("NFC").replace(/[\u200b-\u200d\ufeff]/g, "")
+    .replace(/^(?:[\s\p{P}\p{S}\p{Extended_Pictographic}]+|\d+\s*[.)]\s+)+/u, "")
+    .replace(/^\*+|\*+$/g, "")
+    .trim();
+}
+
+function groupHeader(line: string): { code: string; vi: boolean; rest: string } | null {
+  const m = lineForGroup(line).match(GROUP_WORD);
+  if (!m) return null;
+  let rest = (m[3] ?? "").replace(GROUP_PAREN_COUNT, "").replace(GROUP_DASH_COUNT, "").replace(/^[\s:：\-–—]+/, "");
+  if (GROUP_ONLY_COUNT.test(rest)) rest = "";
+  return { code: m[2], vi: /^(bảng|bang)/i.test(m[1]), rest };
+}
+
+/** Tên đội trong một dòng: ngăn bằng dấu phẩy, hoặc "1. A 2. B" trên cùng một dòng. "Nam - Hùng" vẫn là một đội. */
+function namesFromChunk(chunk: string): string[] {
+  const trimmed = chunk.trim();
+  if (!trimmed) return [];
+  const numbered = trimmed.split(/\s+(?=\d+\s*[.)]\s+)/);
+  const parts = (numbered.length >= 2 ? numbered : [trimmed]).flatMap((p) => p.split(/[,;|]|\s+\/\s+/));
+  return parts
+    .map((n) => n.replace(/^\s*\d+\s*[.):/-]\s*/, "").replace(/\s+/g, " ").trim())
+    .filter((n) => {
+      const bare = n.replace(/^[（(]+|[）)]+$/g, "").trim();
+      return n.length >= 2 && /\p{L}/u.test(n) && !GROUP_ONLY_COUNT.test(n) && !GROUP_ONLY_COUNT.test(bare);
+    });
+}
 
 export interface GroupList extends TeamList { group: number }
 
 /**
- * Danh sách đội chia sẵn theo bảng ("Bảng A" + đội…, "Bảng B" + đội…), hoặc null.
+ * Danh sách đội chia sẵn theo bảng ("Bảng A" + đội…, "Bảng B (6 đội)" + đội…), hoặc null.
  * Khác hạng/trình (mỗi hạng một giải riêng): các bảng này thuộc CÙNG một giải.
  * Chỉ số bảng lấy theo chữ/số của tiêu đề (A = 0, 1 = 0); tiêu đề lộn xộn/trùng thì theo thứ tự dán.
+ * "(N đội)" / "- N đội" là chú thích cỡ bảng, không phải một đội.
  */
 export function groupLists(text: string): GroupList[] | null {
-  const lists = teamLists(text, GROUP_HEAD);
-  if (!lists) return null;
-  const codes = lists.map((l) => l.label.split(/\s+/)[1] ?? "");
-  const idx = codes.map((c) => (/^\d+$/.test(c) ? Number(c) - 1 : c.toLocaleUpperCase("vi").charCodeAt(0) - 65));
+  const lists: { code: string; vi: boolean; names: string[] }[] = [];
+  for (const raw of text.replace(/\r\n/g, "\n").replace(/\u2028|\u2029/g, "\n").split("\n")) {
+    const head = groupHeader(raw);
+    if (head) {
+      lists.push({ code: head.code, vi: head.vi, names: namesFromChunk(head.rest) });
+      continue;
+    }
+    const cur = lists[lists.length - 1];
+    if (!cur) continue;
+    cur.names.push(...namesFromChunk(lineForGroup(raw)));
+  }
+  if (lists.length < 2 || lists.some((l) => l.names.length < 3)) return null;
+  const idx = lists.map((l) => (/^\d+$/.test(l.code) ? Number(l.code) - 1 : l.code.toLocaleUpperCase("vi").charCodeAt(0) - 65));
   const byCode = idx.every((v) => v >= 0 && v < lists.length) && new Set(idx).size === lists.length;
+  const vi = lists.filter((l) => l.vi).length >= lists.filter((l) => !l.vi).length;
   return lists.map((l, i) => ({
-    label: `${/^(bảng|bang)/i.test(l.label) ? "Bảng" : "Group"} ${codes[i].toLocaleUpperCase("vi")}`,
+    label: `${vi ? "Bảng" : "Group"} ${l.code.toLocaleUpperCase("vi")}`,
     names: l.names,
     group: byCode ? idx[i] : i,
   }));
@@ -603,12 +648,20 @@ export function groupDraft(d: Draft, lists: GroupList[]): Draft {
   return applyPatch(d, { entries, group_count: lists.length, ...(doubles ? { is_doubles: true } : {}) });
 }
 
-/** Câu xác nhận khi nhận danh sách chia sẵn theo bảng: gọi tên từng bảng + số đội, cam kết giữ đúng. */
+/** Câu xác nhận khi nhận danh sách chia sẵn: "2 bảng × 6 đội, đúng không ạ?". Cỡ lệch thì liệt kê. */
 export function groupNote(lists: GroupList[], lang: "vi" | "en"): string {
-  const parts = lists.map((l) => `${l.label}: ${l.names.length}`).join(", ");
-  return lang === "vi"
-    ? `Đã nhận danh sách chia sẵn theo ${lists.length} bảng (${parts}) — các đội giữ đúng bảng này khi tạo giải, không chia lại`
-    : `Got your pre-split list in ${lists.length} groups (${parts}) — teams stay in these exact groups when the tournament is created, no re-draw`;
+  const sizes = lists.map((l) => l.names.length);
+  const same = sizes.every((n) => n === sizes[0]);
+  if (lang === "vi") {
+    return same
+      ? `${lists.length} bảng × ${sizes[0]} đội, đúng không ạ?`
+      : `${lists.length} bảng (${sizes.join(", ")} đội), đúng không ạ?`;
+  }
+  const g = lists.length === 1 ? "group" : "groups";
+  const u = sizes[0] === 1 ? "team" : "teams";
+  return same
+    ? `${lists.length} ${g} × ${sizes[0]} ${u}, right?`
+    : `${lists.length} ${g} (${sizes.join(", ")} ${u}), right?`;
 }
 
 /** Ghép đôi theo lựa chọn người dùng: trong từng đội (theo thứ tự) hoặc chéo (người thứ i đội A + người thứ i đội B). */
@@ -940,6 +993,14 @@ export function applyPatch(d: Draft, patch: unknown): Draft {
     const n = entryCount(next);
     if (n >= 2 && !findGroupOption(n, next.group_count)) {
       next.group_count = d.group_count && findGroupOption(n, d.group_count) ? d.group_count : undefined;
+    } else if (next.group_count !== d.group_count && !entries?.some((e) => e.group != null) && next.entries?.some((e) => e.group != null)) {
+      // Đổi số bảng bằng lời ("chia 4 bảng") thì bỏ gán dán từ trước. Danh sách
+      // mới kèm group (groupDraft) thì giữ đúng bảng người dùng đã chia.
+      next.entries = next.entries.map((e) => {
+        if (e.group == null) return e;
+        const { group: _drop, ...rest } = e;
+        return rest;
+      });
     }
   }
   if (p.default_sets === 1 || p.default_sets === 3 || p.default_sets === 5) next.default_sets = p.default_sets;
@@ -1493,6 +1554,19 @@ export function readUserFacts(text: string): Partial<Draft> {
   return out;
 }
 
+/**
+ * "ok làm lại đi", "sửa lại", "redo", "start over": nhắc lại cấu hình đang có
+ * và hỏi muốn sửa gì. Không tính câu đã kèm danh sách hoặc số bảng/đội mới.
+ */
+export function wantsRedo(text: string): boolean {
+  if (!text.trim() || looksLikeNameList(text) || groupLists(text)) return false;
+  const t = fold(text);
+  if (!/\b(lam lai|sua lai|redo|start over)\b/.test(t)) return false;
+  const facts = readUserFacts(text);
+  if (facts.group_count || facts.player_count || facts.is_doubles != null || facts.advance_per_group || facts.name || facts.courts) return false;
+  return t.split(" ").length <= 10;
+}
+
 /** "dùng tên mẫu" / "chưa có tên" → Đội 1… hoặc Người 1…, sửa được sau. */
 export function placeholderEntries(text: string, d: Draft): Entry[] | null {
   const f = fold(text);
@@ -1624,6 +1698,18 @@ export function dropInventedRoster(patch: Record<string, unknown>, text: string,
   return p;
 }
 
+/**
+ * Chỗ xếp dùng khi tạo giải. Danh sách vừa dán theo tiêu đề bảng thì giữ đúng
+ * bảng đó, kể cả khi trước đó đang chia số bảng khác (ca 04/12: dán 2 bảng
+ * mà keepOrAssign vẫn chia đều theo 4 bảng cũ).
+ */
+export function assignmentsFor(d: Draft, prev: number[], prevGroups: number): number[] {
+  const g = d.group_count ?? 0;
+  const preset = g > 0 && (d.entries ?? []).some((e) => e.group != null && e.group >= 0 && e.group < g);
+  if (preset) return previewAssignments(d);
+  return keepOrAssign(prev, d.entries?.length ?? 0, prevGroups, g) ?? previewAssignments(d);
+}
+
 /** Giữ chỗ đã xếp khi chỉ đổi chỗ/đổi tên. Đổi số bảng thì chia lại theo thứ tự hiện tại, không xáo. */
 export function keepOrAssign(prev: number[], count: number, prevGroups: number, nextGroups: number): number[] | null {
   if (!count || !nextGroups) return [];
@@ -1673,11 +1759,53 @@ export function playoffSummary(d: Draft, lang: "vi" | "en"): string | null {
   return plan.map((sl, i) => seriesLine(seriesName(d.series_style ?? "series", i, lang), sl, lang, u)).join(" · ");
 }
 
+/** Nhắc lại thể thức, số đội, số bảng và vòng loại — khi người dùng nói làm lại / sửa lại. */
+export function configRecap(d: Draft, lang: "vi" | "en"): string {
+  const vi = lang === "vi";
+  const n = entryCount(d);
+  const singles = d.is_doubles === false;
+  const format = d.is_doubles == null
+    ? (vi ? "chưa chọn đơn hay đôi" : "singles or doubles not set")
+    : singles ? (vi ? "đánh đơn" : "singles") : (vi ? "đánh đôi" : "doubles");
+  const u = singles ? (vi ? "người" : n === 1 ? "player" : "players") : (vi ? "đội" : n === 1 ? "team" : "teams");
+  const teams = n ? `${n} ${u}` : (vi ? "chưa có danh sách" : "no roster yet");
+  const groups = d.group_count
+    ? (vi ? `${d.group_count} bảng` : `${d.group_count} group${d.group_count === 1 ? "" : "s"}`)
+    : (vi ? "chưa chia bảng" : "groups not set");
+  const ko = playoffSummary(d, lang) ?? (vi ? "chưa chọn vòng loại" : "knockout not set");
+  return vi
+    ? `Hiện tại: ${format}, ${teams}, ${groups}. ${ko}. Bạn muốn sửa phần nào?`
+    : `Current setup: ${format}, ${teams}, ${groups}. ${ko}. What should I change?`;
+}
+
+/** Tóm tắt ghi vào quick_table_chat_log.action khi tạo giải từ chat. Không kèm tên đội. */
+export function chatCreateLog(d: Draft, table: { id: string; share_id: string }, lang: "vi" | "en", rosterOk = true) {
+  return {
+    lang,
+    summary: {
+      type: "create_tournament" as const,
+      format: "round_robin" as const,
+      is_doubles: d.is_doubles !== false,
+      team_count: entryCount(d),
+      group_count: d.group_count ?? null,
+      group_sizes: groupSizes(d),
+      preset_groups: (d.entries ?? []).some((e) => e.group != null),
+      advance_per_group: d.advance_per_group ?? null,
+      series: d.series ?? null,
+      knockout: playoffSummary(d, lang),
+      roster_ok: rosterOk,
+      table_id: table.id,
+      share_id: table.share_id,
+    },
+  };
+}
+
 const UNCHANGED_VI = "Bản nháp chưa đổi.";
 const UNCHANGED_EN = "The draft did not change.";
 
 /** Câu trả lời chỉ nói điều bản nháp thực sự đổi. */
 export function factualAck(before: Draft, after: Draft, lang: "vi" | "en", request = ""): string {
+  if (request && wantsRedo(request)) return configRecap(before, lang);
   const vi = lang === "vi";
   const u = after.is_doubles === false || needsPairing(after) ? (vi ? "người" : "players") : (vi ? "đội" : "teams");
   const bits: string[] = [];

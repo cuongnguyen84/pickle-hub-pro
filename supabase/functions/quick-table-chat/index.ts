@@ -52,6 +52,7 @@ const ENTRY_SCHEMA = {
     p2: { type: "STRING" },
     team: { type: "STRING" },
     seed: { type: "INTEGER" },
+    group: { type: "INTEGER" },
   },
   required: ["p1"],
 };
@@ -104,6 +105,7 @@ Trường của patch (CHỈ điền trường người dùng vừa nói rõ; kh
   - Giữ nguyên dấu tiếng Việt. Không bịa tên, không bỏ sót dòng nào.
   - team: tên CLB nếu người dùng nói các đội thuộc cùng CLB (để tránh chung bảng).
   - seed: 1, 2, 3… nếu người dùng chỉ định hạt giống; chỉ gán cho đội có trong danh sách.
+  - group: chỉ số bảng khi danh sách có tiêu đề "Bảng A", "Bảng A (6 đội)", "Bảng 1", "Group A", "Pool 1" (A = 0, B = 1, Bảng 1 = 0). group_count = số tiêu đề. Giữ đúng đội thuộc từng bảng. Không bỏ tiêu đề rồi trả danh sách phẳng, và không tự đặt group_count = 4 khi người dùng đã ghi số bảng.
 - Nếu tin nhắn kèm ẢNH hoặc PDF: đó là danh sách đăng ký (ảnh chụp Zalo/Messenger, bảng Excel, giấy viết tay, poster). Chỉ trả tên NHÌN THẤY trong ảnh đính kèm — không chép danh sách đang có trong nháp, ứng dụng tự gộp và bỏ trùng. Đang hỏi chia bảng mà người dùng gửi ảnh thì vẫn đọc tên, đừng trả lời câu chia bảng. Đọc MỌI dòng tên thành entries theo đúng quy tắc trên; bỏ tiêu đề cột, số thứ tự, số điện thoại, số tiền, trạng thái chuyển khoản. Nếu ảnh có tiêu đề giải, điền name là đúng tiêu đề — không kèm "là", "đấu là", "giải đấu là". Chữ không đọc chắc thì vẫn ghi theo cách đọc gần nhất, không bỏ dòng. Không thấy tên người → patch.entries để trống, reply nói ngắn là không thấy danh sách.
 - Nếu tin nhắn có bảng CSV (từ Google Sheet): đọc thành entries như file. Toàn số, tiền, hay trạng thái chuyển khoản mà không có tên → patch.entries để trống.
 - roster_mode: "now" nếu dán danh sách, "later" nếu nói sẽ nhập sau, "registration" nếu muốn người chơi tự đăng ký.
@@ -212,20 +214,24 @@ Deno.serve(async (req: Request) => {
   const user = await getAuthUser(req, supabase);
   if (!user) return json({ error: "unauthorized" }, 401);
 
-  if (!GEMINI_API_KEY) return json({ error: "ai_not_configured" }, 500);
-
   let body: {
     messages?: ChatMessage[]; draft?: unknown; pending?: string; lang?: string;
     attachment?: { mime_type?: unknown; data?: unknown };
     attachments?: { mime_type?: unknown; data?: unknown }[];
     sheet?: { id?: unknown; gid?: unknown; published?: unknown };
     facts?: unknown;
+    chat_log?: unknown;
   };
   try {
     body = await req.json();
   } catch {
     return json({ error: "invalid_json" }, 400);
   }
+
+  // Client báo giải vừa tạo. Cột action đã có — không cần migration, không gọi Gemini.
+  if (body.chat_log != null) return json({ ok: await logClientAction(user.id, body.chat_log) });
+
+  if (!GEMINI_API_KEY) return json({ error: "ai_not_configured" }, 500);
 
   if (body.sheet != null) return fetchPublicSheet(body.sheet);
 
@@ -315,7 +321,7 @@ Deno.serve(async (req: Request) => {
   }
   if (typeof parsed.intent !== "string") {
     console.error("[quick-table-chat] unparseable gemini output", String(text).slice(0, 500));
-    await logTurn(user.id, lang, pending, messages[messages.length - 1].text, atts.length > 0, null, "error", null);
+    await logTurn(user.id, lang, pending, messages[messages.length - 1].text, atts.length > 0, null, "error", null, null);
     return json({ error: "ai_unavailable" }, 502);
   }
   const unmet = typeof parsed.unmet === "string" && parsed.unmet.trim() ? parsed.unmet.trim().slice(0, 300) : null;
@@ -402,9 +408,57 @@ Deno.serve(async (req: Request) => {
           : "I didn't catch that - could you say it another way?");
     }
   }
-  await logTurn(user.id, lang, pending, messages[messages.length - 1].text, atts.length > 0, out.reply, out.intent, unmet);
+  await logTurn(user.id, lang, pending, messages[messages.length - 1].text, atts.length > 0, out.reply, out.intent, unmet, turnAction(out.patch, out.intent));
   return json(out);
 });
+
+function turnAction(patch: unknown, intent: string): Record<string, unknown> {
+  const p = (patch ?? {}) as Record<string, unknown>;
+  const entries = Array.isArray(p.entries) ? p.entries as Array<Record<string, unknown>> : [];
+  const num = (v: unknown) => (Number.isInteger(v) ? v : null);
+  return {
+    type: "turn",
+    intent,
+    is_doubles: typeof p.is_doubles === "boolean" ? p.is_doubles : null,
+    player_count: num(p.player_count),
+    group_count: num(p.group_count),
+    entry_count: entries.length,
+    preset_groups: entries.filter((e) => Number.isInteger(e?.group) && (e.group as number) >= 0).length,
+    advance_per_group: num(p.advance_per_group),
+    series: num(p.series),
+  };
+}
+
+/** Ghi tóm tắt giải vừa tạo từ chat vào cột action (jsonb, đã có từ 2026-10-27). */
+async function logClientAction(userId: string, raw: unknown): Promise<boolean> {
+  const b = (raw ?? {}) as Record<string, unknown>;
+  const summary = (b.summary ?? {}) as Record<string, unknown>;
+  if (summary.type !== "create_tournament") return false;
+  const num = (v: unknown) => (Number.isInteger(v) ? v : null);
+  const sizes = Array.isArray(summary.group_sizes)
+    ? summary.group_sizes.filter((n) => Number.isInteger(n)).slice(0, 16)
+    : [];
+  const action = {
+    type: "create_tournament",
+    outcome: "created",
+    format: "round_robin",
+    is_doubles: summary.is_doubles !== false,
+    team_count: num(summary.team_count),
+    group_count: num(summary.group_count),
+    group_sizes: sizes,
+    preset_groups: summary.preset_groups === true,
+    advance_per_group: num(summary.advance_per_group),
+    series: num(summary.series),
+    knockout: typeof summary.knockout === "string" ? summary.knockout.slice(0, 300) : null,
+    roster_ok: summary.roster_ok !== false,
+    table_id: typeof summary.table_id === "string" ? summary.table_id.slice(0, 40) : null,
+    share_id: typeof summary.share_id === "string" ? summary.share_id.slice(0, 40) : null,
+  };
+  const lang = b.lang === "en" ? "en" : "vi";
+  const text = `created round_robin ${action.team_count ?? "?"} ${action.is_doubles ? "doubles" : "singles"} ${action.group_count ?? "?"} groups`;
+  await logTurn(userId, lang, "created", text, false, null, "create", null, action);
+  return true;
+}
 
 /**
  * Ghi 1 lượt chat cho agent theo dõi yêu cầu chưa đáp ứng (scripts/ops/chat_requests_agent.py).
@@ -412,7 +466,7 @@ Deno.serve(async (req: Request) => {
  */
 async function logTurn(
   userId: string, lang: string, pending: string, userText: string, hasAttachment: boolean,
-  reply: string | null, intent: string, unmet: string | null,
+  reply: string | null, intent: string, unmet: string | null, action: unknown,
 ): Promise<void> {
   const key = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
   if (!key) return;
@@ -420,7 +474,7 @@ async function logTurn(
     const admin = createClient(Deno.env.get("SUPABASE_URL") ?? "", key);
     const { error } = await admin.from("quick_table_chat_log").insert({
       user_id: userId, lang, pending, user_text: userText.slice(0, 1000), has_attachment: hasAttachment,
-      reply: reply ?? null, intent, unmet,
+      reply: reply ?? null, intent, unmet, action: action ?? null,
     });
     if (error) console.error("[quick-table-chat] log insert", error.message);
   } catch (err) {

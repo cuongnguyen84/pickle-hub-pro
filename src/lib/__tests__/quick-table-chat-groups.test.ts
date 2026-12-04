@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
-  applyPatch, groupDraft, groupLists, groupSizes, nextSlot, pairEntries, previewAssignments,
-  unsupportedFormatNote, type Draft, type Entry,
+  applyPatch, applySpokenEdit, assignmentsFor, chatCreateLog, configRecap, factualAck, groupDraft, groupLists, groupNote, groupSizes, nextSlot, pairEntries, previewAssignments,
+  unsupportedFormatNote, wantsRedo, type Draft, type Entry,
 } from "@/lib/quick-table-chat";
 
 // Ca báo cáo 21:30 15/11/2026: người tổ chức dán danh sách đội đã chia sẵn theo
@@ -114,5 +114,125 @@ describe("gán bảng theo câu mô tả: nói thẳng chưa hỗ trợ + chỉ 
     expect(unsupportedFormatNote("chia 2 bảng nhé", "vi")).toBeNull();
     expect(unsupportedFormatNote("đổi chỗ Nam với Hùng", "vi")).toBeNull();
     expect(unsupportedFormatNote("bảng A sân 1, bảng B sân 2", "vi")).toBeNull();
+  });
+});
+
+const six = (prefix: string) => Array.from({ length: 6 }, (_, i) => `${prefix} ${i + 1}`);
+
+describe("ca 04/12: tiêu đề bảng kèm số đội", () => {
+  const twoBySix = `ok làm lại đi
+• Bảng A (6 đội)
+${six("Alpha").map((n, i) => `${i + 1}. ${n}`).join("\n")}
+- Bảng B (6 đội)
+${six("Beta").join("\n")}`;
+
+  it("2 bảng × 6 từ tiêu đề, giữ đúng đội, xác nhận bằng câu hỏi", () => {
+    const lists = groupLists(twoBySix)!;
+    expect(lists.map((l) => l.names.length)).toEqual([6, 6]);
+    expect(lists.map((l) => l.group)).toEqual([0, 1]);
+    expect(lists[0].names[0]).toBe("Alpha 1");
+    expect(lists[0].names).not.toContain("6 đội");
+    const before: Draft = { is_doubles: true, group_count: 4, entries: six("Cũ").concat(six("Cũ B")).map((p1) => ({ p1 })) };
+    const d = groupDraft(before, lists);
+    expect(d.group_count).toBe(2);
+    expect(d.entries).toHaveLength(12);
+    expect(previewAssignments(d)).toEqual([0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]);
+    expect(assignmentsFor(d, Array.from({ length: 12 }, (_, i) => i % 4), 4)).toEqual([0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]);
+    expect(groupNote(lists, "vi")).toBe("2 bảng × 6 đội, đúng không ạ?");
+    expect(nextSlot(d)).not.toBe("groups");
+  });
+
+  it("3 bảng lệch 5/6/6 và số bảng lẻ", () => {
+    const text = `Bảng A (5 đội)
+${six("A").slice(0, 5).join("\n")}
+Bảng B (6 đội)
+${six("B").join("\n")}
+Bảng C
+${six("C").join("\n")}`;
+    const lists = groupLists(text)!;
+    expect(lists).toHaveLength(3);
+    expect(lists.map((l) => l.names.length)).toEqual([5, 6, 6]);
+    expect(lists.map((l) => l.group)).toEqual([0, 1, 2]);
+    const d = groupDraft({ is_doubles: true, group_count: 4 }, lists);
+    expect(d.group_count).toBe(3);
+    expect(groupSizes(d)).toEqual([5, 6, 6]);
+    expect(groupNote(lists, "vi")).toBe("3 bảng (5, 6, 6 đội), đúng không ạ?");
+    expect(previewAssignments(d).filter((g) => g === 0)).toHaveLength(5);
+  });
+
+  it("tiêu đề không kèm số đội vẫn chia theo các dòng bên dưới", () => {
+    const text = `Bảng A\n${six("A").join("\n")}\nBảng B\n${six("B").join("\n")}`;
+    const lists = groupLists(text)!;
+    expect(lists.map((l) => [l.label, l.names.length])).toEqual([["Bảng A", 6], ["Bảng B", 6]]);
+    expect(groupNote(lists, "vi")).toBe("2 bảng × 6 đội, đúng không ạ?");
+    expect(groupDraft({}, lists).group_count).toBe(2);
+  });
+
+  it("Group A/B tiếng Anh", () => {
+    const text = `Group A\n${six("A").join("\n")}\nGroup B (6 teams)\n${six("B").join("\n")}`;
+    const lists = groupLists(text)!;
+    expect(lists.map((l) => l.label)).toEqual(["Group A", "Group B"]);
+    expect(lists.map((l) => l.names.length)).toEqual([6, 6]);
+    expect(groupNote(lists, "en")).toBe("2 groups × 6 teams, right?");
+    const pools = groupLists(`Pool 1\n${six("A").join("\n")}\nPool 2\n${six("B").join("\n")}`)!;
+    expect(pools.map((l) => l.group)).toEqual([0, 1]);
+    expect(pools.map((l) => l.names.length)).toEqual([6, 6]);
+  });
+
+  it("danh sách không tiêu đề giữ hành vi cũ: không đặt số bảng", () => {
+    const plain = six("Nam").concat(six("Bắc")).join("\n");
+    expect(groupLists(plain)).toBeNull();
+    const entries = plain.split("\n").map((p1) => ({ p1 }));
+    const before: Draft = { is_doubles: true, pairing_done: true };
+    const after = applyPatch(before, { entries });
+    expect(after.group_count).toBeUndefined();
+    expect(factualAck(before, after, "vi", plain)).toMatch(/^Đã nhận 12 đội/);
+  });
+
+  it("đổi số bảng bằng lời thì bỏ gán dán sẵn", () => {
+    const pasted = groupDraft({}, groupLists(`Bảng A\n${six("A").join("\n")}\nBảng B\n${six("B").join("\n")}`)!);
+    const edited = applySpokenEdit(pasted, "chia 4 bảng");
+    expect(edited?.group_count).toBe(4);
+    expect(edited?.entries?.every((e) => e.group == null)).toBe(true);
+  });
+});
+
+describe("làm lại / sửa lại nhắc lại cấu hình", () => {
+  const draft: Draft = {
+    is_doubles: true,
+    group_count: 4,
+    entries: Array.from({ length: 12 }, (_, i) => ({ p1: `Đội ${i + 1}` })),
+    series: 1,
+  };
+
+  it("ok làm lại đi, sửa lại, redo, start over", () => {
+    for (const text of ["ok làm lại đi", "sửa lại", "redo", "start over"]) {
+      expect(wantsRedo(text)).toBe(true);
+    }
+    expect(wantsRedo("làm lại 2 bảng")).toBe(false);
+    const vi = factualAck(draft, draft, "vi", "ok làm lại đi");
+    expect(vi).toContain("đánh đôi");
+    expect(vi).toContain("12 đội");
+    expect(vi).toContain("4 bảng");
+    expect(vi).toMatch(/vòng loại|nhất và nhì/);
+    expect(vi).toContain("Bạn muốn sửa phần nào?");
+    const en = configRecap(draft, "en");
+    expect(en).toContain("doubles");
+    expect(en).toContain("12 teams");
+    expect(en).toContain("4 groups");
+    expect(en).toContain("What should I change?");
+  });
+
+  it("nhật ký tạo giải chỉ có tóm tắt cấu hình, không có tên đội", () => {
+    const log = chatCreateLog(draft, { id: "tbl", share_id: "abc" }, "vi", true);
+    expect(log.summary).toMatchObject({
+      type: "create_tournament",
+      format: "round_robin",
+      is_doubles: true,
+      team_count: 12,
+      group_count: 4,
+      preset_groups: false,
+    });
+    expect(JSON.stringify(log)).not.toContain("Đội 1");
   });
 });
