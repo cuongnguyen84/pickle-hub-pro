@@ -180,6 +180,10 @@
     "element": "<ProPlayerCountry code=\"jp\" />"
   },
   {
+    "path": "/players/country/canada",
+    "element": "<ProPlayerCountry code=\"ca\" />"
+  },
+  {
     "path": "/players/country/australia",
     "element": "<ProPlayerCountry code=\"au\" />"
   },
@@ -194,6 +198,10 @@
   {
     "path": "/vi/van-dong-vien/quoc-gia/nhat-ban",
     "element": "<ViLanguageWrapper><ProPlayerCountry code=\"jp\" lang=\"vi\" /></ViLanguageWrapper>"
+  },
+  {
+    "path": "/vi/van-dong-vien/quoc-gia/canada",
+    "element": "<ViLanguageWrapper><ProPlayerCountry code=\"ca\" lang=\"vi\" /></ViLanguageWrapper>"
   },
   {
     "path": "/vi/van-dong-vien/quoc-gia/uc",
