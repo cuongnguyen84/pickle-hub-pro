@@ -34957,6 +34957,1940 @@ export const BROOKE_CARUSO: PlayerProfile = {
   "newsTitleToken": "Caruso"
 };
 
+export const EDWARD_PEREZ: PlayerProfile = {
+  "slug": "edward-perez",
+  "name": "Edward Perez",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 105,
+  "wprPoints": "510.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Edward Perez is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's doubles rankings (cutoff 6.135) and the Open men's singles rankings (cutoff 5.953).",
+      "vi": "Edward Perez không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Anh vắng mặt ở cả bảng đôi nam Open (ngưỡng cuối bảng 6,135) và bảng đơn nam Open (ngưỡng cuối bảng 5,953)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$1,589",
+        "vi": "1.589 USD"
+      },
+      "sub": {
+        "en": "Across 9 events on the PPA and APP tours",
+        "vi": "Trong 9 giải đấu PPA và APP"
+      }
+    },
+    {
+      "label": {
+        "en": "Best PPA Tour seed",
+        "vi": "Hạt giống PPA Tour cao nhất"
+      },
+      "value": {
+        "en": "No. 29",
+        "vi": "Hạt giống số 29"
+      },
+      "sub": {
+        "en": "Men's singles, Red Rock Open, April 2024",
+        "vi": "Đơn nam, Red Rock Open, tháng 4 năm 2024"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Charlotte, North Carolina",
+    "vi": "Charlotte, North Carolina"
+  },
+  "heroImage": "/images/players/edward-perez-hero.webp",
+  "heroImage768": "/images/players/edward-perez-hero-768.webp",
+  "heroAlt": {
+    "en": "Edward Perez poses alone, smiling, wearing a black Palakol shirt against a black background.",
+    "vi": "Edward Perez tạo dáng một mình, mỉm cười, mặc áo đen Palakol, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Edward Perez - Profile, Ranking and Titles",
+      "description": "Edward Perez profile: WPR world No. 105 with 510.1 points, American PPA Tour pro based in Charlotte, North Carolina, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Edward Perez - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Edward Perez: số 105 thế giới WPR với 510,1 điểm, tay vợt người Mỹ thi đấu PPA Tour, sống tại Charlotte, Bắc Carolina, dòng thời gian sự nghiệp, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Edward 'Eddie' Perez is an American professional pickleball player based in Charlotte, North Carolina. As of December 4, 2026, he is ranked No. 105 in the men's World Pickleball Rankings with 510.1 points, and he competes on the PPA Tour in men's singles, men's doubles and mixed doubles.",
+      "Perez discovered pickleball in 2021, playing with his dad and friends at a local park, and turned professional in 2023. A right-handed player, he works as the head pickleball professional at a facility in Charlotte, where he is based.",
+      "His best-known PPA Tour showing came at the Red Rock Open in April 2024, where he was the No. 29 seed in men's singles and lost 11-1, 12-10 to Noe Khlif, and in men's doubles with Luke Wasson he lost 11-6, 11-5 to Noe Khlif and Robert Slutsky. In 2026 he played PPA Tour and Challenger events including the Cape Coral Open, the Daytona Beach Open and Challengers in Macon, Portland and Wisconsin. His career prize money is $1,589 across 9 events on the PPA and APP tours, including $635 in 2026."
+    ],
+    "vi": [
+      "Edward 'Eddie' Perez là vận động viên pickleball chuyên nghiệp người Mỹ, sống tại Charlotte, Bắc Carolina. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 105 trên bảng xếp hạng WPR nam với 510,1 điểm, thi đấu trên PPA Tour ở các nội dung đơn nam, đôi nam và đôi nam nữ.",
+      "Perez biết đến pickleball vào năm 2021 khi chơi cùng cha và bạn bè ở công viên gần nhà, và chuyển sang thi đấu chuyên nghiệp năm 2023. Là tay vợt thuận tay phải, anh làm huấn luyện viên trưởng pickleball tại một cơ sở ở Charlotte, nơi anh sinh sống.",
+      "Dấu ấn PPA Tour đáng chú ý nhất của anh là tại Red Rock Open tháng 4 năm 2024, nơi anh là hạt giống số 29 đơn nam và thua 11-1, 12-10 trước Noe Khlif, còn ở đôi nam cùng Luke Wasson anh thua 11-6, 11-5 trước Noe Khlif và Robert Slutsky. Năm 2026 anh thi đấu các giải PPA Tour và Challenger gồm Cape Coral Open, Daytona Beach Open và các Challenger ở Macon, Portland và Wisconsin. Tổng tiền thưởng sự nghiệp của anh là 1.589 USD trong 9 giải đấu PPA và APP, trong đó 635 USD trong năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2021,
+      "title": {
+        "en": "Discovered pickleball",
+        "vi": "Biết đến pickleball"
+      },
+      "detail": {
+        "en": "Discovered pickleball in 2021, playing with his dad and friends at a local park.",
+        "vi": "Biết đến pickleball năm 2021 khi chơi cùng cha và bạn bè ở công viên gần nhà."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned professional in pickleball in 2023 and began competing on the PPA Tour.",
+        "vi": "Chuyển sang thi đấu pickleball chuyên nghiệp năm 2023 và bắt đầu thi đấu trên PPA Tour."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "No. 29 seed at the PPA Red Rock Open",
+        "vi": "Hạt giống số 29 tại PPA Red Rock Open"
+      },
+      "detail": {
+        "en": "Seeded 29th in men's singles at the Red Rock Open in April 2024, losing 11-1, 12-10 to Noe Khlif; in men's doubles with Luke Wasson he lost 11-6, 11-5 to Khlif and Robert Slutsky.",
+        "vi": "Là hạt giống số 29 đơn nam tại Red Rock Open tháng 4 năm 2024, thua 11-1, 12-10 trước Noe Khlif; ở đôi nam cùng Luke Wasson anh thua 11-6, 11-5 trước Khlif và Robert Slutsky."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour and Challenger events in 2026",
+        "vi": "Thi đấu PPA Tour và Challenger năm 2026"
+      },
+      "detail": {
+        "en": "Played PPA Tour and Challenger events in 2026, including men's singles against Miles Hoover at the Proton Daytona Beach Open in November 2026.",
+        "vi": "Thi đấu các giải PPA Tour và Challenger năm 2026, trong đó có trận đơn nam gặp Miles Hoover tại Proton Daytona Beach Open tháng 11 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Edward Perez?",
+        "a": "Edward Perez is an American professional pickleball player based in Charlotte, North Carolina, who competes on the PPA Tour in men's singles, men's doubles and mixed doubles."
+      },
+      {
+        "q": "What is Edward Perez's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 105 in the men's WPR with 510.1 points."
+      },
+      {
+        "q": "When did Edward Perez turn professional?",
+        "a": "He turned professional in 2023, after discovering pickleball in 2021."
+      },
+      {
+        "q": "What is Edward Perez's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "Where is Edward Perez based?",
+        "a": "He is based in Charlotte, North Carolina, where he also works as a head pickleball professional."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Edward Perez là ai?",
+        "a": "Edward Perez là vận động viên pickleball chuyên nghiệp người Mỹ, sống tại Charlotte, Bắc Carolina, thi đấu trên PPA Tour ở các nội dung đơn nam, đôi nam và đôi nam nữ."
+      },
+      {
+        "q": "Edward Perez xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 105 trên bảng WPR nam với 510,1 điểm."
+      },
+      {
+        "q": "Edward Perez chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp năm 2023, sau khi biết đến pickleball năm 2021."
+      },
+      {
+        "q": "Điểm DUPR của Edward Perez là bao nhiêu?",
+        "a": "Anh không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Edward Perez sinh sống ở đâu?",
+        "a": "Anh sinh sống tại Charlotte, Bắc Carolina, nơi anh cũng làm huấn luyện viên trưởng pickleball."
+      }
+    ]
+  },
+  "newsSlugToken": "perez",
+  "newsTitleToken": "Perez"
+};
+
+export const EMMA_NELSON: PlayerProfile = {
+  "slug": "emma-nelson",
+  "name": "Emma Nelson",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 105,
+  "wprPoints": "514.4",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Emma Nelson is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's doubles rankings (cutoff 5.771) and the Open women's singles rankings (cutoff 5.352).",
+      "vi": "Emma Nelson không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Cô vắng mặt ở cả bảng đôi nữ Open (ngưỡng cuối bảng 5,771) và bảng đơn nữ Open (ngưỡng cuối bảng 5,352)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$4,558",
+        "vi": "4.558 USD"
+      },
+      "sub": {
+        "en": "$4,283 in 2026",
+        "vi": "4.283 USD trong năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "MLP team",
+        "vi": "Đội MLP"
+      },
+      "value": {
+        "en": "Chicago Slice",
+        "vi": "Chicago Slice"
+      },
+      "sub": {
+        "en": "Traded from the California Black Bears in July 2026",
+        "vi": "Chuyển từ California Black Bears tháng 7 năm 2026"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Omaha, Nebraska",
+    "vi": "Omaha, Nebraska"
+  },
+  "heroImage": "/images/players/emma-nelson-hero.webp",
+  "heroImage768": "/images/players/emma-nelson-hero-768.webp",
+  "heroAlt": {
+    "en": "Emma Nelson poses alone, smiling, wearing a brown Ramsports shirt against a black background.",
+    "vi": "Emma Nelson tạo dáng một mình, mỉm cười, mặc áo nâu Ramsports, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Emma Nelson - Profile, Ranking and Titles",
+      "description": "Emma Nelson profile: WPR world No. 105 with 514.4 points, American teenage PPA Tour pro from Omaha, Nebraska, and Chicago Slice MLP player, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Emma Nelson - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Emma Nelson: số 105 thế giới WPR với 514,4 điểm, tay vợt trẻ người Mỹ thi đấu PPA Tour, quê Omaha, Nebraska, cầu thủ MLP Chicago Slice, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Emma Nelson is an American professional pickleball player from Omaha, Nebraska. As of December 4, 2026, the 16-year-old is ranked No. 105 in the women's World Pickleball Rankings with 514.4 points, and she competes on the PPA Tour in women's singles, women's doubles and mixed doubles, and in Major League Pickleball with the Chicago Slice.",
+      "Nelson discovered pickleball four years ago at a local community center, playing with her father and two brothers, and won her first local tournament alongside her father. After five years in competitive volleyball, she retired from that sport in 2023 to pursue pickleball full time. Her father is her coach and travels with her to events, and she made her PPA Tour debut at the Mesa Cup in February 2024, playing her first match on Championship Court.",
+      "Her highlights include her first PPA main draw win in February 2025, a singles title at an APP Next event in July 2025, signing with the PPA Tour in September 2025, and two Championship Court appearances at the PPA World Championships in November 2025. In 2026 she was drafted 37th overall by the California Black Bears for $21,000 and traded to the Chicago Slice in July, and she became a Ramsports brand ambassador. Her career prize money is $4,558, including $4,283 in 2026."
+    ],
+    "vi": [
+      "Emma Nelson là vận động viên pickleball chuyên nghiệp người Mỹ, quê Omaha, Nebraska. Tính đến ngày 4 tháng 12 năm 2026, tay vợt 16 tuổi này xếp hạng 105 trên bảng xếp hạng WPR nữ với 514,4 điểm, thi đấu trên PPA Tour ở các nội dung đơn nữ, đôi nữ và đôi nam nữ, và tại Major League Pickleball trong màu áo Chicago Slice.",
+      "Nelson biết đến pickleball bốn năm trước tại một trung tâm cộng đồng địa phương, chơi cùng cha và hai anh em trai, và giành chức vô địch giải địa phương đầu tiên cùng cha. Sau năm năm chơi bóng chuyền thi đấu, cô giã từ môn này năm 2023 để theo đuổi pickleball toàn thời gian. Cha cô là huấn luyện viên và cùng cô đi thi đấu, và cô ra mắt PPA Tour tại Mesa Cup tháng 2 năm 2024, chơi trận đầu tiên trên sân Championship Court.",
+      "Dấu ấn của cô gồm chiến thắng đầu tiên tại vòng đấu chính PPA tháng 2 năm 2025, chức vô địch đơn tại một giải APP Next tháng 7 năm 2025, ký hợp đồng với PPA Tour tháng 9 năm 2025, và hai lần ra sân Championship Court tại PPA World Championships tháng 11 năm 2025. Năm 2026 cô được California Black Bears chọn ở lượt thứ 37 với giá 21.000 USD rồi chuyển sang Chicago Slice tháng 7, và trở thành đại sứ thương hiệu Ramsports. Tổng tiền thưởng sự nghiệp của cô là 4.558 USD, trong đó 4.283 USD trong năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "PPA Tour debut at the Mesa Cup",
+        "vi": "Ra mắt PPA Tour tại Mesa Cup"
+      },
+      "detail": {
+        "en": "Made her PPA Tour debut at the Mesa Cup in February 2024, playing her first match on Championship Court.",
+        "vi": "Ra mắt PPA Tour tại Mesa Cup tháng 2 năm 2024, chơi trận đầu tiên trên sân Championship Court."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Three-game battle with Dizon and Daescu at PPA Kansas City",
+        "vi": "Trận đấu ba ván với Dizon và Daescu tại PPA Kansas City"
+      },
+      "detail": {
+        "en": "Pushed top pros Meghan Dizon and Andrei Daescu to a three-game match in mixed doubles at the PPA Kansas City in August 2024.",
+        "vi": "Đẩy hai tay vợt hàng đầu Meghan Dizon và Andrei Daescu tới trận đấu ba ván ở nội dung đôi nam nữ tại PPA Kansas City tháng 8 năm 2024."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "First PPA main draw win",
+        "vi": "Chiến thắng đầu tiên tại vòng đấu chính PPA"
+      },
+      "detail": {
+        "en": "Secured her first-ever main draw win in a PPA tournament in February 2025.",
+        "vi": "Giành chiến thắng đầu tiên tại vòng đấu chính của một giải PPA tháng 2 năm 2025."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "APP Next singles champion",
+        "vi": "Vô địch đơn giải APP Next"
+      },
+      "detail": {
+        "en": "Captured the singles title at an APP Next event in July 2025. The event name is not confirmed in the sources found.",
+        "vi": "Vô địch đơn tại một giải APP Next tháng 7 năm 2025. Tên giải chưa được xác nhận trong các nguồn đã tìm."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Signed with the PPA Tour",
+        "vi": "Ký hợp đồng với PPA Tour"
+      },
+      "detail": {
+        "en": "Officially signed with the PPA Tour in September 2025.",
+        "vi": "Chính thức ký hợp đồng với PPA Tour tháng 9 năm 2025."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA World Championships Championship Court appearances",
+        "vi": "Ra sân Championship Court tại PPA World Championships"
+      },
+      "detail": {
+        "en": "Competed at the PPA World Championships in November 2025, with two standout appearances on Championship Court.",
+        "vi": "Thi đấu tại PPA World Championships tháng 11 năm 2025, với hai lần ra sân Championship Court."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP draft pick and trade to the Chicago Slice",
+        "vi": "Được draft MLP và chuyển sang Chicago Slice"
+      },
+      "detail": {
+        "en": "Drafted 37th overall by the California Black Bears for $21,000 in the 2026 MLP draft in February 2026, then traded to the Chicago Slice in July 2026.",
+        "vi": "Được California Black Bears chọn ở lượt thứ 37 với giá 21.000 USD tại kỳ draft MLP 2026 tháng 2 năm 2026, rồi chuyển sang Chicago Slice tháng 7 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Ramsports brand ambassador",
+        "vi": "Đại sứ thương hiệu Ramsports"
+      },
+      "detail": {
+        "en": "Joined Ramsports as a brand ambassador in February 2026.",
+        "vi": "Gia nhập Ramsports với vai trò đại sứ thương hiệu tháng 2 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Emma Nelson?",
+        "a": "Emma Nelson is an American professional pickleball player from Omaha, Nebraska, who competes on the PPA Tour and in Major League Pickleball with the Chicago Slice."
+      },
+      {
+        "q": "What is Emma Nelson's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 105 in the women's WPR with 514.4 points."
+      },
+      {
+        "q": "When did Emma Nelson make her PPA Tour debut?",
+        "a": "She made her PPA Tour debut at the Mesa Cup in February 2024, playing her first match on Championship Court."
+      },
+      {
+        "q": "What is Emma Nelson's DUPR rating?",
+        "a": "She is not on the public top-50 Open tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "Which Major League Pickleball team does Emma Nelson play for?",
+        "a": "She plays for the Chicago Slice, who acquired her in a trade from the California Black Bears in July 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Emma Nelson là ai?",
+        "a": "Emma Nelson là vận động viên pickleball chuyên nghiệp người Mỹ, quê Omaha, Nebraska, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Chicago Slice."
+      },
+      {
+        "q": "Emma Nelson xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 105 trên bảng WPR nữ với 514,4 điểm."
+      },
+      {
+        "q": "Emma Nelson ra mắt PPA Tour khi nào?",
+        "a": "Cô ra mắt PPA Tour tại Mesa Cup tháng 2 năm 2024, chơi trận đầu tiên trên sân Championship Court."
+      },
+      {
+        "q": "Điểm DUPR của Emma Nelson là bao nhiêu?",
+        "a": "Cô không có tên trong top 50 Open công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Emma Nelson thi đấu cho đội Major League Pickleball nào?",
+        "a": "Cô thi đấu cho Chicago Slice, đội đã có cô qua vụ chuyển nhượng từ California Black Bears tháng 7 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "nelson",
+  "newsTitleToken": "Nelson"
+};
+
+export const ARMAAN_JIWA_MAWJI: PlayerProfile = {
+  "slug": "armaan-jiwa-mawji",
+  "name": "Armaan Jiwa Mawji",
+  "hasVi": true,
+  "country": {
+    "en": "Canada",
+    "vi": "Canada"
+  },
+  "countryCode": "ca",
+  "tourLabel": "PPA Tour",
+  "wprRank": 106,
+  "wprPoints": "505.4",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Armaan Jiwa Mawji is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's doubles rankings (cutoff 6.135) and the Open men's singles rankings (cutoff 5.953).",
+      "vi": "Armaan Jiwa Mawji không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Anh vắng mặt ở cả bảng đôi nam Open (ngưỡng cuối bảng 6,135) và bảng đơn nam Open (ngưỡng cuối bảng 5,953)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "CNPL 2026 record (Vancouver Owls)",
+        "vi": "Thành tích CNPL 2026 (Vancouver Owls)"
+      },
+      "value": {
+        "en": "35-31",
+        "vi": "35-31"
+      },
+      "sub": {
+        "en": "Team-leading 35 game wins, 53.0% win rate",
+        "vi": "Dẫn đầu đội với 35 trận thắng, tỷ lệ thắng 53,0%"
+      }
+    },
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$1,401",
+        "vi": "1.401 USD"
+      },
+      "sub": {
+        "en": "2026, PPA Tour",
+        "vi": "Năm 2026, PPA Tour"
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "West Vancouver, BC",
+    "vi": "West Vancouver, BC"
+  },
+  "heroImage": "/images/players/armaan-jiwa-mawji-hero.webp",
+  "heroImage768": "/images/players/armaan-jiwa-mawji-hero-768.webp",
+  "heroAlt": {
+    "en": "Armaan Jiwa-Mawji poses alone, holding a paddle, wearing a black Selkirk shirt against a black background.",
+    "vi": "Armaan Jiwa-Mawji tạo dáng một mình, cầm vợt, mặc áo đen Selkirk, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Armaan Jiwa Mawji - Profile, Ranking and Titles",
+      "description": "Armaan Jiwa Mawji profile: WPR world No. 106 with 505.4 points, Canadian PPA Tour pro from West Vancouver, Seattle PPA Challenger singles champion, Vancouver Owls standout and Team Canada at the MLP Nations Cup, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Armaan Jiwa Mawji - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Armaan Jiwa Mawji: số 106 thế giới WPR với 505,4 điểm, tay vợt người Canada thi đấu PPA Tour, sống tại West Vancouver, vô địch đơn nam Seattle PPA Challenger, trụ cột Vancouver Owls và tuyển Canada tại MLP Nations Cup, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Armaan Jiwa Mawji is a Canadian professional pickleball player from West Vancouver, British Columbia. As of December 4, 2026, he is ranked No. 106 in the men's World Pickleball Rankings with 505.4 points, and he plays on the PPA Tour and in the Canadian National Pickleball League with the Vancouver Owls.",
+      "Mawji turned professional in 2026 at age 21. He made his CNPL debut with Vancouver in 2025 and was re-signed for the 2026 season, when he led the Owls with 35 game wins across 34 matches and helped the team reach the semifinals and finish third. In October 2026 he signed with SMG Sports Management Group, and he represented Canada at the inaugural MLP Nations Cup in Dallas.",
+      "His highlights include the men's singles title at the Seattle PPA Challenger in August 2026, where he beat Miles Hoover in the semifinal and Matt Burkhardt 11-9, 11-4 in the final, a men's singles bronze at the PPA 250 Vancouver the same month, and double gold at the 2026 BC Provincial Championships in men's singles and men's doubles with Mackonner Dy. He also won two gold medals with Team BC at the Provincial Team Competition at the Canadian Nationals in 2025 and 2026."
+    ],
+    "vi": [
+      "Armaan Jiwa Mawji là vận động viên pickleball chuyên nghiệp người Canada, đến từ West Vancouver, British Columbia. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 106 trên bảng xếp hạng WPR nam với 505,4 điểm, thi đấu trên PPA Tour và tại Giải pickleball quốc gia Canada (CNPL) trong màu áo Vancouver Owls.",
+      "Mawji chuyển sang thi đấu chuyên nghiệp năm 2026 khi 21 tuổi. Anh ra mắt CNPL cùng Vancouver năm 2025 và được tái ký cho mùa giải 2026, mùa mà anh dẫn đầu Owls với 35 trận thắng sau 34 trận đấu và giúp đội vào bán kết rồi cán đích thứ ba. Tháng 10 năm 2026, anh ký hợp đồng với SMG Sports Management Group và khoác áo tuyển Canada tại MLP Nations Cup đầu tiên ở Dallas.",
+      "Dấu ấn của anh gồm chức vô địch đơn nam tại Seattle PPA Challenger tháng 8 năm 2026, nơi anh thắng Miles Hoover ở bán kết và Matt Burkhardt 11-9, 11-4 trong trận chung kết, huy chương đồng đơn nam tại PPA 250 Vancouver cùng tháng, và cú đúp huy chương vàng tại Giải vô địch tỉnh bang BC 2026 ở nội dung đơn nam và đôi nam cùng Mackonner Dy. Anh cũng giành hai huy chương vàng cùng đội BC tại nội dung đồng đội tỉnh bang ở Giải vô địch quốc gia Canada các năm 2025 và 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "CNPL debut with the Vancouver Owls",
+        "vi": "Ra mắt CNPL cùng Vancouver Owls"
+      },
+      "detail": {
+        "en": "Made his Canadian National Pickleball League debut with the Vancouver Owls in 2025 and was re-signed for the 2026 season.",
+        "vi": "Ra mắt Giải pickleball quốc gia Canada cùng Vancouver Owls năm 2025 và được tái ký cho mùa giải 2026."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Team BC gold at the Provincial Team Competition, Canadian Nationals",
+        "vi": "Huy chương vàng đồng đội cùng đội BC tại Giải vô địch quốc gia Canada"
+      },
+      "detail": {
+        "en": "Won a gold medal with Team BC at the Provincial Team Competition at the Canadian Nationals in 2025, and repeated the feat in 2026.",
+        "vi": "Giành huy chương vàng cùng đội BC tại nội dung đồng đội tỉnh bang ở Giải vô địch quốc gia Canada năm 2025, và lặp lại thành tích này năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "BC Provincial Championships men's singles champion",
+        "vi": "Vô địch đơn nam Giải vô địch tỉnh bang BC"
+      },
+      "detail": {
+        "en": "Won the Men's Singles Open gold at the 2026 BC Provincial Championships in Tsawwassen, July 22-26, 2026, beating Mackonner Dy in the final.",
+        "vi": "Giành huy chương vàng đơn nam Open tại Giải vô địch tỉnh bang BC 2026 ở Tsawwassen, ngày 22-26 tháng 7 năm 2026, thắng Mackonner Dy trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "BC Provincial Championships men's doubles champion",
+        "vi": "Vô địch đôi nam Giải vô địch tỉnh bang BC"
+      },
+      "detail": {
+        "en": "Won the Men's Doubles Open gold at the 2026 BC Provincial Championships with Mackonner Dy.",
+        "vi": "Giành huy chương vàng đôi nam Open tại Giải vô địch tỉnh bang BC 2026 cùng Mackonner Dy."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Seattle PPA Challenger men's singles champion",
+        "vi": "Vô địch đơn nam Seattle PPA Challenger"
+      },
+      "detail": {
+        "en": "Won the men's singles title at the Seattle PPA Challenger, August 14-16, 2026, beating Miles Hoover 12-10, 5-11, 11-6 in the semifinal and Matt Burkhardt 11-9, 11-4 in the final.",
+        "vi": "Vô địch đơn nam tại Seattle PPA Challenger, ngày 14-16 tháng 8 năm 2026, thắng Miles Hoover 12-10, 5-11, 11-6 ở bán kết và Matt Burkhardt 11-9, 11-4 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA 250 Vancouver men's singles bronze",
+        "vi": "Huy chương đồng đơn nam PPA 250 Vancouver"
+      },
+      "detail": {
+        "en": "Finished third in men's singles at the PPA 250 Vancouver in August 2026, the week after his Seattle Challenger title.",
+        "vi": "Về thứ ba ở nội dung đơn nam tại PPA 250 Vancouver tháng 8 năm 2026, một tuần sau chức vô địch Seattle Challenger."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "CNPL third place with the Vancouver Owls",
+        "vi": "Hạng ba CNPL cùng Vancouver Owls"
+      },
+      "detail": {
+        "en": "Led the Owls with 35 game wins (35-31, 53.0%) as Vancouver reached the CNPL semifinals and finished third, and reached three career milestones: his 50th win, 100th game and 60th win.",
+        "vi": "Dẫn đầu Owls với 35 trận thắng (35-31, tỷ lệ 53,0%) khi Vancouver vào bán kết CNPL rồi cán đích thứ ba, đồng thời chạm ba cột mốc sự nghiệp: trận thắng thứ 50, trận đấu thứ 100 và trận thắng thứ 60."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Nations Cup with Team Canada",
+        "vi": "MLP Nations Cup cùng tuyển Canada"
+      },
+      "detail": {
+        "en": "Represented Canada at the inaugural MLP Nations Cup in Farmers Branch, Texas, October 30-November 1, 2026. Canada finished fourth in Group A with a 0-3 record and did not reach the semifinals.",
+        "vi": "Khoác áo tuyển Canada tại MLP Nations Cup đầu tiên ở Farmers Branch, Texas, ngày 30 tháng 10-1 tháng 11 năm 2026. Canada xếp thứ tư bảng A với thành tích 0-3 và không vào bán kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Armaan Jiwa Mawji?",
+        "a": "Armaan Jiwa Mawji is a Canadian professional pickleball player from West Vancouver, British Columbia, on the PPA Tour and with the Vancouver Owls in the Canadian National Pickleball League."
+      },
+      {
+        "q": "What is Armaan Jiwa Mawji's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 106 in the men's WPR with 505.4 points."
+      },
+      {
+        "q": "What is Armaan Jiwa Mawji's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "What are Armaan Jiwa Mawji's biggest titles?",
+        "a": "He won the men's singles title at the Seattle PPA Challenger in August 2026, took bronze at the PPA 250 Vancouver the same month, and won double gold at the 2026 BC Provincial Championships."
+      },
+      {
+        "q": "Is Armaan Jiwa Mawji the same player as Armaan Bhatia?",
+        "a": "No. Armaan Jiwa Mawji is a 21-year-old Canadian from West Vancouver who turned pro in 2026, while Armaan Bhatia is a different player, an Indian pro aged 28 with a DUPR singles rating of 6.212 on the public dupr.com tables."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Armaan Jiwa Mawji là ai?",
+        "a": "Armaan Jiwa Mawji là vận động viên pickleball chuyên nghiệp người Canada, đến từ West Vancouver, British Columbia, thi đấu trên PPA Tour và trong màu áo Vancouver Owls tại Giải pickleball quốc gia Canada."
+      },
+      {
+        "q": "Armaan Jiwa Mawji xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 106 trên bảng WPR nam với 505,4 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Armaan Jiwa Mawji là bao nhiêu?",
+        "a": "Anh không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Danh hiệu lớn nhất của Armaan Jiwa Mawji là gì?",
+        "a": "Anh vô địch đơn nam tại Seattle PPA Challenger tháng 8 năm 2026, giành huy chương đồng tại PPA 250 Vancouver cùng tháng và đoạt cú đúp huy chương vàng tại Giải vô địch tỉnh bang BC 2026."
+      },
+      {
+        "q": "Armaan Jiwa Mawji có phải là Armaan Bhatia không?",
+        "a": "Không. Armaan Jiwa Mawji là tay vợt Canada 21 tuổi đến từ West Vancouver, chuyển chuyên nghiệp năm 2026, còn Armaan Bhatia là một tay vợt khác, người Ấn Độ 28 tuổi với điểm DUPR đơn 6,212 trên bảng công khai dupr.com."
+      }
+    ]
+  },
+  "newsSlugToken": "mawji",
+  "newsTitleToken": "Mawji"
+};
+
+export const BERNADETTE_MASSIH: PlayerProfile = {
+  "slug": "bernadette-massih",
+  "name": "Bernadette Massih",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 106,
+  "wprPoints": "509.2",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Bernadette Massih is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's doubles rankings (cutoff 5.771) and the Open women's singles rankings (cutoff 5.352).",
+      "vi": "Bernadette Massih không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Cô vắng mặt ở cả bảng đôi nữ Open (ngưỡng cuối bảng 5,771) và bảng đơn nữ Open (ngưỡng cuối bảng 5,352)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP Australia 2026 record (Pacific Flame)",
+        "vi": "Thành tích MLP Australia 2026 (Pacific Flame)"
+      },
+      "value": {
+        "en": "20-9",
+        "vi": "20-9"
+      },
+      "sub": {
+        "en": "69.0% win rate, 6th in the overall athlete rankings",
+        "vi": "Tỷ lệ thắng 69,0%, hạng 6 toàn giải"
+      }
+    },
+    {
+      "label": {
+        "en": "MLP Australia 2026 mixed doubles (with Lucas Pascoe)",
+        "vi": "Đôi nam nữ MLP Australia 2026 (cùng Lucas Pascoe)"
+      },
+      "value": {
+        "en": "11-2",
+        "vi": "11-2"
+      },
+      "sub": {
+        "en": "84.6% win rate, second-best mixed pair in the league",
+        "vi": "Tỷ lệ thắng 84,6%, cặp đôi nam nữ hay thứ hai giải"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Sydney, NSW",
+    "vi": "Sydney, NSW"
+  },
+  "meta": {
+    "en": {
+      "title": "Bernadette Massih - Profile, Ranking and Titles",
+      "description": "Bernadette Massih profile: WPR world No. 106 with 509.2 points, Australian pro known as Bee from Sydney, 2026 Australian Championships women's doubles champion with Talia Saunders and Pacific Flame standout in MLP Australia, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Bernadette Massih - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Bernadette Massih: số 106 thế giới WPR với 509,2 điểm, tay vợt người Úc biệt danh Bee đến từ Sydney, vô địch đôi nữ Giải vô địch Úc 2026 cùng Talia Saunders và trụ cột Pacific Flame tại MLP Australia, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Bernadette Massih is an Australian professional pickleball player from Sydney, New South Wales, known by the nickname Bee. As of December 4, 2026, she is ranked No. 106 in the women's World Pickleball Rankings with 509.2 points, competing on the PPA Tour Australia circuit and in Major League Pickleball Australia with the Pacific Flame.",
+      "Massih grew up with a racquet in her hand and was Australia's No. 1 ranked junior tennis player by the age of 18. She started playing pickleball at the beginning of 2025, when she was the last female draft pick in Queensland for the National Pickleball League, and went on to captain her NPL side and be named State MVP. She is a PPA Australia ambassador and a certified Pickleball Global Level 1 coach.",
+      "Her highlights include being crowned a Pro Champion at the 2025 Australian Pickleball Championships, winning the Open women's doubles title at the 2026 Australian Pickleball Championships with Talia Saunders, and reaching the women's doubles final at the PPA 250 Melbourne in 2026 with Saunders. In MLP Australia 2026 she went 20-9 for the Pacific Flame, won the Event 3 title on the Gold Coast with the team, and reached the season final in Sydney."
+    ],
+    "vi": [
+      "Bernadette Massih là vận động viên pickleball chuyên nghiệp người Úc, đến từ Sydney, New South Wales, được biết đến với biệt danh Bee. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 106 trên bảng xếp hạng WPR nữ với 509,2 điểm, thi đấu tại PPA Tour Australia và Major League Pickleball Australia trong màu áo Pacific Flame.",
+      "Massih lớn lên cùng cây vợt trên tay và trở thành tay vợt trẻ số 1 nước Úc ở tuổi 18. Cô bắt đầu chơi pickleball vào đầu năm 2025, khi là lượt chọn nữ cuối cùng của Queensland tại Giải pickleball quốc gia (NPL), rồi làm đội trưởng đội NPL và được bầu là Vận động viên xuất sắc nhất bang. Cô là đại sứ PPA Australia và huấn luyện viên pickleball cấp 1 được chứng nhận bởi Pickleball Global.",
+      "Dấu ấn của cô gồm danh hiệu vô địch chuyên nghiệp tại Giải vô địch Úc 2025, chức vô địch đôi nữ Open tại Giải vô địch Úc 2026 cùng Talia Saunders và trận chung kết đôi nữ tại PPA 250 Melbourne 2026 cùng Saunders. Tại MLP Australia 2026, cô đạt thành tích 20-9 cho Pacific Flame, cùng đội vô địch sự kiện thứ 3 ở Gold Coast và vào chung kết toàn mùa tại Sydney."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Australian Pickleball Championships Pro Champion",
+        "vi": "Vô địch chuyên nghiệp Giải vô địch Úc"
+      },
+      "detail": {
+        "en": "Named among the Pro Champions at the 2025 Trilogy Funds Australian Pickleball Championships by Pickleball Australia.",
+        "vi": "Được Pickleball Australia vinh danh trong nhóm nhà vô địch chuyên nghiệp tại Giải vô địch Úc 2025 do Trilogy Funds tài trợ."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "NPL Queensland captain and State MVP",
+        "vi": "Đội trưởng NPL Queensland và Vận động viên xuất sắc nhất bang"
+      },
+      "detail": {
+        "en": "Captained her National Pickleball League side in Queensland in her first pickleball season and was named State MVP, leading the team to back-to-back podium finishes.",
+        "vi": "Làm đội trưởng đội Giải pickleball quốc gia tại Queensland ngay mùa pickleball đầu tiên và được bầu là Vận động viên xuất sắc nhất bang, dẫn dắt đội hai lần liên tiếp lên bục nhận giải."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA 250 Melbourne women's doubles finalist",
+        "vi": "Á quân đôi nữ PPA 250 Melbourne"
+      },
+      "detail": {
+        "en": "Reached the women's doubles final at the PPA 250 Melbourne with Talia Saunders, losing 11-3, 11-7 to Sarah Burr and Andie Dikosavljevic.",
+        "vi": "Vào chung kết đôi nữ tại PPA 250 Melbourne cùng Talia Saunders, thua 11-3, 11-7 trước Sarah Burr và Andie Dikosavljevic."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Australian Pickleball Championships women's doubles champion",
+        "vi": "Vô địch đôi nữ Giải vô địch Úc"
+      },
+      "detail": {
+        "en": "Won the Open women's doubles title at the 2026 Stockland Halcyon Australian Pickleball Championships in Pimpama, Gold Coast, September 29-October 4, 2026, with Talia Saunders.",
+        "vi": "Vô địch đôi nữ Open tại Giải vô địch Úc 2026 do Stockland Halcyon tài trợ ở Pimpama, Gold Coast, ngày 29 tháng 9-4 tháng 10 năm 2026, cùng Talia Saunders."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Australia Event 3 champion with Pacific Flame",
+        "vi": "Vô địch sự kiện 3 MLP Australia cùng Pacific Flame"
+      },
+      "detail": {
+        "en": "Won the MLP Australia Event 3 title on the Gold Coast, November 20-22, 2026, as Pacific Flame beat the Brisbane Breakers 3-0 in the final. Massih and Lucas Pascoe won their mixed doubles match 11-5 to complete the sweep.",
+        "vi": "Vô địch sự kiện 3 MLP Australia tại Gold Coast, ngày 20-22 tháng 11 năm 2026, khi Pacific Flame thắng Brisbane Breakers 3-0 trong trận chung kết. Massih và Lucas Pascoe thắng trận đôi nam nữ 11-5 để hoàn tất chiến thắng."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Australia season finalist with Pacific Flame",
+        "vi": "Á quân toàn mùa MLP Australia cùng Pacific Flame"
+      },
+      "detail": {
+        "en": "Reached the MLP Australia season final in Sydney with Pacific Flame, November 27-29, 2026, losing to the Brisbane Breakers, who took the league title. Massih finished the season 20-9, sixth in the overall athlete rankings.",
+        "vi": "Vào chung kết toàn mùa MLP Australia tại Sydney cùng Pacific Flame, ngày 27-29 tháng 11 năm 2026, thua Brisbane Breakers, đội giành chức vô địch giải. Massih khép mùa giải với thành tích 20-9, hạng 6 toàn giải."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Bernadette Massih?",
+        "a": "Bernadette Massih, known as Bee, is an Australian professional pickleball player from Sydney who competes on the PPA Tour Australia circuit and in MLP Australia with the Pacific Flame."
+      },
+      {
+        "q": "What is Bernadette Massih's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 106 in the women's WPR with 509.2 points."
+      },
+      {
+        "q": "What is Bernadette Massih's DUPR rating?",
+        "a": "She is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "What are Bernadette Massih's biggest titles?",
+        "a": "She was crowned a Pro Champion at the 2025 Australian Pickleball Championships and won the Open women's doubles title at the 2026 Australian Pickleball Championships with Talia Saunders."
+      },
+      {
+        "q": "Which MLP Australia team does Bernadette Massih play for?",
+        "a": "She plays for the Pacific Flame, with whom she won the Event 3 title on the Gold Coast and reached the 2026 season final."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Bernadette Massih là ai?",
+        "a": "Bernadette Massih, biệt danh Bee, là vận động viên pickleball chuyên nghiệp người Úc đến từ Sydney, thi đấu tại PPA Tour Australia và MLP Australia trong màu áo Pacific Flame."
+      },
+      {
+        "q": "Bernadette Massih xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 106 trên bảng WPR nữ với 509,2 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Bernadette Massih là bao nhiêu?",
+        "a": "Cô không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Danh hiệu lớn nhất của Bernadette Massih là gì?",
+        "a": "Cô được vinh danh vô địch chuyên nghiệp tại Giải vô địch Úc 2025 và vô địch đôi nữ Open tại Giải vô địch Úc 2026 cùng Talia Saunders."
+      },
+      {
+        "q": "Bernadette Massih thi đấu cho đội MLP Australia nào?",
+        "a": "Cô thi đấu cho Pacific Flame, cùng đội vô địch sự kiện 3 tại Gold Coast và vào chung kết toàn mùa 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "massih",
+  "newsTitleToken": "Massih"
+};
+
+export const MIKE_RADERMACHER: PlayerProfile = {
+  "slug": "mike-radermacher",
+  "name": "Mike Radermacher",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 107,
+  "wprPoints": "477.9",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Mike Radermacher is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's doubles rankings (cutoff 6.135) and the Open men's singles rankings (cutoff 5.953).",
+      "vi": "Mike Radermacher không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Anh vắng mặt ở cả bảng đôi nam Open (ngưỡng cuối bảng 6,135) và bảng đơn nam Open (ngưỡng cuối bảng 5,953)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$531",
+        "vi": "531 USD"
+      },
+      "sub": {
+        "en": "All earned in 2026, PPA Tour",
+        "vi": "Toàn bộ kiếm được năm 2026, PPA Tour"
+      }
+    },
+    {
+      "label": {
+        "en": "Events played",
+        "vi": "Số giải đã đấu"
+      },
+      "value": {
+        "en": "33",
+        "vi": "33"
+      },
+      "sub": {
+        "en": "Men's doubles 20, mixed doubles 12, men's singles 1",
+        "vi": "Đôi nam 20, đôi nam nữ 12, đơn nam 1"
+      }
+    },
+    {
+      "label": {
+        "en": "Best result",
+        "vi": "Kết quả tốt nhất"
+      },
+      "value": {
+        "en": "Challenger Showdown men's doubles semifinal",
+        "vi": "Bán kết đôi nam PPA Challenger Showdown"
+      },
+      "sub": {
+        "en": "November 2026, with Matt Burkhardt",
+        "vi": "Tháng 11 năm 2026, cùng Matt Burkhardt"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Eagan, Minnesota",
+    "vi": "Eagan, Minnesota"
+  },
+  "meta": {
+    "en": {
+      "title": "Mike Radermacher - Profile, Ranking and Titles",
+      "description": "Mike Radermacher profile: WPR world No. 107 with 477.9 points, American left-handed pro from Eagan, Minnesota on the PPA Tour, latest results, news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Mike Radermacher - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Mike Radermacher: số 107 thế giới WPR với 477,9 điểm, tay vợt người Mỹ thuận tay trái đến từ Eagan, Minnesota, thi đấu trên PPA Tour, kết quả mới nhất, tin tức và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mike Radermacher is an American professional pickleball player from Eagan, Minnesota. As of December 4, 2026, he is ranked No. 107 in the men's World Pickleball Rankings with 477.9 points, and he plays left-handed on the PPA Tour, mainly in men's doubles with Matt Burkhardt.",
+      "Radermacher came up through amateur events in Arizona, playing 4.5-level draws at the PPA Tour Phoenix event in February 2024 and the Tucson Open in February 2025, and he plays local pro events in his home state, including the CT Pickleball Minnesota Summer Kickoff at Chip's Pickleball Club in Eagan. His career prize money is $531, all earned on the PPA Tour in 2026, and he is unsigned to a UPA contract.",
+      "His best result so far is the men's doubles semifinal at the PPA Challenger Showdown in November 2026, where he and Burkhardt lost 10-12, 11-8, 8-11 to the eventual champions Riley Inn and Alex Emery. He has also beaten seeded opposition on the main tour, with Burkhardt upsetting 14th seeds Pablo Tellez and Max Freeman 11-9, 3-11, 11-3 at the Veolia Pickleball National Championships in Cary in September 2026, and the pair qualified for the main draw at the Proton Daytona Beach Open in November 2026."
+    ],
+    "vi": [
+      "Mike Radermacher là vận động viên pickleball chuyên nghiệp người Mỹ đến từ Eagan, Minnesota. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 107 trên bảng xếp hạng WPR nam với 477,9 điểm, thi đấu thuận tay trái trên PPA Tour, chủ yếu ở nội dung đôi nam cùng Matt Burkhardt.",
+      "Radermacher trưởng thành từ các giải phong trào ở Arizona, thi đấu ở hạng 4.5 tại giải PPA Tour Phoenix tháng 2 năm 2024 và Tucson Open tháng 2 năm 2025, đồng thời thi đấu các giải chuyên nghiệp địa phương ở bang nhà, trong đó có CT Pickleball Minnesota Summer Kickoff tại Chip's Pickleball Club ở Eagan. Tổng tiền thưởng sự nghiệp của anh là 531 USD, toàn bộ kiếm được trên PPA Tour năm 2026, và anh chưa ký hợp đồng UPA.",
+      "Kết quả tốt nhất của anh cho đến nay là bán kết đôi nam tại PPA Challenger Showdown tháng 11 năm 2026, nơi anh và Burkhardt thua 10-12, 11-8, 8-11 trước cặp vô địch sau đó là Riley Inn và Alex Emery. Anh cũng từng thắng các hạt giống trên tour chính, khi cùng Burkhardt đánh bại hạt giống số 14 Pablo Tellez và Max Freeman với tỷ số 11-9, 3-11, 11-3 tại Giải vô địch quốc gia Veolia Pickleball ở Cary tháng 9 năm 2026, và cặp đôi này đã vượt qua vòng loại vào vòng chính tại Proton Daytona Beach Open tháng 11 năm 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Mike Radermacher?",
+        "a": "Mike Radermacher is an American professional pickleball player from Eagan, Minnesota, who plays left-handed on the PPA Tour, mainly in men's doubles with Matt Burkhardt."
+      },
+      {
+        "q": "What is Mike Radermacher's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 107 in the men's WPR with 477.9 points."
+      },
+      {
+        "q": "What is Mike Radermacher's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "What is Mike Radermacher's best result?",
+        "a": "He reached the men's doubles semifinal at the PPA Challenger Showdown in November 2026 with Matt Burkhardt, losing 10-12, 11-8, 8-11 to eventual champions Riley Inn and Alex Emery."
+      },
+      {
+        "q": "How much prize money has Mike Radermacher earned?",
+        "a": "His career prize money is $531, all earned on the PPA Tour in 2026, and he is unsigned to a UPA contract."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mike Radermacher là ai?",
+        "a": "Mike Radermacher là vận động viên pickleball chuyên nghiệp người Mỹ đến từ Eagan, Minnesota, thi đấu thuận tay trái trên PPA Tour, chủ yếu ở nội dung đôi nam cùng Matt Burkhardt."
+      },
+      {
+        "q": "Mike Radermacher xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 107 trên bảng WPR nam với 477,9 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Mike Radermacher là bao nhiêu?",
+        "a": "Anh không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Kết quả tốt nhất của Mike Radermacher là gì?",
+        "a": "Anh lọt vào bán kết đôi nam tại PPA Challenger Showdown tháng 11 năm 2026 cùng Matt Burkhardt, thua 10-12, 11-8, 8-11 trước cặp vô địch sau đó là Riley Inn và Alex Emery."
+      },
+      {
+        "q": "Mike Radermacher đã kiếm được bao nhiêu tiền thưởng?",
+        "a": "Tổng tiền thưởng sự nghiệp của anh là 531 USD, toàn bộ kiếm được trên PPA Tour năm 2026, và anh chưa ký hợp đồng UPA."
+      }
+    ]
+  },
+  "newsSlugToken": "radermacher",
+  "newsTitleToken": "Radermacher"
+};
+
+export const ANNE_SOPHIE_COURTEAU: PlayerProfile = {
+  "slug": "anne-sophie-courteau",
+  "name": "Anne-Sophie Courteau",
+  "hasVi": true,
+  "country": {
+    "en": "Canada",
+    "vi": "Canada"
+  },
+  "countryCode": "ca",
+  "tourLabel": "PPA Tour",
+  "wprRank": 107,
+  "wprPoints": "500.4",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Anne-Sophie Courteau is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's doubles rankings (cutoff 5.771) and the Open women's singles rankings (cutoff 5.352).",
+      "vi": "Anne-Sophie Courteau không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Cô vắng mặt ở cả bảng đôi nữ Open (ngưỡng cuối bảng 5,771) và bảng đơn nữ Open (ngưỡng cuối bảng 5,352)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "CNPL 2026 season",
+        "vi": "Mùa giải CNPL 2026"
+      },
+      "value": {
+        "en": "27-7 in matches",
+        "vi": "27-7 ở các trận đấu"
+      },
+      "sub": {
+        "en": "79.4% match win rate, London Smash",
+        "vi": "Tỷ lệ thắng 79,4%, London Smash"
+      }
+    },
+    {
+      "label": {
+        "en": "CNPL career game wins",
+        "vi": "Số game thắng sự nghiệp tại CNPL"
+      },
+      "value": {
+        "en": "107 in 169 games",
+        "vi": "107 trong 169 game"
+      },
+      "sub": {
+        "en": "First player in CNPL history to 100 game wins",
+        "vi": "Người đầu tiên trong lịch sử CNPL đạt 100 game thắng"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour titles",
+        "vi": "Danh hiệu PPA Tour"
+      },
+      "value": {
+        "en": "1",
+        "vi": "1"
+      },
+      "sub": {
+        "en": "Mixed doubles, 2026 Challenger Showdown",
+        "vi": "Đôi nam nữ, Challenger Showdown 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Saint-Jean-sur-Richelieu, Quebec",
+    "vi": "Saint-Jean-sur-Richelieu, Quebec"
+  },
+  "heroImage": "/images/players/anne-sophie-courteau-hero.webp",
+  "heroImage768": "/images/players/anne-sophie-courteau-hero-768.webp",
+  "heroAlt": {
+    "en": "Anne-Sophie Courteau poses alone, smiling, wearing a white jacket and holding a paddle against a light background.",
+    "vi": "Anne-Sophie Courteau tạo dáng một mình, mỉm cười, mặc áo khoác trắng và cầm vợt, trên nền sáng."
+  },
+  "meta": {
+    "en": {
+      "title": "Anne-Sophie Courteau - Profile, Ranking and Titles",
+      "description": "Anne-Sophie Courteau profile: WPR world No. 107 with 500.4 points, Canadian pro from Quebec, 2026 PPA Challenger Showdown mixed doubles champion and CNPL champion with London Smash, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Anne-Sophie Courteau - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Anne-Sophie Courteau: số 107 thế giới WPR với 500,4 điểm, tay vợt người Canada đến từ Quebec, vô địch đôi nam nữ PPA Challenger Showdown 2026 và vô địch CNPL cùng London Smash, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Anne-Sophie Courteau is a Canadian professional pickleball player from Quebec, based in Saint-Jean-sur-Richelieu. As of December 4, 2026, she is ranked No. 107 in the women's World Pickleball Rankings with 500.4 points, and she plays right-handed on the PPA Tour and in the Canadian National Pickleball League with the London Smash.",
+      "Before turning to pickleball, Courteau played tennis, earning a professional ranking and competing in tournaments in the United States before a persistent wrist injury slowed that career. She discovered pickleball while playing tennis with fellow Quebecer Catherine Parenteau and entered her first tournament within weeks of taking up the sport. In Brossard, on Montreal's South Shore, she heads a new pickleball facility, L'Esprit sportif, which she also envisions as a high-performance development hub, working with Tennis Canada to help train new pickleball coaches.",
+      "Her highlights include the mixed doubles title at the PPA Challenger Showdown in November 2026 with Juan Varon, beating Madalina Grigoriu and Garrison Eaby 11-6, 10-12, 11-7 in the final to earn a 2027 PPA Tour contract offer, and the 2026 CNPL championship with the London Smash, where she went 27-7 in matches and became the first player in league history to reach 100 career game wins. She also won women's doubles silver at the PPA Tour Canada Toronto 125 in 2026 with Alex Walker."
+    ],
+    "vi": [
+      "Anne-Sophie Courteau là vận động viên pickleball chuyên nghiệp người Canada đến từ Quebec, sống tại Saint-Jean-sur-Richelieu. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 107 trên bảng xếp hạng WPR nữ với 500,4 điểm, thi đấu thuận tay phải trên PPA Tour và tại Giải pickleball quốc gia Canada (CNPL) trong màu áo London Smash.",
+      "Trước khi chuyển sang pickleball, Courteau từng chơi quần vợt, giành được thứ hạng chuyên nghiệp và thi đấu tại các giải ở Hoa Kỳ trước khi chấn thương cổ tay kéo dài làm chậm sự nghiệp đó. Cô biết đến pickleball khi đang chơi quần vợt cùng đồng hương Quebec Catherine Parenteau và tham dự giải đấu đầu tiên chỉ vài tuần sau khi bắt đầu chơi môn này. Tại Brossard, ở bờ nam Montreal, cô điều hành một cơ sở pickleball mới mang tên L'Esprit sportif, nơi cô cũng muốn phát triển thành trung tâm đào tạo hiệu suất cao, phối hợp với Tennis Canada để đào tạo huấn luyện viên pickleball mới.",
+      "Dấu ấn của cô gồm danh hiệu đôi nam nữ tại PPA Challenger Showdown tháng 11 năm 2026 cùng Juan Varon, đánh bại Madalina Grigoriu và Garrison Eaby với tỷ số 11-6, 10-12, 11-7 trong trận chung kết để giành suất hợp đồng PPA Tour 2027, và chức vô địch CNPL 2026 cùng London Smash, nơi cô đạt 27-7 ở các trận đấu và trở thành người đầu tiên trong lịch sử giải đạt 100 game thắng sự nghiệp. Cô cũng giành huy chương bạc đôi nữ tại PPA Tour Canada Toronto 125 năm 2026 cùng Alex Walker."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "CNPL champion with the London Smash",
+        "vi": "Vô địch CNPL cùng London Smash"
+      },
+      "detail": {
+        "en": "Won the 2026 CNPL championship with the London Smash at the playoffs in Waterloo, September 25-27, 2026, beating Toronto United 2-1 in the final. Courteau and Ryan Torresin clinched the title 21-14 in mixed doubles 2 of the deciding match.",
+        "vi": "Vô địch CNPL 2026 cùng London Smash tại vòng playoff ở Waterloo, ngày 25-27 tháng 9 năm 2026, đánh bại Toronto United 2-1 trong trận chung kết. Courteau và Ryan Torresin ấn định chức vô địch với chiến thắng 21-14 ở trận đôi nam nữ 2 của trận đấu quyết định."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "First player in CNPL history to 100 career game wins",
+        "vi": "Người đầu tiên trong lịch sử CNPL đạt 100 game thắng sự nghiệp"
+      },
+      "detail": {
+        "en": "Reached 100 career CNPL game wins at the 2026 Season Finale in Burnaby, August 29-30, 2026, beating Christina Chin and Ariana Rodriguez 21-14 in game 3. She finished the season with 107 career game wins in 169 games.",
+        "vi": "Đạt 100 game thắng sự nghiệp tại CNPL ở vòng chung kết mùa giải 2026 tại Burnaby, ngày 29-30 tháng 8 năm 2026, đánh bại Christina Chin và Ariana Rodriguez 21-14 ở game 3. Cô kết thúc mùa giải với 107 game thắng sự nghiệp trong 169 game."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Canada Toronto 125 women's doubles silver",
+        "vi": "Á quân đôi nữ PPA Tour Canada Toronto 125"
+      },
+      "detail": {
+        "en": "Won silver with Alex Walker, losing the final to Mari Humberg and 14-year-old Kelly Goodnow. The Toronto 125 was the third event of the 2026 PPA Tour Canada circuit.",
+        "vi": "Giành huy chương bạc cùng Alex Walker, thua trận chung kết trước Mari Humberg và Kelly Goodnow 14 tuổi. Toronto 125 là giải thứ ba trong hệ thống PPA Tour Canada 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown mixed doubles champion",
+        "vi": "Vô địch đôi nam nữ PPA Challenger Showdown"
+      },
+      "detail": {
+        "en": "Won the mixed doubles title with Juan Varon on November 7, 2026, beating Madalina Grigoriu and Garrison Eaby 11-6, 10-12, 11-7 in the final at Brookhaven Country Club in Farmers Branch, Texas, earning a 2027 PPA Tour contract offer.",
+        "vi": "Vô địch đôi nam nữ cùng Juan Varon ngày 7 tháng 11 năm 2026, đánh bại Madalina Grigoriu và Garrison Eaby với tỷ số 11-6, 10-12, 11-7 trong trận chung kết tại Brookhaven Country Club ở Farmers Branch, Texas, giành suất hợp đồng PPA Tour 2027."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Anne-Sophie Courteau?",
+        "a": "Anne-Sophie Courteau is a Canadian professional pickleball player from Quebec who plays on the PPA Tour and in the CNPL with the London Smash."
+      },
+      {
+        "q": "What is Anne-Sophie Courteau's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 107 in the women's WPR with 500.4 points."
+      },
+      {
+        "q": "What is Anne-Sophie Courteau's DUPR rating?",
+        "a": "She is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "What is Anne-Sophie Courteau's biggest title?",
+        "a": "She won the mixed doubles title at the PPA Challenger Showdown in November 2026 with Juan Varon, earning a 2027 PPA Tour contract offer, and the 2026 CNPL championship with the London Smash."
+      },
+      {
+        "q": "Which CNPL team does Anne-Sophie Courteau play for?",
+        "a": "She plays for the London Smash, joining as the league's first-ever free agent signing on November 8, 2025, after two championship seasons with the Montreal Lions."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Anne-Sophie Courteau là ai?",
+        "a": "Anne-Sophie Courteau là vận động viên pickleball chuyên nghiệp người Canada đến từ Quebec, thi đấu trên PPA Tour và tại CNPL trong màu áo London Smash."
+      },
+      {
+        "q": "Anne-Sophie Courteau xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 107 trên bảng WPR nữ với 500,4 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Anne-Sophie Courteau là bao nhiêu?",
+        "a": "Cô không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Danh hiệu lớn nhất của Anne-Sophie Courteau là gì?",
+        "a": "Cô vô địch đôi nam nữ tại PPA Challenger Showdown tháng 11 năm 2026 cùng Juan Varon, giành suất hợp đồng PPA Tour 2027, và vô địch CNPL 2026 cùng London Smash."
+      },
+      {
+        "q": "Anne-Sophie Courteau thi đấu cho đội CNPL nào?",
+        "a": "Cô thi đấu cho London Smash, gia nhập với tư cách cầu thủ tự do đầu tiên trong lịch sử giải ngày 8 tháng 11 năm 2025, sau hai mùa vô địch cùng Montreal Lions."
+      }
+    ]
+  },
+  "newsSlugToken": "courteau",
+  "newsTitleToken": "Courteau"
+};
+
+export const PESA_TEONI: PlayerProfile = {
+  "slug": "pesa-teoni",
+  "name": "Pesa Teoni",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 108,
+  "wprPoints": "472.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Pesa Teoni is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's doubles rankings (cutoff 6.135) and the Open men's singles rankings (cutoff 5.953).",
+      "vi": "Pesa Teoni không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Anh vắng mặt ở cả bảng đôi nam Open (ngưỡng cuối bảng 6,135) và bảng đơn nam Open (ngưỡng cuối bảng 5,953)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "First career gold",
+        "vi": "Huy chương vàng đầu tiên trong sự nghiệp"
+      },
+      "value": {
+        "en": "APP Mesa Open 2023 men's doubles",
+        "vi": "Đôi nam APP Mesa Open 2023"
+      },
+      "sub": {
+        "en": "With Andrei Daescu, March 29-April 2, 2023",
+        "vi": "Cùng Andrei Daescu, ngày 29 tháng 3-2 tháng 4 năm 2023"
+      }
+    },
+    {
+      "label": {
+        "en": "Paddle",
+        "vi": "Vợt thi đấu"
+      },
+      "value": {
+        "en": "11SIX24 Vapor Power 2",
+        "vi": "11SIX24 Vapor Power 2"
+      },
+      "sub": {
+        "en": "Per PPA Tour player profile FAQ",
+        "vi": "Theo mục hỏi đáp trên hồ sơ PPA Tour"
+      }
+    }
+  ],
+  "heightCm": 178,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Phoenix, Arizona",
+    "vi": "Phoenix, Arizona"
+  },
+  "heroImage": "/images/players/pesa-teoni-hero.webp",
+  "heroImage768": "/images/players/pesa-teoni-hero-768.webp",
+  "heroAlt": {
+    "en": "Pesa Teoni poses alone, wearing a white Wilson shirt against a black background.",
+    "vi": "Pesa Teoni tạo dáng một mình, mặc áo trắng Wilson, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Pesa Teoni - Profile, Ranking and Titles",
+      "description": "Pesa Teoni profile: WPR world No. 108 with 472.6 points, American PPA Tour pro born in American Samoa, based in Phoenix, Arizona, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Pesa Teoni - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Pesa Teoni: số 108 thế giới WPR với 472,6 điểm, tay vợt người Mỹ sinh tại Samoa thuộc Mỹ thi đấu PPA Tour, sống tại Phoenix, Arizona, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Pesa Teoni is an American professional pickleball player based in Phoenix, Arizona. As of December 4, 2026, he is ranked No. 108 in the men's World Pickleball Rankings with 472.6 points, and he competes on the PPA Tour in men's singles, men's doubles and mixed doubles.",
+      "Teoni was born in American Samoa and moved to St. George, Utah, at the age of 15, arriving without speaking English. He grew up playing competitive soccer, volleyball and rugby, with no racket-sport background, and discovered pickleball in 2016 while living with an aunt in St. George after an uncle introduced him to the sport. He worked his way up from 3.0 to 5.0 level tournaments and began playing pro events once COVID restrictions eased.",
+      "His career highlight is men's doubles gold at the APP Mesa Open in March 2023 with Andrei Daescu, his first career gold, and the PPA Tour credits him with three gold medals alongside Daescu. He also placed fourth in men's doubles at the Red Rock Open with Daniel de Rosa. Teoni is 5 ft 10 in tall, plays right-handed and uses the 11SIX24 Vapor Power 2 paddle. In 2026 he competed in the PPA Challenger events in Seattle and Tucson and at the Sacramento and Daytona Beach Opens."
+    ],
+    "vi": [
+      "Pesa Teoni là vận động viên pickleball chuyên nghiệp người Mỹ, sống tại Phoenix, Arizona. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 108 trên bảng xếp hạng WPR nam với 472,6 điểm, thi đấu trên PPA Tour ở nội dung đơn nam, đôi nam và đôi nam nữ.",
+      "Teoni sinh ra tại Samoa thuộc Mỹ và chuyển đến St. George, Utah, lúc 15 tuổi, khi mới đến anh chưa biết tiếng Anh. Anh lớn lên chơi bóng đá, bóng chuyền và bóng bầu dục ở trình độ thi đấu, chưa từng chơi môn vợt nào, và biết đến pickleball năm 2016 khi đang sống cùng dì tại St. George sau khi được một người chú giới thiệu môn này. Anh đi lên từ các giải trình độ 3.0 đến 5.0 rồi bắt đầu thi đấu chuyên nghiệp khi các hạn chế COVID được dỡ bỏ.",
+      "Dấu ấn lớn nhất trong sự nghiệp của anh là chức vô địch đôi nam tại APP Mesa Open tháng 3 năm 2023 cùng Andrei Daescu, huy chương vàng đầu tiên trong sự nghiệp, và trang PPA Tour ghi nhận anh giành ba huy chương vàng cùng Daescu. Anh cũng xếp thứ tư nội dung đôi nam tại Red Rock Open cùng Daniel de Rosa. Teoni cao 1,78 m, thuận tay phải và dùng vợt 11SIX24 Vapor Power 2. Trong năm 2026, anh thi đấu các giải PPA Challenger tại Seattle và Tucson cùng các giải Sacramento Open và Daytona Beach Open."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2021,
+      "title": {
+        "en": "Red Rock Open men's doubles fourth place",
+        "vi": "Hạng tư đôi nam Red Rock Open"
+      },
+      "detail": {
+        "en": "Placed fourth in men's doubles with Daniel de Rosa at the Red Rock Open. The PPA Tour bio records a fourth place one year and a fifth place the next with De Rosa.",
+        "vi": "Xếp thứ tư nội dung đôi nam cùng Daniel de Rosa tại Red Rock Open. Tiểu sử trên trang PPA Tour ghi nhận một lần hạng tư và một lần hạng năm trong hai năm liên tiếp cùng De Rosa."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "APP Mesa Open men's doubles champion",
+        "vi": "Vô địch đôi nam APP Mesa Open"
+      },
+      "detail": {
+        "en": "Won men's doubles gold with Andrei Daescu on March 29-April 2, 2023, in Mesa, Arizona. DinkBank calls it Teoni's first career gold.",
+        "vi": "Vô địch đôi nam cùng Andrei Daescu ngày 29 tháng 3-2 tháng 4 năm 2023 tại Mesa, Arizona. DinkBank gọi đây là huy chương vàng đầu tiên trong sự nghiệp của Teoni."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Pesa Teoni?",
+        "a": "Pesa Teoni is an American professional pickleball player based in Phoenix, Arizona, who competes on the PPA Tour in men's singles, men's doubles and mixed doubles."
+      },
+      {
+        "q": "What is Pesa Teoni's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 108 in the men's WPR with 472.6 points."
+      },
+      {
+        "q": "Where is Pesa Teoni from?",
+        "a": "He was born in American Samoa and moved to St. George, Utah, at the age of 15. He discovered pickleball in 2016."
+      },
+      {
+        "q": "What is Pesa Teoni's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "What is Pesa Teoni's biggest title?",
+        "a": "He won men's doubles gold at the APP Mesa Open in March 2023 with Andrei Daescu, his first career gold."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Pesa Teoni là ai?",
+        "a": "Pesa Teoni là vận động viên pickleball chuyên nghiệp người Mỹ, sống tại Phoenix, Arizona, thi đấu trên PPA Tour ở nội dung đơn nam, đôi nam và đôi nam nữ."
+      },
+      {
+        "q": "Pesa Teoni xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 108 trên bảng WPR nam với 472,6 điểm."
+      },
+      {
+        "q": "Pesa Teoni quê ở đâu?",
+        "a": "Anh sinh ra tại Samoa thuộc Mỹ và chuyển đến St. George, Utah, lúc 15 tuổi. Anh biết đến pickleball năm 2016."
+      },
+      {
+        "q": "Điểm DUPR của Pesa Teoni là bao nhiêu?",
+        "a": "Anh không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Danh hiệu lớn nhất của Pesa Teoni là gì?",
+        "a": "Anh vô địch đôi nam tại APP Mesa Open tháng 3 năm 2023 cùng Andrei Daescu, huy chương vàng đầu tiên trong sự nghiệp."
+      }
+    ]
+  },
+  "newsSlugToken": "teoni",
+  "newsTitleToken": "Teoni"
+};
+
+export const ANNI_XIE: PlayerProfile = {
+  "slug": "anni-xie",
+  "name": "Anni Xie",
+  "hasVi": true,
+  "country": {
+    "en": "China",
+    "vi": "Trung Quốc"
+  },
+  "countryCode": "cn",
+  "tourLabel": "PPA Tour Asia",
+  "wprRank": 108,
+  "wprPoints": "498",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Anni Xie is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's doubles rankings (cutoff 5.771) and the Open women's singles rankings (cutoff 5.352).",
+      "vi": "Anni Xie không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Cô vắng mặt ở cả bảng đôi nữ Open (ngưỡng cuối bảng 5,771) và bảng đơn nữ Open (ngưỡng cuối bảng 5,352)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Best singles result",
+        "vi": "Kết quả đơn tốt nhất"
+      },
+      "value": {
+        "en": "Singapore Open 2026 silver",
+        "vi": "Á quân đơn nữ Singapore Open 2026"
+      },
+      "sub": {
+        "en": "Lost the final 11-4, 11-0 to Yufei Long",
+        "vi": "Thua chung kết 11-4, 11-0 trước Yufei Long"
+      }
+    },
+    {
+      "label": {
+        "en": "UPA Asia Trailblazer",
+        "vi": "Trailblazer của UPA Asia"
+      },
+      "value": {
+        "en": "Class of 2026, two-year pro contract",
+        "vi": "Khóa 2026, hợp đồng chuyên nghiệp hai năm"
+      },
+      "sub": {
+        "en": "Announced January 14, 2026",
+        "vi": "Công bố ngày 14 tháng 1 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "MLP Asia team",
+        "vi": "Đội MLP Asia"
+      },
+      "value": {
+        "en": "Dragon Warriors",
+        "vi": "Dragon Warriors"
+      },
+      "sub": {
+        "en": "China team, inaugural 2026 season",
+        "vi": "Đội của Trung Quốc, mùa giải đầu tiên 2026"
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "meta": {
+    "en": {
+      "title": "Anni Xie - Profile, Ranking and Titles",
+      "description": "Anni Xie profile: WPR world No. 108 with 498 points, Chinese PPA Tour Asia pro, Singapore Open 2026 women's singles silver medallist and UPA Asia Trailblazer, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Anni Xie - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Anni Xie: số 108 thế giới WPR với 498 điểm, tay vợt người Trung Quốc thi đấu PPA Tour Asia, á quân đơn nữ Singapore Open 2026 và Trailblazer của UPA Asia, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Anni Xie is a Chinese professional pickleball player competing on PPA Tour Asia. As of December 4, 2026, she is ranked No. 108 in the women's World Pickleball Rankings with 498 points.",
+      "Xie was named one of eight UPA Asia Trailblazers for 2026, earning a two-year UPA Asia Pro Contract announced on January 14, 2026, and she plays for the Dragon Warriors, China's team in the inaugural MLP Asia season. She reached the women's singles semifinals at the Macao Open in May 2026 after upsetting second seed Albie Huang in the quarterfinals, and she reached the quarterfinals at the Shenzhen Open in August 2026.",
+      "Her best result so far is the women's singles silver medal at the Leapmotor Singapore Open in July 2026, a PPA Asia 500 event, where she beat Lingwei Kong in the semifinal and lost the final 11-4, 11-0 to Yufei Long. She also won women's doubles bronze at the PPA Asia 125 Nanjing Challenger in October 2026 with Sophia Tran Phuong Anh. After Singapore she rose 28 places to No. 46 in the women's singles rankings."
+    ],
+    "vi": [
+      "Anni Xie là vận động viên pickleball chuyên nghiệp người Trung Quốc, thi đấu tại PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 108 trên bảng xếp hạng WPR nữ với 498 điểm.",
+      "Xie được chọn là một trong tám Trailblazer của UPA Asia năm 2026, nhận hợp đồng chuyên nghiệp hai năm với UPA Asia được công bố ngày 14 tháng 1 năm 2026, và cô thi đấu cho Dragon Warriors, đội của Trung Quốc tại mùa giải đầu tiên của MLP Asia. Cô vào bán kết đơn nữ tại Macao Open tháng 5 năm 2026 sau khi đánh bại hạt giống số 2 Albie Huang ở tứ kết, và vào tứ kết tại Shenzhen Open tháng 8 năm 2026.",
+      "Kết quả tốt nhất của cô cho đến nay là huy chương bạc đơn nữ tại Leapmotor Singapore Open tháng 7 năm 2026, giải PPA Asia 500, nơi cô thắng Lingwei Kong ở bán kết rồi thua Yufei Long 11-4, 11-0 trong trận chung kết. Cô cũng giành huy chương đồng đôi nữ tại giải PPA Asia 125 Nanjing Challenger tháng 10 năm 2026 cùng Sophia Tran Phuong Anh. Sau Singapore, cô tăng 28 bậc lên hạng 46 đơn nữ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "UPA Asia Trailblazer Class of 2026",
+        "vi": "Trailblazer của UPA Asia khóa 2026"
+      },
+      "detail": {
+        "en": "Named one of eight UPA Asia Trailblazers for 2026, earning a two-year UPA Asia Pro Contract and a six-week training and competition immersion in the United States. Announced January 14, 2026.",
+        "vi": "Được chọn là một trong tám Trailblazer của UPA Asia năm 2026, nhận hợp đồng chuyên nghiệp hai năm với UPA Asia và chương trình tập huấn, thi đấu sáu tuần tại Hoa Kỳ. Công bố ngày 14 tháng 1 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macao Open women's singles fourth place",
+        "vi": "Hạng tư đơn nữ Macao Open"
+      },
+      "detail": {
+        "en": "Lost the semifinal to Ho Tam 11-6, 11-6 and the bronze-medal match to Yufei Long 9-11, 11-7, 11-6 at the PPA Asia 500 Macao Open, May 28-31, 2026. Beat second seed Albie Huang 11-8, 11-7 in the quarterfinals.",
+        "vi": "Thua bán kết trước Ho Tam 11-6, 11-6 và thua trận tranh huy chương đồng trước Yufei Long 9-11, 11-7, 11-6 tại Macao Open, giải PPA Asia 500, ngày 28-31 tháng 5 năm 2026. Thắng hạt giống số 2 Albie Huang 11-8, 11-7 ở tứ kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Singapore Open women's singles silver",
+        "vi": "Á quân đơn nữ Singapore Open"
+      },
+      "detail": {
+        "en": "Silver at the Leapmotor Singapore Open, a PPA Asia 500 event, July 23-26, 2026. Beat Lingwei Kong 3-11, 11-4, 11-4 in the semifinal and lost the final 11-4, 11-0 to Yufei Long.",
+        "vi": "Huy chương bạc tại Leapmotor Singapore Open, giải PPA Asia 500, ngày 23-26 tháng 7 năm 2026. Thắng Lingwei Kong 3-11, 11-4, 11-4 ở bán kết rồi thua chung kết 11-4, 11-0 trước Yufei Long."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Nanjing Challenger women's doubles bronze",
+        "vi": "Huy chương đồng đôi nữ Nanjing Challenger"
+      },
+      "detail": {
+        "en": "Won bronze with Sophia Tran Phuong Anh at the PPA Asia 125 Nanjing Challenger, October 28-31, 2026, in Nanjing, China.",
+        "vi": "Giành huy chương đồng cùng Sophia Tran Phuong Anh tại giải PPA Asia 125 Nanjing Challenger, ngày 28-31 tháng 10 năm 2026, tại Nam Kinh, Trung Quốc."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Asia Dragon Warriors roster",
+        "vi": "Đội hình Dragon Warriors tại MLP Asia"
+      },
+      "detail": {
+        "en": "Selected for the Dragon Warriors, China's team in the inaugural MLP Asia season, which began November 13, 2026. Captained by Lingwei Kong.",
+        "vi": "Được chọn vào Dragon Warriors, đội của Trung Quốc tại mùa giải đầu tiên của MLP Asia, khởi tranh ngày 13 tháng 11 năm 2026. Đội trưởng là Lingwei Kong."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Anni Xie?",
+        "a": "Anni Xie is a Chinese professional pickleball player competing on PPA Tour Asia and a UPA Asia Trailblazer for 2026."
+      },
+      {
+        "q": "What is Anni Xie's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 108 in the women's WPR with 498 points."
+      },
+      {
+        "q": "What is Anni Xie's best result?",
+        "a": "She won the women's singles silver medal at the Leapmotor Singapore Open in July 2026, losing the final 11-4, 11-0 to Yufei Long."
+      },
+      {
+        "q": "What is Anni Xie's DUPR rating?",
+        "a": "She is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "Which MLP Asia team does Anni Xie play for?",
+        "a": "She plays for the Dragon Warriors, China's team in the inaugural MLP Asia season."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Anni Xie là ai?",
+        "a": "Anni Xie là vận động viên pickleball chuyên nghiệp người Trung Quốc, thi đấu tại PPA Tour Asia và là Trailblazer của UPA Asia năm 2026."
+      },
+      {
+        "q": "Anni Xie xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 108 trên bảng WPR nữ với 498 điểm."
+      },
+      {
+        "q": "Kết quả tốt nhất của Anni Xie là gì?",
+        "a": "Cô giành huy chương bạc đơn nữ tại Leapmotor Singapore Open tháng 7 năm 2026, thua chung kết 11-4, 11-0 trước Yufei Long."
+      },
+      {
+        "q": "Điểm DUPR của Anni Xie là bao nhiêu?",
+        "a": "Cô không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Anni Xie thi đấu cho đội MLP Asia nào?",
+        "a": "Cô thi đấu cho Dragon Warriors, đội của Trung Quốc tại mùa giải đầu tiên của MLP Asia."
+      }
+    ]
+  },
+  "newsSlugToken": "xie",
+  "newsTitleToken": "Xie"
+};
+
+export const ROSS_WHITTAKER: PlayerProfile = {
+  "slug": "ross-whittaker",
+  "name": "Ross Whittaker",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 109,
+  "wprPoints": "469.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Ross Whittaker is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's doubles rankings (cutoff 6.135) and the Open men's singles rankings (cutoff 5.953).",
+      "vi": "Ross Whittaker không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Anh vắng mặt ở cả bảng đôi nam Open (ngưỡng cuối bảng 6,135) và bảng đơn nam Open (ngưỡng cuối bảng 5,953)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP team",
+        "vi": "Đội MLP"
+      },
+      "value": {
+        "en": "Columbus Sliders",
+        "vi": "Columbus Sliders"
+      },
+      "sub": {
+        "en": "2025 DoorDash MLP Finals champions",
+        "vi": "Vô địch chung kết MLP DoorDash 2025"
+      }
+    },
+    {
+      "label": {
+        "en": "Best singles win",
+        "vi": "Chiến thắng đơn ấn tượng nhất"
+      },
+      "value": {
+        "en": "Over JW Johnson",
+        "vi": "Thắng JW Johnson"
+      },
+      "sub": {
+        "en": "Men's singles, 2024, reached Round of 16",
+        "vi": "Đơn nam, năm 2024, vào vòng 16"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Columbus, Ohio",
+    "vi": "Columbus, Ohio"
+  },
+  "heroImage": "/images/players/ross-whittaker-hero.webp",
+  "heroImage768": "/images/players/ross-whittaker-hero-768.webp",
+  "heroAlt": {
+    "en": "Ross Whittaker poses alone, wearing a black cap and a black shirt against a black background.",
+    "vi": "Ross Whittaker tạo dáng một mình, đội mũ lưỡi trai đen và mặc áo đen, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Ross Whittaker - Profile, Ranking and Titles",
+      "description": "Ross Whittaker profile: WPR world No. 109 with 469.6 points, American PPA Tour pro based in Columbus, Ohio, and 2025 MLP Finals champion with the Columbus Sliders, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ross Whittaker - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ross Whittaker: số 109 thế giới WPR với 469,6 điểm, tay vợt người Mỹ thi đấu PPA Tour, sống tại Columbus, Ohio, vô địch chung kết MLP 2025 cùng Columbus Sliders, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ross Whittaker is an American professional pickleball player based in Columbus, Ohio. As of December 4, 2026, he is ranked No. 109 in the men's World Pickleball Rankings with 469.6 points, and he plays on the PPA Tour and in Major League Pickleball with the Columbus Sliders.",
+      "Whittaker played tennis at Walsh University before switching to pickleball, and he turned professional in 2023. A right-handed player, he built his reputation in men's singles, where his best wins in 2024 included victories over Julian Arnold, Roscoe Bellamy and JW Johnson.",
+      "His highlights include winning the 2025 DoorDash MLP Finals with the Columbus Sliders, who beat the New Jersey 5s in New York City in August 2025, a men's doubles fourth-place finish at the Macon PPA Challenger in 2026 with Wade Heerboth, and a mixed doubles semi-final at the Charlotte PPA Challenger in September 2026 with Andrea Koop. He has not yet won a PPA Tour title."
+    ],
+    "vi": [
+      "Ross Whittaker là vận động viên pickleball chuyên nghiệp người Mỹ, sống tại Columbus, Ohio. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 109 trên bảng xếp hạng WPR nam với 469,6 điểm, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Columbus Sliders.",
+      "Whittaker từng chơi quần vợt tại Đại học Walsh trước khi chuyển sang pickleball, và anh chuyển sang thi đấu chuyên nghiệp năm 2023. Là tay vợt thuận tay phải, anh gây dựng tên tuổi ở nội dung đơn nam, nơi những chiến thắng ấn tượng nhất năm 2024 của anh gồm các trận thắng Julian Arnold, Roscoe Bellamy và JW Johnson.",
+      "Dấu ấn của anh gồm chức vô địch chung kết MLP DoorDash 2025 cùng Columbus Sliders, đội đã đánh bại New Jersey 5s tại New York City vào tháng 8 năm 2025, vị trí thứ tư đôi nam tại Macon PPA Challenger năm 2026 cùng Wade Heerboth, và trận bán kết đôi nam nữ tại Charlotte PPA Challenger tháng 9 năm 2026 cùng Andrea Koop. Anh chưa từng vô địch một giải PPA Tour."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "Beat JW Johnson to reach a PPA men's singles Round of 16",
+        "vi": "Thắng JW Johnson để vào vòng 16 đơn nam PPA"
+      },
+      "detail": {
+        "en": "Beat JW Johnson in three games in 2024 to reach the Round of 16, after earlier wins that year over Julian Arnold in North Carolina and Roscoe Bellamy in Atlanta. The event name is not stated in the source.",
+        "vi": "Thắng JW Johnson sau ba ván năm 2024 để vào vòng 16, sau các chiến thắng trước đó trong năm trước Julian Arnold ở North Carolina và Roscoe Bellamy ở Atlanta. Tên giải đấu không được nêu trong nguồn."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Daytona Beach Open men's singles Round of 32 as ninth seed",
+        "vi": "Vào vòng 32 đơn nam Daytona Beach Open với vị trí hạt giống số 9"
+      },
+      "detail": {
+        "en": "Seeded ninth, lost to Zane Ford 11-3, 11-3 in the Round of 32 at the Daytona Beach Open in 2024.",
+        "vi": "Là hạt giống số 9, thua Zane Ford 11-3, 11-3 ở vòng 32 tại Daytona Beach Open năm 2024."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "DoorDash MLP Finals champion with the Columbus Sliders",
+        "vi": "Vô địch chung kết MLP DoorDash cùng Columbus Sliders"
+      },
+      "detail": {
+        "en": "Won the 2025 DoorDash MLP Finals with the Columbus Sliders, beating the New Jersey 5s in New York City in August 2025.",
+        "vi": "Vô địch chung kết MLP DoorDash 2025 cùng Columbus Sliders, đánh bại New Jersey 5s tại New York City vào tháng 8 năm 2025."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macon PPA Challenger men's doubles fourth place",
+        "vi": "Hạng tư đôi nam Macon PPA Challenger"
+      },
+      "detail": {
+        "en": "Placed fourth in men's doubles with Wade Heerboth at the Macon PPA Challenger in 2026.",
+        "vi": "Xếp thứ tư nội dung đôi nam cùng Wade Heerboth tại Macon PPA Challenger năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Charlotte PPA Challenger mixed doubles semi-final",
+        "vi": "Bán kết đôi nam nữ Charlotte PPA Challenger"
+      },
+      "detail": {
+        "en": "Reached the mixed doubles semi-finals with Andrea Koop at the Charlotte PPA Challenger, September 25-27, 2026, losing 11-5, 11-5 to Jarryd Woog and Lauren Cole.",
+        "vi": "Vào bán kết đôi nam nữ cùng Andrea Koop tại Charlotte PPA Challenger, ngày 25-27 tháng 9 năm 2026, thua 11-5, 11-5 trước Jarryd Woog và Lauren Cole."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ross Whittaker?",
+        "a": "Ross Whittaker is an American professional pickleball player based in Columbus, Ohio, on the PPA Tour and with the Columbus Sliders in Major League Pickleball."
+      },
+      {
+        "q": "What is Ross Whittaker's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 109 in the men's WPR with 469.6 points."
+      },
+      {
+        "q": "When did Ross Whittaker turn professional?",
+        "a": "He turned professional in 2023 after playing tennis at Walsh University."
+      },
+      {
+        "q": "What is Ross Whittaker's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "Which Major League Pickleball team does Ross Whittaker play for?",
+        "a": "He plays for the Columbus Sliders, who won the 2025 DoorDash MLP Finals."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ross Whittaker là ai?",
+        "a": "Ross Whittaker là vận động viên pickleball chuyên nghiệp người Mỹ, sống tại Columbus, Ohio, thi đấu trên PPA Tour và trong màu áo Columbus Sliders tại Major League Pickleball."
+      },
+      {
+        "q": "Ross Whittaker xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 109 trên bảng WPR nam với 469,6 điểm."
+      },
+      {
+        "q": "Ross Whittaker chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp năm 2023 sau khi chơi quần vợt tại Đại học Walsh."
+      },
+      {
+        "q": "Điểm DUPR của Ross Whittaker là bao nhiêu?",
+        "a": "Anh không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Ross Whittaker thi đấu cho đội Major League Pickleball nào?",
+        "a": "Anh thi đấu cho Columbus Sliders, đội đã vô địch chung kết MLP DoorDash 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "whittaker",
+  "newsTitleToken": "Whittaker"
+};
+
+export const AUDREY_ADELE_BROWN: PlayerProfile = {
+  "slug": "audrey-adele-brown",
+  "name": "Audrey Adele Brown",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 109,
+  "wprPoints": "496",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Audrey Adele Brown is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's doubles rankings (cutoff 5.771) and the Open women's singles rankings (cutoff 5.352).",
+      "vi": "Audrey Adele Brown không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Cô vắng mặt ở cả bảng đôi nữ Open (ngưỡng cuối bảng 5,771) và bảng đơn nữ Open (ngưỡng cuối bảng 5,352)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Best result",
+        "vi": "Thành tích tốt nhất"
+      },
+      "value": {
+        "en": "Fairfield PPA Challenger silver",
+        "vi": "Huy chương bạc Fairfield PPA Challenger"
+      },
+      "sub": {
+        "en": "Women's doubles, August 2025, with Jalina Ingram",
+        "vi": "Đôi nữ, tháng 8 năm 2025, cùng Jalina Ingram"
+      }
+    },
+    {
+      "label": {
+        "en": "College tennis",
+        "vi": "Quần vợt đại học"
+      },
+      "value": {
+        "en": "Liberty University",
+        "vi": "Đại học Liberty"
+      },
+      "sub": {
+        "en": "Tennis, 2015-2018",
+        "vi": "Quần vợt, 2015-2018"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Scottsdale, Arizona",
+    "vi": "Scottsdale, Arizona"
+  },
+  "heroImage": "/images/players/audrey-adele-brown-hero.webp",
+  "heroImage768": "/images/players/audrey-adele-brown-hero-768.webp",
+  "heroAlt": {
+    "en": "Audrey Adele Brown poses alone, smiling, wearing a grey Wilson tank top against a black background.",
+    "vi": "Audrey Adele Brown tạo dáng một mình, mỉm cười, mặc áo ba lỗ xám Wilson, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Audrey Adele Brown - Profile, Ranking and Titles",
+      "description": "Audrey Adele Brown profile: WPR world No. 109 with 496 points, American PPA Tour pro from Tampa Bay, Florida, based in Scottsdale, Arizona, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Audrey Adele Brown - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Audrey Adele Brown: số 109 thế giới WPR với 496 điểm, tay vợt người Mỹ quê Tampa Bay, Florida, sống tại Scottsdale, Arizona, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Audrey Adele Brown is an American professional pickleball player from Tampa Bay, Florida, based in Scottsdale, Arizona. As of December 4, 2026, she is ranked No. 109 in the women's World Pickleball Rankings with 496 points, and she competes on the PPA Tour in women's singles, women's doubles and mixed doubles.",
+      "Brown played tennis at Seffner Christian Academy, where she was a three-time Most Valuable Player and a district champion in singles and doubles, and then at Liberty University from 2015 to 2018, where she studied public health. She began her professional pickleball career in 2023, and she plays right-handed with a PaddleTek GTO-C 14.3mm paddle.",
+      "Her best result so far is a women's doubles silver medal at the Fairfield PPA Challenger in August 2025 with Jalina Ingram, losing the final 11-6, 11-9 to Chloe Igleski and Arielle Butler. She also won her opening women's doubles match at the 2025 Mesa Cup with Victoria DiMuzio, and she reached the women's singles Round of 32 at the 2026 Daytona Beach Open. She has not yet won a PPA Tour title."
+    ],
+    "vi": [
+      "Audrey Adele Brown là vận động viên pickleball chuyên nghiệp người Mỹ, quê Tampa Bay, Florida, sống tại Scottsdale, Arizona. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 109 trên bảng xếp hạng WPR nữ với 496 điểm, thi đấu trên PPA Tour ở các nội dung đơn nữ, đôi nữ và đôi nam nữ.",
+      "Brown chơi quần vợt tại Trường Seffner Christian Academy, nơi cô ba lần được bầu là Vận động viên xuất sắc nhất và vô địch quận cấp ở cả đơn và đôi, rồi tại Đại học Liberty từ năm 2015 đến 2018, nơi cô học ngành y tế công cộng. Cô bắt đầu sự nghiệp pickleball chuyên nghiệp năm 2023, thuận tay phải và dùng vợt PaddleTek GTO-C 14.3mm.",
+      "Thành tích tốt nhất của cô cho đến nay là huy chương bạc đôi nữ tại Fairfield PPA Challenger tháng 8 năm 2025 cùng Jalina Ingram, thua trận chung kết 11-6, 11-9 trước Chloe Igleski và Arielle Butler. Cô cũng thắng trận đôi nữ mở màn tại Mesa Cup 2025 cùng Victoria DiMuzio, và vào vòng 32 đơn nữ tại Daytona Beach Open 2026. Cô chưa từng vô địch một giải PPA Tour."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Began her professional pickleball career",
+        "vi": "Bắt đầu sự nghiệp pickleball chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned professional in 2023 after playing college tennis at Liberty University from 2015 to 2018.",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp năm 2023 sau khi chơi quần vợt đại học tại Đại học Liberty từ năm 2015 đến 2018."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Mesa Cup women's doubles first-round win",
+        "vi": "Thắng vòng một đôi nữ Mesa Cup"
+      },
+      "detail": {
+        "en": "Won her opening women's doubles match with Victoria DiMuzio at the Carvana Mesa Cup in 2025, then faced seventh seeds Lucy Kovalova and Etta Tuionetoa.",
+        "vi": "Thắng trận đôi nữ mở màn cùng Victoria DiMuzio tại Carvana Mesa Cup năm 2025, rồi đối đầu hạt giống số 7 Lucy Kovalova và Etta Tuionetoa."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Fairfield PPA Challenger women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ Fairfield PPA Challenger"
+      },
+      "detail": {
+        "en": "Won silver with Jalina Ingram on August 23, 2025, losing the final 11-6, 11-9 to Chloe Igleski and Arielle Butler.",
+        "vi": "Giành huy chương bạc cùng Jalina Ingram ngày 23 tháng 8 năm 2025, thua trận chung kết 11-6, 11-9 trước Chloe Igleski và Arielle Butler."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Daytona Beach Open women's singles Round of 32",
+        "vi": "Vào vòng 32 đơn nữ Daytona Beach Open"
+      },
+      "detail": {
+        "en": "Lost to Ava Cavataio 11-5, 11-2 in the Round of 32 at the Proton Daytona Beach Open on November 17, 2026.",
+        "vi": "Thua Ava Cavataio 11-5, 11-2 ở vòng 32 tại Proton Daytona Beach Open ngày 17 tháng 11 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "World Championships women's singles Round of 64",
+        "vi": "Vào vòng 64 đơn nữ Giải vô địch thế giới"
+      },
+      "detail": {
+        "en": "Lost to Keilly Ulery 11-1, 11-1 in the Round of 64 at the 2026 PPA World Championships in November 2026.",
+        "vi": "Thua Keilly Ulery 11-1, 11-1 ở vòng 64 tại Giải vô địch thế giới PPA 2026 vào tháng 11 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Audrey Adele Brown?",
+        "a": "Audrey Adele Brown is an American professional pickleball player from Tampa Bay, Florida, based in Scottsdale, Arizona, competing on the PPA Tour."
+      },
+      {
+        "q": "What is Audrey Adele Brown's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 109 in the women's WPR with 496 points."
+      },
+      {
+        "q": "When did Audrey Adele Brown turn professional?",
+        "a": "She began her professional pickleball career in 2023 after playing college tennis at Liberty University."
+      },
+      {
+        "q": "What is Audrey Adele Brown's DUPR rating?",
+        "a": "She is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "What paddle does Audrey Adele Brown use?",
+        "a": "She plays the PaddleTek GTO-C 14.3mm."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Audrey Adele Brown là ai?",
+        "a": "Audrey Adele Brown là vận động viên pickleball chuyên nghiệp người Mỹ, quê Tampa Bay, Florida, sống tại Scottsdale, Arizona, thi đấu trên PPA Tour."
+      },
+      {
+        "q": "Audrey Adele Brown xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 109 trên bảng WPR nữ với 496 điểm."
+      },
+      {
+        "q": "Audrey Adele Brown chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô bắt đầu sự nghiệp pickleball chuyên nghiệp năm 2023 sau khi chơi quần vợt đại học tại Đại học Liberty."
+      },
+      {
+        "q": "Điểm DUPR của Audrey Adele Brown là bao nhiêu?",
+        "a": "Cô không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Audrey Adele Brown dùng vợt nào?",
+        "a": "Cô dùng vợt PaddleTek GTO-C 14.3mm."
+      }
+    ]
+  },
+  "newsSlugToken": "audrey-brown",
+  "newsTitleToken": "Audrey Brown"
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -35175,6 +37109,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "keilly-ulery", name: "Keilly Ulery", countryCode: "us", status: "live", hasVi: true },
   { slug: "eric-roddy", name: "Eric Roddy", countryCode: "us", status: "live", hasVi: true },
   { slug: "brooke-caruso", name: "Brooke Caruso", countryCode: "us", status: "live", hasVi: true },
+  { slug: "edward-perez", name: "Edward Perez", countryCode: "us", status: "live", hasVi: true },
+  { slug: "emma-nelson", name: "Emma Nelson", countryCode: "us", status: "live", hasVi: true },
+  { slug: "armaan-jiwa-mawji", name: "Armaan Jiwa Mawji", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "bernadette-massih", name: "Bernadette Massih", countryCode: "au", status: "live", hasVi: true },
+  { slug: "mike-radermacher", name: "Mike Radermacher", countryCode: "us", status: "live", hasVi: true },
+  { slug: "anne-sophie-courteau", name: "Anne-Sophie Courteau", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "pesa-teoni", name: "Pesa Teoni", countryCode: "us", status: "live", hasVi: true },
+  { slug: "anni-xie", name: "Anni Xie", countryCode: "cn", status: "live", hasVi: true },
+  { slug: "ross-whittaker", name: "Ross Whittaker", countryCode: "us", status: "live", hasVi: true },
+  { slug: "audrey-adele-brown", name: "Audrey Adele Brown", countryCode: "us", status: "live", hasVi: true },
   { slug: "zoeya-khan", name: "Zoeya Khan", countryCode: "us", status: "live", hasVi: true },
 ];
 
@@ -35396,6 +37340,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [KEILLY_ULERY.slug]: KEILLY_ULERY,
   [ERIC_RODDY.slug]: ERIC_RODDY,
   [BROOKE_CARUSO.slug]: BROOKE_CARUSO,
+  [EDWARD_PEREZ.slug]: EDWARD_PEREZ,
+  [EMMA_NELSON.slug]: EMMA_NELSON,
+  [ARMAAN_JIWA_MAWJI.slug]: ARMAAN_JIWA_MAWJI,
+  [BERNADETTE_MASSIH.slug]: BERNADETTE_MASSIH,
+  [MIKE_RADERMACHER.slug]: MIKE_RADERMACHER,
+  [ANNE_SOPHIE_COURTEAU.slug]: ANNE_SOPHIE_COURTEAU,
+  [PESA_TEONI.slug]: PESA_TEONI,
+  [ANNI_XIE.slug]: ANNI_XIE,
+  [ROSS_WHITTAKER.slug]: ROSS_WHITTAKER,
+  [AUDREY_ADELE_BROWN.slug]: AUDREY_ADELE_BROWN,
   [ZOEYA_KHAN.slug]: ZOEYA_KHAN,
 };
 
