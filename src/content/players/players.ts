@@ -40699,5 +40699,6 @@ export const PLAYERS_HUB_COPY = {
     pl: { en: "Poland", vi: "Ba Lan" },
     id: { en: "Indonesia", vi: "Indonesia" },
     ve: { en: "Venezuela", vi: "Venezuela" },
+    my: { en: "Malaysia", vi: "Malaysia" },
   },
 } as const;
