@@ -30405,6 +30405,1460 @@ export const GIOVANNA_MORELLI: PlayerProfile = {
   "newsTitleToken": "Giovanna Morelli"
 };
 
+export const ALEXA_SCHULL: PlayerProfile = {
+  "slug": "alexa-schull",
+  "name": "Alexa Schull",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 92,
+  "wprPoints": "610.75",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating for Alexa Schull appears in the public dupr.com open top 50 singles or doubles tables or in the North America continental top 50 tables, read Dec 4, 2026, so no DUPR value is listed.",
+      "vi": "Điểm DUPR của Alexa Schull không có trong top 50 của bảng mở đơn nữ và đôi nữ trên dupr.com cũng như trong top 50 của bảng châu lục Bắc Mỹ, đọc ngày 4 tháng 12 năm 2026, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2024 USA Pickleball Nationals",
+        "vi": "Giải vô địch quốc gia Hoa Kỳ 2024"
+      },
+      "value": {
+        "en": "Women's singles silver, losing the final to Bobbi Oshiro",
+        "vi": "Huy chương bạc đơn nữ, thua Bobbi Oshiro ở chung kết"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger Newport Beach 2026",
+        "vi": "PPA Challenger Newport Beach 2026"
+      },
+      "value": {
+        "en": "Mixed doubles gold with Darrian Young",
+        "vi": "Huy chương vàng đôi nam nữ cùng Darrian Young"
+      }
+    },
+    {
+      "label": {
+        "en": "MLP Nations Cup 2026",
+        "vi": "MLP Nations Cup 2026"
+      },
+      "value": {
+        "en": "6-2 in games for Team Latin America (Puerto Rico)",
+        "vi": "Thắng 6 thua 2 ở các ván đấu cho đội tuyển Mỹ Latinh (Puerto Rico)"
+      }
+    }
+  ],
+  "turnedPro": 2024,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Miami, FL",
+    "vi": "Miami, FL"
+  },
+  "heroImage": "/images/players/alexa-schull-hero.webp",
+  "heroImage768": "/images/players/alexa-schull-hero-768.webp",
+  "heroAlt": {
+    "en": "Alexa Schull poses alone with long brown hair and a white tank top against a black background.",
+    "vi": "Alexa Schull tạo dáng một mình với mái tóc nâu dài và áo ba lỗ trắng trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Alexa Schull - Profile, Rankings, Titles and News",
+      "description": "Alexa Schull is a 19-year-old United States pro ranked No. 92 in the WPR with 610.75 points, a 2024 USA Pickleball Nationals women's singles silver medallist and a PPA Challenger mixed doubles champion."
+    },
+    "vi": {
+      "title": "Alexa Schull - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Alexa Schull là tay vợt chuyên nghiệp 19 tuổi của Hoa Kỳ, xếp hạng 92 WPR với 610,75 điểm, á quân đơn nữ Giải vô địch quốc gia Hoa Kỳ 2024 và vô địch đôi nam nữ PPA Challenger."
+    }
+  },
+  "bio": {
+    "en": [
+      "Alexa Schull is a 19-year-old professional pickleball player representing the United States and based in Miami, Florida. The right-handed player turned pro in 2024 and is ranked No. 92 in the Women's World Pickleball Rankings with 610.75 points. She competes in women's singles, women's doubles and mixed doubles on the PPA Tour, and her DUPR ratings do not appear in the public top 50 tables.",
+      "Schull broke through at the 2024 USA Pickleball National Championships, reaching the pro women's singles final as the No. 15 seed and finishing with the silver medal behind Bobbi Oshiro, who won the final 13-11, 11-2. She was named to the 2025 APP USA Pickleball National Team and reached the women's doubles semifinals at the 2025 APP Fort Lauderdale Open with Leah Tauber. She is sponsored by Franklin.",
+      "In 2026 Schull won mixed doubles gold at the PPA Challenger in Newport Beach with Darrian Young, rallying from 7-0 down in the deciding game of their round-of-16 match. At the inaugural MLP Nations Cup in November 2026 she represented Puerto Rico for Team Latin America and went 6-2 in individual games as the team finished runner-up. She then reached the mixed doubles round of 64 at the 2026 PPA World Championships with Young, pushing Catherine Parenteau and Eric Oncins to a 14-12 third game."
+    ],
+    "vi": [
+      "Alexa Schull là tay vợt pickleball chuyên nghiệp 19 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Miami, Florida. Cô thuận tay phải, chuyển sang thi đấu chuyên nghiệp vào năm 2024 và đang xếp hạng 92 trên bảng xếp hạng WPR nữ với 610,75 điểm. Cô thi đấu ở nội dung đơn nữ, đôi nữ và đôi nam nữ trên PPA Tour, và điểm DUPR của cô không nằm trong top 50 của các bảng công khai.",
+      "Schull gây chú ý tại Giải vô địch quốc gia Hoa Kỳ 2024 khi vào chung kết đơn nữ chuyên nghiệp với tư cách hạt giống số 15 và giành huy chương bạc sau Bobbi Oshiro, người thắng trận chung kết 13-11, 11-2. Cô có tên trong đội tuyển quốc gia Hoa Kỳ của APP năm 2025 và vào bán kết đôi nữ tại APP Fort Lauderdale Open 2025 cùng Leah Tauber. Cô được Franklin tài trợ.",
+      "Năm 2026, Schull giành huy chương vàng đôi nam nữ tại giải PPA Challenger ở Newport Beach cùng Darrian Young, lội ngược dòng sau khi bị dẫn 7-0 ở ván quyết định của trận vòng 16. Tại MLP Nations Cup đầu tiên vào tháng 11 năm 2026, cô đại diện Puerto Rico thi đấu cho đội tuyển Mỹ Latinh và đạt thành tích 6 thắng 2 thua ở các ván đấu cá nhân khi đội về nhì. Sau đó cô vào vòng 64 đôi nam nữ tại Giải vô địch thế giới PPA 2026 cùng Young, buộc Catherine Parenteau và Eric Oncins phải đánh ván ba với tỷ số 14-12."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Newport Beach PPA Challenger Mixed Doubles",
+        "vi": "Đôi nam nữ PPA Challenger Newport Beach"
+      },
+      "detail": {
+        "en": "Won gold with Darrian Young, rallying from 7-0 down in the deciding game of their round-of-16 match.",
+        "vi": "Giành huy chương vàng cùng Darrian Young, lội ngược dòng sau khi bị dẫn 7-0 ở ván quyết định của trận vòng 16."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Alexa Schull represent?",
+        "a": "She represents the United States."
+      },
+      {
+        "q": "What is Alexa Schull's DUPR rating?",
+        "a": "Her DUPR ratings do not appear in the public dupr.com open or North America continental top 50 tables."
+      },
+      {
+        "q": "When did Alexa Schull turn pro?",
+        "a": "She turned pro in 2024."
+      },
+      {
+        "q": "What is Alexa Schull's best result at the USA Pickleball Nationals?",
+        "a": "She won the pro women's singles silver medal in 2024, losing the final to Bobbi Oshiro 13-11, 11-2."
+      },
+      {
+        "q": "Has Alexa Schull won a PPA Challenger title?",
+        "a": "Yes. She won mixed doubles gold at the 2026 Newport Beach PPA Challenger with Darrian Young."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Alexa Schull đại diện quốc gia nào?",
+        "a": "Cô đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Alexa Schull là bao nhiêu?",
+        "a": "Điểm DUPR của cô không nằm trong top 50 của bảng mở và bảng châu lục Bắc Mỹ trên dupr.com."
+      },
+      {
+        "q": "Alexa Schull chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2024."
+      },
+      {
+        "q": "Thành tích tốt nhất của Alexa Schull tại Giải vô địch quốc gia Hoa Kỳ là gì?",
+        "a": "Cô giành huy chương bạc đơn nữ chuyên nghiệp năm 2024, thua Bobbi Oshiro 13-11, 11-2 ở chung kết."
+      },
+      {
+        "q": "Alexa Schull đã vô địch PPA Challenger chưa?",
+        "a": "Đã. Cô giành huy chương vàng đôi nam nữ tại PPA Challenger Newport Beach 2026 cùng Darrian Young."
+      }
+    ]
+  },
+  "newsSlugToken": "alexa-schull",
+  "newsTitleToken": "Alexa Schull"
+};
+
+export const ANDRE_MERCADO: PlayerProfile = {
+  "slug": "andre-mercado",
+  "name": "Andre Mercado",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 90,
+  "wprPoints": "616.45",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR singles or doubles rating is listed: neither rating appears in the public top 50 open tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR đơn hay đôi: cả hai điểm đều không nằm trong top 50 của các bảng mở công khai trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Junior National Champion",
+        "vi": "Vô địch quốc gia trẻ"
+      },
+      "value": {
+        "en": "2-time Junior National Champion",
+        "vi": "2 lần vô địch quốc gia trẻ"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Pro Main Draw record",
+        "vi": "Kỷ lục vòng đấu chính PPA"
+      },
+      "value": {
+        "en": "Youngest male player to win a PPA Pro Main Draw match, at age 15",
+        "vi": "Tay vợt nam trẻ nhất từng thắng một trận vòng đấu chính PPA, lúc 15 tuổi"
+      }
+    },
+    {
+      "label": {
+        "en": "Paddle",
+        "vi": "Vợt"
+      },
+      "value": {
+        "en": "CRBN Proton Series 3 Flamingo",
+        "vi": "CRBN Proton Series 3 Flamingo"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Scottsdale, Arizona",
+    "vi": "Scottsdale, Arizona"
+  },
+  "heroImage": "/images/players/andre-mercado-hero.webp",
+  "heroImage768": "/images/players/andre-mercado-hero-768.webp",
+  "heroAlt": {
+    "en": "Andre Mercado smiles alone in a white Monster Athlete cap and a navy shirt against a white background.",
+    "vi": "Andre Mercado mỉm cười một mình, đội mũ trắng Monster Athlete và mặc áo xanh navy, trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Andre Mercado - Profile, Rankings, Titles and News",
+      "description": "Andre Mercado is a 17-year-old United States pro ranked No. 90 in the WPR with 616.45 points, a two-time Junior National Champion who started pickleball in 2022."
+    },
+    "vi": {
+      "title": "Andre Mercado - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Andre Mercado là tay vợt chuyên nghiệp 17 tuổi của Hoa Kỳ, xếp hạng 90 WPR với 616,45 điểm, hai lần vô địch quốc gia trẻ và bắt đầu chơi pickleball năm 2022."
+    }
+  },
+  "bio": {
+    "en": [
+      "Andre Mercado is a 17-year-old professional pickleball player representing the United States and based in Scottsdale, Arizona. He is ranked No. 90 in the Men's World Pickleball Rankings with 616.45 points. He plays the CRBN Proton Series 3 Flamingo and competes in men's singles, men's doubles and mixed doubles on the PPA Tour.",
+      "Mercado started playing pickleball in 2022 with his father, Randall, and now trains up to nine hours a day. He is a junior at ASU Prep Digital, where he balances online school with travel for tournaments, and he competes with the Arizona State University Pickleball Club on the DUPR Collegiate Pickleball Tour. He has signed a professional contract with the PPA and earns sponsorships from Proton Sports and Monster Athlete Juniors.",
+      "At 15, Mercado became the youngest male player to win a PPA Pro Main Draw match, and by November 2025 he had made 13 PPA Pro Main Draw appearances. He is a two-time Junior National Champion and was the world's leading 16U pro as of November 2025. In Las Vegas he beat Chris Hayworth and Armand Batia in men's doubles before falling in three games to Eric Oncins and Matt Wright. At the Proton Daytona Beach Open in November 2026 he played Camden Chaffin in men's singles and partnered Cason Campbell in men's doubles. He was entered in the PPA Canada Vancouver 125 in December 2026."
+    ],
+    "vi": [
+      "Andre Mercado là tay vợt pickleball chuyên nghiệp 17 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Scottsdale, Arizona. Anh đang xếp hạng 90 trên bảng xếp hạng WPR nam với 616,45 điểm. Anh sử dụng vợt CRBN Proton Series 3 Flamingo và thi đấu đơn nam, đôi nam và đôi nam nữ trên PPA Tour.",
+      "Mercado bắt đầu chơi pickleball vào năm 2022 cùng cha mình, Randall, và hiện tập luyện tới chín giờ mỗi ngày. Anh là học sinh lớp 11 tại ASU Prep Digital, nơi anh cân bằng việc học trực tuyến với lịch thi đấu, đồng thời thi đấu cho Câu lạc bộ Pickleball của Đại học Bang Arizona tại DUPR Collegiate Pickleball Tour. Anh đã ký hợp đồng chuyên nghiệp với PPA và nhận tài trợ từ Proton Sports cùng Monster Athlete Juniors.",
+      "Lúc 15 tuổi, Mercado trở thành tay vợt nam trẻ nhất thắng một trận vòng đấu chính PPA, và tính đến tháng 11 năm 2025 anh đã có 13 lần ra sân ở vòng đấu chính PPA. Anh hai lần vô địch quốc gia trẻ và là tay vợt 16U hàng đầu thế giới tính đến tháng 11 năm 2025. Tại Las Vegas, anh đánh bại Chris Hayworth và Armand Batia ở nội dung đôi nam trước khi thua sau ba ván trước Eric Oncins và Matt Wright. Tại Proton Daytona Beach Open tháng 11 năm 2026, anh gặp Camden Chaffin ở đơn nam và đánh cặp cùng Cason Campbell ở đôi nam. Anh đã đăng ký thi đấu PPA Canada Vancouver 125 vào tháng 12 năm 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Andre Mercado represent?",
+        "a": "Andre Mercado represents the United States. He is based in Scottsdale, Arizona."
+      },
+      {
+        "q": "What is Andre Mercado's DUPR rating?",
+        "a": "No DUPR rating is listed for him: neither his singles nor his doubles rating appears in the public top 50 open tables on dupr.com."
+      },
+      {
+        "q": "When did Andre Mercado start playing pickleball?",
+        "a": "He started playing pickleball in 2022 with his father, Randall, and now trains up to nine hours a day."
+      },
+      {
+        "q": "What paddle does Andre Mercado use?",
+        "a": "He plays the CRBN Proton Series 3 Flamingo."
+      },
+      {
+        "q": "What is Andre Mercado best known for as a junior?",
+        "a": "At 15 he became the youngest male player to win a PPA Pro Main Draw match. He is a two-time Junior National Champion and was the world's leading 16U pro as of November 2025."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Andre Mercado đại diện quốc gia nào?",
+        "a": "Andre Mercado đại diện Hoa Kỳ. Anh hiện sinh sống tại Scottsdale, Arizona."
+      },
+      {
+        "q": "Điểm DUPR của Andre Mercado là bao nhiêu?",
+        "a": "Anh không có điểm DUPR được ghi: cả điểm đơn lẫn điểm đôi của anh đều không nằm trong top 50 của các bảng mở công khai trên dupr.com."
+      },
+      {
+        "q": "Andre Mercado bắt đầu chơi pickleball khi nào?",
+        "a": "Anh bắt đầu chơi pickleball vào năm 2022 cùng cha mình, Randall, và hiện tập luyện tới chín giờ mỗi ngày."
+      },
+      {
+        "q": "Andre Mercado sử dụng vợt nào?",
+        "a": "Anh sử dụng vợt CRBN Proton Series 3 Flamingo."
+      },
+      {
+        "q": "Andre Mercado nổi tiếng nhất với thành tích trẻ nào?",
+        "a": "Lúc 15 tuổi, anh trở thành tay vợt nam trẻ nhất thắng một trận vòng đấu chính PPA. Anh hai lần vô địch quốc gia trẻ và là tay vợt 16U hàng đầu thế giới tính đến tháng 11 năm 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "andre-mercado",
+  "newsTitleToken": "Andre Mercado"
+};
+
+export const ANDREA_KOOP: PlayerProfile = {
+  "slug": "andrea-koop",
+  "name": "Andrea Koop",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 89,
+  "wprPoints": "635.575",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 doubles or singles tables nor in the North America continental top 50 tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi lẫn top 50 châu lục Bắc Mỹ, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour titles",
+        "vi": "Danh hiệu PPA Tour"
+      },
+      "value": {
+        "en": "2 titles, 2 finals, 14 semifinals",
+        "vi": "2 danh hiệu, 2 trận chung kết, 14 trận bán kết"
+      }
+    },
+    {
+      "label": {
+        "en": "Takeya Showcase 2022",
+        "vi": "Takeya Showcase 2022"
+      },
+      "value": {
+        "en": "Double gold: women's doubles with Vivienne David and mixed doubles with AJ Koller",
+        "vi": "Hai huy chương vàng: đôi nữ cùng Vivienne David và đôi nam nữ cùng AJ Koller"
+      }
+    },
+    {
+      "label": {
+        "en": "Beer City Open",
+        "vi": "Beer City Open"
+      },
+      "value": {
+        "en": "Founder and tournament director of the charity Beer City Open Pickleball Championships",
+        "vi": "Người sáng lập và giám đốc giải đấu từ thiện Beer City Open Pickleball Championships"
+      }
+    }
+  ],
+  "turnedPro": 2018,
+  "heightCm": 175,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Grand Haven, Michigan",
+    "vi": "Grand Haven, Michigan"
+  },
+  "heroImage": "/images/players/andrea-koop-hero.webp",
+  "heroImage768": "/images/players/andrea-koop-hero-768.webp",
+  "heroAlt": {
+    "en": "Andrea Koop poses alone, smiling, wearing a white visor with a Beer City Open logo and a white tank top against a light background.",
+    "vi": "Andrea Koop tạo dáng một mình, mỉm cười, đội mũ lưỡi trai trắng có logo Beer City Open và mặc áo ba lỗ trắng, trên nền sáng."
+  },
+  "meta": {
+    "en": {
+      "title": "Andrea Koop - Profile, Rankings, Titles and News",
+      "description": "Andrea Koop is a 38-year-old United States pro ranked No. 89 in the WPR with 635.575 points, a two-time PPA champion who won both her titles at the 2022 Takeya Showcase and founded the Beer City Open charity tournament."
+    },
+    "vi": {
+      "title": "Andrea Koop - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Andrea Koop là tay vợt chuyên nghiệp 38 tuổi của Hoa Kỳ, xếp hạng 89 WPR với 635,575 điểm, hai lần vô địch PPA sau khi giành cả hai danh hiệu tại Takeya Showcase 2022 và là người sáng lập giải từ thiện Beer City Open."
+    }
+  },
+  "bio": {
+    "en": [
+      "Andrea Koop is a 38-year-old professional pickleball player representing the United States and based in Grand Haven, Michigan. The right-handed player, 5 feet 9 inches tall, turned pro in 2018 and is ranked No. 89 in the Women's World Pickleball Rankings with 635.575 points. She is a two-time PPA Tour champion with 2 finals and 14 semifinals at PPA Tour events, and her DUPR rating does not appear in the public dupr.com rankings.",
+      "Koop comes from a highly competitive tennis background. She won the NCAA Women's Team Championship with the UCLA Bruins in 2008, then graduated from Michigan State University College of Law and is now a partner practicing civil litigation. She found pickleball in the winter of 2017, when a tennis friend invited her to play instead of meeting for coffee, and she quickly realised how much she had missed competing. She is one of the 50 gold card holding pros on the PPA Tour while still working as a lawyer, and she is the founder and tournament director of the Beer City Open Pickleball Championships, a charity tournament she calls one of her proudest accomplishments.",
+      "Koop won both of her PPA titles on the same day at the Takeya Showcase in Newport Beach in November 2022. She took women's doubles gold with Vivienne David, beating Irina Tereschenko and Etta Wright 13-11, 11-6, 8-11, 11-7, and mixed doubles gold with AJ Koller, beating Lucy Kovalova and Matt Wright 11-7, 11-6, 9-11, 11-9. Her PPA Tour record splits as 1 title, 2 finals and 10 semifinals in women's doubles and 1 title and 4 semifinals in mixed doubles. She is also part of the Major League Pickleball player roster."
+    ],
+    "vi": [
+      "Andrea Koop là tay vợt pickleball chuyên nghiệp 38 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Grand Haven, Michigan. Cô thuận tay phải, cao 5 foot 9 inch, chuyển sang thi đấu chuyên nghiệp vào năm 2018 và đang xếp hạng 89 trên bảng xếp hạng WPR nữ với 635,575 điểm. Cô đã hai lần vô địch PPA Tour với 2 trận chung kết và 14 trận bán kết tại các giải PPA Tour, và điểm DUPR của cô không có trong các bảng xếp hạng công khai của dupr.com.",
+      "Koop xuất thân từ quần vợt đỉnh cao. Cô vô địch đồng đội nữ NCAA cùng đội UCLA Bruins năm 2008, sau đó tốt nghiệp Trường Luật thuộc Đại học Bang Michigan và hiện là đối tác hành nghề luật sư dân sự. Cô biết đến pickleball vào mùa đông năm 2017, khi một người bạn quần vợt rủ cô đi chơi thay vì gặp nhau uống cà phê, và nhanh chóng nhận ra mình nhớ cảm giác thi đấu đến mức nào. Cô là một trong 50 tay vợt giữ thẻ vàng của PPA Tour trong khi vẫn làm luật sư, đồng thời là người sáng lập và giám đốc giải đấu Beer City Open Pickleball Championships, giải đấu từ thiện mà cô gọi là một trong những thành tựu đáng tự hào nhất của mình.",
+      "Koop giành cả hai danh hiệu PPA trong cùng một ngày tại Takeya Showcase ở Newport Beach tháng 11 năm 2022. Cô giành huy chương vàng đôi nữ cùng Vivienne David, đánh bại Irina Tereschenko và Etta Wright 13-11, 11-6, 8-11, 11-7, và huy chương vàng đôi nam nữ cùng AJ Koller, đánh bại Lucy Kovalova và Matt Wright 11-7, 11-6, 9-11, 11-9. Thành tích PPA Tour của cô gồm 1 danh hiệu, 2 trận chung kết và 10 trận bán kết ở đôi nữ cùng 1 danh hiệu và 4 trận bán kết ở đôi nam nữ. Cô cũng nằm trong danh sách tay vợt của Major League Pickleball."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2022,
+      "title": {
+        "en": "Takeya Showcase Women's Doubles",
+        "vi": "Đôi nữ Takeya Showcase"
+      },
+      "detail": {
+        "en": "Won gold with Vivienne David, beating Irina Tereschenko and Etta Wright 13-11, 11-6, 8-11, 11-7 in the final.",
+        "vi": "Giành huy chương vàng cùng Vivienne David, đánh bại Irina Tereschenko và Etta Wright 13-11, 11-6, 8-11, 11-7 ở chung kết."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "Takeya Showcase Mixed Doubles",
+        "vi": "Đôi nam nữ Takeya Showcase"
+      },
+      "detail": {
+        "en": "Won gold with AJ Koller, beating Lucy Kovalova and Matt Wright 11-7, 11-6, 9-11, 11-9 in the final.",
+        "vi": "Giành huy chương vàng cùng AJ Koller, đánh bại Lucy Kovalova và Matt Wright 11-7, 11-6, 9-11, 11-9 ở chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Andrea Koop represent?",
+        "a": "Andrea Koop represents the United States."
+      },
+      {
+        "q": "How many PPA titles has Andrea Koop won?",
+        "a": "She has won two PPA Tour titles, both at the 2022 Takeya Showcase in Newport Beach: women's doubles with Vivienne David and mixed doubles with AJ Koller."
+      },
+      {
+        "q": "What is Andrea Koop's DUPR rating?",
+        "a": "She has no rating in the public dupr.com rankings read on December 4, 2026, neither in the open top 50 nor in the North America continental top 50."
+      },
+      {
+        "q": "What did Andrea Koop do before pickleball?",
+        "a": "She won the NCAA Women's Team Championship with UCLA in 2008, graduated from Michigan State University College of Law and is a partner practicing civil litigation. She started playing pickleball in the winter of 2017."
+      },
+      {
+        "q": "What is the Beer City Open?",
+        "a": "It is a charity pickleball tournament that Koop founded and runs as tournament director."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Andrea Koop đại diện quốc gia nào?",
+        "a": "Andrea Koop đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Andrea Koop đã giành bao nhiêu danh hiệu PPA?",
+        "a": "Cô đã giành hai danh hiệu PPA Tour, cả hai đều tại Takeya Showcase 2022 ở Newport Beach: đôi nữ cùng Vivienne David và đôi nam nữ cùng AJ Koller."
+      },
+      {
+        "q": "Điểm DUPR của Andrea Koop là bao nhiêu?",
+        "a": "Cô không có điểm trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở lẫn top 50 châu lục Bắc Mỹ."
+      },
+      {
+        "q": "Andrea Koop đã làm gì trước khi chơi pickleball?",
+        "a": "Cô vô địch đồng đội nữ NCAA cùng UCLA năm 2008, tốt nghiệp Trường Luật thuộc Đại học Bang Michigan và là đối tác hành nghề luật sư dân sự. Cô bắt đầu chơi pickleball vào mùa đông năm 2017."
+      },
+      {
+        "q": "Beer City Open là giải gì?",
+        "a": "Đó là giải đấu pickleball từ thiện do Koop sáng lập và điều hành với vai trò giám đốc giải đấu."
+      }
+    ]
+  },
+  "newsSlugToken": "andrea-koop",
+  "newsTitleToken": "Andrea Koop"
+};
+
+export const CHLOE_IGLESKI: PlayerProfile = {
+  "slug": "chloe-igleski",
+  "name": "Chloe Igleski",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 91,
+  "wprPoints": "619.475",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 doubles or singles tables nor in the North America continental top 50 tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi lẫn top 50 châu lục Bắc Mỹ, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2026 PPA season",
+        "vi": "Mùa giải PPA 2026"
+      },
+      "value": {
+        "en": "13 events, 32-41 win-loss record, no titles, finals or semifinals",
+        "vi": "13 giải đấu, thắng-thua 32-41, chưa có danh hiệu, chung kết hay bán kết"
+      }
+    },
+    {
+      "label": {
+        "en": "Boise PPA Challenger 2026",
+        "vi": "PPA Challenger Boise 2026"
+      },
+      "value": {
+        "en": "Women's doubles silver with Marianna Petrei",
+        "vi": "Huy chương bạc đôi nữ cùng Marianna Petrei"
+      }
+    },
+    {
+      "label": {
+        "en": "Tucson PPA Challenger 2026",
+        "vi": "PPA Challenger Tucson 2026"
+      },
+      "value": {
+        "en": "Mixed doubles silver with Lucas Pascoe",
+        "vi": "Huy chương bạc đôi nam nữ cùng Lucas Pascoe"
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "heightCm": 170,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Eagle, Idaho",
+    "vi": "Eagle, Idaho"
+  },
+  "heroImage": "/images/players/chloe-igleski-hero.webp",
+  "heroImage768": "/images/players/chloe-igleski-hero-768.webp",
+  "heroAlt": {
+    "en": "Chloe Igleski poses alone, smiling, with long dark hair and wearing a black sleeveless top against a black background.",
+    "vi": "Chloe Igleski tạo dáng một mình, mỉm cười, tóc dài sẫm màu, mặc áo ba lỗ đen, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Chloe Igleski - Profile, Rankings, Titles and News",
+      "description": "Chloe Igleski is a 19-year-old United States pro ranked No. 91 in the WPR with 619.475 points, a 2025 pro who took women's doubles silver at the 2026 Boise PPA Challenger with Marianna Petrei."
+    },
+    "vi": {
+      "title": "Chloe Igleski - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Chloe Igleski là tay vợt chuyên nghiệp 19 tuổi của Hoa Kỳ, xếp hạng 91 WPR với 619,475 điểm, chuyển sang thi đấu chuyên nghiệp năm 2025 và giành huy chương bạc đôi nữ tại PPA Challenger Boise 2026 cùng Marianna Petrei."
+    }
+  },
+  "bio": {
+    "en": [
+      "Chloe Igleski is a 19-year-old professional pickleball player representing the United States and based in Eagle, Idaho. The right-handed player, 5 feet 7 inches tall, turned pro in 2025 and is ranked No. 91 in the Women's World Pickleball Rankings with 619.475 points. Her DUPR rating does not appear in the public dupr.com rankings.",
+      "Igleski discovered pickleball at age 15 and instantly fell in love with the sport and the community that comes with it. After quickly rising through the competitive ranks, she knew this was more than a hobby and committed herself fully to the game. In the 2026 PPA season she played 13 events with a 32-41 win-loss record and no titles, finals or semifinals at PPA Tour events.",
+      "Her best results of 2026 came on the PPA Challenger Series. At the Boise PPA Challenger in June 2026 she took women's doubles silver with Marianna Petrei, losing the final 11-5, 11-7 to Kelly Goodnow and Carlota Trevino, the win that made Goodnow the youngest PPA gold medallist ever at 14 years and three months. At the Tucson PPA Challenger in January 2026 she took mixed doubles silver with Lucas Pascoe, losing to Jalina Ingram and Rafael Lenhard. At the 2026 World Championships she lost in the singles round of 64 to Jorja Johnson 11-7, 11-1 and in the women's doubles round of 64 with Jade Rau to Nicole Conard and Mehvish Safdar."
+    ],
+    "vi": [
+      "Chloe Igleski là tay vợt pickleball chuyên nghiệp 19 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Eagle, Idaho. Cô thuận tay phải, cao 5 foot 7 inch, chuyển sang thi đấu chuyên nghiệp vào năm 2025 và đang xếp hạng 91 trên bảng xếp hạng WPR nữ với 619,475 điểm. Điểm DUPR của cô không có trong các bảng xếp hạng công khai của dupr.com.",
+      "Igleski biết đến pickleball năm 15 tuổi và ngay lập tức yêu thích môn thể thao này cùng cộng đồng đi kèm. Sau khi nhanh chóng vươn lên qua các cấp độ thi đấu, cô nhận ra đây không chỉ là sở thích và quyết tâm theo đuổi môn này một cách toàn diện. Trong mùa giải PPA 2026, cô thi đấu 13 giải với thành tích thắng-thua 32-41, chưa có danh hiệu, trận chung kết hay bán kết tại các giải PPA Tour.",
+      "Những kết quả tốt nhất của cô trong năm 2026 đến tại hệ thống PPA Challenger. Tại PPA Challenger Boise tháng 6 năm 2026, cô giành huy chương bạc đôi nữ cùng Marianna Petrei, thua chung kết 11-5, 11-7 trước Kelly Goodnow và Carlota Trevino, chiến thắng giúp Goodnow trở thành nhà vô địch PPA trẻ nhất lịch sử ở tuổi 14 và ba tháng. Tại PPA Challenger Tucson tháng 1 năm 2026, cô giành huy chương bạc đôi nam nữ cùng Lucas Pascoe, thua Jalina Ingram và Rafael Lenhard. Tại Giải vô địch thế giới 2026, cô thua vòng 64 đơn nữ trước Jorja Johnson 11-7, 11-1 và thua vòng 64 đôi nữ cùng Jade Rau trước Nicole Conard và Mehvish Safdar."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Chloe Igleski represent?",
+        "a": "Chloe Igleski represents the United States."
+      },
+      {
+        "q": "What is Chloe Igleski's DUPR rating?",
+        "a": "She has no rating in the public dupr.com rankings read on December 4, 2026, neither in the open top 50 nor in the North America continental top 50."
+      },
+      {
+        "q": "When did Chloe Igleski start playing pickleball?",
+        "a": "She discovered pickleball at age 15 and turned pro in 2025."
+      },
+      {
+        "q": "What was Chloe Igleski's best result at a 2026 PPA Challenger?",
+        "a": "Women's doubles silver at the Boise PPA Challenger in June 2026 with Marianna Petrei, and mixed doubles silver at the Tucson PPA Challenger in January 2026 with Lucas Pascoe."
+      },
+      {
+        "q": "How did Chloe Igleski do in the 2026 PPA season?",
+        "a": "She played 13 events with a 32-41 win-loss record and no titles, finals or semifinals at PPA Tour events."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Chloe Igleski đại diện quốc gia nào?",
+        "a": "Chloe Igleski đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Chloe Igleski là bao nhiêu?",
+        "a": "Cô không có điểm trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở lẫn top 50 châu lục Bắc Mỹ."
+      },
+      {
+        "q": "Chloe Igleski bắt đầu chơi pickleball khi nào?",
+        "a": "Cô biết đến pickleball năm 15 tuổi và chuyển sang thi đấu chuyên nghiệp vào năm 2025."
+      },
+      {
+        "q": "Kết quả tốt nhất của Chloe Igleski tại PPA Challenger 2026 là gì?",
+        "a": "Huy chương bạc đôi nữ tại PPA Challenger Boise tháng 6 năm 2026 cùng Marianna Petrei, và huy chương bạc đôi nam nữ tại PPA Challenger Tucson tháng 1 năm 2026 cùng Lucas Pascoe."
+      },
+      {
+        "q": "Chloe Igleski đã thi đấu ra sao trong mùa giải PPA 2026?",
+        "a": "Cô thi đấu 13 giải với thành tích thắng-thua 32-41, chưa có danh hiệu, trận chung kết hay bán kết tại các giải PPA Tour."
+      }
+    ]
+  },
+  "newsSlugToken": "chloe-igleski",
+  "newsTitleToken": "Chloe Igleski"
+};
+
+export const GEORGE_RANGELOV: PlayerProfile = {
+  "slug": "george-rangelov",
+  "name": "George Rangelov",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 92,
+  "wprPoints": "604.075",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.953",
+    "note": {
+      "en": "DUPR singles rating from the dupr.com open men's singles rankings (rank 50), read Dec 4, 2026. His doubles rating is not in the public top 50 open doubles table, so no doubles value is listed.",
+      "vi": "Điểm DUPR đơn theo bảng xếp hạng mở đơn nam của dupr.com (hạng 50), đọc ngày 4 tháng 12 năm 2026. Điểm đôi của anh không nằm trong top 50 của bảng đôi mở công khai nên không ghi giá trị đôi."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger men's singles golds",
+        "vi": "Huy chương vàng đơn nam PPA Challenger"
+      },
+      "value": {
+        "en": "Punta Gorda 2026, Flower City 2025",
+        "vi": "Punta Gorda 2026, Flower City 2025"
+      }
+    },
+    {
+      "label": {
+        "en": "Cape Coral Open 2025",
+        "vi": "Cape Coral Open 2025"
+      },
+      "value": {
+        "en": "Beat No. 13 seed Gabe Tardio 11-9, 9-11, 11-9 after trailing 0-6 in the third game",
+        "vi": "Thắng hạt giống số 13 Gabe Tardio 11-9, 9-11, 11-9 sau khi bị dẫn 0-6 ở ván ba"
+      }
+    },
+    {
+      "label": {
+        "en": "Virginia Beach 2026",
+        "vi": "Virginia Beach 2026"
+      },
+      "value": {
+        "en": "Beat Jack Sock 11-5, 11-6",
+        "vi": "Thắng Jack Sock 11-5, 11-6"
+      }
+    }
+  ],
+  "turnedPro": 2024,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Largo, Florida",
+    "vi": "Largo, Florida"
+  },
+  "heroImage": "/images/players/george-rangelov-hero.webp",
+  "heroImage768": "/images/players/george-rangelov-hero-768.webp",
+  "heroAlt": {
+    "en": "George Rangelov poses alone in a grey sleeveless shirt against a black background.",
+    "vi": "George Rangelov tạo dáng một mình, mặc áo ba lỗ xám, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "George Rangelov - Profile, Rankings, Titles and News",
+      "description": "George Rangelov is a 19-year-old United States pro ranked No. 92 in the WPR with 604.075 points and a DUPR open singles rating of 5.953, a two-time PPA Challenger singles champion."
+    },
+    "vi": {
+      "title": "George Rangelov - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "George Rangelov là tay vợt chuyên nghiệp 19 tuổi của Hoa Kỳ, xếp hạng 92 WPR với 604,075 điểm và điểm DUPR đơn mở 5,953, hai lần vô địch đơn nam PPA Challenger."
+    }
+  },
+  "bio": {
+    "en": [
+      "George Rangelov is a 19-year-old professional pickleball player representing the United States and based in Largo, Florida. The right-handed player turned pro in 2024 and is ranked No. 92 in the Men's World Pickleball Rankings with 604.075 points. His DUPR open singles rating is 5.953, ranked 50th.",
+      "Rangelov is a former University of Illinois-Chicago tennis standout who came to pickleball through the All Florida Pro League, where he played for the St. Pete Iceburgs in Season 2 and finished sixth overall. He signed a PPA Tour contract in early 2026, becoming the eighth AFPL player to earn a PPA contract. He is a singles-first player who also competes in men's doubles and mixed doubles.",
+      "Rangelov won his first PPA Challenger gold medal in men's singles at Punta Gorda in January 2026, and he had already won men's singles gold at the Flower City Challenger in 2025, beating John Lucian Goins 11-6, 11-8 in the final. He took bronze in men's singles at the Wilson PPA Challenger in May 2026. At the Veolia Cape Coral Open in March 2025 he upset No. 13 seed Gabe Tardio 11-9, 9-11, 11-9 after trailing 0-6 in the deciding game, and at Cary in September 2026 he beat sixth seed Roscoe Bellamy as the 59th seed. At Virginia Beach in October 2026 he beat Jack Sock 11-5, 11-6, and at the Mesa Cup he took Sock to three games."
+    ],
+    "vi": [
+      "George Rangelov là tay vợt pickleball chuyên nghiệp 19 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Largo, Florida. Anh thuận tay phải, chuyển sang thi đấu chuyên nghiệp vào năm 2024 và đang xếp hạng 92 trên bảng xếp hạng WPR nam với 604,075 điểm. Điểm DUPR đơn mở của anh là 5,953, xếp hạng 50.",
+      "Rangelov từng là tay vợt quần vợt nổi bật của Đại học Illinois-Chicago trước khi đến với pickleball qua All Florida Pro League, nơi anh thi đấu cho St. Pete Iceburgs ở mùa giải thứ hai và xếp hạng sáu chung cuộc. Anh ký hợp đồng với PPA Tour vào đầu năm 2026, trở thành tay vợt thứ tám của AFPL giành được hợp đồng PPA. Anh là tay vợt mạnh ở đơn nam và cũng thi đấu đôi nam cùng đôi nam nữ.",
+      "Rangelov giành huy chương vàng PPA Challenger đầu tiên ở nội dung đơn nam tại Punta Gorda vào tháng 1 năm 2026, và trước đó anh đã vô địch đơn nam tại Flower City Challenger năm 2025 sau khi đánh bại John Lucian Goins 11-6, 11-8 ở chung kết. Anh giành huy chương đồng đơn nam tại Wilson PPA Challenger tháng 5 năm 2026. Tại Veolia Cape Coral Open tháng 3 năm 2025, anh gây bất ngờ khi thắng hạt giống số 13 Gabe Tardio 11-9, 9-11, 11-9 sau khi bị dẫn 0-6 ở ván quyết định, và tại Cary tháng 9 năm 2026 anh thắng hạt giống số 6 Roscoe Bellamy với tư cách hạt giống số 59. Tại Virginia Beach tháng 10 năm 2026, anh thắng Jack Sock 11-5, 11-6, còn tại Mesa Cup anh kéo Sock tới ván ba."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does George Rangelov represent?",
+        "a": "George Rangelov represents the United States. He is based in Largo, Florida."
+      },
+      {
+        "q": "What is George Rangelov's DUPR rating?",
+        "a": "His DUPR open singles rating is 5.953, ranked 50th. His doubles rating is not in the public top 50 open doubles table."
+      },
+      {
+        "q": "When did George Rangelov turn pro?",
+        "a": "He turned pro in 2024, and he signed a PPA Tour contract in early 2026."
+      },
+      {
+        "q": "Which PPA Challenger singles titles has George Rangelov won?",
+        "a": "He won men's singles gold at the Punta Gorda PPA Challenger in January 2026 and at the Flower City Challenger in 2025, where he beat John Lucian Goins 11-6, 11-8 in the final."
+      },
+      {
+        "q": "Did George Rangelov beat Jack Sock?",
+        "a": "Yes. At Virginia Beach in October 2026 he beat Jack Sock 11-5, 11-6. At the Mesa Cup he also took Sock to three games."
+      }
+    ],
+    "vi": [
+      {
+        "q": "George Rangelov đại diện quốc gia nào?",
+        "a": "George Rangelov đại diện Hoa Kỳ. Anh hiện sinh sống tại Largo, Florida."
+      },
+      {
+        "q": "Điểm DUPR của George Rangelov là bao nhiêu?",
+        "a": "Điểm DUPR đơn mở của anh là 5,953, xếp hạng 50. Điểm đôi của anh không nằm trong top 50 của bảng đôi mở công khai."
+      },
+      {
+        "q": "George Rangelov chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp vào năm 2024 và ký hợp đồng với PPA Tour vào đầu năm 2026."
+      },
+      {
+        "q": "George Rangelov đã vô địch đơn nam PPA Challenger ở những giải nào?",
+        "a": "Anh vô địch đơn nam tại Punta Gorda PPA Challenger tháng 1 năm 2026 và tại Flower City Challenger năm 2025, nơi anh đánh bại John Lucian Goins 11-6, 11-8 ở chung kết."
+      },
+      {
+        "q": "George Rangelov có từng thắng Jack Sock không?",
+        "a": "Có. Tại Virginia Beach tháng 10 năm 2026, anh thắng Jack Sock 11-5, 11-6. Tại Mesa Cup, anh cũng kéo Sock tới ván ba."
+      }
+    ]
+  },
+  "newsSlugToken": "george-rangelov",
+  "newsTitleToken": "George Rangelov"
+};
+
+export const KWAN_WUN_MAN: PlayerProfile = {
+  "slug": "kwan-wun-man",
+  "name": "Kwan Wun Man",
+  "hasVi": true,
+  "country": {
+    "en": "Hong Kong",
+    "vi": "Hồng Kông"
+  },
+  "countryCode": "hk",
+  "tourLabel": "PPA Tour Asia",
+  "wprRank": 93,
+  "wprPoints": "606.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.22",
+    "note": {
+      "en": "DUPR singles rating from the dupr.com Asia continental rankings (rank 28), read Dec 4, 2026. Her doubles rating is not in the public top 50 open women's doubles table or the Asia continental top 50 doubles table, so no doubles value is listed.",
+      "vi": "Điểm DUPR đơn theo bảng xếp hạng châu lục châu Á của dupr.com (hạng 28), đọc ngày 4 tháng 12 năm 2026. Điểm đôi của cô không nằm trong top 50 của bảng đôi nữ mở công khai và bảng đôi nữ châu Á nên không ghi giá trị đôi."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Asia Beijing Open 2026",
+        "vi": "PPA Tour Asia Beijing Open 2026"
+      },
+      "value": {
+        "en": "Mixed doubles semifinal with Chenyuan Ma",
+        "vi": "Bán kết đôi nam nữ cùng Chenyuan Ma"
+      }
+    },
+    {
+      "label": {
+        "en": "Hong Kong Slam 2026",
+        "vi": "Hong Kong Slam 2026"
+      },
+      "value": {
+        "en": "Women's singles main draw on home courts",
+        "vi": "Vào vòng đấu chính đơn nữ trên sân nhà"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Thuận tay trái"
+  },
+  "meta": {
+    "en": {
+      "title": "Kwan Wun Man - Profile, Rankings, Titles and News",
+      "description": "Kwan Wun Man is a 28-year-old Hong Kong pro ranked No. 93 in the WPR with 606.8 points, a left-handed PPA Tour Asia regular with a DUPR Asia singles rating of 5.22."
+    },
+    "vi": {
+      "title": "Kwan Wun Man - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Kwan Wun Man là tay vợt chuyên nghiệp 28 tuổi của Hồng Kông, xếp hạng 93 WPR với 606,8 điểm, tay vợt thuận tay trái thường xuyên thi đấu PPA Tour Asia với điểm DUPR đơn châu Á 5,22."
+    }
+  },
+  "bio": {
+    "en": [
+      "Kwan Wun Man is a 28-year-old professional pickleball player representing Hong Kong. The left-handed player is ranked No. 93 in the Women's World Pickleball Rankings with 606.8 points. Her DUPR Asia singles rating is 5.22, and she competes on the PPA Tour Asia circuit.",
+      "Kwan played at the 2025 Pickleball World Championships and became a regular on the 2026 PPA Tour Asia circuit. At the Capital Securities Beijing Open in June 2026 she reached the mixed doubles semifinals with Chenyuan Ma and won her women's doubles round-of-16 match with Tya Karina 4-11, 12-10, 11-0. She also came through qualifying in women's doubles with Yu-Chieh Hsieh and in mixed doubles with Syed Uzair Sufi at the Leapmotor Kuala Lumpur Cup.",
+      "At the season-ending Hang Seng Bank Hong Kong Slam in October 2026, Kwan played the women's singles main draw on home courts at Kai Tak Arena, losing her round-of-64 match to fellow Hong Kong player Nok Yiu Tang 11-5, 11-0. She also played mixed doubles at the Skechers Shenzhen Open with Chenyuan Ma, losing a close round-of-32 match to Jamie Haas and Quan Do 9-11, 11-7, 11-4."
+    ],
+    "vi": [
+      "Kwan Wun Man là tay vợt pickleball chuyên nghiệp 28 tuổi đại diện Hồng Kông. Cô thuận tay trái và đang xếp hạng 93 trên bảng xếp hạng WPR nữ với 606,8 điểm. Điểm DUPR đơn châu Á của cô là 5,22, và cô thi đấu trên hệ thống PPA Tour Asia.",
+      "Kwan từng thi đấu tại Giải vô địch pickleball thế giới 2025 và trở thành gương mặt quen thuộc của PPA Tour Asia mùa 2026. Tại Capital Securities Beijing Open tháng 6 năm 2026, cô vào bán kết đôi nam nữ cùng Chenyuan Ma và thắng trận vòng 16 đôi nữ cùng Tya Karina với tỷ số 4-11, 12-10, 11-0. Cô cũng vượt qua vòng loại đôi nữ cùng Yu-Chieh Hsieh và đôi nam nữ cùng Syed Uzair Sufi tại Leapmotor Kuala Lumpur Cup.",
+      "Tại Hang Seng Bank Hong Kong Slam cuối mùa vào tháng 10 năm 2026, Kwan thi đấu vòng đấu chính đơn nữ trên sân nhà tại Kai Tak Arena và thua trận vòng 64 trước đồng hương Nok Yiu Tang với tỷ số 11-5, 11-0. Cô cũng thi đấu đôi nam nữ tại Skechers Shenzhen Open cùng Chenyuan Ma và thua sít sao ở vòng 32 trước Jamie Haas và Quan Do với tỷ số 9-11, 11-7, 11-4."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Kwan Wun Man represent?",
+        "a": "She represents Hong Kong."
+      },
+      {
+        "q": "What is Kwan Wun Man's DUPR rating?",
+        "a": "Her DUPR Asia singles rating is 5.22, ranked 28th in Asia. Her doubles rating does not appear in the public top 50 tables."
+      },
+      {
+        "q": "Is Kwan Wun Man left-handed or right-handed?",
+        "a": "She plays left-handed."
+      },
+      {
+        "q": "What was Kwan Wun Man's best result on the 2026 PPA Tour Asia?",
+        "a": "She reached the mixed doubles semifinals at the Beijing Open with Chenyuan Ma."
+      },
+      {
+        "q": "Did Kwan Wun Man play at the Hong Kong Slam in 2026?",
+        "a": "Yes. She played the women's singles main draw at the Hang Seng Bank Hong Kong Slam at Kai Tak Arena, losing her opening match to Nok Yiu Tang."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Kwan Wun Man đại diện quốc gia nào?",
+        "a": "Cô đại diện Hồng Kông."
+      },
+      {
+        "q": "Điểm DUPR của Kwan Wun Man là bao nhiêu?",
+        "a": "Điểm DUPR đơn châu Á của cô là 5,22, xếp hạng 28 châu Á. Điểm đôi của cô không có trong các bảng top 50 công khai."
+      },
+      {
+        "q": "Kwan Wun Man thuận tay trái hay tay phải?",
+        "a": "Cô thuận tay trái."
+      },
+      {
+        "q": "Thành tích tốt nhất của Kwan Wun Man tại PPA Tour Asia 2026 là gì?",
+        "a": "Cô vào bán kết đôi nam nữ tại Beijing Open cùng Chenyuan Ma."
+      },
+      {
+        "q": "Kwan Wun Man có thi đấu tại Hong Kong Slam 2026 không?",
+        "a": "Có. Cô thi đấu vòng đấu chính đơn nữ tại Hang Seng Bank Hong Kong Slam ở Kai Tak Arena và thua trận mở màn trước Nok Yiu Tang."
+      }
+    ]
+  },
+  "newsSlugToken": "kwan-wun-man",
+  "newsTitleToken": "Kwan Wun Man"
+};
+
+export const KYLE_KOSZUTA: PlayerProfile = {
+  "slug": "kyle-koszuta",
+  "name": "Kyle Koszuta",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 93,
+  "wprPoints": "602.05",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "doubles": "6.161",
+    "note": {
+      "en": "DUPR doubles rating from the dupr.com open men's doubles rankings (rank 47), read Dec 4, 2026. His singles rating is not in the public top 50 open singles table, so no singles value is listed.",
+      "vi": "Điểm DUPR đôi theo bảng xếp hạng mở đôi nam của dupr.com (hạng 47), đọc ngày 4 tháng 12 năm 2026. Điểm đơn của anh không nằm trong top 50 của bảng đơn mở công khai nên không ghi giá trị đơn."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour titles",
+        "vi": "Danh hiệu PPA Tour"
+      },
+      "value": {
+        "en": "1 title in mixed doubles, 0 finals, 0 semifinals",
+        "vi": "1 danh hiệu đôi nam nữ, 0 trận chung kết, 0 trận bán kết"
+      }
+    },
+    {
+      "label": {
+        "en": "US Open 2026",
+        "vi": "US Open 2026"
+      },
+      "value": {
+        "en": "Men's doubles silver with Ryler DeHeart",
+        "vi": "Huy chương bạc đôi nam cùng Ryler DeHeart"
+      }
+    },
+    {
+      "label": {
+        "en": "Atlanta PPA Challenger 2026",
+        "vi": "Atlanta PPA Challenger 2026"
+      },
+      "value": {
+        "en": "Men's doubles gold with Elliott Schupp",
+        "vi": "Huy chương vàng đôi nam cùng Elliott Schupp"
+      }
+    },
+    {
+      "label": {
+        "en": "ThatPickleballGuy",
+        "vi": "ThatPickleballGuy"
+      },
+      "value": {
+        "en": "YouTube creator with more than 250,000 subscribers",
+        "vi": "Nhà sáng tạo YouTube với hơn 250.000 người đăng ký"
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "heightCm": 185,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Tempe, Arizona",
+    "vi": "Tempe, Arizona"
+  },
+  "meta": {
+    "en": {
+      "title": "Kyle Koszuta - Profile, Rankings, Titles and News",
+      "description": "Kyle Koszuta is a 32-year-old United States pro ranked No. 93 in the WPR with 602.05 points and a DUPR open doubles rating of 6.161, a US Open men's doubles silver medalist and the creator behind ThatPickleballGuy."
+    },
+    "vi": {
+      "title": "Kyle Koszuta - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Kyle Koszuta là tay vợt chuyên nghiệp 32 tuổi của Hoa Kỳ, xếp hạng 93 WPR với 602,05 điểm và điểm DUPR đôi mở 6,161, huy chương bạc đôi nam US Open và là người sáng lập ThatPickleballGuy."
+    }
+  },
+  "bio": {
+    "en": [
+      "Kyle Koszuta is a 32-year-old professional pickleball player representing the United States and based in Tempe, Arizona. The right-handed player turned pro in 2026 and is ranked No. 93 in the Men's World Pickleball Rankings with 602.05 points. His DUPR open doubles rating is 6.161, ranked 47th, and his PPA Tour profile credits him with one mixed doubles title.",
+      "Koszuta grew up in Niceville, Florida, and played college basketball at the University of Louisiana at Monroe, where he was a 6-foot-1 point guard. He first picked up a paddle in Phoenix in 2021 and went from a 3.5 recreational player to winning pro medals in about three years. As ThatPickleballGuy he runs one of the sport's biggest YouTube channels and his own online academy, ThatPickleballSchool, and he is sponsored by Friday Pickleball. He signed a UPA player agreement covering the PPA Tour and Major League Pickleball in October 2026.",
+      "Koszuta won men's doubles silver at the 2026 US Open with Ryler DeHeart, losing the final to Jack Munro and Richard Livornese 11-5, 7-11, 11-6. His first pro medal came at the APP Cincinnati tournament in 2025, where he and Casey Diamond took men's doubles silver. He won men's doubles gold with Elliott Schupp at the Atlanta PPA Challenger in August 2026, beating John Lucian Goins and Mohaned Alhouni 11-9, 11-5, and took bronze with Schupp at the Seattle PPA Challenger the same month. He is a four-time PPA Challenger Series medalist and a three-time APP Tour silver medalist, and at the 2026 World Championships he and Brooke Caruso lost their mixed doubles opener to Anna Leigh Waters and Ben Johns 11-3, 11-2."
+    ],
+    "vi": [
+      "Kyle Koszuta là tay vợt pickleball chuyên nghiệp 32 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Tempe, Arizona. Anh thuận tay phải, chuyển sang thi đấu chuyên nghiệp vào năm 2026 và đang xếp hạng 93 trên bảng xếp hạng WPR nam với 602,05 điểm. Điểm DUPR đôi mở của anh là 6,161, xếp hạng 47, và hồ sơ PPA Tour của anh ghi nhận một danh hiệu đôi nam nữ.",
+      "Koszuta lớn lên tại Niceville, Florida, và chơi bóng rổ đại học tại Đại học Louisiana ở Monroe, nơi anh là hậu vệ dẫn bóng cao 6 foot 1. Anh cầm vợt lần đầu tại Phoenix năm 2021 và chỉ trong khoảng ba năm đã đi từ tay vợt phong trào 3.5 tới các huy chương chuyên nghiệp. Với tên gọi ThatPickleballGuy, anh vận hành một trong những kênh YouTube lớn nhất của môn thể thao này cùng học viện trực tuyến của riêng mình, ThatPickleballSchool, và được Friday Pickleball tài trợ. Anh ký thỏa thuận cầu thủ UPA cho PPA Tour và Major League Pickleball vào tháng 10 năm 2026.",
+      "Koszuta giành huy chương bạc đôi nam tại US Open 2026 cùng Ryler DeHeart, thua trong trận chung kết trước Jack Munro và Richard Livornese 11-5, 7-11, 11-6. Huy chương chuyên nghiệp đầu tiên của anh đến tại giải APP Cincinnati năm 2025, nơi anh cùng Casey Diamond giành huy chương bạc đôi nam. Anh vô địch đôi nam cùng Elliott Schupp tại Atlanta PPA Challenger tháng 8 năm 2026 sau khi đánh bại John Lucian Goins và Mohaned Alhouni 11-9, 11-5, và giành huy chương đồng cùng Schupp tại Seattle PPA Challenger cùng tháng. Anh bốn lần giành huy chương tại PPA Challenger Series và ba lần giành huy chương bạc tại APP Tour, còn tại World Championships 2026 anh cùng Brooke Caruso thua trận mở màn đôi nam nữ trước Anna Leigh Waters và Ben Johns 11-3, 11-2."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Kyle Koszuta represent?",
+        "a": "Kyle Koszuta represents the United States. He is based in Tempe, Arizona."
+      },
+      {
+        "q": "What is Kyle Koszuta's DUPR rating?",
+        "a": "His DUPR open doubles rating is 6.161, ranked 47th. His singles rating is not in the public top 50 open singles table."
+      },
+      {
+        "q": "What did Kyle Koszuta win at the 2026 US Open?",
+        "a": "He won men's doubles silver with Ryler DeHeart, losing the final to Jack Munro and Richard Livornese 11-5, 7-11, 11-6."
+      },
+      {
+        "q": "What did Kyle Koszuta win at the Atlanta PPA Challenger in 2026?",
+        "a": "He won men's doubles gold with Elliott Schupp, beating John Lucian Goins and Mohaned Alhouni 11-9, 11-5 in the final."
+      },
+      {
+        "q": "Who is ThatPickleballGuy?",
+        "a": "ThatPickleballGuy is Kyle Koszuta's YouTube channel, where he teaches pickleball strategy. He has more than 250,000 subscribers and also runs the ThatPickleballSchool online academy."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Kyle Koszuta đại diện quốc gia nào?",
+        "a": "Kyle Koszuta đại diện Hoa Kỳ. Anh hiện sinh sống tại Tempe, Arizona."
+      },
+      {
+        "q": "Điểm DUPR của Kyle Koszuta là bao nhiêu?",
+        "a": "Điểm DUPR đôi mở của anh là 6,161, xếp hạng 47. Điểm đơn của anh không nằm trong top 50 của bảng đơn mở công khai."
+      },
+      {
+        "q": "Kyle Koszuta đã giành gì tại US Open 2026?",
+        "a": "Anh giành huy chương bạc đôi nam cùng Ryler DeHeart, thua trong trận chung kết trước Jack Munro và Richard Livornese 11-5, 7-11, 11-6."
+      },
+      {
+        "q": "Kyle Koszuta đã giành gì tại Atlanta PPA Challenger 2026?",
+        "a": "Anh vô địch đôi nam cùng Elliott Schupp, đánh bại John Lucian Goins và Mohaned Alhouni 11-9, 11-5 trong trận chung kết."
+      },
+      {
+        "q": "ThatPickleballGuy là ai?",
+        "a": "ThatPickleballGuy là kênh YouTube của Kyle Koszuta, nơi anh dạy chiến thuật pickleball. Anh có hơn 250.000 người đăng ký và còn vận hành học viện trực tuyến ThatPickleballSchool."
+      }
+    ]
+  },
+  "newsSlugToken": "kyle-koszuta",
+  "newsTitleToken": "Kyle Koszuta"
+};
+
+export const MARCO_LEUNG: PlayerProfile = {
+  "slug": "marco-leung",
+  "name": "Marco Leung",
+  "hasVi": true,
+  "country": {
+    "en": "Macau",
+    "vi": "Ma Cao"
+  },
+  "countryCode": "mo",
+  "tourLabel": "PPA Tour",
+  "wprRank": 91,
+  "wprPoints": "614.375",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear in any public rankings table on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có mặt trong bất kỳ bảng xếp hạng công khai nào trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Asia 500 Singapore Open 2026",
+        "vi": "PPA Asia 500 Singapore Open 2026"
+      },
+      "value": {
+        "en": "Men's singles semifinalist, 4th place",
+        "vi": "Vào bán kết đơn nam, hạng tư"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Asia 125 Nanjing Challenger 2026",
+        "vi": "PPA Asia 125 Nanjing Challenger 2026"
+      },
+      "value": {
+        "en": "Mixed doubles gold with Mihae Kwon",
+        "vi": "Huy chương vàng đôi nam nữ cùng Mihae Kwon"
+      }
+    },
+    {
+      "label": {
+        "en": "MLP Asia 2026",
+        "vi": "MLP Asia 2026"
+      },
+      "value": {
+        "en": "Hong Kong Cannons roster",
+        "vi": "Đội hình Hong Kong Cannons"
+      }
+    },
+    {
+      "label": {
+        "en": "UPA Asia Trailblazers",
+        "vi": "UPA Asia Trailblazers"
+      },
+      "value": {
+        "en": "Inaugural Trailblazer, 2025",
+        "vi": "Trailblazer khóa đầu tiên, 2025"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "heroImage": "/images/players/marco-leung-hero.webp",
+  "heroImage768": "/images/players/marco-leung-hero-768.webp",
+  "heroAlt": {
+    "en": "Marco Leung smiles alone in a blue shirt against a pink backdrop.",
+    "vi": "Marco Leung mỉm cười một mình, mặc áo xanh dương, trên nền hồng."
+  },
+  "meta": {
+    "en": {
+      "title": "Marco Leung - Profile, Rankings, Titles and News",
+      "description": "Marco Leung is a 32-year-old Macau pro ranked No. 91 in the WPR with 614.375 points, a 2026 Singapore Open singles semifinalist and Nanjing Challenger mixed doubles champion."
+    },
+    "vi": {
+      "title": "Marco Leung - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Marco Leung là tay vợt chuyên nghiệp 32 tuổi của Ma Cao, xếp hạng 91 WPR với 614,375 điểm, vào bán kết đơn nam Singapore Open 2026 và vô địch đôi nam nữ Nanjing Challenger."
+    }
+  },
+  "bio": {
+    "en": [
+      "Marco Leung is a 32-year-old professional pickleball player representing Macau and ranked No. 91 in the Men's World Pickleball Rankings with 614.375 points. The right-handed player is a regular on PPA Tour Asia, where he is seeded at the tour's biggest events. His DUPR rating does not appear in the public rankings tables.",
+      "Leung was named to the inaugural UPA Asia Trailblazers class in 2025, one of 11 rising players from eight Asian countries, and trained with the group in Mesa, Arizona. At the PPA Challenger Series event in Baton Rouge in April 2025 he won mixed doubles bronze with Yufei Long. In 2026 he joined the Hong Kong Cannons roster for the inaugural MLP Asia season.",
+      "Leung's best 2026 result came at the PPA Asia 500 Leapmotor Singapore Open in July, where the eighth seed reached the men's singles semifinals: he beat Wil Shaffer 8-11, 12-10, 11-1 in the quarterfinals, lost to Hong Kit Wong 11-1, 11-2 in the semifinals, and lost the bronze match to Hien Truong 11-2, 11-2 to finish fourth. At the PPA Asia 125 Skechers Nanjing Challenger in November 2026 he won mixed doubles gold with Mihae Kwon. He also reached the men's singles quarterfinals at the Beijing Open in June 2026, won his round of 64 match at the Hong Kong Slam, and played his home event as the sixth seed at the Macao Open in May 2026."
+    ],
+    "vi": [
+      "Marco Leung là tay vợt pickleball chuyên nghiệp 32 tuổi đại diện Ma Cao, đang xếp hạng 91 trên bảng xếp hạng WPR nam với 614,375 điểm. Anh thuận tay phải và là gương mặt quen thuộc của PPA Tour Asia, nơi anh được xếp hạt giống tại các giải lớn nhất của hệ thống. Điểm DUPR của anh không có trong các bảng xếp hạng công khai.",
+      "Leung được chọn vào khóa Trailblazers đầu tiên của UPA Asia năm 2025, một trong 11 tay vợt trẻ triển vọng đến từ tám quốc gia châu Á, và tập luyện cùng nhóm tại Mesa, Arizona. Tại giải PPA Challenger Series ở Baton Rouge tháng 4 năm 2025, anh giành huy chương đồng đôi nam nữ cùng Yufei Long. Năm 2026, anh góp mặt trong đội hình Hong Kong Cannons tại mùa giải đầu tiên của MLP Asia.",
+      "Kết quả tốt nhất năm 2026 của Leung đến tại PPA Asia 500 Leapmotor Singapore Open tháng 7, nơi hạt giống số 8 vào bán kết đơn nam: anh thắng Wil Shaffer 8-11, 12-10, 11-1 ở tứ kết, thua Hong Kit Wong 11-1, 11-2 ở bán kết rồi thua Hien Truong 11-2, 11-2 trong trận tranh huy chương đồng, xếp hạng tư chung cuộc. Tại PPA Asia 125 Skechers Nanjing Challenger tháng 11 năm 2026, anh giành huy chương vàng đôi nam nữ cùng Mihae Kwon. Anh cũng vào tứ kết đơn nam tại Beijing Open tháng 6 năm 2026, thắng trận vòng 64 tại Hong Kong Slam và thi đấu giải sân nhà với tư cách hạt giống số 6 tại Macao Open tháng 5 năm 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Marco Leung represent?",
+        "a": "Marco Leung represents Macau. His PPA Tour profile lists him from Macau S.A.R."
+      },
+      {
+        "q": "What is Marco Leung's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear in any public rankings table on dupr.com."
+      },
+      {
+        "q": "What was Marco Leung's best result in 2026?",
+        "a": "He reached the men's singles semifinals at the PPA Asia 500 Singapore Open in July 2026, finishing fourth after losing to Hong Kit Wong in the semifinals and to Hien Truong in the bronze match."
+      },
+      {
+        "q": "What did Marco Leung win at Nanjing in 2026?",
+        "a": "He won mixed doubles gold with Mihae Kwon at the PPA Asia 125 Skechers Nanjing Challenger in November 2026."
+      },
+      {
+        "q": "Which MLP Asia team is Marco Leung on?",
+        "a": "He is on the Hong Kong Cannons roster for the inaugural MLP Asia season in 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Marco Leung đại diện quốc gia nào?",
+        "a": "Marco Leung đại diện Ma Cao. Hồ sơ PPA Tour của anh ghi anh đến từ Macau S.A.R."
+      },
+      {
+        "q": "Điểm DUPR của Marco Leung là bao nhiêu?",
+        "a": "Anh không có điểm DUPR được ghi: anh không có mặt trong bất kỳ bảng xếp hạng công khai nào trên dupr.com."
+      },
+      {
+        "q": "Kết quả tốt nhất của Marco Leung năm 2026 là gì?",
+        "a": "Anh vào bán kết đơn nam tại PPA Asia 500 Singapore Open tháng 7 năm 2026, xếp hạng tư sau khi thua Hong Kit Wong ở bán kết và thua Hien Truong trong trận tranh huy chương đồng."
+      },
+      {
+        "q": "Marco Leung đã giành gì tại Nanjing năm 2026?",
+        "a": "Anh giành huy chương vàng đôi nam nữ cùng Mihae Kwon tại PPA Asia 125 Skechers Nanjing Challenger tháng 11 năm 2026."
+      },
+      {
+        "q": "Marco Leung thi đấu cho đội MLP Asia nào?",
+        "a": "Anh nằm trong đội hình Hong Kong Cannons tại mùa giải đầu tiên của MLP Asia năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "marco-leung",
+  "newsTitleToken": "Marco Leung"
+};
+
+export const PEI_CHUAN_KAO: PlayerProfile = {
+  "slug": "pei-chuan-kao",
+  "name": "Pei Chuan Kao",
+  "hasVi": true,
+  "country": {
+    "en": "Chinese Taipei",
+    "vi": "Đài Bắc Trung Hoa"
+  },
+  "countryCode": "tw",
+  "tourLabel": "PPA Tour Asia",
+  "wprRank": 94,
+  "wprPoints": "591.25",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.388",
+    "doubles": "5.508",
+    "note": {
+      "en": "DUPR singles rating from the dupr.com Asia continental rankings (rank 17), read Dec 4, 2026; her singles rating is not in the public top 50 open women's singles table. DUPR doubles rating from the dupr.com open women's doubles rankings (rank 31), read Dec 4, 2026. DUPR lists her as Kao Pei Chuan.",
+      "vi": "Điểm DUPR đơn theo bảng xếp hạng châu lục châu Á của dupr.com (hạng 17), đọc ngày 4 tháng 12 năm 2026; điểm đơn của cô không nằm trong top 50 của bảng đơn nữ mở công khai. Điểm DUPR đôi theo bảng xếp hạng mở đôi nữ của dupr.com (hạng 31), đọc ngày 4 tháng 12 năm 2026. DUPR ghi tên cô là Kao Pei Chuan."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Asia 2026 medals",
+        "vi": "Huy chương PPA Tour Asia 2026"
+      },
+      "value": {
+        "en": "1 gold, 2 silvers",
+        "vi": "1 vàng, 2 bạc"
+      }
+    },
+    {
+      "label": {
+        "en": "APP Fort Lauderdale Open 2025",
+        "vi": "APP Fort Lauderdale Open 2025"
+      },
+      "value": {
+        "en": "Women's singles gold on APP Tour debut",
+        "vi": "Huy chương vàng đơn nữ ngay lần đầu dự APP Tour"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Hsinchu, Chinese Taipei",
+    "vi": "Tân Trúc, Đài Bắc Trung Hoa"
+  },
+  "meta": {
+    "en": {
+      "title": "Pei Chuan Kao - Profile, Rankings, Titles and News",
+      "description": "Pei Chuan Kao is a 31-year-old Chinese Taipei pro ranked No. 94 in the WPR with 591.25 points, the 2025 APP Fort Lauderdale Open women's singles champion and the 2026 Macao Open women's doubles champion with DUPR ratings of 5.388 in singles and 5.508 in doubles."
+    },
+    "vi": {
+      "title": "Pei Chuan Kao - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Pei Chuan Kao là tay vợt chuyên nghiệp 31 tuổi của Đài Bắc Trung Hoa, xếp hạng 94 WPR với 591,25 điểm, vô địch đơn nữ APP Fort Lauderdale Open 2025 và vô địch đôi nữ Macao Open 2026 với điểm DUPR 5,388 ở nội dung đơn và 5,508 ở nội dung đôi."
+    }
+  },
+  "bio": {
+    "en": [
+      "Pei Chuan Kao is a 31-year-old professional pickleball player representing Chinese Taipei and based in Hsinchu. The right-handed player is ranked No. 94 in the Women's World Pickleball Rankings with 591.25 points. Her DUPR ratings are 5.388 in singles and 5.508 in doubles.",
+      "Kao made her APP Tour debut at the Fort Lauderdale Open in April 2025 and won the women's singles gold medal, beating two-time defending champion Sofia Sewing 15-11, 17-15 in the final. She won her first three matches in three games before winning her semifinal and final in straight games, and the APP lists her as one of Asia's top-ranked pros.",
+      "On the 2026 PPA Tour Asia circuit Kao won the women's doubles title at the Macao Open in May with Jamie Haas, beating Ho Tam and Mihae Kwon 11-6, 11-2 in the final. She also took women's singles silver at the Panas Kuala Lumpur Open, losing the final to Chao Yi Wang 11-5, 11-6, and at the Sansan Tokyo Open, losing a three-game final to Rika Fujiwara 7-11, 11-7, 12-10. In November 2026 she finished runner-up in women's doubles at the European Open with Brooke Revuelta."
+    ],
+    "vi": [
+      "Pei Chuan Kao là tay vợt pickleball chuyên nghiệp 31 tuổi đại diện Đài Bắc Trung Hoa, hiện sinh sống tại Tân Trúc. Cô thuận tay phải và đang xếp hạng 94 trên bảng xếp hạng WPR nữ với 591,25 điểm. Điểm DUPR của cô là 5,388 ở nội dung đơn và 5,508 ở nội dung đôi.",
+      "Kao lần đầu dự APP Tour tại Fort Lauderdale Open tháng 4 năm 2025 và giành huy chương vàng đơn nữ sau khi đánh bại nhà vô địch hai lần liên tiếp Sofia Sewing với tỷ số 15-11, 17-15 ở chung kết. Ba trận đầu của cô đều kéo dài ba ván trước khi cô thắng bán kết và chung kết trong hai ván, và APP xếp cô vào nhóm tay vợt hàng đầu châu Á.",
+      "Trên hệ thống PPA Tour Asia mùa 2026, Kao vô địch đôi nữ tại Macao Open tháng 5 cùng Jamie Haas sau khi đánh bại Ho Tam và Mihae Kwon 11-6, 11-2 ở chung kết. Cô cũng giành huy chương bạc đơn nữ tại Panas Kuala Lumpur Open khi thua Chao Yi Wang 11-5, 11-6 ở chung kết, và tại Sansan Tokyo Open khi thua Rika Fujiwara 7-11, 11-7, 12-10 trong trận chung kết ba ván. Tháng 11 năm 2026, cô về nhì ở nội dung đôi nữ tại European Open cùng Brooke Revuelta."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "APP Fort Lauderdale Open Women's Singles",
+        "vi": "Đơn nữ APP Fort Lauderdale Open"
+      },
+      "detail": {
+        "en": "Won gold on her APP Tour debut, beating Sofia Sewing 15-11, 17-15 in the final.",
+        "vi": "Giành huy chương vàng ngay trong lần đầu dự APP Tour, đánh bại Sofia Sewing 15-11, 17-15 ở chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macao Open Women's Doubles",
+        "vi": "Đôi nữ Macao Open"
+      },
+      "detail": {
+        "en": "Won the PPA Tour Asia 500 title with Jamie Haas, beating Ho Tam and Mihae Kwon 11-6, 11-2 in the final.",
+        "vi": "Vô địch giải PPA Tour Asia 500 cùng Jamie Haas, đánh bại Ho Tam và Mihae Kwon 11-6, 11-2 ở chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Pei Chuan Kao represent?",
+        "a": "She represents Chinese Taipei."
+      },
+      {
+        "q": "What are Pei Chuan Kao's DUPR ratings?",
+        "a": "Her DUPR singles rating is 5.388, ranked 17th in Asia, and her doubles rating is 5.508, ranked 31st in the open women's doubles table."
+      },
+      {
+        "q": "What did Pei Chuan Kao win on her APP Tour debut?",
+        "a": "She won the women's singles gold medal at the 2025 APP Fort Lauderdale Open, beating Sofia Sewing 15-11, 17-15 in the final."
+      },
+      {
+        "q": "Who did Pei Chuan Kao partner to win the 2026 Macao Open?",
+        "a": "She won the women's doubles title with Jamie Haas, beating Ho Tam and Mihae Kwon 11-6, 11-2."
+      },
+      {
+        "q": "Where is Pei Chuan Kao based?",
+        "a": "She is based in Hsinchu, Chinese Taipei, according to her PPA Tour profile."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Pei Chuan Kao đại diện quốc gia nào?",
+        "a": "Cô đại diện Đài Bắc Trung Hoa."
+      },
+      {
+        "q": "Điểm DUPR của Pei Chuan Kao là bao nhiêu?",
+        "a": "Điểm DUPR đơn của cô là 5,388, xếp hạng 17 châu Á, và điểm đôi là 5,508, xếp hạng 31 ở bảng đôi nữ mở."
+      },
+      {
+        "q": "Pei Chuan Kao đã giành gì trong lần đầu dự APP Tour?",
+        "a": "Cô giành huy chương vàng đơn nữ tại APP Fort Lauderdale Open 2025, đánh bại Sofia Sewing 15-11, 17-15 ở chung kết."
+      },
+      {
+        "q": "Pei Chuan Kao cùng ai vô địch Macao Open 2026?",
+        "a": "Cô vô địch đôi nữ cùng Jamie Haas, đánh bại Ho Tam và Mihae Kwon 11-6, 11-2."
+      },
+      {
+        "q": "Pei Chuan Kao sinh sống ở đâu?",
+        "a": "Theo hồ sơ PPA Tour, cô sinh sống tại Tân Trúc, Đài Bắc Trung Hoa."
+      }
+    ]
+  },
+  "newsSlugToken": "pei-chuan-kao",
+  "newsTitleToken": "Pei Chuan Kao"
+};
+
+export const ZOEYA_KHAN: PlayerProfile = {
+  "slug": "zoeya-khan",
+  "name": "Zoeya Khan",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 90,
+  "wprPoints": "625.7",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "doubles": "5.242",
+    "note": {
+      "en": "DUPR doubles rating from the dupr.com collegiate individual power rankings (rank 2 women, University of Texas - Austin), read Dec 4, 2026. Not in the open top 50 or the North America continental top 50 tables. Her singles rating does not appear in the public tables.",
+      "vi": "Điểm DUPR đôi theo bảng xếp hạng cá nhân đại học của dupr.com (hạng 2 nữ, Đại học Texas - Austin), đọc ngày 4 tháng 12 năm 2026. Không nằm trong top 50 mở hay top 50 châu lục Bắc Mỹ. Điểm đơn của cô không có trong các bảng công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "DUPR Collegiate National Championship 2025",
+        "vi": "Giải vô địch đại học DUPR 2025"
+      },
+      "value": {
+        "en": "Gold with the University of Texas, beating TCU 3-1 in the final in Atlanta",
+        "vi": "Huy chương vàng cùng Đại học Texas, thắng TCU 3-1 ở chung kết tại Atlanta"
+      }
+    },
+    {
+      "label": {
+        "en": "Collegiate honours",
+        "vi": "Danh hiệu đại học"
+      },
+      "value": {
+        "en": "First-Team All-American; Dink Award for Best Collegiate Pickleball Team",
+        "vi": "Đội hình tiêu biểu All-American; giải Dink cho Đội pickleball đại học xuất sắc nhất"
+      }
+    },
+    {
+      "label": {
+        "en": "Paddle",
+        "vi": "Vợt thi đấu"
+      },
+      "value": {
+        "en": "JOOLA Scorpeus Pro V 14MM",
+        "vi": "JOOLA Scorpeus Pro V 14MM"
+      }
+    }
+  ],
+  "turnedPro": 2024,
+  "heightCm": 163,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Austin, Texas",
+    "vi": "Austin, Texas"
+  },
+  "heroImage": "/images/players/zoeya-khan-hero.webp",
+  "heroImage768": "/images/players/zoeya-khan-hero-768.webp",
+  "heroAlt": {
+    "en": "Zoeya Khan poses alone, smiling, holding a black and pink Paddletek paddle and wearing a white top against a dark background.",
+    "vi": "Zoeya Khan tạo dáng một mình, mỉm cười, cầm vợt Paddletek màu đen và hồng, mặc áo trắng, trên nền tối."
+  },
+  "meta": {
+    "en": {
+      "title": "Zoeya Khan - Profile, Rankings, Titles and News",
+      "description": "Zoeya Khan is a 22-year-old United States pro ranked No. 90 in the WPR with 625.7 points and a DUPR doubles rating of 5.242, a First-Team All-American who led the University of Texas to the 2025 DUPR Collegiate National Championship."
+    },
+    "vi": {
+      "title": "Zoeya Khan - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Zoeya Khan là tay vợt chuyên nghiệp 22 tuổi của Hoa Kỳ, xếp hạng 90 WPR với 625,7 điểm và điểm DUPR đôi 5,242, từng được chọn vào đội hình tiêu biểu All-American và dẫn dắt Đại học Texas vô địch giải đại học DUPR 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Zoeya Khan is a 22-year-old professional pickleball player representing the United States and based in Austin, Texas. The right-handed player, 5 feet 4 inches tall, turned pro in 2024 and is ranked No. 90 in the Women's World Pickleball Rankings with 625.7 points. Her DUPR doubles rating is 5.242, ranked No. 2 among women in the DUPR collegiate individual power rankings.",
+      "Khan is originally from Memphis, Tennessee, and studies at The University of Texas at Austin, where she serves as president of the Longhorn Pickleball Club. She built her game on a strong foundation as a USTA junior tennis player and high school state tennis champion. Under her leadership, the Longhorns won the 2025 DUPR Collegiate Pickleball National Championship in Atlanta, beating 64 top collegiate teams and Texas Christian University 3-1 in the final. The team was honoured with the Dink Awards title of Best Collegiate Pickleball Team, and Khan was named a First-Team All-American for her play through the season.",
+      "Khan signed with the UPA and has already played multiple professional PPA Tour events in 2025. Her PPA Tour profile lists no career titles yet. She plays the JOOLA Scorpeus Pro V 14MM, and she also coaches at the Austin Pickle Ranch, where she is RacketPro and SafeSport certified."
+    ],
+    "vi": [
+      "Zoeya Khan là tay vợt pickleball chuyên nghiệp 22 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Austin, Texas. Cô thuận tay phải, cao 5 foot 4 inch, chuyển sang thi đấu chuyên nghiệp vào năm 2024 và đang xếp hạng 90 trên bảng xếp hạng WPR nữ với 625,7 điểm. Điểm DUPR đôi của cô là 5,242, xếp hạng 2 trong số các nữ vận động viên ở bảng xếp hạng cá nhân đại học của DUPR.",
+      "Khan quê ở Memphis, Tennessee, và đang học tại Đại học Texas ở Austin, nơi cô giữ chức chủ tịch Câu lạc bộ Pickleball Longhorn. Cô xây dựng lối chơi dựa trên nền tảng quần vợt vững chắc với tư cách tay vợt trẻ USTA và nhà vô địch quần vợt trung học cấp bang. Dưới sự dẫn dắt của cô, đội Longhorn vô địch Giải pickleball đại học toàn quốc DUPR 2025 tại Atlanta, vượt qua 64 đội đại học hàng đầu và thắng Đại học Texas Christian 3-1 ở chung kết. Đội được vinh danh với giải Dink cho Đội pickleball đại học xuất sắc nhất, còn Khan được chọn vào đội hình tiêu biểu All-American nhờ phong độ trong cả mùa giải.",
+      "Khan đã ký hợp đồng với UPA và thi đấu nhiều giải PPA Tour chuyên nghiệp trong năm 2025. Hồ sơ PPA Tour của cô chưa ghi danh hiệu sự nghiệp nào. Cô sử dụng vợt JOOLA Scorpeus Pro V 14MM, đồng thời làm huấn luyện viên tại Austin Pickle Ranch với chứng chỉ RacketPro và SafeSport."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Zoeya Khan represent?",
+        "a": "Zoeya Khan represents the United States."
+      },
+      {
+        "q": "What is Zoeya Khan's DUPR rating?",
+        "a": "Her DUPR doubles rating is 5.242, ranked No. 2 among women in the DUPR collegiate individual power rankings. Her singles rating does not appear in the public tables."
+      },
+      {
+        "q": "What did Zoeya Khan win at university?",
+        "a": "She won the 2025 DUPR Collegiate Pickleball National Championship with the University of Texas, beating TCU 3-1 in the final in Atlanta. She was named a First-Team All-American."
+      },
+      {
+        "q": "What paddle does Zoeya Khan use?",
+        "a": "She plays the JOOLA Scorpeus Pro V 14MM."
+      },
+      {
+        "q": "When did Zoeya Khan turn pro?",
+        "a": "She turned pro in 2024, after a junior tennis career as a USTA junior player and high school state tennis champion."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Zoeya Khan đại diện quốc gia nào?",
+        "a": "Zoeya Khan đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Zoeya Khan là bao nhiêu?",
+        "a": "Điểm DUPR đôi của cô là 5,242, xếp hạng 2 trong số các nữ vận động viên ở bảng xếp hạng cá nhân đại học của DUPR. Điểm đơn của cô không có trong các bảng công khai."
+      },
+      {
+        "q": "Zoeya Khan đã giành gì khi còn học đại học?",
+        "a": "Cô vô địch Giải pickleball đại học toàn quốc DUPR 2025 cùng Đại học Texas, thắng TCU 3-1 ở chung kết tại Atlanta. Cô được chọn vào đội hình tiêu biểu All-American."
+      },
+      {
+        "q": "Zoeya Khan sử dụng vợt nào?",
+        "a": "Cô sử dụng vợt JOOLA Scorpeus Pro V 14MM."
+      },
+      {
+        "q": "Zoeya Khan chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2024, sau sự nghiệp quần vợt trẻ với tư cách tay vợt trẻ USTA và nhà vô địch quần vợt trung học cấp bang."
+      }
+    ]
+  },
+  "newsSlugToken": "zoeya-khan",
+  "newsTitleToken": "Zoeya Khan"
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -30594,6 +32048,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "abbigal-hatton", name: "Abbigal Hatton", countryCode: "us", status: "live", hasVi: true },
   { slug: "connor-mogle", name: "Connor Mogle", countryCode: "us", status: "live", hasVi: true },
   { slug: "giovanna-morelli", name: "Giovanna Morelli", countryCode: "us", status: "live", hasVi: true },
+  { slug: "alexa-schull", name: "Alexa Schull", countryCode: "us", status: "live", hasVi: true },
+  { slug: "andre-mercado", name: "Andre Mercado", countryCode: "us", status: "live", hasVi: true },
+  { slug: "andrea-koop", name: "Andrea Koop", countryCode: "us", status: "live", hasVi: true },
+  { slug: "chloe-igleski", name: "Chloe Igleski", countryCode: "us", status: "live", hasVi: true },
+  { slug: "george-rangelov", name: "George Rangelov", countryCode: "us", status: "live", hasVi: true },
+  { slug: "kwan-wun-man", name: "Kwan Wun Man", countryCode: "hk", status: "live", hasVi: true },
+  { slug: "kyle-koszuta", name: "Kyle Koszuta", countryCode: "us", status: "live", hasVi: true },
+  { slug: "marco-leung", name: "Marco Leung", countryCode: "mo", status: "live", hasVi: true },
+  { slug: "pei-chuan-kao", name: "Pei Chuan Kao", countryCode: "tw", status: "live", hasVi: true },
+  { slug: "zoeya-khan", name: "Zoeya Khan", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -30785,6 +32249,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [ABBIGAL_HATTON.slug]: ABBIGAL_HATTON,
   [CONNOR_MOGLE.slug]: CONNOR_MOGLE,
   [GIOVANNA_MORELLI.slug]: GIOVANNA_MORELLI,
+  [ALEXA_SCHULL.slug]: ALEXA_SCHULL,
+  [ANDRE_MERCADO.slug]: ANDRE_MERCADO,
+  [ANDREA_KOOP.slug]: ANDREA_KOOP,
+  [CHLOE_IGLESKI.slug]: CHLOE_IGLESKI,
+  [GEORGE_RANGELOV.slug]: GEORGE_RANGELOV,
+  [KWAN_WUN_MAN.slug]: KWAN_WUN_MAN,
+  [KYLE_KOSZUTA.slug]: KYLE_KOSZUTA,
+  [MARCO_LEUNG.slug]: MARCO_LEUNG,
+  [PEI_CHUAN_KAO.slug]: PEI_CHUAN_KAO,
+  [ZOEYA_KHAN.slug]: ZOEYA_KHAN,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
@@ -31017,6 +32491,7 @@ export const PLAYERS_HUB_COPY = {
     tw: { en: "Taiwan", vi: "Đài Loan" },
     au: { en: "Australia", vi: "Úc" },
     fr: { en: "France", vi: "Pháp" },
+    mo: { en: "Macau", vi: "Ma Cao" },
     be: { en: "Belgium", vi: "Bỉ" },
     hr: { en: "Croatia", vi: "Croatia" },
     es: { en: "Spain", vi: "Tây Ban Nha" },
