@@ -28881,6 +28881,1530 @@ export const CASON_CAMPBELL: PlayerProfile = {
   "newsTitleToken": "Campbell"
 };
 
+export const ESTEE_WIDDERSHOVEN: PlayerProfile = {
+  "slug": "estee-widdershoven",
+  "name": "Estée Widdershoven",
+  "hasVi": true,
+  "country": {
+    "en": "Belgium",
+    "vi": "Bỉ"
+  },
+  "countryCode": "be",
+  "tourLabel": "PPA Tour",
+  "wprRank": 71,
+  "wprPoints": "927.025",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.247",
+    "doubles": "5.770",
+    "note": {
+      "en": "DUPR ratings from her DUPR-powered pickleball.com record, read on December 3, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "First Belgian player on the PPA Tour",
+        "vi": "Tay vợt Bỉ đầu tiên trên PPA Tour"
+      },
+      "value": {
+        "en": "Three-year PPA contract, 2026",
+        "vi": "Hợp đồng PPA ba năm, 2026"
+      },
+      "sub": {
+        "en": "Signed in 2026.",
+        "vi": "Ký hợp đồng năm 2026."
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "heightCm": 177,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Maaseik, VLG",
+    "vi": "Maaseik, VLG"
+  },
+  "heroImage": "/images/players/estee-widdershoven-hero.webp",
+  "heroImage768": "/images/players/estee-widdershoven-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Estée Widdershoven alone.",
+    "vi": "Ảnh chân dung cận mặt Estée Widdershoven một mình."
+  },
+  "meta": {
+    "en": {
+      "title": "Estée Widdershoven - Profile, Rankings, Titles and News",
+      "description": "Estée Widdershoven is a Belgian pickleball player, the first Belgian signed to the PPA Tour and the women's world No. 71 as of December 3, 2026."
+    },
+    "vi": {
+      "title": "Estée Widdershoven - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Estée Widdershoven là tay vợt pickleball người Bỉ, người Bỉ đầu tiên ký hợp đồng với PPA Tour và đứng số 71 thế giới nữ tính đến ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Estée Widdershoven is a Belgian professional pickleball player from Maaseik and the first Belgian player signed to the PPA Tour. As of December 3, 2026, she is No. 71 in the Women's World Pickleball Rankings with 927.025 points.",
+      "Widdershoven moved from Belgium to the United States in 2016 to play college tennis at Valdosta State University, where she earned four degrees, including two bachelor's degrees and two master's degrees, and later served as a graduate assistant for the men's tennis team that won back-to-back national championships in 2024 and 2025. She started working as a facility manager at an indoor pickleball facility in August 2024, played her first tournament soon after, and won two gold medals and one silver at her second tournament in Daytona Beach. She played her first professional tournament in December 2024, qualifying for two main draws, and she also serves as an assistant coach for the Valdosta State women's tennis team.",
+      "In 2026, Widdershoven qualified for the main draw at every PPA tournament she played, working through qualifiers each time before the PPA offered her a three-year contract. She was also drafted into Major League Pickleball in 2026. A multiple-time Belgian national champion, she brings a tennis background built on variation, net play and touch, and she has said the drop shot was the hardest stroke to learn and is now one of her most reliable weapons."
+    ],
+    "vi": [
+      "Estée Widdershoven là tay vợt pickleball chuyên nghiệp người Bỉ đến từ Maaseik và là tay vợt Bỉ đầu tiên ký hợp đồng với PPA Tour. Tính đến ngày 3 tháng 12 năm 2026, cô đứng số 71 trên bảng xếp hạng pickleball nữ thế giới với 927.025 điểm.",
+      "Widdershoven chuyển từ Bỉ sang Hoa Kỳ năm 2016 để chơi quần vợt đại học tại Valdosta State University, nơi cô lấy bốn bằng cấp, gồm hai bằng cử nhân và hai bằng thạc sĩ, rồi làm trợ lý sau đại học cho đội quần vợt nam từng vô địch quốc gia hai năm liên tiếp 2024 và 2025. Cô bắt đầu làm quản lý cơ sở tại một nhà thi đấu pickleball trong nhà vào tháng 8 năm 2024, thi đấu giải đầu tiên ngay sau đó và giành hai huy chương vàng cùng một huy chương bạc tại giải đấu thứ hai ở Daytona Beach. Cô thi đấu giải chuyên nghiệp đầu tiên vào tháng 12 năm 2024, vượt qua vòng loại ở hai nội dung, và hiện còn làm trợ lý huấn luyện viên cho đội quần vợt nữ của Valdosta State.",
+      "Năm 2026, Widdershoven vượt qua vòng loại để vào vòng đấu chính ở mọi giải PPA mà cô tham dự, trước khi PPA mời cô ký hợp đồng ba năm. Cô cũng được chọn vào Major League Pickleball năm 2026. Từng nhiều lần vô địch quốc gia Bỉ, cô mang theo nền tảng quần vợt với lối chơi biến hóa, lên lưới và cảm giác bóng tốt, và cô từng chia sẻ rằng cú drop là kỹ thuật khó học nhất nhưng nay đã trở thành một trong những vũ khí đáng tin cậy nhất của mình."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour contract - first Belgian player",
+        "vi": "Hợp đồng PPA Tour - tay vợt Bỉ đầu tiên"
+      },
+      "detail": {
+        "en": "Signed a three-year PPA Tour contract in 2026, becoming the first Belgian player on the tour.",
+        "vi": "Ký hợp đồng ba năm với PPA Tour năm 2026, trở thành tay vợt Bỉ đầu tiên trên hệ thống giải này."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Daytona Beach amateur - two gold medals and one silver",
+        "vi": "Giải nghiệp dư Daytona Beach - hai huy chương vàng và một huy chương bạc"
+      },
+      "detail": {
+        "en": "Won two gold medals and one silver at her second pickleball tournament in Daytona Beach.",
+        "vi": "Giành hai huy chương vàng và một huy chương bạc tại giải pickleball thứ hai trong sự nghiệp ở Daytona Beach."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Estée Widdershoven?",
+        "a": "Estée Widdershoven is a Belgian professional pickleball player from Maaseik and the first Belgian player signed to the PPA Tour."
+      },
+      {
+        "q": "What is Estée Widdershoven's world ranking?",
+        "a": "As of December 3, 2026, she is No. 71 in the Women's World Pickleball Rankings with 927.025 points."
+      },
+      {
+        "q": "What are Estée Widdershoven's DUPR ratings?",
+        "a": "Her DUPR ratings are 5.247 in singles and 5.770 in doubles, according to her DUPR-powered pickleball.com record read on December 3, 2026."
+      },
+      {
+        "q": "What was Widdershoven's background before pickleball?",
+        "a": "She played college tennis at Valdosta State University, where she earned four degrees, and she worked as a facility manager at an indoor pickleball facility before turning professional in 2026."
+      },
+      {
+        "q": "When did Widdershoven sign with the PPA Tour?",
+        "a": "She signed a three-year contract with the PPA Tour in 2026, becoming the first Belgian player on the tour. She was also drafted into Major League Pickleball in 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Estée Widdershoven là ai?",
+        "a": "Estée Widdershoven là tay vợt pickleball chuyên nghiệp người Bỉ đến từ Maaseik và là tay vợt Bỉ đầu tiên ký hợp đồng với PPA Tour."
+      },
+      {
+        "q": "Estée Widdershoven xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô đứng số 71 trên bảng xếp hạng pickleball nữ thế giới với 927.025 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Estée Widdershoven là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 5.247 ở nội dung đơn và 5.770 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Widdershoven có nền tảng thể thao như thế nào trước khi chơi pickleball?",
+        "a": "Cô từng chơi quần vợt đại học tại Valdosta State University, nơi cô lấy bốn bằng cấp, và làm quản lý cơ sở tại một nhà thi đấu pickleball trong nhà trước khi chuyển sang thi đấu chuyên nghiệp năm 2026."
+      },
+      {
+        "q": "Widdershoven ký hợp đồng với PPA Tour khi nào?",
+        "a": "Cô ký hợp đồng ba năm với PPA Tour năm 2026, trở thành tay vợt Bỉ đầu tiên trên hệ thống giải này. Cô cũng được chọn vào Major League Pickleball năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "estee-widdershoven",
+  "newsTitleToken": "Estée Widdershoven"
+};
+
+export const BRUNO_FALETTO: PlayerProfile = {
+  "slug": "bruno-faletto",
+  "name": "Bruno Faletto",
+  "hasVi": true,
+  "country": {
+    "en": "Chile",
+    "vi": "Chile"
+  },
+  "countryCode": "cl",
+  "tourLabel": "PPA Tour",
+  "wprRank": 72,
+  "wprPoints": "950.65",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.548",
+    "doubles": "6.233",
+    "note": {
+      "en": "DUPR ratings from his DUPR-powered pickleball.com record, read on December 3, 2026. The dupr.com men's doubles Top Rankings list him at 6.231 on the same date.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của anh, đọc ngày 3 tháng 12 năm 2026. Bảng đôi nam hàng đầu của dupr.com ghi anh ở mức 6.231 cùng ngày."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "CNPL 2026 Most Valuable Player",
+        "vi": "Cầu thủ giá trị nhất CNPL 2026"
+      },
+      "value": {
+        "en": "39-19 with Grand River Rapids",
+        "vi": "39-19 cùng Grand River Rapids"
+      },
+      "sub": {
+        "en": "No. 1 overall pick in the 2026 CNPL Draft.",
+        "vi": "Lượt chọn số 1 toàn giải tại kỳ tuyển chọn CNPL 2026."
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "heightCm": 187,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Centerport, NY",
+    "vi": "Centerport, NY"
+  },
+  "heroImage": "/images/players/bruno-faletto-hero.webp",
+  "heroImage768": "/images/players/bruno-faletto-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Bruno Faletto alone.",
+    "vi": "Ảnh chân dung cận mặt Bruno Faletto một mình."
+  },
+  "meta": {
+    "en": {
+      "title": "Bruno Faletto - Profile, Rankings, Titles and News",
+      "description": "Bruno Faletto is a Chilean pickleball player, the 2026 CNPL Most Valuable Player and the men's world No. 72 as of December 3, 2026."
+    },
+    "vi": {
+      "title": "Bruno Faletto - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Bruno Faletto là tay vợt pickleball người Chile, cầu thủ giá trị nhất CNPL 2026 và đứng số 72 thế giới nam tính đến ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Bruno Faletto is a Chilean professional pickleball player based in Centerport, New York. As of December 3, 2026, he is No. 72 in the Men's World Pickleball Rankings with 950.65 points.",
+      "Faletto, whose full name is Bruno Luca Faletto, was Chile's No. 1 junior tennis player and ranked No. 8 in South America in his age group before a stress fracture in his L5 vertebra at 17 kept him out for about 10 months. He recovered, earned an ATP ranking, and played NCAA Division II tennis at Saint Leo University, where he was an ITA All-American. He moved to New York and worked in sales while discovering pickleball in May 2022. In 2023 he reached the semifinals of an APP event in Philadelphia with Erik Forsythe, and he built a pickleball coaching business alongside his full-time job before going full-time in February 2026.",
+      "In 2026, Faletto won the men's doubles title at the PPA Challenger event in Houston with Anouar Braham, won four PPA Challenger titles and a PPA 250 event by late summer, and earned a PPA Tour contract in August. He was also the No. 1 overall pick in the 2026 Canadian National Pickleball League draft and finished the season as the league's Most Valuable Player with the Grand River Rapids, posting a 39-19 record across 58 games."
+    ],
+    "vi": [
+      "Bruno Faletto là tay vợt pickleball chuyên nghiệp người Chile, hiện sống tại Centerport, New York. Tính đến ngày 3 tháng 12 năm 2026, anh đứng số 72 trên bảng xếp hạng pickleball nam thế giới với 950.65 điểm.",
+      "Faletto, tên đầy đủ là Bruno Luca Faletto, từng là tay vợt trẻ số 1 Chile và đứng số 8 Nam Mỹ ở nhóm tuổi của mình trước khi bị gãy xương do áp lực ở đốt sống L5 năm 17 tuổi và phải nghỉ thi đấu khoảng 10 tháng. Anh hồi phục, giành thứ hạng ATP và chơi quần vợt NCAA Division II tại Saint Leo University, nơi anh được chọn là ITA All-American. Anh chuyển đến New York, làm nhân viên kinh doanh và biết đến pickleball vào tháng 5 năm 2022. Năm 2023, anh vào bán kết một giải APP tại Philadelphia cùng Erik Forsythe, rồi xây dựng công việc huấn luyện pickleball song song với công việc toàn thời gian trước khi chuyển hẳn sang thi đấu chuyên nghiệp vào tháng 2 năm 2026.",
+      "Năm 2026, Faletto vô địch đôi nam tại giải PPA Challenger ở Houston cùng Anouar Braham, giành bốn danh hiệu PPA Challenger và một danh hiệu PPA 250 trước cuối mùa hè, rồi nhận hợp đồng PPA Tour vào tháng 8. Anh cũng là lượt chọn số 1 toàn giải tại kỳ tuyển chọn Canadian National Pickleball League 2026 và kết thúc mùa giải với danh hiệu Cầu thủ giá trị nhất cùng Grand River Rapids, đạt thành tích 39-19 sau 58 trận."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour contract",
+        "vi": "Hợp đồng PPA Tour"
+      },
+      "detail": {
+        "en": "Earned a PPA Tour contract in August 2026 after winning four PPA Challenger titles and a PPA 250 event.",
+        "vi": "Nhận hợp đồng PPA Tour vào tháng 8 năm 2026 sau khi giành bốn danh hiệu PPA Challenger và một danh hiệu PPA 250."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Houston - Men's Doubles Gold",
+        "vi": "PPA Challenger Houston - Vàng đôi nam"
+      },
+      "detail": {
+        "en": "Won the men's doubles title with Anouar Braham in February 2026, his first PPA Challenger event of the year.",
+        "vi": "Vô địch đôi nam cùng Anouar Braham vào tháng 2 năm 2026, tại giải PPA Challenger đầu tiên của anh trong năm."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "CNPL Most Valuable Player",
+        "vi": "Cầu thủ giá trị nhất CNPL"
+      },
+      "detail": {
+        "en": "Drafted 1st overall by the Grand River Rapids and named MVP of the 2026 Canadian National Pickleball League season with a 39-19 record.",
+        "vi": "Được Grand River Rapids chọn ở lượt đầu tiên và được bầu là Cầu thủ giá trị nhất mùa giải Canadian National Pickleball League 2026 với thành tích 39-19."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Bruno Faletto?",
+        "a": "Bruno Faletto is a Chilean professional pickleball player based in Centerport, New York, and the 2026 Canadian National Pickleball League Most Valuable Player."
+      },
+      {
+        "q": "What is Bruno Faletto's world ranking?",
+        "a": "As of December 3, 2026, he is No. 72 in the Men's World Pickleball Rankings with 950.65 points."
+      },
+      {
+        "q": "What are Bruno Faletto's DUPR ratings?",
+        "a": "His DUPR ratings are 5.548 in singles and 6.233 in doubles, according to his DUPR-powered pickleball.com record read on December 3, 2026."
+      },
+      {
+        "q": "What was Faletto's background before pickleball?",
+        "a": "He was Chile's No. 1 junior tennis player, played NCAA Division II tennis at Saint Leo University as an ITA All-American, and worked in sales in Manhattan before going full-time in pickleball in February 2026."
+      },
+      {
+        "q": "What did Faletto win in 2026?",
+        "a": "He won four PPA Challenger titles and a PPA 250 event, including the men's doubles title in Houston with Anouar Braham, earned a PPA Tour contract in August, and was named MVP of the Canadian National Pickleball League with the Grand River Rapids."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Bruno Faletto là ai?",
+        "a": "Bruno Faletto là tay vợt pickleball chuyên nghiệp người Chile, sống tại Centerport, New York, và là Cầu thủ giá trị nhất Canadian National Pickleball League 2026."
+      },
+      {
+        "q": "Bruno Faletto xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh đứng số 72 trên bảng xếp hạng pickleball nam thế giới với 950.65 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Bruno Faletto là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 5.548 ở nội dung đơn và 6.233 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Faletto có nền tảng thể thao như thế nào trước khi chơi pickleball?",
+        "a": "Anh từng là tay vợt trẻ số 1 Chile, chơi quần vợt NCAA Division II tại Saint Leo University với danh hiệu ITA All-American, rồi làm nhân viên kinh doanh ở Manhattan trước khi chuyển hẳn sang pickleball vào tháng 2 năm 2026."
+      },
+      {
+        "q": "Faletto đã giành được những gì trong năm 2026?",
+        "a": "Anh giành bốn danh hiệu PPA Challenger và một danh hiệu PPA 250, trong đó có chức vô địch đôi nam tại Houston cùng Anouar Braham, nhận hợp đồng PPA Tour vào tháng 8 và được bầu là Cầu thủ giá trị nhất Canadian National Pickleball League cùng Grand River Rapids."
+      }
+    ]
+  },
+  "newsSlugToken": "bruno-faletto",
+  "newsTitleToken": "Bruno Faletto"
+};
+
+export const ALLISON_PHILLIPS: PlayerProfile = {
+  "slug": "allison-phillips",
+  "name": "Allison Phillips",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 72,
+  "wprPoints": "882.8",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.006",
+    "doubles": "5.560",
+    "note": {
+      "en": "DUPR ratings from her DUPR-powered pickleball.com record, read on December 3, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "No. 1 female college player in the US, 2022",
+        "vi": "Nữ số 1 đại học Mỹ, 2022"
+      },
+      "value": {
+        "en": "DUPR singles and doubles",
+        "vi": "DUPR đơn và đôi"
+      },
+      "sub": {
+        "en": "Ranked No. 1 by DUPR in both singles and doubles.",
+        "vi": "Được DUPR xếp số 1 ở cả đơn và đôi."
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "heightCm": 177,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Hyde Park, UT",
+    "vi": "Hyde Park, UT"
+  },
+  "heroImage": "/images/players/allison-phillips-hero.webp",
+  "heroImage768": "/images/players/allison-phillips-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Allison Phillips alone.",
+    "vi": "Ảnh chân dung cận mặt Allison Phillips một mình."
+  },
+  "meta": {
+    "en": {
+      "title": "Allison Phillips - Profile, Rankings, Titles and News",
+      "description": "Allison Phillips is an American pickleball player, a former No. 1 female college player and the women's world No. 72 as of December 3, 2026."
+    },
+    "vi": {
+      "title": "Allison Phillips - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Allison Phillips là tay vợt pickleball người Mỹ, cựu nữ số 1 đại học Mỹ và đứng số 72 thế giới nữ tính đến ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Allison Phillips is an American professional pickleball player from northern Utah, known as Alli. As of December 3, 2026, she is No. 72 in the Women's World Pickleball Rankings with 882.8 points.",
+      "Phillips, the sixth of eight children in a pickleball-loving family, has played the sport for seven years alongside tennis. She won a title at the 2019 Margaritaville USA Pickleball National Championships and a title at the 2021 AAU World Junior Olympics, and in 2022 she was ranked the No. 1 female college pickleball player in the United States by DUPR in both singles and doubles. She committed to pickleball full-time after graduating high school, turned professional in 2023 and signed with the PPA Tour shortly after.",
+      "Phillips competes at the Challenger Level of Major League Pickleball as a member of the New Jersey 5's. At the 2026 World Championships in Dallas she beat Aiko Yoshitomi 12-10, 11-6 in the women's singles round of 64 before losing to Shannon Pretorius, and in women's doubles she and Genie Bouchard lost to Elsie Hendershot and Kelly Goodnow 11-9, 6-11, 11-2. She also coaches adults, teens and children and has taught pickleball classes at Utah State University."
+    ],
+    "vi": [
+      "Allison Phillips là tay vợt pickleball chuyên nghiệp người Mỹ đến từ miền bắc Utah, thường được gọi là Alli. Tính đến ngày 3 tháng 12 năm 2026, cô đứng số 72 trên bảng xếp hạng pickleball nữ thế giới với 882.8 điểm.",
+      "Phillips là con thứ sáu trong tám anh chị em của một gia đình mê pickleball, và cô đã chơi môn này bảy năm song song với quần vợt. Cô giành một danh hiệu tại Giải vô địch quốc gia Mỹ Margaritaville USA Pickleball 2019 và một danh hiệu tại AAU World Junior Olympics 2021, rồi năm 2022 được DUPR xếp là nữ số 1 đại học Mỹ ở cả nội dung đơn và đôi. Cô gắn bó toàn thời gian với pickleball sau khi tốt nghiệp trung học, chuyển sang thi đấu chuyên nghiệp năm 2023 và ký hợp đồng với PPA Tour ngay sau đó.",
+      "Phillips thi đấu ở cấp Challenger của Major League Pickleball trong màu áo New Jersey 5's. Tại World Championships 2026 ở Dallas, cô thắng Aiko Yoshitomi 12-10, 11-6 ở vòng 64 đơn nữ rồi thua Shannon Pretorius, còn ở nội dung đôi nữ, cô cùng Genie Bouchard thua Elsie Hendershot và Kelly Goodnow 11-9, 6-11, 11-2. Cô cũng huấn luyện pickleball cho người lớn, thanh thiếu niên và trẻ em, từng giảng dạy các lớp pickleball tại Utah State University."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2022,
+      "title": {
+        "en": "No. 1 female college player in the US",
+        "vi": "Nữ số 1 đại học Mỹ"
+      },
+      "detail": {
+        "en": "Ranked No. 1 female college pickleball player in the nation by DUPR in both singles and doubles.",
+        "vi": "Được DUPR xếp là nữ số 1 đại học Mỹ ở cả nội dung đơn và đôi."
+      }
+    },
+    {
+      "year": 2021,
+      "title": {
+        "en": "AAU World Junior Olympics title",
+        "vi": "Vô địch AAU World Junior Olympics"
+      },
+      "detail": {
+        "en": "Won a title at the 2021 AAU World Junior Olympics.",
+        "vi": "Giành một danh hiệu tại AAU World Junior Olympics 2021."
+      }
+    },
+    {
+      "year": 2019,
+      "title": {
+        "en": "USA Pickleball National Championships title",
+        "vi": "Vô địch quốc gia Mỹ"
+      },
+      "detail": {
+        "en": "Won a title at the 2019 Margaritaville USA Pickleball National Championships.",
+        "vi": "Giành một danh hiệu tại Giải vô địch quốc gia Mỹ Margaritaville USA Pickleball 2019."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Allison Phillips?",
+        "a": "Allison Phillips, known as Alli, is an American professional pickleball player from northern Utah who plays on the PPA Tour and for the New Jersey 5's in Major League Pickleball."
+      },
+      {
+        "q": "What is Allison Phillips' world ranking?",
+        "a": "As of December 3, 2026, she is No. 72 in the Women's World Pickleball Rankings with 882.8 points."
+      },
+      {
+        "q": "What are Allison Phillips' DUPR ratings?",
+        "a": "Her DUPR ratings are 5.006 in singles and 5.560 in doubles, according to her DUPR-powered pickleball.com record read on December 3, 2026."
+      },
+      {
+        "q": "What did Phillips achieve as a junior and college player?",
+        "a": "She won titles at the 2019 USA Pickleball National Championships and the 2021 AAU World Junior Olympics, and in 2022 she was ranked the No. 1 female college player in the United States by DUPR in both singles and doubles."
+      },
+      {
+        "q": "When did Phillips turn professional?",
+        "a": "She turned professional in 2023 and signed with the PPA Tour shortly after. She also coaches pickleball and has taught classes at Utah State University."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Allison Phillips là ai?",
+        "a": "Allison Phillips, thường được gọi là Alli, là tay vợt pickleball chuyên nghiệp người Mỹ đến từ miền bắc Utah, thi đấu trên PPA Tour và cho New Jersey 5's tại Major League Pickleball."
+      },
+      {
+        "q": "Allison Phillips xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô đứng số 72 trên bảng xếp hạng pickleball nữ thế giới với 882.8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Allison Phillips là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 5.006 ở nội dung đơn và 5.560 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Phillips đã đạt được những gì khi còn là tay vợt trẻ và sinh viên?",
+        "a": "Cô giành danh hiệu tại Giải vô địch quốc gia Mỹ 2019 và AAU World Junior Olympics 2021, rồi năm 2022 được DUPR xếp là nữ số 1 đại học Mỹ ở cả nội dung đơn và đôi."
+      },
+      {
+        "q": "Phillips chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp năm 2023 và ký hợp đồng với PPA Tour ngay sau đó. Cô cũng huấn luyện pickleball và từng giảng dạy tại Utah State University."
+      }
+    ]
+  },
+  "newsSlugToken": "allison-phillips",
+  "newsTitleToken": "Allison Phillips"
+};
+
+export const JACE_MORRIS: PlayerProfile = {
+  "slug": "jace-morris",
+  "name": "Jace Morris",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 73,
+  "wprPoints": "931.65",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.583",
+    "doubles": "5.843",
+    "note": {
+      "en": "DUPR ratings from his DUPR-powered pickleball.com record, read on December 3, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của anh, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2025,
+  "heightCm": 177,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Mesa, AZ",
+    "vi": "Mesa, AZ"
+  },
+  "heroImage": "/images/players/jace-morris-hero.webp",
+  "heroImage768": "/images/players/jace-morris-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Jace Morris alone.",
+    "vi": "Ảnh chân dung cận mặt Jace Morris một mình."
+  },
+  "meta": {
+    "en": {
+      "title": "Jace Morris - Profile, Rankings, Titles and News",
+      "description": "Jace Morris is an American pickleball player from Mesa, Arizona, and the men's world No. 73 as of December 3, 2026."
+    },
+    "vi": {
+      "title": "Jace Morris - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Jace Morris là tay vợt pickleball người Mỹ đến từ Mesa, Arizona, và đứng số 73 thế giới nam tính đến ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jace Morris is an American professional pickleball player from Mesa, Arizona. As of December 3, 2026, he is No. 73 in the Men's World Pickleball Rankings with 931.65 points.",
+      "Morris won a national title in October 2022 and has worked as a pro instructor at Center Court Pickleball Club, where he has coached for more than a year. He played his first seasons on the PPA Tour as a teenager, facing world No. 1 Ben Johns in singles at the Carvana Mesa Cup in February 2025 at age 16, and he turned professional in 2025.",
+      "In 2026, Morris beat Rafa Hewett at the Rate Las Vegas Open, recovering from an 11-8 first-game defeat to win 11-4, 11-3, and he won three singles matches at the Seattle PPA Challenger in August before losing to Michael Loyd 12-10, 3-11, 11-7. The PPA Tour signed him in November 2025, and he now competes in men's singles, men's doubles and mixed doubles."
+    ],
+    "vi": [
+      "Jace Morris là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Mesa, Arizona. Tính đến ngày 3 tháng 12 năm 2026, anh đứng số 73 trên bảng xếp hạng pickleball nam thế giới với 931.65 điểm.",
+      "Morris giành một danh hiệu quốc gia vào tháng 10 năm 2022 và làm huấn luyện viên chuyên nghiệp tại Center Court Pickleball Club, nơi anh đã giảng dạy hơn một năm. Anh thi đấu những mùa đầu tiên trên PPA Tour khi còn là thiếu niên, chạm trán tay vợt số 1 thế giới Ben Johns ở nội dung đơn tại Carvana Mesa Cup tháng 2 năm 2025 khi mới 16 tuổi, rồi chuyển sang thi đấu chuyên nghiệp năm 2025.",
+      "Năm 2026, Morris đánh bại Rafa Hewett tại Rate Las Vegas Open, lội ngược dòng sau khi thua ván đầu 8-11 để thắng 11-4, 11-3, và thắng ba trận đơn tại Seattle PPA Challenger tháng 8 trước khi thua Michael Loyd 12-10, 3-11, 11-7. PPA Tour ký hợp đồng với anh vào tháng 11 năm 2025, và nay anh thi đấu ở cả ba nội dung đơn nam, đôi nam và đôi nam nữ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour contract",
+        "vi": "Hợp đồng PPA Tour"
+      },
+      "detail": {
+        "en": "Signed by the PPA Tour in November 2025.",
+        "vi": "Được PPA Tour ký hợp đồng vào tháng 11 năm 2025."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "National Championships title",
+        "vi": "Vô địch quốc gia"
+      },
+      "detail": {
+        "en": "Won a national title in October 2022.",
+        "vi": "Giành một danh hiệu quốc gia vào tháng 10 năm 2022."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jace Morris?",
+        "a": "Jace Morris is an American professional pickleball player from Mesa, Arizona, who turned professional in 2025."
+      },
+      {
+        "q": "What is Jace Morris' world ranking?",
+        "a": "As of December 3, 2026, he is No. 73 in the Men's World Pickleball Rankings with 931.65 points."
+      },
+      {
+        "q": "What are Jace Morris' DUPR ratings?",
+        "a": "His DUPR ratings are 5.583 in singles and 5.843 in doubles, according to his DUPR-powered pickleball.com record read on December 3, 2026."
+      },
+      {
+        "q": "How old was Morris when he first faced Ben Johns?",
+        "a": "He was 16 when he faced world No. 1 Ben Johns in singles at the Carvana Mesa Cup in February 2025, putting up a competitive fight before losing."
+      },
+      {
+        "q": "When did Morris sign with the PPA Tour?",
+        "a": "The PPA Tour signed him in November 2025, the same year he turned professional."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jace Morris là ai?",
+        "a": "Jace Morris là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Mesa, Arizona, chuyển sang thi đấu chuyên nghiệp năm 2025."
+      },
+      {
+        "q": "Jace Morris xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh đứng số 73 trên bảng xếp hạng pickleball nam thế giới với 931.65 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Jace Morris là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 5.583 ở nội dung đơn và 5.843 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Morris bao nhiêu tuổi khi lần đầu đối đầu Ben Johns?",
+        "a": "Anh mới 16 tuổi khi chạm trán tay vợt số 1 thế giới Ben Johns ở nội dung đơn tại Carvana Mesa Cup tháng 2 năm 2025, thi đấu đầy nỗ lực trước khi thua."
+      },
+      {
+        "q": "Morris ký hợp đồng với PPA Tour khi nào?",
+        "a": "PPA Tour ký hợp đồng với anh vào tháng 11 năm 2025, cùng năm anh chuyển sang thi đấu chuyên nghiệp."
+      }
+    ]
+  },
+  "newsSlugToken": "jace-morris",
+  "newsTitleToken": "Jace Morris"
+};
+
+export const ROBERT_STIRLING: PlayerProfile = {
+  "slug": "robert-stirling",
+  "name": "Robert Stirling",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 74,
+  "wprPoints": "915.625",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 3, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Australia ranking",
+        "vi": "Thứ hạng PPA Tour Australia"
+      },
+      "value": {
+        "en": "No. 5",
+        "vi": "Số 5"
+      },
+      "sub": {
+        "en": "Ranked 5th on PPA Tour Australia.",
+        "vi": "Đứng thứ 5 trên PPA Tour Australia."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Petrie, Qld",
+    "vi": "Petrie, Qld"
+  },
+  "meta": {
+    "en": {
+      "title": "Robert Stirling - Profile, Rankings, Titles and News",
+      "description": "Robert Stirling is an Australian pickleball player, a PPA Tour Asia mixed doubles champion and the men's world No. 74 as of December 3, 2026."
+    },
+    "vi": {
+      "title": "Robert Stirling - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Robert Stirling là tay vợt pickleball người Úc, nhà vô địch đôi nam nữ PPA Tour Asia và đứng số 74 thế giới nam tính đến ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Robert Stirling is an Australian professional pickleball player based in Petrie, Queensland. As of December 3, 2026, he is No. 74 in the Men's World Pickleball Rankings with 915.625 points.",
+      "Stirling plays mainly on the PPA Tour Asia and PPA Tour Australia circuits. He won the men's doubles gold medal at the PPA Tour New Zealand Pickleball Cup in Auckland in April 2025 with Zachary Grabovic, beating Kim Eunggwon and Joey Wild 11-5, 13-11 in the final after an 11-8, 3-11, 12-10 semifinal win over George Wall and Hong Kit Wong.",
+      "At the Hong Kong Open in August 2025, Stirling won the mixed doubles gold medal with Aiko Yoshitomi, beating Connie Lee and Trinh Linh Giang 11-1, 11-7 in the final. He represented Australia at the 2026 Pickleball World Cup, and he reached the mixed doubles quarterfinals at the Leapmotor Singapore Open 2026 with Xiao Yi Wang-Beckvall, beating top seeds Nok Yiu Tang and Eunggwon Kim 11-7, 15-13."
+    ],
+    "vi": [
+      "Robert Stirling là tay vợt pickleball chuyên nghiệp người Úc, hiện sống tại Petrie, Queensland. Tính đến ngày 3 tháng 12 năm 2026, anh đứng số 74 trên bảng xếp hạng pickleball nam thế giới với 915.625 điểm.",
+      "Stirling thi đấu chủ yếu tại hệ thống PPA Tour Asia và PPA Tour Australia. Anh giành huy chương vàng đôi nam tại PPA Tour New Zealand Pickleball Cup ở Auckland tháng 4 năm 2025 cùng Zachary Grabovic, đánh bại Kim Eunggwon và Joey Wild 11-5, 13-11 trong trận chung kết sau chiến thắng 11-8, 3-11, 12-10 trước George Wall và Hong Kit Wong ở bán kết.",
+      "Tại Hong Kong Open tháng 8 năm 2025, Stirling giành huy chương vàng đôi nam nữ cùng Aiko Yoshitomi, đánh bại Connie Lee và Trinh Linh Giang 11-1, 11-7 trong trận chung kết. Anh khoác áo Úc tại Pickleball World Cup 2026 và vào tứ kết đôi nam nữ tại Leapmotor Singapore Open 2026 cùng Xiao Yi Wang-Beckvall, đánh bại cặp hạt giống số 1 Nok Yiu Tang và Eunggwon Kim 11-7, 15-13."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Hong Kong Open - Mixed Doubles Gold",
+        "vi": "Hong Kong Open - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Beat Connie Lee and Trinh Linh Giang 11-1, 11-7 in the final with Aiko Yoshitomi.",
+        "vi": "Cùng Aiko Yoshitomi đánh bại Connie Lee và Trinh Linh Giang 11-1, 11-7 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "New Zealand Pickleball Cup - Men's Doubles Gold",
+        "vi": "New Zealand Pickleball Cup - Vàng đôi nam"
+      },
+      "detail": {
+        "en": "Beat Kim Eunggwon and Joey Wild 11-5, 13-11 in the final with Zachary Grabovic.",
+        "vi": "Cùng Zachary Grabovic đánh bại Kim Eunggwon và Joey Wild 11-5, 13-11 trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Robert Stirling?",
+        "a": "Robert Stirling is an Australian professional pickleball player based in Petrie, Queensland, who plays mainly on the PPA Tour Asia and PPA Tour Australia circuits."
+      },
+      {
+        "q": "What is Robert Stirling's world ranking?",
+        "a": "As of December 3, 2026, he is No. 74 in the Men's World Pickleball Rankings with 915.625 points."
+      },
+      {
+        "q": "What are Robert Stirling's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 3, 2026, so none is listed here."
+      },
+      {
+        "q": "What are Stirling's biggest titles?",
+        "a": "He won the men's doubles gold medal at the 2025 New Zealand Pickleball Cup with Zachary Grabovic and the mixed doubles gold medal at the 2025 Hong Kong Open with Aiko Yoshitomi."
+      },
+      {
+        "q": "Has Stirling represented Australia?",
+        "a": "Yes. He was named to Australia's Open roster for the 2026 Pickleball World Cup, winning men's doubles with Harrison Brown against Belgium in the pool stage."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Robert Stirling là ai?",
+        "a": "Robert Stirling là tay vợt pickleball chuyên nghiệp người Úc, sống tại Petrie, Queensland, thi đấu chủ yếu tại hệ thống PPA Tour Asia và PPA Tour Australia."
+      },
+      {
+        "q": "Robert Stirling xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh đứng số 74 trên bảng xếp hạng pickleball nam thế giới với 915.625 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Robert Stirling là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 3 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Danh hiệu lớn nhất của Stirling là gì?",
+        "a": "Anh giành huy chương vàng đôi nam tại New Zealand Pickleball Cup 2025 cùng Zachary Grabovic và huy chương vàng đôi nam nữ tại Hong Kong Open 2025 cùng Aiko Yoshitomi."
+      },
+      {
+        "q": "Stirling đã khoác áo đội tuyển Úc chưa?",
+        "a": "Có. Anh có tên trong đội hình Open của Úc tại Pickleball World Cup 2026, thắng trận đôi nam cùng Harrison Brown trước Bỉ ở vòng bảng."
+      }
+    ]
+  },
+  "newsSlugToken": "robert-stirling",
+  "newsTitleToken": "Robert Stirling"
+};
+
+export const MEHVISH_SAFDAR: PlayerProfile = {
+  "slug": "mehvish-safdar",
+  "name": "Mehvish Safdar",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 74,
+  "wprPoints": "849",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.012",
+    "doubles": "5.213",
+    "note": {
+      "en": "DUPR ratings from her DUPR-powered pickleball.com record, read on December 3, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "First collegiate player drafted to MLP Premier",
+        "vi": "Sinh viên đầu tiên được chọn vào MLP Premier"
+      },
+      "value": {
+        "en": "13th overall, 2025 MLP Draft",
+        "vi": "Lượt 13 toàn giải, kỳ tuyển chọn MLP 2025"
+      },
+      "sub": {
+        "en": "Drafted by the Utah Black Diamonds.",
+        "vi": "Được Utah Black Diamonds chọn."
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "heightCm": 162,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Durham, NC",
+    "vi": "Durham, NC"
+  },
+  "heroImage": "/images/players/mehvish-safdar-hero.webp",
+  "heroImage768": "/images/players/mehvish-safdar-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Mehvish Safdar alone.",
+    "vi": "Ảnh chân dung cận mặt Mehvish Safdar một mình."
+  },
+  "meta": {
+    "en": {
+      "title": "Mehvish Safdar - Profile, Rankings, Titles and News",
+      "description": "Mehvish Safdar is a Pakistani-American pickleball player, a two-time collegiate national champion and the women's world No. 74 as of December 3, 2026."
+    },
+    "vi": {
+      "title": "Mehvish Safdar - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Mehvish Safdar là tay vợt pickleball người Mỹ gốc Pakistan, hai lần vô địch quốc gia sinh viên và đứng số 74 thế giới nữ tính đến ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mehvish Safdar is a Pakistani-American professional pickleball player from Cincinnati, Ohio, now based in Durham, North Carolina. As of December 3, 2026, she is No. 74 in the Women's World Pickleball Rankings with 849 points.",
+      "Safdar was a three-time Ohio state tennis champion, a top-10 nationally ranked junior and a five-star recruit who played NCAA Division I tennis at the University of Minnesota. She started playing pickleball in 2022 while studying for a PhD in sport psychology at Indiana University, where she won two individual national titles at the 2024 DUPR Collegiate Individual National Championship, in women's singles and mixed doubles, and earned the No. 1 collegiate ranking in the United States.",
+      "Safdar was selected 13th overall by the Utah Black Diamonds in the 2025 MLP premier-level draft, becoming the first collegiate pickleball player ever drafted to an MLP premier-level team, and she signed with the PPA Tour in 2025. She began her professional career playing women's doubles mainly with her sister Komal Safdar, and in her debut PPA Tour season she ranked No. 45 in singles and No. 64 in doubles."
+    ],
+    "vi": [
+      "Mehvish Safdar là tay vợt pickleball chuyên nghiệp người Mỹ gốc Pakistan, quê ở Cincinnati, Ohio, hiện sống tại Durham, North Carolina. Tính đến ngày 3 tháng 12 năm 2026, cô đứng số 74 trên bảng xếp hạng pickleball nữ thế giới với 849 điểm.",
+      "Safdar từng ba lần vô địch quần vợt bang Ohio, nằm trong top 10 tay vợt trẻ toàn quốc và là tân binh năm sao, từng chơi quần vợt NCAA Division I tại University of Minnesota. Cô bắt đầu chơi pickleball năm 2022 trong lúc làm nghiên cứu sinh tiến sĩ tâm lý thể thao tại Indiana University, nơi cô giành hai danh hiệu cá nhân quốc gia tại Giải vô địch cá nhân sinh viên DUPR 2024, ở nội dung đơn nữ và đôi nam nữ, đồng thời giành vị trí số 1 sinh viên toàn nước Mỹ.",
+      "Safdar được Utah Black Diamonds chọn ở lượt thứ 13 toàn giải tại kỳ tuyển chọn MLP cấp premier năm 2025, trở thành tay vợt sinh viên đầu tiên trong lịch sử được chọn vào một đội MLP cấp premier, và cô ký hợp đồng với PPA Tour năm 2025. Cô bắt đầu sự nghiệp chuyên nghiệp với nội dung đôi nữ chủ yếu cùng chị gái Komal Safdar, và trong mùa giải PPA Tour đầu tiên, cô đứng số 45 đơn nữ và số 64 đôi nữ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "MLP Premier Draft - 13th overall pick",
+        "vi": "Tuyển chọn MLP Premier - lượt 13 toàn giải"
+      },
+      "detail": {
+        "en": "Selected 13th overall by the Utah Black Diamonds in the 2025 MLP premier-level draft, the first collegiate player ever drafted to an MLP premier-level team.",
+        "vi": "Được Utah Black Diamonds chọn ở lượt thứ 13 toàn giải tại kỳ tuyển chọn MLP cấp premier 2025, tay vợt sinh viên đầu tiên trong lịch sử được chọn vào một đội MLP cấp premier."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "DUPR Collegiate National Championship - Women's Singles Gold",
+        "vi": "Vô địch quốc gia sinh viên DUPR - Vàng đơn nữ"
+      },
+      "detail": {
+        "en": "Won the women's singles title at the 2024 DUPR Collegiate Individual National Championship.",
+        "vi": "Vô địch đơn nữ tại Giải vô địch cá nhân sinh viên DUPR 2024."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "DUPR Collegiate National Championship - Mixed Doubles Gold",
+        "vi": "Vô địch quốc gia sinh viên DUPR - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won the mixed doubles title at the 2024 DUPR Collegiate Individual National Championship.",
+        "vi": "Vô địch đôi nam nữ tại Giải vô địch cá nhân sinh viên DUPR 2024."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Mehvish Safdar?",
+        "a": "Mehvish Safdar is a Pakistani-American professional pickleball player from Cincinnati, Ohio, now based in Durham, North Carolina, and a PhD student in sport psychology at Indiana University."
+      },
+      {
+        "q": "What is Mehvish Safdar's world ranking?",
+        "a": "As of December 3, 2026, she is No. 74 in the Women's World Pickleball Rankings with 849 points."
+      },
+      {
+        "q": "What are Mehvish Safdar's DUPR ratings?",
+        "a": "Her DUPR ratings are 5.012 in singles and 5.213 in doubles, according to her DUPR-powered pickleball.com record read on December 3, 2026."
+      },
+      {
+        "q": "What did Safdar achieve in collegiate pickleball?",
+        "a": "She won two individual national titles at the 2024 DUPR Collegiate Individual National Championship, in women's singles and mixed doubles, earned the No. 1 collegiate ranking in the United States, and became the first collegiate player ever drafted to an MLP premier-level team."
+      },
+      {
+        "q": "What was Safdar's background before pickleball?",
+        "a": "She was a three-time Ohio state tennis champion and played NCAA Division I tennis at the University of Minnesota before starting pickleball in 2022."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mehvish Safdar là ai?",
+        "a": "Mehvish Safdar là tay vợt pickleball chuyên nghiệp người Mỹ gốc Pakistan, quê ở Cincinnati, Ohio, hiện sống tại Durham, North Carolina, đồng thời là nghiên cứu sinh tiến sĩ tâm lý thể thao tại Indiana University."
+      },
+      {
+        "q": "Mehvish Safdar xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô đứng số 74 trên bảng xếp hạng pickleball nữ thế giới với 849 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Mehvish Safdar là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 5.012 ở nội dung đơn và 5.213 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Safdar đã đạt được những gì ở pickleball sinh viên?",
+        "a": "Cô giành hai danh hiệu cá nhân quốc gia tại Giải vô địch cá nhân sinh viên DUPR 2024, ở nội dung đơn nữ và đôi nam nữ, giành vị trí số 1 sinh viên toàn nước Mỹ và trở thành tay vợt sinh viên đầu tiên trong lịch sử được chọn vào một đội MLP cấp premier."
+      },
+      {
+        "q": "Safdar có nền tảng thể thao như thế nào trước khi chơi pickleball?",
+        "a": "Cô từng ba lần vô địch quần vợt bang Ohio và chơi quần vợt NCAA Division I tại University of Minnesota trước khi bắt đầu chơi pickleball năm 2022."
+      }
+    ]
+  },
+  "newsSlugToken": "mehvish-safdar",
+  "newsTitleToken": "Mehvish Safdar"
+};
+
+export const YATES_JOHNSON: PlayerProfile = {
+  "slug": "yates-johnson",
+  "name": "Yates Johnson",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 75,
+  "wprPoints": "887.3",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "6.249",
+    "note": {
+      "en": "Singles 6.249 from the dupr.com men's singles Top Rankings, read Dec 3, 2026. No doubles rating listed on that table.",
+      "vi": "Đơn 6.249 theo bảng đơn nam hàng đầu của dupr.com, đọc ngày 3 tháng 12 năm 2026. Không có điểm đôi trên bảng này."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "ATP doubles career high",
+        "vi": "Thứ hạng đôi ATP cao nhất sự nghiệp"
+      },
+      "value": {
+        "en": "No. 249, February 2020",
+        "vi": "Số 249, tháng 2 năm 2020"
+      },
+      "sub": {
+        "en": "12 ITF Futures doubles titles.",
+        "vi": "12 danh hiệu đôi ITF Futures."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed (two-handed backhand)",
+    "vi": "Tay phải (trái tay hai tay)"
+  },
+  "residence": {
+    "en": "New Braunfels, TX",
+    "vi": "New Braunfels, TX"
+  },
+  "born": {
+    "en": "June 2, 1994",
+    "vi": "Ngày 2 tháng 6 năm 1994"
+  },
+  "birthDateISO": "1994-06-02",
+  "heroImage": "/images/players/yates-johnson-hero.webp",
+  "heroImage768": "/images/players/yates-johnson-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Yates Johnson alone.",
+    "vi": "Ảnh chân dung cận mặt Yates Johnson một mình."
+  },
+  "meta": {
+    "en": {
+      "title": "Yates Johnson - Profile, Rankings, Titles and News",
+      "description": "Yates Johnson is an American pickleball player, a former ATP doubles pro and the men's world No. 75 as of December 3, 2026."
+    },
+    "vi": {
+      "title": "Yates Johnson - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Yates Johnson là tay vợt pickleball người Mỹ, cựu tay vợt đôi chuyên nghiệp ATP và đứng số 75 thế giới nam tính đến ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Yates Johnson is an American professional pickleball player and a former professional tennis player. As of December 3, 2026, he is No. 75 in the Men's World Pickleball Rankings with 887.3 points.",
+      "Johnson grew up in Taos, New Mexico, with his identical twin brother Hunter. The brothers played Division I tennis at Southern Methodist University, where they became the most successful doubles team in school history, then played professional tennis together for four years, winning 14 titles and reaching a career-high ATP doubles ranking of No. 249 in February 2020. After a five-month injury, they left tennis and became the first active professional tennis players to switch to full-time pickleball.",
+      "Johnson won his first professional pickleball gold medal in men's singles at the 2023 APP Sacramento Open, beating his brother Hunter 11-7, 8-11, 11-7 in the final, and he has wins over Ben Johns and Tyson McGuffin. A severe groin injury sustained in Atlanta in September 2025 kept him out for ten months; he returned at the Newport Beach Open, beating Connor Mogle 11-0, 11-8 to reach the men's singles quarterfinals, and at the Rate Las Vegas Open in 2026 he beat No. 6 seed Connor Garnett 6-11, 11-5, 12-10 in the round of 32."
+    ],
+    "vi": [
+      "Yates Johnson là tay vợt pickleball chuyên nghiệp người Mỹ và từng là tay vợt quần vợt chuyên nghiệp. Tính đến ngày 3 tháng 12 năm 2026, anh đứng số 75 trên bảng xếp hạng pickleball nam thế giới với 887.3 điểm.",
+      "Johnson lớn lên tại Taos, New Mexico, cùng anh em sinh đôi Hunter. Hai anh em chơi quần vợt Division I tại Southern Methodist University, nơi họ trở thành cặp đôi thành công nhất trong lịch sử trường, rồi cùng nhau thi đấu quần vợt chuyên nghiệp bốn năm, giành 14 danh hiệu và đạt thứ hạng đôi ATP cao nhất sự nghiệp là số 249 vào tháng 2 năm 2020. Sau một chấn thương kéo dài năm tháng, họ rời quần vợt và trở thành những tay vợt quần vợt chuyên nghiệp đang thi đấu đầu tiên chuyển hẳn sang pickleball.",
+      "Johnson giành huy chương vàng pickleball chuyên nghiệp đầu tiên ở nội dung đơn nam tại APP Sacramento Open 2023, đánh bại chính anh em Hunter 11-7, 8-11, 11-7 trong trận chung kết, và anh từng thắng Ben Johns cùng Tyson McGuffin. Một chấn thương háng nặng gặp phải tại Atlanta tháng 9 năm 2025 khiến anh nghỉ thi đấu mười tháng; anh trở lại tại Newport Beach Open, đánh bại Connor Mogle 11-0, 11-8 để vào tứ kết đơn nam, và tại Rate Las Vegas Open 2026, anh đánh bại hạt giống số 6 Connor Garnett 6-11, 11-5, 12-10 ở vòng 32."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "APP Sacramento Open - Men's Singles Gold",
+        "vi": "APP Sacramento Open - Vàng đơn nam"
+      },
+      "detail": {
+        "en": "Beat his brother Hunter Johnson 11-7, 8-11, 11-7 in the final for his first professional gold medal.",
+        "vi": "Đánh bại anh em Hunter Johnson 11-7, 8-11, 11-7 trong trận chung kết, giành huy chương vàng chuyên nghiệp đầu tiên."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "PPA Baird Wealth Management Open - Men's Singles Bronze",
+        "vi": "PPA Baird Wealth Management Open - Đồng đơn nam"
+      },
+      "detail": {
+        "en": "Took bronze against Devilliers after winning five matches in the backdraw, his first professional medal.",
+        "vi": "Giành đồng sau khi thắng Devilliers, sau chuỗi năm trận thắng ở nhánh thua, huy chương chuyên nghiệp đầu tiên của anh."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "PPA Baird Wealth Management Open - Mixed Doubles Bronze",
+        "vi": "PPA Baird Wealth Management Open - Đồng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won the mixed doubles bronze medal with Salome Devidze.",
+        "vi": "Giành huy chương đồng đôi nam nữ cùng Salome Devidze."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Yates Johnson?",
+        "a": "Yates Johnson is an American professional pickleball player from Taos, New Mexico, and the identical twin brother of Hunter Johnson. He is a former professional tennis player."
+      },
+      {
+        "q": "What is Yates Johnson's world ranking?",
+        "a": "As of December 3, 2026, he is No. 75 in the Men's World Pickleball Rankings with 887.3 points."
+      },
+      {
+        "q": "What are Yates Johnson's DUPR ratings?",
+        "a": "His DUPR singles rating is 6.249, from the dupr.com men's singles Top Rankings read on December 3, 2026. He has no doubles rating listed on that table."
+      },
+      {
+        "q": "What was Johnson's tennis career?",
+        "a": "He played Division I tennis at Southern Methodist University with his twin brother Hunter, then played professional tennis for four years, winning 14 titles and reaching a career-high ATP doubles ranking of No. 249 in February 2020."
+      },
+      {
+        "q": "What was Johnson's first professional pickleball title?",
+        "a": "He won his first professional gold medal in men's singles at the 2023 APP Sacramento Open, beating his brother Hunter 11-7, 8-11, 11-7 in the final."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Yates Johnson là ai?",
+        "a": "Yates Johnson là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Taos, New Mexico, anh em sinh đôi của Hunter Johnson, và từng là tay vợt quần vợt chuyên nghiệp."
+      },
+      {
+        "q": "Yates Johnson xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh đứng số 75 trên bảng xếp hạng pickleball nam thế giới với 887.3 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Yates Johnson là bao nhiêu?",
+        "a": "Điểm đơn của anh là 6.249, theo bảng đơn nam hàng đầu của dupr.com được đọc ngày 3 tháng 12 năm 2026. Anh không có điểm đôi trên bảng này."
+      },
+      {
+        "q": "Sự nghiệp quần vợt của Johnson như thế nào?",
+        "a": "Anh chơi quần vợt Division I tại Southern Methodist University cùng anh em sinh đôi Hunter, rồi thi đấu quần vợt chuyên nghiệp bốn năm, giành 14 danh hiệu và đạt thứ hạng đôi ATP cao nhất sự nghiệp là số 249 vào tháng 2 năm 2020."
+      },
+      {
+        "q": "Danh hiệu pickleball chuyên nghiệp đầu tiên của Johnson là gì?",
+        "a": "Anh giành huy chương vàng chuyên nghiệp đầu tiên ở nội dung đơn nam tại APP Sacramento Open 2023, đánh bại anh em Hunter 11-7, 8-11, 11-7 trong trận chung kết."
+      }
+    ]
+  },
+  "newsSlugToken": "yates-johnson",
+  "newsTitleToken": "Yates Johnson"
+};
+
+export const ABBIGAL_HATTON: PlayerProfile = {
+  "slug": "abbigal-hatton",
+  "name": "Abbigal Hatton",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 75,
+  "wprPoints": "842.4",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "4.385",
+    "doubles": "5.363",
+    "note": {
+      "en": "DUPR ratings from her DUPR-powered pickleball.com record, read on December 3, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2026,
+  "heightCm": 177,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Fort Worth, TX",
+    "vi": "Fort Worth, TX"
+  },
+  "heroImage": "/images/players/abbigal-hatton-hero.webp",
+  "heroImage768": "/images/players/abbigal-hatton-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Abbigal Hatton alone.",
+    "vi": "Ảnh chân dung cận mặt Abbigal Hatton một mình."
+  },
+  "meta": {
+    "en": {
+      "title": "Abbigal Hatton - Profile, Rankings, Titles and News",
+      "description": "Abbigal Hatton is an American pickleball player who went from train conductor to the PPA Tour and the women's world No. 75 as of December 3, 2026."
+    },
+    "vi": {
+      "title": "Abbigal Hatton - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Abbigal Hatton là tay vợt pickleball người Mỹ, từng làm nhân viên lái tàu hỏa trước khi lên PPA Tour và đứng số 75 thế giới nữ tính đến ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Abbigal Hatton is an American professional pickleball player from Fort Worth, Texas. As of December 3, 2026, she is No. 75 in the Women's World Pickleball Rankings with 842.4 points.",
+      "Hatton discovered pickleball in 2020 while working part-time in sports medicine physical therapy, when players at the facility invited her to play; she later became the facility's pickleball coordinator and organized tournaments. After college she moved to Nebraska and spent about a year and a half working as a train conductor, following a family railroad background, before being furloughed and returning to Texas.",
+      "Back in Texas, Hatton began playing with Dallas-based professionals including Noe Khlif, and she competed on the PPA Challenger Series before earning a PPA Tour contract in early 2026. She plays for the Carolina Hogs in Major League Pickleball, joining the team on a waiver claim in May 2026."
+    ],
+    "vi": [
+      "Abbigal Hatton là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Fort Worth, Texas. Tính đến ngày 3 tháng 12 năm 2026, cô đứng số 75 trên bảng xếp hạng pickleball nữ thế giới với 842.4 điểm.",
+      "Hatton biết đến pickleball năm 2020 khi đang làm bán thời gian tại một phòng khám vật lý trị liệu thể thao, lúc các tay vợt ở cơ sở mời cô chơi thử; sau đó cô trở thành điều phối viên pickleball của cơ sở và tổ chức các giải đấu. Sau đại học, cô chuyển đến Nebraska và làm nhân viên lái tàu hỏa khoảng một năm rưỡi, theo nghề đường sắt của gia đình, trước khi bị cho tạm nghỉ và trở về Texas.",
+      "Trở lại Texas, Hatton bắt đầu chơi cùng các tay vợt chuyên nghiệp ở Dallas, trong đó có Noe Khlif, rồi thi đấu tại PPA Challenger Series trước khi nhận hợp đồng PPA Tour đầu năm 2026. Cô thi đấu cho Carolina Hogs tại Major League Pickleball, gia nhập đội qua đợt nhận cầu thủ tự do vào tháng 5 năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour contract",
+        "vi": "Hợp đồng PPA Tour"
+      },
+      "detail": {
+        "en": "Earned a PPA Tour contract in early 2026 after competing on the PPA Challenger Series.",
+        "vi": "Nhận hợp đồng PPA Tour đầu năm 2026 sau khi thi đấu tại PPA Challenger Series."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Carolina Hogs - Major League Pickleball",
+        "vi": "Carolina Hogs - Major League Pickleball"
+      },
+      "detail": {
+        "en": "Joined the Carolina Hogs on a waiver claim on May 16, 2026.",
+        "vi": "Gia nhập Carolina Hogs qua đợt nhận cầu thủ tự do ngày 16 tháng 5 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Abbigal Hatton?",
+        "a": "Abbigal Hatton is an American professional pickleball player from Fort Worth, Texas, who worked as a train conductor before signing with the PPA Tour in early 2026."
+      },
+      {
+        "q": "What is Abbigal Hatton's world ranking?",
+        "a": "As of December 3, 2026, she is No. 75 in the Women's World Pickleball Rankings with 842.4 points."
+      },
+      {
+        "q": "What are Abbigal Hatton's DUPR ratings?",
+        "a": "Her DUPR ratings are 4.385 in singles and 5.363 in doubles, according to her DUPR-powered pickleball.com record read on December 3, 2026."
+      },
+      {
+        "q": "What did Hatton do before professional pickleball?",
+        "a": "She worked part-time in sports medicine physical therapy, where she discovered pickleball in 2020, and then spent about a year and a half as a train conductor in Nebraska before returning to Texas."
+      },
+      {
+        "q": "Which Major League Pickleball team does Hatton play for?",
+        "a": "She plays for the Carolina Hogs, joining the team on a waiver claim in May 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Abbigal Hatton là ai?",
+        "a": "Abbigal Hatton là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Fort Worth, Texas, từng làm nhân viên lái tàu hỏa trước khi ký hợp đồng với PPA Tour đầu năm 2026."
+      },
+      {
+        "q": "Abbigal Hatton xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô đứng số 75 trên bảng xếp hạng pickleball nữ thế giới với 842.4 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Abbigal Hatton là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 4.385 ở nội dung đơn và 5.363 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Hatton đã làm gì trước khi chơi pickleball chuyên nghiệp?",
+        "a": "Cô làm bán thời gian tại một phòng khám vật lý trị liệu thể thao, nơi cô biết đến pickleball năm 2020, rồi làm nhân viên lái tàu hỏa ở Nebraska khoảng một năm rưỡi trước khi trở về Texas."
+      },
+      {
+        "q": "Hatton thi đấu cho đội Major League Pickleball nào?",
+        "a": "Cô thi đấu cho Carolina Hogs, gia nhập đội qua đợt nhận cầu thủ tự do vào tháng 5 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "abbigal-hatton",
+  "newsTitleToken": "Abbigal Hatton"
+};
+
+export const CONNOR_MOGLE: PlayerProfile = {
+  "slug": "connor-mogle",
+  "name": "Connor Mogle",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 76,
+  "wprPoints": "862.1",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "6.102",
+    "doubles": "6.031",
+    "note": {
+      "en": "Singles 6.102 from the dupr.com men's singles Top Rankings, read Dec 3, 2026. Doubles 6.031 is the latest value on his DUPR-powered pickleball.com match record, Nov 29, 2026.",
+      "vi": "Đơn 6.102 theo bảng đơn nam hàng đầu của dupr.com, đọc ngày 3 tháng 12 năm 2026. Đôi 6.031 là giá trị mới nhất trên hồ sơ trận đấu DUPR của pickleball.com, ngày 29 tháng 11 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "The Kitchen Open Austin 2025 prize",
+        "vi": "Tiền thưởng Kitchen Open Austin 2025"
+      },
+      "value": {
+        "en": "$25,000 with Nicholas Romano",
+        "vi": "25.000 đô la cùng Nicholas Romano"
+      },
+      "sub": {
+        "en": "Won undefeated without dropping a game.",
+        "vi": "Vô địch toàn thắng, không thua ván nào."
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "residence": {
+    "en": "Jackson, MI",
+    "vi": "Jackson, MI"
+  },
+  "heroImage": "/images/players/connor-mogle-hero.webp",
+  "heroImage768": "/images/players/connor-mogle-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Connor Mogle alone.",
+    "vi": "Ảnh chân dung cận mặt Connor Mogle một mình."
+  },
+  "meta": {
+    "en": {
+      "title": "Connor Mogle - Profile, Rankings, Titles and News",
+      "description": "Connor Mogle is an American pickleball player, a PPA Challenger Showdown champion and the men's world No. 76 as of December 3, 2026."
+    },
+    "vi": {
+      "title": "Connor Mogle - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Connor Mogle là tay vợt pickleball người Mỹ, nhà vô địch PPA Challenger Showdown và đứng số 76 thế giới nam tính đến ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Connor Mogle is an American professional pickleball player from Jackson, Michigan. As of December 3, 2026, he is No. 76 in the Men's World Pickleball Rankings with 862.1 points.",
+      "Mogle played tennis at Lumen Christi High School in Jackson, graduating in 2017, and played college tennis at Spring Arbor University. After being laid off from his job in May 2025, he committed himself fully to pickleball, training about four hours a day, and won the men's singles title at the Wisconsin PPA Challenger in July 2025 and the men's singles title at the PPA Challenger Showdown in November 2025.",
+      "Mogle beat Matthew Finnerty 11-1, 11-2 in the Challenger Showdown final, a win that earned him a full PPA Tour contract. He also won the Kitchen Open in Austin in 2025 with former college teammate Nicholas Romano, taking the $25,000 prize undefeated without dropping a game, and he won the men's singles bronze medal at the PPA Canada Toronto 125 in November 2026. He plays for the Florida Smash in Major League Pickleball."
+    ],
+    "vi": [
+      "Connor Mogle là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Jackson, Michigan. Tính đến ngày 3 tháng 12 năm 2026, anh đứng số 76 trên bảng xếp hạng pickleball nam thế giới với 862.1 điểm.",
+      "Mogle chơi quần vợt tại trường trung học Lumen Christi ở Jackson, tốt nghiệp năm 2017, rồi chơi quần vợt đại học tại Spring Arbor University. Sau khi bị mất việc vào tháng 5 năm 2025, anh dồn toàn bộ thời gian cho pickleball, tập luyện khoảng bốn giờ mỗi ngày, rồi vô địch đơn nam tại PPA Challenger Wisconsin tháng 7 năm 2025 và vô địch đơn nam tại PPA Challenger Showdown tháng 11 năm 2025.",
+      "Mogle đánh bại Matthew Finnerty 11-1, 11-2 trong trận chung kết Challenger Showdown, chiến thắng mang về cho anh hợp đồng PPA Tour chính thức. Anh cũng vô địch Kitchen Open tại Austin năm 2025 cùng đồng đội đại học cũ Nicholas Romano, nhận giải thưởng 25.000 đô la với thành tích toàn thắng không thua ván nào, và giành huy chương đồng đơn nam tại PPA Canada Toronto 125 tháng 11 năm 2026. Anh thi đấu cho Florida Smash tại Major League Pickleball."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Canada Toronto 125 - Men's Singles Bronze",
+        "vi": "PPA Canada Toronto 125 - Đồng đơn nam"
+      },
+      "detail": {
+        "en": "Finished third in men's singles behind Matthew Finnerty and Matt Burkhardt.",
+        "vi": "Xếp thứ ba nội dung đơn nam, sau Matthew Finnerty và Matt Burkhardt."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Challenger Showdown - Men's Singles Gold",
+        "vi": "PPA Challenger Showdown - Vàng đơn nam"
+      },
+      "detail": {
+        "en": "Beat Matthew Finnerty 11-1, 11-2 in the final, earning a full PPA Tour contract.",
+        "vi": "Đánh bại Matthew Finnerty 11-1, 11-2 trong trận chung kết, giành hợp đồng PPA Tour chính thức."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Wisconsin PPA Challenger - Men's Singles Gold",
+        "vi": "PPA Challenger Wisconsin - Vàng đơn nam"
+      },
+      "detail": {
+        "en": "Beat Maximilian Wild 11-4, 11-4 in the final on July 25, 2025.",
+        "vi": "Đánh bại Maximilian Wild 11-4, 11-4 trong trận chung kết ngày 25 tháng 7 năm 2025."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "The Kitchen Open Austin - Men's Doubles Gold",
+        "vi": "The Kitchen Open Austin - Vàng đôi nam"
+      },
+      "detail": {
+        "en": "Won with Nicholas Romano, going undefeated without dropping a game and taking the $25,000 prize.",
+        "vi": "Vô địch cùng Nicholas Romano với thành tích toàn thắng, không thua ván nào, nhận giải thưởng 25.000 đô la."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Connor Mogle?",
+        "a": "Connor Mogle is an American professional pickleball player from Jackson, Michigan, who earned a PPA Tour contract by winning the 2025 Challenger Showdown."
+      },
+      {
+        "q": "What is Connor Mogle's world ranking?",
+        "a": "As of December 3, 2026, he is No. 76 in the Men's World Pickleball Rankings with 862.1 points."
+      },
+      {
+        "q": "What are Connor Mogle's DUPR ratings?",
+        "a": "His DUPR singles rating is 6.102, from the dupr.com men's singles Top Rankings read on December 3, 2026, and his doubles rating is 6.031, the latest value on his DUPR-powered pickleball.com match record from November 29, 2026."
+      },
+      {
+        "q": "How did Mogle earn his PPA Tour contract?",
+        "a": "He won the men's singles title at the PPA Challenger Showdown in November 2025, beating Matthew Finnerty 11-1, 11-2 in the final, after committing himself fully to pickleball when he was laid off from his job in May 2025."
+      },
+      {
+        "q": "What else did Mogle win in 2025?",
+        "a": "He won the men's singles title at the Wisconsin PPA Challenger and the Kitchen Open in Austin with Nicholas Romano, taking the $25,000 prize undefeated."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Connor Mogle là ai?",
+        "a": "Connor Mogle là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Jackson, Michigan, giành hợp đồng PPA Tour nhờ vô địch Challenger Showdown 2025."
+      },
+      {
+        "q": "Connor Mogle xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh đứng số 76 trên bảng xếp hạng pickleball nam thế giới với 862.1 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Connor Mogle là bao nhiêu?",
+        "a": "Điểm đơn của anh là 6.102, theo bảng đơn nam hàng đầu của dupr.com được đọc ngày 3 tháng 12 năm 2026, và điểm đôi là 6.031, giá trị mới nhất trên hồ sơ trận đấu DUPR của pickleball.com ngày 29 tháng 11 năm 2026."
+      },
+      {
+        "q": "Mogle giành hợp đồng PPA Tour bằng cách nào?",
+        "a": "Anh vô địch đơn nam tại PPA Challenger Showdown tháng 11 năm 2025, đánh bại Matthew Finnerty 11-1, 11-2 trong trận chung kết, sau khi dồn toàn bộ thời gian cho pickleball khi bị mất việc vào tháng 5 năm 2025."
+      },
+      {
+        "q": "Mogle còn giành được những gì trong năm 2025?",
+        "a": "Anh vô địch đơn nam tại PPA Challenger Wisconsin và vô địch Kitchen Open tại Austin cùng Nicholas Romano, nhận giải thưởng 25.000 đô la với thành tích toàn thắng."
+      }
+    ]
+  },
+  "newsSlugToken": "connor-mogle",
+  "newsTitleToken": "Connor Mogle"
+};
+
+export const GIOVANNA_MORELLI: PlayerProfile = {
+  "slug": "giovanna-morelli",
+  "name": "Giovanna Morelli",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 76,
+  "wprPoints": "838.7",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "4.563",
+    "doubles": "5.212",
+    "note": {
+      "en": "DUPR ratings from her DUPR-powered pickleball.com record, read on December 3, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của cô, đọc ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "turnedPro": 2025,
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Jupiter, Florida",
+    "vi": "Jupiter, Florida"
+  },
+  "heroImage": "/images/players/giovanna-morelli-hero.webp",
+  "heroImage768": "/images/players/giovanna-morelli-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Giovanna Morelli alone.",
+    "vi": "Ảnh chân dung cận mặt Giovanna Morelli một mình."
+  },
+  "meta": {
+    "en": {
+      "title": "Giovanna Morelli - Profile, Rankings, Titles and News",
+      "description": "Giovanna Morelli, known as Gio, is an American pickleball player from Jupiter, Florida, and the women's world No. 76 as of December 3, 2026."
+    },
+    "vi": {
+      "title": "Giovanna Morelli - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Giovanna Morelli, thường được gọi là Gio, là tay vợt pickleball người Mỹ đến từ Jupiter, Florida, và đứng số 76 thế giới nữ tính đến ngày 3 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Giovanna Morelli, known as Gio, is an American professional pickleball player from Jupiter, Florida. As of December 3, 2026, she is No. 76 in the Women's World Pickleball Rankings with 838.7 points.",
+      "Morelli comes from a tennis background and was working at a country club in West Palm Beach, Florida, when a member suggested she try pickleball in 2024. She began playing in August 2024, played qualifiers for about six months, and was signed to the PPA Tour in September 2025. She is a left-handed player and works as a head coach at The Club at Ibis, teaching pickleball for seven hours a day to fund her travel to tournaments.",
+      "Morelli reached the women's doubles final at the Rock City Rally PPA Challenger with Kiora Kunimoto, taking silver, and she regularly partners Kunimoto on the PPA Tour. She played women's doubles with Cailyn Campbell at the Carvana Masters in January 2026 as the No. 27 seeds, and she teamed with Max Freeman in mixed doubles at the 2026 World Championships in Dallas."
+    ],
+    "vi": [
+      "Giovanna Morelli, thường được gọi là Gio, là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Jupiter, Florida. Tính đến ngày 3 tháng 12 năm 2026, cô đứng số 76 trên bảng xếp hạng pickleball nữ thế giới với 838.7 điểm.",
+      "Morelli xuất thân từ quần vợt và đang làm việc tại một câu lạc bộ đồng quê ở West Palm Beach, Florida, khi một hội viên gợi ý cô thử chơi pickleball năm 2024. Cô bắt đầu chơi vào tháng 8 năm 2024, thi đấu vòng loại khoảng sáu tháng rồi được ký hợp đồng với PPA Tour tháng 9 năm 2025. Cô là tay vợt thuận tay trái và làm huấn luyện viên trưởng tại The Club at Ibis, dạy pickleball bảy giờ mỗi ngày để có tiền đi thi đấu.",
+      "Morelli vào chung kết đôi nữ tại giải Rock City Rally PPA Challenger cùng Kiora Kunimoto và giành huy chương bạc, đồng thời thường xuyên đánh cặp cùng Kunimoto trên PPA Tour. Cô đánh đôi nữ cùng Cailyn Campbell tại Carvana Masters tháng 1 năm 2026 với vị trí hạt giống số 27, và đánh đôi nam nữ cùng Max Freeman tại World Championships 2026 ở Dallas."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Rock City Rally PPA Challenger - Women's Doubles Silver",
+        "vi": "Rock City Rally PPA Challenger - Bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Reached the women's doubles final with Kiora Kunimoto.",
+        "vi": "Vào chung kết đôi nữ cùng Kiora Kunimoto."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour contract",
+        "vi": "Hợp đồng PPA Tour"
+      },
+      "detail": {
+        "en": "Signed with the PPA Tour in September 2025 after about six months in qualifiers.",
+        "vi": "Ký hợp đồng với PPA Tour tháng 9 năm 2025 sau khoảng sáu tháng thi đấu vòng loại."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Giovanna Morelli?",
+        "a": "Giovanna Morelli, known as Gio, is an American professional pickleball player from Jupiter, Florida, who was signed to the PPA Tour in September 2025."
+      },
+      {
+        "q": "What is Giovanna Morelli's world ranking?",
+        "a": "As of December 3, 2026, she is No. 76 in the Women's World Pickleball Rankings with 838.7 points."
+      },
+      {
+        "q": "What are Giovanna Morelli's DUPR ratings?",
+        "a": "Her DUPR ratings are 4.563 in singles and 5.212 in doubles, according to her DUPR-powered pickleball.com record read on December 3, 2026."
+      },
+      {
+        "q": "How did Morelli get into pickleball?",
+        "a": "She came from a tennis background and started playing pickleball in August 2024 after a member at the country club where she worked suggested she try it. She played qualifiers for about six months before being signed in September 2025."
+      },
+      {
+        "q": "Who is Morelli's main doubles partner?",
+        "a": "Kiora Kunimoto. Together they reached the women's doubles final at the Rock City Rally PPA Challenger, taking silver."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Giovanna Morelli là ai?",
+        "a": "Giovanna Morelli, thường được gọi là Gio, là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Jupiter, Florida, được ký hợp đồng với PPA Tour tháng 9 năm 2025."
+      },
+      {
+        "q": "Giovanna Morelli xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô đứng số 76 trên bảng xếp hạng pickleball nữ thế giới với 838.7 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Giovanna Morelli là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 4.563 ở nội dung đơn và 5.212 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 3 tháng 12 năm 2026."
+      },
+      {
+        "q": "Morelli đến với pickleball như thế nào?",
+        "a": "Cô xuất thân từ quần vợt và bắt đầu chơi pickleball vào tháng 8 năm 2024 sau khi một hội viên ở câu lạc bộ nơi cô làm việc gợi ý cô thử chơi. Cô thi đấu vòng loại khoảng sáu tháng trước khi được ký hợp đồng tháng 9 năm 2025."
+      },
+      {
+        "q": "Đối tác đánh đôi chính của Morelli là ai?",
+        "a": "Kiora Kunimoto. Hai người cùng nhau vào chung kết đôi nữ tại giải Rock City Rally PPA Challenger và giành huy chương bạc."
+      }
+    ]
+  },
+  "newsSlugToken": "giovanna-morelli",
+  "newsTitleToken": "Giovanna Morelli"
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -29060,6 +30584,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "zachary-grabovic", name: "Zachary Grabovic", countryCode: "au", status: "live", hasVi: true },
   { slug: "nicole-conard", name: "Nicole Conard", countryCode: "us", status: "live", hasVi: true },
   { slug: "cason-campbell", name: "Cason Campbell", countryCode: "us", status: "live", hasVi: true },
+  { slug: "estee-widdershoven", name: "Estée Widdershoven", countryCode: "be", status: "live", hasVi: true },
+  { slug: "bruno-faletto", name: "Bruno Faletto", countryCode: "cl", status: "live", hasVi: true },
+  { slug: "allison-phillips", name: "Allison Phillips", countryCode: "us", status: "live", hasVi: true },
+  { slug: "jace-morris", name: "Jace Morris", countryCode: "us", status: "live", hasVi: true },
+  { slug: "robert-stirling", name: "Robert Stirling", countryCode: "au", status: "live", hasVi: true },
+  { slug: "mehvish-safdar", name: "Mehvish Safdar", countryCode: "us", status: "live", hasVi: true },
+  { slug: "yates-johnson", name: "Yates Johnson", countryCode: "us", status: "live", hasVi: true },
+  { slug: "abbigal-hatton", name: "Abbigal Hatton", countryCode: "us", status: "live", hasVi: true },
+  { slug: "connor-mogle", name: "Connor Mogle", countryCode: "us", status: "live", hasVi: true },
+  { slug: "giovanna-morelli", name: "Giovanna Morelli", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -29241,6 +30775,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [ZACHARY_GRABOVIC.slug]: ZACHARY_GRABOVIC,
   [NICOLE_CONARD.slug]: NICOLE_CONARD,
   [CASON_CAMPBELL.slug]: CASON_CAMPBELL,
+  [ESTEE_WIDDERSHOVEN.slug]: ESTEE_WIDDERSHOVEN,
+  [BRUNO_FALETTO.slug]: BRUNO_FALETTO,
+  [ALLISON_PHILLIPS.slug]: ALLISON_PHILLIPS,
+  [JACE_MORRIS.slug]: JACE_MORRIS,
+  [ROBERT_STIRLING.slug]: ROBERT_STIRLING,
+  [MEHVISH_SAFDAR.slug]: MEHVISH_SAFDAR,
+  [YATES_JOHNSON.slug]: YATES_JOHNSON,
+  [ABBIGAL_HATTON.slug]: ABBIGAL_HATTON,
+  [CONNOR_MOGLE.slug]: CONNOR_MOGLE,
+  [GIOVANNA_MORELLI.slug]: GIOVANNA_MORELLI,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
@@ -29473,6 +31017,7 @@ export const PLAYERS_HUB_COPY = {
     tw: { en: "Taiwan", vi: "Đài Loan" },
     au: { en: "Australia", vi: "Úc" },
     fr: { en: "France", vi: "Pháp" },
+    be: { en: "Belgium", vi: "Bỉ" },
     hr: { en: "Croatia", vi: "Croatia" },
     es: { en: "Spain", vi: "Tây Ban Nha" },
     in: { en: "India", vi: "Ấn Độ" },
