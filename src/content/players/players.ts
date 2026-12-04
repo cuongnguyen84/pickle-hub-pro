@@ -45739,6 +45739,10 @@ export const PLAYERS_HUB_COPY = {
     en: "All countries",
     vi: "Tất cả quốc gia",
   },
+  countryFilterLabel: {
+    en: "Filter by country",
+    vi: "Lọc theo quốc gia",
+  },
   countryNames: {
     us: { en: "United States", vi: "Hoa Kỳ" },
     vn: { en: "Vietnam", vi: "Việt Nam" },
@@ -45779,6 +45783,7 @@ export const PLAYERS_HUB_COPY = {
     ve: { en: "Venezuela", vi: "Venezuela" },
     my: { en: "Malaysia", vi: "Malaysia" },
     by: { en: "Belarus", vi: "Belarus" },
+    bg: { en: "Bulgaria", vi: "Bulgaria" },
     nz: { en: "New Zealand", vi: "New Zealand" },
     at: { en: "Austria", vi: "Áo" },
   },

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Search, X } from "lucide-react";
 import { Link } from "react-router-dom";
 import { TheLineLayout } from "@/components/layout/TheLineLayout";
@@ -15,7 +15,7 @@ import {
   playerProfilePath,
 } from "@/content/players/players";
 
-const LINKED_COUNTRY_CODES = new Set(["us", "vn", "au", "jp"]);
+const LINKED_COUNTRY_CODES = new Set(["us", "vn", "au", "jp", "ca"]);
 
 /**
  * Pro player profiles hub (SEO expansion round 2, 2026-12-01).
@@ -26,6 +26,10 @@ export default function ProPlayersHub({ lang = "en" }: { lang?: "en" | "vi" }) {
   const c = PLAYERS_HUB_COPY;
   const [query, setQuery] = useState("");
   const [selectedCountry, setSelectedCountry] = useState<string | null>(null);
+  const [chipsReady, setChipsReady] = useState(false);
+  useEffect(() => {
+    setChipsReady(true);
+  }, []);
   const visibleIndex = lang === "vi" ? PLAYER_INDEX.filter((entry) => entry.hasVi) : PLAYER_INDEX;
   const countryLabel = (code: string) => {
     const country = c.countryNames[code as keyof typeof c.countryNames];
@@ -88,37 +92,53 @@ export default function ProPlayersHub({ lang = "en" }: { lang?: "en" | "vi" }) {
           )}
         </div>
 
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="mt-4 flex items-center gap-2">
           <Button
             type="button"
             variant={selectedCountry === null ? "default" : "outline"}
             size="sm"
-            className="rounded-full"
+            className="shrink-0 rounded-full"
             aria-pressed={selectedCountry === null}
             onClick={() => setSelectedCountry(null)}
           >
             {c.allCountries[lang]}
           </Button>
-          {countryChips.map(({ code, count, label }) =>
-            LINKED_COUNTRY_CODES.has(code) ? (
-              <Button key={code} asChild variant="outline" size="sm" className="rounded-full">
-                <Link to={playerCountryPath(code, lang)}>
-                  {label} ({count})
-                </Link>
-              </Button>
-            ) : (
-              <Button
-                key={code}
-                type="button"
-                variant={selectedCountry === code ? "default" : "outline"}
-                size="sm"
-                className="rounded-full"
-                aria-pressed={selectedCountry === code}
-                onClick={() => setSelectedCountry(selectedCountry === code ? null : code)}
-              >
-                {label} ({count})
-              </Button>
-            ),
+          {chipsReady ? (
+            <div
+              className="flex min-w-0 flex-1 flex-nowrap gap-2 overflow-x-auto scrollbar-hide"
+              role="region"
+              tabIndex={0}
+              aria-label={c.countryFilterLabel[lang]}
+            >
+              {countryChips.map(({ code, count, label }) =>
+                LINKED_COUNTRY_CODES.has(code) ? (
+                  <Button key={code} asChild variant="outline" size="sm" className="rounded-full">
+                    <Link to={playerCountryPath(code, lang)}>
+                      {label} ({count})
+                    </Link>
+                  </Button>
+                ) : (
+                  <Button
+                    key={code}
+                    type="button"
+                    variant={selectedCountry === code ? "default" : "outline"}
+                    size="sm"
+                    className="rounded-full"
+                    aria-pressed={selectedCountry === code}
+                    onClick={() => setSelectedCountry(selectedCountry === code ? null : code)}
+                  >
+                    {label} ({count})
+                  </Button>
+                ),
+              )}
+            </div>
+          ) : (
+            <div className="flex min-w-0 flex-1 flex-nowrap gap-2 overflow-hidden" aria-hidden="true">
+              <span className="h-9 w-24 shrink-0 animate-pulse rounded-full bg-muted" />
+              <span className="h-9 w-28 shrink-0 animate-pulse rounded-full bg-muted" />
+              <span className="h-9 w-20 shrink-0 animate-pulse rounded-full bg-muted" />
+              <span className="h-9 w-32 shrink-0 animate-pulse rounded-full bg-muted" />
+            </div>
           )}
         </div>
 
