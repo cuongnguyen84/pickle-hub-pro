@@ -39942,6 +39942,1700 @@ export const VICTORIA_SIMON: PlayerProfile = {
   "newsTitleToken": "Victoria Simon"
 };
 
+export const PURAV_RAJA: PlayerProfile = {
+  "slug": "purav-raja",
+  "name": "Purav Raja",
+  "hasVi": true,
+  "country": {
+    "en": "India",
+    "vi": "Ấn Độ"
+  },
+  "countryCode": "in",
+  "tourLabel": "PPA Tour",
+  "wprRank": 131,
+  "wprPoints": "323.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money (pickleball)",
+        "vi": "Tổng tiền thưởng sự nghiệp (pickleball)"
+      },
+      "value": {
+        "en": "$550",
+        "vi": "550 đô la Mỹ"
+      },
+      "sub": {
+        "en": "All in 2025, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Tất cả trong năm 2025, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "PWR DUPR India Masters 2024 - Men's 35 doubles champion",
+        "vi": "PWR DUPR India Masters 2024 - Vô địch đôi nam 35+"
+      },
+      "value": {
+        "en": "With Sahil Kukreja",
+        "vi": "Cùng Sahil Kukreja"
+      },
+      "sub": {
+        "en": "Beat Patel and Masand in the final in New Delhi",
+        "vi": "Thắng Patel và Masand trong trận chung kết tại New Delhi"
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "heightCm": 183,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Maharashtra, India",
+    "vi": "Maharashtra, Ấn Độ"
+  },
+  "born": {
+    "en": "December 7, 1985, in Mumbai, India",
+    "vi": "Ngày 7 tháng 12 năm 1985 tại Mumbai, Ấn Độ"
+  },
+  "birthDateISO": "1985-12-07",
+  "meta": {
+    "en": {
+      "title": "Purav Raja - Profile, Ranking and Titles",
+      "description": "Purav Raja profile: WPR world No. 131 with 323.8 points, Indian pro and former tennis star (ATP doubles high No. 52, two ATP doubles titles), PWR DUPR India Masters 35 doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Purav Raja - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Purav Raja: số 131 thế giới WPR với 323,8 điểm, tay vợt chuyên nghiệp người Ấn Độ và cựu sao quần vợt (hạng đôi ATP cao nhất 52, hai danh hiệu đôi ATP), vô địch đôi nam 35+ PWR DUPR India Masters, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Purav Raja is an Indian professional pickleball player from Maharashtra. As of December 4, 2026, he is ranked No. 131 in the men's World Pickleball Rankings with 323.8 points, and he competes on the PPA Tour in men's doubles and mixed doubles. He was born on December 7, 1985 in Mumbai, is 183 cm tall, plays right-handed, and turned professional in pickleball in 2026.",
+      "Before pickleball, Raja was a professional tennis player and a doubles specialist. He won two ATP doubles titles, both with Divij Sharan, at the Claro Open in Bogota in 2013 and the Los Cabos Open in 2016, reached a career-high ATP doubles ranking of No. 52 on July 17, 2017, and represented India in the Davis Cup, making his debut in February 2013 against Korea with Leander Paes. His best Grand Slam result was the doubles third round at the 2018 Australian Open with Paes, and he retired from tennis in 2023.",
+      "In pickleball, Raja won the men's 35 doubles title at the PWR DUPR India Masters 2024 in New Delhi with Sahil Kukreja, beating Patel and Masand in the final. On the PPA Tour Asia circuit in 2026 he played men's doubles with Aryaan Bhatia, winning round-of-32 matches at the Panas Kuala Lumpur Open and the Singapore Open and reaching the quarterfinals at the Macao Open and the Hong Kong Slam. He has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables, and his career pickleball prize money stands at $550."
+    ],
+    "vi": [
+      "Purav Raja là vận động viên pickleball chuyên nghiệp người Ấn Độ đến từ Maharashtra. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 131 trên bảng xếp hạng WPR nam với 323,8 điểm, thi đấu trên PPA Tour ở nội dung đôi nam và đôi nam nữ. Anh sinh ngày 7 tháng 12 năm 1985 tại Mumbai, cao 183 cm, thuận tay phải và chuyển sang thi đấu pickleball chuyên nghiệp vào năm 2026.",
+      "Trước khi chơi pickleball, Raja là vận động viên quần vợt chuyên nghiệp chuyên về nội dung đôi. Anh giành hai danh hiệu đôi ATP, cả hai cùng Divij Sharan, tại Claro Open ở Bogota năm 2013 và Los Cabos Open năm 2016, đạt thứ hạng đôi ATP cao nhất là hạng 52 vào ngày 17 tháng 7 năm 2017, và khoác áo Ấn Độ tại Davis Cup, ra mắt vào tháng 2 năm 2013 gặp Hàn Quốc cùng Leander Paes. Kết quả Grand Slam tốt nhất của anh là vòng 3 đôi tại Australian Open 2018 cùng Paes, và anh giải nghệ quần vợt vào năm 2023.",
+      "Ở môn pickleball, Raja vô địch đôi nam 35+ tại PWR DUPR India Masters 2024 ở New Delhi cùng Sahil Kukreja, thắng Patel và Masand trong trận chung kết. Trên hệ thống PPA Tour Asia năm 2026, anh đánh đôi nam cùng Aryaan Bhatia, thắng các trận vòng 32 tại Panas Kuala Lumpur Open và Singapore Open rồi vào tứ kết tại Macao Open và Hong Kong Slam. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai, và tổng tiền thưởng pickleball sự nghiệp của anh là 550 đô la Mỹ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "PWR DUPR India Masters men's 35 doubles champion",
+        "vi": "Vô địch đôi nam 35+ PWR DUPR India Masters"
+      },
+      "detail": {
+        "en": "Won the men's 35 doubles title in New Delhi with Sahil Kukreja, beating Patel and Masand in the final.",
+        "vi": "Vô địch đôi nam 35+ tại New Delhi cùng Sahil Kukreja, thắng Patel và Masand trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Turned professional in pickleball",
+        "vi": "Chuyển sang thi đấu pickleball chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned professional in pickleball in 2026 and competes on the PPA Tour in men's doubles and mixed doubles.",
+        "vi": "Chuyển sang thi đấu pickleball chuyên nghiệp năm 2026 và thi đấu trên PPA Tour ở nội dung đôi nam và đôi nam nữ."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Purav Raja?",
+        "a": "Purav Raja is an Indian professional pickleball player from Maharashtra, born December 7, 1985 in Mumbai, who turned professional in pickleball in 2026 after a long career as a professional tennis doubles specialist."
+      },
+      {
+        "q": "What is Purav Raja's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 131 in the men's WPR with 323.8 points."
+      },
+      {
+        "q": "What did Purav Raja achieve in tennis?",
+        "a": "He won two ATP doubles titles with Divij Sharan, at Bogota in 2013 and Los Cabos in 2016, reached a career-high ATP doubles ranking of No. 52 on July 17, 2017, played Davis Cup for India from 2013, and reached the doubles third round at the 2018 Australian Open. These are tennis achievements, not pickleball titles."
+      },
+      {
+        "q": "What has Purav Raja won in pickleball?",
+        "a": "He won the men's 35 doubles title at the PWR DUPR India Masters 2024 in New Delhi with Sahil Kukreja, and in 2026 he reached the men's doubles quarterfinals at the Macao Open and the Hong Kong Slam with Aryaan Bhatia."
+      },
+      {
+        "q": "What is Purav Raja's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Purav Raja là ai?",
+        "a": "Purav Raja là vận động viên pickleball chuyên nghiệp người Ấn Độ đến từ Maharashtra, sinh ngày 7 tháng 12 năm 1985 tại Mumbai, chuyển sang thi đấu pickleball chuyên nghiệp năm 2026 sau sự nghiệp dài làm tay vợt quần vợt chuyên về nội dung đôi."
+      },
+      {
+        "q": "Purav Raja xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 131 trên bảng WPR nam với 323,8 điểm."
+      },
+      {
+        "q": "Purav Raja đã đạt được gì trong quần vợt?",
+        "a": "Anh giành hai danh hiệu đôi ATP cùng Divij Sharan, tại Bogota năm 2013 và Los Cabos năm 2016, đạt thứ hạng đôi ATP cao nhất là hạng 52 vào ngày 17 tháng 7 năm 2017, thi đấu Davis Cup cho Ấn Độ từ năm 2013 và vào vòng 3 đôi tại Australian Open 2018. Đây là thành tích quần vợt, không phải danh hiệu pickleball."
+      },
+      {
+        "q": "Purav Raja đã giành được gì ở môn pickleball?",
+        "a": "Anh vô địch đôi nam 35+ tại PWR DUPR India Masters 2024 ở New Delhi cùng Sahil Kukreja, và năm 2026 anh vào tứ kết đôi nam tại Macao Open và Hong Kong Slam cùng Aryaan Bhatia."
+      },
+      {
+        "q": "Điểm DUPR của Purav Raja là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "purav-raja",
+  "newsTitleToken": "Purav Raja"
+};
+
+export const RYAN_TORRESIN: PlayerProfile = {
+  "slug": "ryan-torresin",
+  "name": "Ryan Torresin",
+  "hasVi": true,
+  "country": {
+    "en": "Canada",
+    "vi": "Canada"
+  },
+  "countryCode": "ca",
+  "tourLabel": "PPA Tour",
+  "wprRank": 132,
+  "wprPoints": "316.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$1,981",
+        "vi": "1.981 đô la Mỹ"
+      },
+      "sub": {
+        "en": "2026 $781, 2025 $600, 2024 $600, DinkBank Nov 26, 2026",
+        "vi": "Năm 2026 781, năm 2025 600, năm 2024 600 đô la Mỹ, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Team Canada - MLP Nations Cup 2026",
+        "vi": "Đội Canada - MLP Nations Cup 2026"
+      },
+      "value": {
+        "en": "Oct 30-Nov 1, 2026, Dallas",
+        "vi": "30/10-01/11/2026, Dallas"
+      },
+      "sub": {
+        "en": "Captain Steve Deakin, with DiMuzio, Sleeth, Walker, Hovenier and Mawji",
+        "vi": "Đội trưởng Steve Deakin, cùng DiMuzio, Sleeth, Walker, Hovenier và Mawji"
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Oakville, ON",
+    "vi": "Oakville, ON"
+  },
+  "meta": {
+    "en": {
+      "title": "Ryan Torresin - Profile, Ranking and Titles",
+      "description": "Ryan Torresin profile: WPR world No. 132 with 316.1 points, Canadian pro from Oakville, Ontario, Team Canada at the MLP Nations Cup 2026 and PPA Canada Toronto 125 mixed doubles bronze medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ryan Torresin - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ryan Torresin: số 132 thế giới WPR với 316,1 điểm, tay vợt chuyên nghiệp người Canada đến từ Oakville, Ontario, thành viên đội Canada tại MLP Nations Cup 2026 và huy chương đồng đôi nam nữ PPA Canada Toronto 125, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ryan Torresin is a Canadian professional pickleball player from Oakville, Ontario. As of December 4, 2026, he is ranked No. 132 in the men's World Pickleball Rankings with 316.1 points, and he competes on the PPA Tour. He is 33 years old, right-handed, and turned professional in 2025.",
+      "Torresin is a member of Team Canada. He was one of the six athletes selected for Canada's first Major League Pickleball team at the MLP Mid-Season Tournament in Grand Rapids in July 2026, and he played for Canada at the inaugural MLP Nations Cup in Dallas from October 30 to November 1, 2026, under captain Steve Deakin. A Team Canada preview noted that when Torresin wins the first game, his record is 26 wins and 3 losses.",
+      "His best result in 2026 came at the PPA Canada Toronto 125 in late November, where he won mixed doubles bronze with Alex Walker, beating Garrison Eaby and Anne-Sophie Courteau 11-8, 11-1 in the bronze match, and finished fourth in men's doubles with Connor Mogle. He also played the Proton Daytona Beach Open in November 2026 in men's doubles with Luca Mack and mixed doubles with Angie Walker. He has no DUPR rating on the public Open top-50 tables, and his career prize money stands at $1,981."
+    ],
+    "vi": [
+      "Ryan Torresin là vận động viên pickleball chuyên nghiệp người Canada đến từ Oakville, Ontario. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 132 trên bảng xếp hạng WPR nam với 316,1 điểm, thi đấu trên PPA Tour. Anh 33 tuổi, thuận tay phải và chuyển sang thi đấu chuyên nghiệp vào năm 2025.",
+      "Torresin là thành viên đội Canada. Anh là một trong sáu vận động viên được chọn vào đội Major League Pickleball đầu tiên của Canada tại MLP Mid-Season Tournament ở Grand Rapids tháng 7 năm 2026, và thi đấu cho Canada tại MLP Nations Cup lần đầu ở Dallas từ ngày 30 tháng 10 đến ngày 1 tháng 11 năm 2026 dưới sự dẫn dắt của đội trưởng Steve Deakin. Một bài viết về đội Canada ghi nhận rằng khi Torresin thắng ván đầu, thành tích của anh là 26 thắng và 3 thua.",
+      "Kết quả tốt nhất của anh trong năm 2026 đến tại PPA Canada Toronto 125 cuối tháng 11, nơi anh giành huy chương đồng đôi nam nữ cùng Alex Walker, thắng Garrison Eaby và Anne-Sophie Courteau 11-8, 11-1 trong trận tranh huy chương đồng, và xếp hạng tư đôi nam cùng Connor Mogle. Anh cũng thi đấu Proton Daytona Beach Open tháng 11 năm 2026 ở nội dung đôi nam cùng Luca Mack và đôi nam nữ cùng Angie Walker. Anh không có điểm DUPR trong top 50 Open công khai, và tổng tiền thưởng sự nghiệp của anh là 1.981 đô la Mỹ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned pro in 2025 and competes on the PPA Tour.",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp năm 2025 và thi đấu trên PPA Tour."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Canada Toronto 125 mixed doubles bronze medallist",
+        "vi": "Huy chương đồng đôi nam nữ PPA Canada Toronto 125"
+      },
+      "detail": {
+        "en": "Won mixed doubles bronze with Alex Walker, beating Garrison Eaby and Anne-Sophie Courteau 11-8, 11-1 in the bronze match.",
+        "vi": "Giành huy chương đồng đôi nam nữ cùng Alex Walker, thắng Garrison Eaby và Anne-Sophie Courteau 11-8, 11-1 trong trận tranh huy chương đồng."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Team Canada at the MLP Nations Cup",
+        "vi": "Thành viên đội Canada tại MLP Nations Cup"
+      },
+      "detail": {
+        "en": "Selected for Canada at the inaugural MLP Nations Cup in Dallas, October 30 to November 1, 2026, under captain Steve Deakin.",
+        "vi": "Được chọn vào đội Canada tại MLP Nations Cup lần đầu ở Dallas, ngày 30 tháng 10 đến ngày 1 tháng 11 năm 2026, dưới sự dẫn dắt của đội trưởng Steve Deakin."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ryan Torresin?",
+        "a": "Ryan Torresin is a Canadian professional pickleball player from Oakville, Ontario, who turned pro in 2025 and competes on the PPA Tour in men's doubles and mixed doubles."
+      },
+      {
+        "q": "What is Ryan Torresin's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 132 in the men's WPR with 316.1 points."
+      },
+      {
+        "q": "What did Ryan Torresin do for Team Canada?",
+        "a": "He was one of six athletes selected for Canada's first Major League Pickleball team at the MLP Mid-Season Tournament in Grand Rapids in July 2026, and he played for Canada at the inaugural MLP Nations Cup in Dallas from October 30 to November 1, 2026."
+      },
+      {
+        "q": "What was Ryan Torresin's best result in 2026?",
+        "a": "Mixed doubles bronze at the PPA Canada Toronto 125 in late November 2026 with Alex Walker, and fourth place in men's doubles with Connor Mogle at the same event."
+      },
+      {
+        "q": "What is Ryan Torresin's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ryan Torresin là ai?",
+        "a": "Ryan Torresin là vận động viên pickleball chuyên nghiệp người Canada đến từ Oakville, Ontario, chuyển sang thi đấu chuyên nghiệp năm 2025 và thi đấu trên PPA Tour ở nội dung đôi nam và đôi nam nữ."
+      },
+      {
+        "q": "Ryan Torresin xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 132 trên bảng WPR nam với 316,1 điểm."
+      },
+      {
+        "q": "Ryan Torresin đã làm gì cho đội Canada?",
+        "a": "Anh là một trong sáu vận động viên được chọn vào đội Major League Pickleball đầu tiên của Canada tại MLP Mid-Season Tournament ở Grand Rapids tháng 7 năm 2026, và thi đấu cho Canada tại MLP Nations Cup lần đầu ở Dallas từ ngày 30 tháng 10 đến ngày 1 tháng 11 năm 2026."
+      },
+      {
+        "q": "Kết quả tốt nhất của Ryan Torresin trong năm 2026 là gì?",
+        "a": "Huy chương đồng đôi nam nữ tại PPA Canada Toronto 125 cuối tháng 11 năm 2026 cùng Alex Walker, và hạng tư đôi nam cùng Connor Mogle tại cùng giải đấu."
+      },
+      {
+        "q": "Điểm DUPR của Ryan Torresin là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "ryan-torresin",
+  "newsTitleToken": "Ryan Torresin"
+};
+
+export const SPARTAK_RAHACHOU: PlayerProfile = {
+  "slug": "spartak-rahachou",
+  "name": "Spartak Rahachou",
+  "hasVi": true,
+  "country": {
+    "en": "Belarus",
+    "vi": "Belarus"
+  },
+  "countryCode": "by",
+  "tourLabel": "PPA Tour",
+  "wprRank": 133,
+  "wprPoints": "311.2",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Height",
+        "vi": "Chiều cao"
+      },
+      "value": {
+        "en": "5 ft 5 in (165 cm)",
+        "vi": "5 ft 5 in (165 cm)"
+      },
+      "sub": {
+        "en": "Per his pickleball.com record",
+        "vi": "Theo hồ sơ pickleball.com của anh"
+      }
+    },
+    {
+      "label": {
+        "en": "Paddle",
+        "vi": "Vợt thi đấu"
+      },
+      "value": {
+        "en": "Selkirk Project Boomstik Elongated",
+        "vi": "Selkirk Project Boomstik Elongated"
+      },
+      "sub": {
+        "en": "Per his PPA Tour profile",
+        "vi": "Theo hồ sơ PPA Tour của anh"
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "heightCm": 165,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Rancho Santa Margarita, CA",
+    "vi": "Rancho Santa Margarita, CA"
+  },
+  "born": {
+    "en": "in Minsk, Belarus",
+    "vi": "tại Minsk, Belarus"
+  },
+  "heroImage": "/images/players/spartak-rahachou-hero.webp",
+  "heroImage768": "/images/players/spartak-rahachou-hero-768.webp",
+  "heroAlt": {
+    "en": "Spartak Rahachou poses alone, arms crossed, wearing a black cap and a black tank top against a black background.",
+    "vi": "Spartak Rahachou tạo dáng một mình, khoanh tay, đội mũ lưỡi trai đen và mặc áo ba lỗ đen, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Spartak Rahachou - Profile, Ranking and Titles",
+      "description": "Spartak Rahachou profile: WPR world No. 133 with 311.2 points, Belarusian pro known as Spartacus, Newport Beach Challenger men's singles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Spartak Rahachou - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Spartak Rahachou: số 133 thế giới WPR với 311,2 điểm, tay vợt chuyên nghiệp người Belarus có biệt danh Spartacus, huy chương bạc đơn nam PPA Challenger Newport Beach, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Spartak Rahachou is a Belarusian professional pickleball player known as Spartacus. As of December 4, 2026, he is ranked No. 133 in the men's World Pickleball Rankings with 311.2 points, and he competes on the PPA Tour in men's singles, men's doubles and mixed doubles. He was born in Minsk, Belarus, is 5 ft 5 in tall, plays right-handed, turned professional in 2025, and lives in Rancho Santa Margarita, California.",
+      "Rahachou found his passion for pickleball at the end of 2022 and quickly realised it was the perfect sport to continue competing at a high level. He came to pickleball from tennis, played collegiate tennis at Baker University, and still works full-time as a tennis coach while chasing a full-time career on the PPA Tour. He plays the Selkirk Project Boomstik Elongated.",
+      "His best result so far is the men's singles silver medal at the PPA Challenger in Newport Beach in April 2026, where he lost the final to Matthew Barlow 11-4, 11-1. At the Greater Zion Cup in 2026 he beat Matthew Fisher 11-7, 11-1 to reach the round of 16, and at the 2024 World Championships he reached the men's singles round of 32. He has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Spartak Rahachou là vận động viên pickleball chuyên nghiệp người Belarus có biệt danh Spartacus. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 133 trên bảng xếp hạng WPR nam với 311,2 điểm, thi đấu trên PPA Tour ở nội dung đơn nam, đôi nam và đôi nam nữ. Anh sinh tại Minsk, Belarus, cao 5 ft 5 in, thuận tay phải, chuyển sang thi đấu chuyên nghiệp năm 2025 và sống tại Rancho Santa Margarita, California.",
+      "Rahachou tìm thấy niềm đam mê pickleball vào cuối năm 2022 và nhanh chóng nhận ra đây là môn thể thao hoàn hảo để tiếp tục thi đấu ở đẳng cấp cao. Anh đến với pickleball từ quần vợt, từng chơi quần vợt đại học tại Đại học Baker và vẫn làm huấn luyện viên quần vợt toàn thời gian trong khi theo đuổi sự nghiệp toàn thời gian trên PPA Tour. Anh thi đấu bằng vợt Selkirk Project Boomstik Elongated.",
+      "Kết quả tốt nhất của anh cho đến nay là huy chương bạc đơn nam tại PPA Challenger Newport Beach tháng 4 năm 2026, nơi anh thua Matthew Barlow 11-4, 11-1 trong trận chung kết. Tại Greater Zion Cup năm 2026, anh thắng Matthew Fisher 11-7, 11-1 để vào vòng 16 đội, và tại World Championships 2024, anh vào tới vòng 32 đơn nam. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned pro in 2025 and competes on the PPA Tour in men's singles, men's doubles and mixed doubles.",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp năm 2025 và thi đấu trên PPA Tour ở nội dung đơn nam, đôi nam và đôi nam nữ."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Newport Beach Challenger men's singles silver medallist",
+        "vi": "Huy chương bạc đơn nam PPA Challenger Newport Beach"
+      },
+      "detail": {
+        "en": "Won men's singles silver at the PPA Challenger in Newport Beach in April 2026, losing the final to Matthew Barlow 11-4, 11-1.",
+        "vi": "Giành huy chương bạc đơn nam tại PPA Challenger Newport Beach tháng 4 năm 2026, thua Matthew Barlow 11-4, 11-1 trong trận chung kết."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Spartak Rahachou?",
+        "a": "Spartak Rahachou is a Belarusian professional pickleball player known as Spartacus, born in Minsk, who lives in Rancho Santa Margarita, California, and competes on the PPA Tour in singles, men's doubles and mixed doubles."
+      },
+      {
+        "q": "What is Spartak Rahachou's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 133 in the men's WPR with 311.2 points."
+      },
+      {
+        "q": "Why is Spartak Rahachou called Spartacus?",
+        "a": "Spartacus is his nickname on his pickleball.com record. He found pickleball at the end of 2022 after a tennis background, including collegiate tennis at Baker University, and still works full-time as a tennis coach."
+      },
+      {
+        "q": "What was Spartak Rahachou's best result?",
+        "a": "Men's singles silver at the PPA Challenger in Newport Beach in April 2026, losing the final to Matthew Barlow 11-4, 11-1. He also reached the men's singles round of 32 at the 2024 World Championships."
+      },
+      {
+        "q": "What is Spartak Rahachou's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com read on December 4, 2026. A secondary figure of 6.188 in singles on DinkBank is not from the public tables and is not used."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Spartak Rahachou là ai?",
+        "a": "Spartak Rahachou là vận động viên pickleball chuyên nghiệp người Belarus có biệt danh Spartacus, sinh tại Minsk, sống tại Rancho Santa Margarita, California, và thi đấu trên PPA Tour ở nội dung đơn, đôi nam và đôi nam nữ."
+      },
+      {
+        "q": "Spartak Rahachou xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 133 trên bảng WPR nam với 311,2 điểm."
+      },
+      {
+        "q": "Vì sao Spartak Rahachou có biệt danh Spartacus?",
+        "a": "Spartacus là biệt danh của anh trên hồ sơ pickleball.com. Anh tìm thấy pickleball vào cuối năm 2022 sau thời gian chơi quần vợt, trong đó có quần vợt đại học tại Đại học Baker, và vẫn làm huấn luyện viên quần vợt toàn thời gian."
+      },
+      {
+        "q": "Kết quả tốt nhất của Spartak Rahachou là gì?",
+        "a": "Huy chương bạc đơn nam tại PPA Challenger Newport Beach tháng 4 năm 2026, thua Matthew Barlow 11-4, 11-1 trong trận chung kết. Anh cũng vào tới vòng 32 đơn nam tại World Championships 2024."
+      },
+      {
+        "q": "Điểm DUPR của Spartak Rahachou là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com đọc ngày 4 tháng 12 năm 2026. Con số thứ cấp 6,188 ở nội dung đơn trên DinkBank không lấy từ bảng công khai nên không được sử dụng."
+      }
+    ]
+  },
+  "newsSlugToken": "spartak-rahachou",
+  "newsTitleToken": "Spartak Rahachou"
+};
+
+export const PRYCEN_HAAS: PlayerProfile = {
+  "slug": "prycen-haas",
+  "name": "Prycen Haas",
+  "hasVi": true,
+  "country": {
+    "en": "Austria",
+    "vi": "Áo"
+  },
+  "countryCode": "at",
+  "tourLabel": "PPA Tour",
+  "wprRank": 134,
+  "wprPoints": "310.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "European Championships 2025 - Men's doubles gold",
+        "vi": "Giải vô địch châu Âu 2025 - Vàng đôi nam"
+      },
+      "value": {
+        "en": "For Austria, with Stephen Preissler",
+        "vi": "Cho đội Áo, cùng Stephen Preissler"
+      },
+      "sub": {
+        "en": "Beat Spain in the final in Rome",
+        "vi": "Thắng Tây Ban Nha trong trận chung kết tại Rome"
+      }
+    },
+    {
+      "label": {
+        "en": "MLP Australia 2025 draft",
+        "vi": "Draft MLP Australia 2025"
+      },
+      "value": {
+        "en": "34th overall pick, Northern Crocs",
+        "vi": "Lượt chọn 34 chung cuộc, Northern Crocs"
+      },
+      "sub": {
+        "en": "With his wife Jamie Haas, the team's 4th overall pick",
+        "vi": "Cùng vợ Jamie Haas, lượt chọn 4 của đội"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Kailua, HI",
+    "vi": "Kailua, HI"
+  },
+  "heroImage": "/images/players/prycen-haas-hero.webp",
+  "heroImage768": "/images/players/prycen-haas-hero-768.webp",
+  "heroAlt": {
+    "en": "Prycen Haas smiles alone, wearing a black cap and a black polo shirt.",
+    "vi": "Prycen Haas cười một mình, đội mũ lưỡi trai đen và mặc áo polo đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Prycen Haas - Profile, Ranking and Titles",
+      "description": "Prycen Haas profile: WPR world No. 134 with 310.6 points, Austrian pro from Hawaii who won men's doubles gold for Austria at the 2025 European Championships in Rome, MLPA Northern Crocs draftee, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Prycen Haas - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Prycen Haas: số 134 thế giới WPR với 310,6 điểm, tay vợt chuyên nghiệp người Áo đến từ Hawaii, vô địch đôi nam cho đội Áo tại Giải vô địch châu Âu 2025 ở Rome, được Northern Crocs chọn tại MLPA, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Prycen Haas is an Austrian professional pickleball player from Hawaii, where he was born and raised. As of December 4, 2026, he is ranked No. 134 in the men's World Pickleball Rankings with 310.6 points, and he competes on the PPA Tour. He is 33 years old, right-handed, and lives in Kailua, Hawaii.",
+      "Haas grew up immersed in racquet sports, played college tennis, and earned a degree in business and sports management. He serves as Director of Tennis at Mid-Pacific Institute, picked up a pickleball paddle in 2022 with his wife, fellow professional Jamie Haas, and made his PPA Tour debut in 2023, ending that year ranked No. 45 in the world in mixed doubles. He and Jamie have three children, Shado, Legend and Summit.",
+      "Internationally, Haas represents the Austrian national team: his father emigrated from Austria to Hawaii. At the 2025 European Championships in Rome, he and Stephen Preissler won the men's doubles gold for Austria, beating Spain in the final after trailing 0-6 in the deciding game and then winning 11 points in a row. He also won men's doubles and mixed doubles silver at the 2025 Austrian Championships, was drafted 34th overall by the Northern Crocs for Major League Pickleball Australia 2025, and reached men's doubles quarterfinals on the PPA Tour Asia circuit at the Vietnam Open 2025 and the Macao Open 2026. He has no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Prycen Haas là vận động viên pickleball chuyên nghiệp người Áo đến từ Hawaii, nơi anh sinh ra và lớn lên. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 134 trên bảng xếp hạng WPR nam với 310,6 điểm, thi đấu trên PPA Tour. Anh 33 tuổi, thuận tay phải và sống tại Kailua, Hawaii.",
+      "Haas lớn lên gắn bó với các môn vợt, từng chơi quần vợt đại học và có bằng quản trị kinh doanh và thể thao. Anh làm Giám đốc Quần vợt tại Mid-Pacific Institute, cầm vợt pickleball năm 2022 cùng vợ là vận động viên chuyên nghiệp Jamie Haas, ra mắt PPA Tour năm 2023 và kết thúc năm đó ở hạng 45 thế giới đôi nam nữ. Anh và Jamie có ba con là Shado, Legend và Summit.",
+      "Trên đấu trường quốc tế, Haas khoác áo đội tuyển Áo: cha anh di cư từ Áo sang Hawaii. Tại Giải vô địch châu Âu 2025 ở Rome, anh và Stephen Preissler vô địch đôi nam cho đội Áo, thắng Tây Ban Nha trong trận chung kết sau khi bị dẫn 0-6 ở ván quyết định rồi thắng liền 11 điểm. Anh cũng giành huy chương bạc đôi nam và đôi nam nữ tại Giải vô địch Áo 2025, được Northern Crocs chọn ở lượt 34 chung cuộc cho Major League Pickleball Australia 2025 và vào tứ kết đôi nam trên hệ thống PPA Tour Asia tại Vietnam Open 2025 và Macao Open 2026. Anh không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "PPA Tour debut, year-end world No. 45 in mixed doubles",
+        "vi": "Ra mắt PPA Tour, kết thúc năm ở hạng 45 thế giới đôi nam nữ"
+      },
+      "detail": {
+        "en": "Made his PPA Tour debut in 2023 and ended the year ranked No. 45 in the world in mixed doubles.",
+        "vi": "Ra mắt PPA Tour năm 2023 và kết thúc năm đó ở hạng 45 thế giới đôi nam nữ."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "European Championships men's doubles champion for Austria",
+        "vi": "Vô địch đôi nam Giải vô địch châu Âu cho đội Áo"
+      },
+      "detail": {
+        "en": "Won the men's doubles gold for Austria with Stephen Preissler at the 2025 European Championships in Rome, beating Spain in the final after trailing 0-6 in the deciding game and winning 11 points in a row.",
+        "vi": "Vô địch đôi nam cho đội Áo cùng Stephen Preissler tại Giải vô địch châu Âu 2025 ở Rome, thắng Tây Ban Nha trong trận chung kết sau khi bị dẫn 0-6 ở ván quyết định rồi thắng liền 11 điểm."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Austrian Championships men's doubles and mixed doubles silver medallist",
+        "vi": "Huy chương bạc đôi nam và đôi nam nữ Giải vô địch Áo"
+      },
+      "detail": {
+        "en": "Won men's doubles silver with Peter Robic and mixed doubles silver with Jasmin Primus at the 3rd Austrian Championships in Oberpullendorf on July 5-6, 2025.",
+        "vi": "Giành huy chương bạc đôi nam cùng Peter Robic và huy chương bạc đôi nam nữ cùng Jasmin Primus tại Giải vô địch Áo lần 3 ở Oberpullendorf ngày 5-6 tháng 7 năm 2025."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Prycen Haas?",
+        "a": "Prycen Haas is an Austrian professional pickleball player from Hawaii, born and raised there, who lives in Kailua with his wife, fellow professional Jamie Haas, and their three children. He is Director of Tennis at Mid-Pacific Institute."
+      },
+      {
+        "q": "What is Prycen Haas's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 134 in the men's WPR with 310.6 points."
+      },
+      {
+        "q": "Why does Prycen Haas represent Austria?",
+        "a": "His father emigrated from Austria to Hawaii, and Haas plays for the Austrian national team in international competition. The PPA Tour and pickleball.com list him as American, so this profile lists Austria as his competing country; the final call rests with Master Agent."
+      },
+      {
+        "q": "What did Prycen Haas win at the 2025 European Championships?",
+        "a": "Men's doubles gold for Austria with Stephen Preissler in Rome, beating Spain's Pep Canyadell and Mauro Garcia in the final. Austria's men's team also included Thomas Knapp and Stefan Urban."
+      },
+      {
+        "q": "What is Prycen Haas's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com read on December 4, 2026, and his pickleball.com record masks his DUPR values."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Prycen Haas là ai?",
+        "a": "Prycen Haas là vận động viên pickleball chuyên nghiệp người Áo đến từ Hawaii, sinh ra và lớn lên tại đó, sống tại Kailua cùng vợ là vận động viên chuyên nghiệp Jamie Haas và ba con của họ. Anh là Giám đốc Quần vợt tại Mid-Pacific Institute."
+      },
+      {
+        "q": "Prycen Haas xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 134 trên bảng WPR nam với 310,6 điểm."
+      },
+      {
+        "q": "Vì sao Prycen Haas khoác áo đội Áo?",
+        "a": "Cha anh di cư từ Áo sang Hawaii, và Haas thi đấu cho đội tuyển Áo ở các giải quốc tế. PPA Tour và pickleball.com ghi anh là người Mỹ, nên hồ sơ này ghi Áo làm quốc gia của anh đồng thời ghi rõ vai trò ở đội tuyển Áo; quyết định cuối cùng thuộc về Master Agent."
+      },
+      {
+        "q": "Prycen Haas đã giành được gì tại Giải vô địch châu Âu 2025?",
+        "a": "Huy chương vàng đôi nam cho đội Áo cùng Stephen Preissler tại Rome, thắng Pep Canyadell và Mauro Garcia của Tây Ban Nha trong trận chung kết. Đội nam Áo còn có Thomas Knapp và Stefan Urban."
+      },
+      {
+        "q": "Điểm DUPR của Prycen Haas là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com đọc ngày 4 tháng 12 năm 2026, và hồ sơ pickleball.com của anh che điểm DUPR."
+      }
+    ]
+  },
+  "newsSlugToken": "prycen-haas",
+  "newsTitleToken": "Prycen Haas"
+};
+
+export const CHUCK_TAYLOR: PlayerProfile = {
+  "slug": "chuck-taylor",
+  "name": "Chuck Taylor",
+  "hasVi": true,
+  "country": {
+    "en": "",
+    "vi": ""
+  },
+  "countryCode": "",
+  "tourLabel": "PPA Tour",
+  "wprRank": 135,
+  "wprPoints": "296",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour semifinals",
+        "vi": "Số lần vào bán kết PPA Tour"
+      },
+      "value": {
+        "en": "Doubles 4, mixed 1",
+        "vi": "Đôi nam 4, đôi nam nữ 1"
+      },
+      "sub": {
+        "en": "PPA Tour By the Numbers, no titles yet",
+        "vi": "Theo thống kê By the Numbers của PPA Tour, chưa có danh hiệu"
+      }
+    },
+    {
+      "label": {
+        "en": "UPA contract",
+        "vi": "Hợp đồng UPA"
+      },
+      "value": {
+        "en": "Signed Standard",
+        "vi": "Signed Standard"
+      },
+      "sub": {
+        "en": "DinkBank Nov 26, 2026",
+        "vi": "DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    }
+  ],
+  "heroImage": "/images/players/chuck-taylor-hero.webp",
+  "heroImage768": "/images/players/chuck-taylor-hero-768.webp",
+  "heroAlt": {
+    "en": "Chuck Taylor smiles alone, arms crossed, wearing a white polo shirt against a white background.",
+    "vi": "Chuck Taylor cười một mình, khoanh tay, mặc áo polo trắng, trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Chuck Taylor - Profile, Ranking and Titles",
+      "description": "Chuck Taylor profile: WPR world No. 135 with 296 points, PPA Tour veteran from Poulsbo, Washington, near the birthplace of pickleball, North Carolina Open men's doubles third place in 2022, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Chuck Taylor - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Chuck Taylor: số 135 thế giới WPR với 296 điểm, cựu binh PPA Tour đến từ Poulsbo, Washington, gần nơi khai sinh pickleball, hạng ba đôi nam North Carolina Open 2022, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Chuck Taylor is a professional pickleball player on the PPA Tour. As of December 4, 2026, he is ranked No. 135 in the men's World Pickleball Rankings with 296 points. He was introduced to the sport in high school and grew up in Poulsbo, Washington, close to Bainbridge Island, the birthplace of pickleball.",
+      "Taylor is a veteran of the early PPA Tour era. His best result is third place in men's doubles at the North Carolina Open on May 8, 2022 with Callan Dawson, and his PPA Tour record shows four men's doubles semifinals and one mixed doubles semifinal, with no title yet. JOOLA signed him to its pro roster in April 2022, and he now offers private lessons and pickleball camps.",
+      "Away from competition, Taylor spends time with his wife and four children, whom he calls his constant source of inspiration and support, and counts a pickleball trip to Korea with a dear friend among his fondest memories of the game. His playing nationality is unresolved in this draft: the PPA Tour lists South Korea on his profile, but his biography points to Poulsbo, Washington, so no country is recorded here pending a decision by Master Agent. He has no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Chuck Taylor là vận động viên pickleball chuyên nghiệp thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 135 trên bảng xếp hạng WPR nam với 296 điểm. Anh biết đến môn thể thao này từ thời trung học và lớn lên tại Poulsbo, Washington, gần đảo Bainbridge, nơi khai sinh pickleball.",
+      "Taylor là cựu binh của thời kỳ đầu PPA Tour. Kết quả tốt nhất của anh là hạng ba đôi nam tại North Carolina Open ngày 8 tháng 5 năm 2022 cùng Callan Dawson, và thành tích PPA Tour của anh ghi nhận bốn lần vào bán kết đôi nam và một lần vào bán kết đôi nam nữ, chưa có danh hiệu nào. JOOLA ký hợp đồng với anh vào tháng 4 năm 2022, và hiện anh dạy kèm riêng và mở các trại pickleball.",
+      "Ngoài thi đấu, Taylor dành thời gian cho vợ và bốn con, những người anh gọi là nguồn cảm hứng và động lực thường trực, và coi chuyến đi pickleball tới Hàn Quốc cùng một người bạn thân là một trong những kỷ niệm đẹp nhất của mình với môn thể thao này. Quốc tịch thi đấu của anh chưa được xác định trong bản soạn này: PPA Tour ghi Hàn Quốc trên hồ sơ của anh, nhưng tiểu sử của anh lại gắn với Poulsbo, Washington, nên hồ sơ không ghi quốc gia nào và chờ quyết định của Master Agent. Anh không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2022,
+      "title": {
+        "en": "Signed by JOOLA",
+        "vi": "Được JOOLA ký hợp đồng"
+      },
+      "detail": {
+        "en": "Signed to JOOLA's pro roster in April 2022 with Allyce Jones, Rachel Rettger and Eric White as JOOLA joined the PPA Tour.",
+        "vi": "Được ký vào đội hình chuyên nghiệp của JOOLA tháng 4 năm 2022 cùng Allyce Jones, Rachel Rettger và Eric White khi JOOLA gia nhập PPA Tour."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "North Carolina Open men's doubles third place",
+        "vi": "Hạng ba đôi nam North Carolina Open"
+      },
+      "detail": {
+        "en": "Finished third in men's doubles with Callan Dawson at the North Carolina Open on May 8, 2022.",
+        "vi": "Xếp hạng ba đôi nam cùng Callan Dawson tại North Carolina Open ngày 8 tháng 5 năm 2022."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Chuck Taylor?",
+        "a": "Chuck Taylor is a professional pickleball player on the PPA Tour who grew up in Poulsbo, Washington, near Bainbridge Island, the birthplace of pickleball. He offers private lessons and pickleball camps, and he is a different person from Jason Taylor, the Australian pro ranked No. 115, and from the Converse shoe namesake."
+      },
+      {
+        "q": "What is Chuck Taylor's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 135 in the men's WPR with 296 points."
+      },
+      {
+        "q": "What country does Chuck Taylor represent?",
+        "a": "That is unresolved. The PPA Tour lists South Korea on his profile, but his biography says he grew up in Poulsbo, Washington, and no other source links him to Korea, so this profile records no country pending a decision by Master Agent."
+      },
+      {
+        "q": "What are Chuck Taylor's best results?",
+        "a": "Third place in men's doubles at the North Carolina Open on May 8, 2022 with Callan Dawson, and four men's doubles semifinals plus one mixed doubles semifinal on the PPA Tour, with no title yet."
+      },
+      {
+        "q": "What is Chuck Taylor's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Chuck Taylor là ai?",
+        "a": "Chuck Taylor là vận động viên pickleball chuyên nghiệp thi đấu trên PPA Tour, lớn lên tại Poulsbo, Washington, gần đảo Bainbridge, nơi khai sinh pickleball. Anh dạy kèm riêng và mở các trại pickleball, và anh khác với Jason Taylor, tay vợt chuyên nghiệp người Úc xếp hạng 115, cũng như khác với tên thương hiệu giày Converse."
+      },
+      {
+        "q": "Chuck Taylor xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 135 trên bảng WPR nam với 296 điểm."
+      },
+      {
+        "q": "Chuck Taylor đại diện quốc gia nào?",
+        "a": "Vấn đề này chưa được xác định. PPA Tour ghi Hàn Quốc trên hồ sơ của anh, nhưng tiểu sử của anh nói anh lớn lên tại Poulsbo, Washington, và không nguồn nào khác liên kết anh với Hàn Quốc, nên hồ sơ này không ghi quốc gia nào và chờ quyết định của Master Agent."
+      },
+      {
+        "q": "Kết quả tốt nhất của Chuck Taylor là gì?",
+        "a": "Hạng ba đôi nam tại North Carolina Open ngày 8 tháng 5 năm 2022 cùng Callan Dawson, và bốn lần vào bán kết đôi nam cùng một lần vào bán kết đôi nam nữ trên PPA Tour, chưa có danh hiệu nào."
+      },
+      {
+        "q": "Điểm DUPR của Chuck Taylor là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "chuck-taylor",
+  "newsTitleToken": "Chuck Taylor"
+};
+
+export const ALLIE_REICHERT: PlayerProfile = {
+  "slug": "allie-reichert",
+  "name": "Allie Reichert",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 131,
+  "wprPoints": "286.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$10,681",
+        "vi": "10.681 đô la Mỹ"
+      },
+      "sub": {
+        "en": "DinkBank, Nov 26, 2026",
+        "vi": "DinkBank, ngày 26 tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour tournaments listed on her profile",
+        "vi": "Số giải PPA Tour trên hồ sơ của cô"
+      },
+      "value": {
+        "en": "2",
+        "vi": "2"
+      },
+      "sub": {
+        "en": "Across the pro divisions",
+        "vi": "Trên các nội dung chuyên nghiệp"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Cincinnati, Ohio",
+    "vi": "Cincinnati, Ohio"
+  },
+  "meta": {
+    "en": {
+      "title": "Allie Reichert - Profile, Ranking and Titles",
+      "description": "Allie Reichert profile: WPR world No. 131 with 286.5 points, American pro from Cincinnati, Ohio, PPA Challenger Showdown women's doubles champion with Madalina Grigoriu and 2027 PPA Tour contract offer holder, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Allie Reichert - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Allie Reichert: số 131 thế giới WPR với 286,5 điểm, tay vợt chuyên nghiệp người Mỹ đến từ Cincinnati, Ohio, vô địch đôi nữ PPA Challenger Showdown cùng Madalina Grigoriu và nhận lời mời hợp đồng PPA Tour 2027, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Allie Reichert is an American professional pickleball player from Cincinnati, Ohio. As of December 4, 2026, she is ranked No. 131 in the women's World Pickleball Rankings with 286.5 points, and she competes on the PPA Tour and the APP Tour. She is 29 years old, right-handed, and based in Cincinnati, Ohio.",
+      "Reichert comes from a basketball background, not tennis. She graduated from Mason High School and played college basketball at Aurora University, starting 71 games over four seasons and twice earning AU and NACC Scholar-Athlete honours. She took up pickleball during the pandemic alongside her father, Steve, and works as an instructor at The Pickle Lodge. Her career prize money stands at $10,681.",
+      "Her best result so far is the women's doubles gold at the PPA Challenger Showdown on November 5-7, 2026, won with Madalina Grigoriu in a comeback final against Marisa Ruiz and Kelsey Laurente, 9-11, 11-8, 11-0. The win earned both players offers of 2027 PPA Tour contracts. She also won women's doubles silver at the APP Great Lakes Open. She has no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Allie Reichert là vận động viên pickleball chuyên nghiệp người Mỹ đến từ Cincinnati, Ohio. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 131 trên bảng xếp hạng WPR nữ với 286,5 điểm, thi đấu trên PPA Tour và APP Tour. Cô 29 tuổi, thuận tay phải và sinh sống tại Cincinnati, Ohio.",
+      "Reichert xuất thân từ bóng rổ, không phải quần vợt. Cô tốt nghiệp Trường Trung học Mason và chơi bóng rổ đại học tại Đại học Aurora, đá chính 71 trận trong bốn mùa giải và hai lần nhận danh hiệu AU và NACC Scholar-Athlete. Cô bắt đầu chơi pickleball trong đại dịch cùng cha mình, Steve, và làm huấn luyện viên tại The Pickle Lodge. Tổng tiền thưởng sự nghiệp của cô là 10.681 đô la Mỹ.",
+      "Kết quả tốt nhất của cô cho đến nay là huy chương vàng đôi nữ tại PPA Challenger Showdown ngày 5-7 tháng 11 năm 2026, giành được cùng Madalina Grigoriu trong trận chung kết lội ngược dòng trước Marisa Ruiz và Kelsey Laurente với tỷ số 9-11, 11-8, 11-0. Chiến thắng này mang về cho cả hai lời mời hợp đồng PPA Tour 2027. Cô cũng giành huy chương bạc đôi nữ tại APP Great Lakes Open. Cô không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "APP Great Lakes Open women's doubles silver medallist",
+        "vi": "Huy chương bạc đôi nữ APP Great Lakes Open"
+      },
+      "detail": {
+        "en": "Won women's doubles silver at the APP Great Lakes Open.",
+        "vi": "Giành huy chương bạc đôi nữ tại APP Great Lakes Open."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown women's doubles champion",
+        "vi": "Vô địch đôi nữ PPA Challenger Showdown"
+      },
+      "detail": {
+        "en": "Won women's doubles gold with Madalina Grigoriu at the PPA Challenger Showdown on November 5-7, 2026, beating Marisa Ruiz and Kelsey Laurente 9-11, 11-8, 11-0 in the final after trailing 1-5 in the second game.",
+        "vi": "Giành huy chương vàng đôi nữ cùng Madalina Grigoriu tại PPA Challenger Showdown ngày 5-7 tháng 11 năm 2026, thắng Marisa Ruiz và Kelsey Laurente 9-11, 11-8, 11-0 trong trận chung kết sau khi bị dẫn 1-5 ở ván hai."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Earned an offer of a 2027 PPA Tour contract",
+        "vi": "Nhận lời mời hợp đồng PPA Tour 2027"
+      },
+      "detail": {
+        "en": "The Challenger Showdown women's doubles title earned Reichert and Grigoriu offers of 2027 PPA Tour contracts.",
+        "vi": "Danh hiệu đôi nữ tại Challenger Showdown mang về cho Reichert và Grigoriu lời mời hợp đồng PPA Tour 2027."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Allie Reichert?",
+        "a": "Allie Reichert is an American professional pickleball player from Cincinnati, Ohio, who turned to pickleball from college basketball at Aurora University and now competes on the PPA Tour and the APP Tour while coaching at The Pickle Lodge."
+      },
+      {
+        "q": "What is Allie Reichert's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 131 in the women's WPR with 286.5 points."
+      },
+      {
+        "q": "What is Allie Reichert's best result?",
+        "a": "Women's doubles gold at the PPA Challenger Showdown on November 5-7, 2026, won with Madalina Grigoriu against Marisa Ruiz and Kelsey Laurente, 9-11, 11-8, 11-0, which earned both players offers of 2027 PPA Tour contracts."
+      },
+      {
+        "q": "What is Allie Reichert's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com read on December 4, 2026. A doubles figure of 5.659 quoted by DinkBank is a secondary-source figure and is not listed."
+      },
+      {
+        "q": "Did Allie Reichert play tennis before pickleball?",
+        "a": "No. She comes from basketball: she played four seasons at Aurora University, starting 71 games, and took up pickleball during the pandemic with her father, Steve."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Allie Reichert là ai?",
+        "a": "Allie Reichert là vận động viên pickleball chuyên nghiệp người Mỹ đến từ Cincinnati, Ohio, chuyển sang pickleball từ bóng rổ đại học tại Đại học Aurora và hiện thi đấu trên PPA Tour và APP Tour, đồng thời huấn luyện tại The Pickle Lodge."
+      },
+      {
+        "q": "Allie Reichert xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 131 trên bảng WPR nữ với 286,5 điểm."
+      },
+      {
+        "q": "Kết quả tốt nhất của Allie Reichert là gì?",
+        "a": "Huy chương vàng đôi nữ tại PPA Challenger Showdown ngày 5-7 tháng 11 năm 2026, giành được cùng Madalina Grigoriu trước Marisa Ruiz và Kelsey Laurente với tỷ số 9-11, 11-8, 11-0, mang về cho cả hai lời mời hợp đồng PPA Tour 2027."
+      },
+      {
+        "q": "Điểm DUPR của Allie Reichert là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com đọc ngày 4 tháng 12 năm 2026. Con số đôi 5,659 do DinkBank trích là số liệu từ nguồn thứ cấp, không được ghi."
+      },
+      {
+        "q": "Allie Reichert có chơi quần vợt trước khi chơi pickleball không?",
+        "a": "Không. Cô xuất thân từ bóng rổ: cô chơi bốn mùa giải tại Đại học Aurora, đá chính 71 trận, và bắt đầu chơi pickleball trong đại dịch cùng cha mình, Steve."
+      }
+    ]
+  },
+  "newsSlugToken": "reichert",
+  "newsTitleToken": "Reichert"
+};
+
+export const BRITTANY_YANG: PlayerProfile = {
+  "slug": "brittany-yang",
+  "name": "Brittany Yang",
+  "hasVi": true,
+  "country": {
+    "en": "New Zealand",
+    "vi": "New Zealand"
+  },
+  "countryCode": "nz",
+  "tourLabel": "PPA Tour",
+  "wprRank": 132,
+  "wprPoints": "283.4",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP Australia 2026 champion",
+        "vi": "Vô địch MLP Australia 2026"
+      },
+      "value": {
+        "en": "Brisbane Breakers",
+        "vi": "Brisbane Breakers"
+      },
+      "sub": {
+        "en": "Beat Pacific Flame 3-2 in the Sydney final, DreamBreaker 21-13, Nov 29, 2026",
+        "vi": "Thắng Pacific Flame 3-2 ở chung kết Sydney, DreamBreaker 21-13, ngày 29 tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Pickleball World Cup 2025",
+        "vi": "Pickleball World Cup 2025"
+      },
+      "value": {
+        "en": "Quarterfinalist with New Zealand",
+        "vi": "Vào tứ kết cùng New Zealand"
+      },
+      "sub": {
+        "en": "Lost the quarterfinal to Hong Kong, Fort Lauderdale",
+        "vi": "Thua tứ kết trước Hong Kong, Fort Lauderdale"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Waikanae, New Zealand",
+    "vi": "Waikanae, New Zealand"
+  },
+  "meta": {
+    "en": {
+      "title": "Brittany Yang - Profile, Ranking and Titles",
+      "description": "Brittany Yang profile: WPR world No. 132 with 283.4 points, New Zealand's top woman player, MLP Australia 2026 champion with the Brisbane Breakers and 2025 Pickleball World Cup quarterfinalist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Brittany Yang - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Brittany Yang: số 132 thế giới WPR với 283,4 điểm, tay vợt nữ số 1 New Zealand, vô địch MLP Australia 2026 cùng Brisbane Breakers và vào tứ kết Pickleball World Cup 2025, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Brittany Yang is a professional pickleball player from New Zealand. As of December 4, 2026, she is ranked No. 132 in the women's World Pickleball Rankings with 283.4 points, and she competes on the PPA Tour. She is 33 years old, right-handed, and based in Waikanae, New Zealand.",
+      "Yang grew up in the United States, in Newnan, Georgia, and played Division I tennis at Liberty University, enrolling for the 2011-12 academic year after leading Northgate High School from the No. 1 spot for three years. She is New Zealand's top woman player, trains at the Renouf Centre in Wellington, and is married to Tristan Stayt, who also plays for the New Zealand team.",
+      "Her best results include winning the MLP Australia 2026 title with the Brisbane Breakers, beating Pacific Flame 3-2 in the Sydney final on November 29, 2026, with a 21-13 DreamBreaker win, and reaching the quarterfinals of the 2025 Pickleball World Cup with New Zealand in Fort Lauderdale. At the PPA125 New Zealand in Wellington in June 2026 she played in the pro women's doubles and mixed doubles main draws. She has no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Brittany Yang là vận động viên pickleball chuyên nghiệp người New Zealand. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 132 trên bảng xếp hạng WPR nữ với 283,4 điểm, thi đấu trên PPA Tour. Cô 33 tuổi, thuận tay phải và sinh sống tại Waikanae, New Zealand.",
+      "Yang lớn lên tại Hoa Kỳ, ở Newnan, Georgia, và chơi quần vợt Division I tại Đại học Liberty, nhập học năm học 2011-12 sau khi dẫn dắt Trường Trung học Northgate từ vị trí số 1 trong ba năm. Cô là tay vợt nữ số 1 New Zealand, tập luyện tại Renouf Centre ở Wellington, và kết hôn với Tristan Stayt, người cũng thi đấu cho đội tuyển New Zealand.",
+      "Các kết quả tốt nhất của cô gồm vô địch MLP Australia 2026 cùng Brisbane Breakers, thắng Pacific Flame 3-2 trong trận chung kết Sydney ngày 29 tháng 11 năm 2026 với chiến thắng DreamBreaker 21-13, và vào tứ kết Pickleball World Cup 2025 cùng New Zealand tại Fort Lauderdale. Tại PPA125 New Zealand ở Wellington tháng 6 năm 2026, cô thi đấu ở vòng chính đôi nữ và đôi nam nữ chuyên nghiệp. Cô không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Pickleball World Cup quarterfinalist with New Zealand",
+        "vi": "Vào tứ kết Pickleball World Cup cùng New Zealand"
+      },
+      "detail": {
+        "en": "Reached the quarterfinals of the 2025 Pickleball World Cup in Fort Lauderdale with New Zealand, finishing second of 68 teams after pool play before losing the quarterfinal to Hong Kong.",
+        "vi": "Vào tứ kết Pickleball World Cup 2025 tại Fort Lauderdale cùng New Zealand, đứng thứ hai trong 68 đội sau vòng bảng rồi thua tứ kết trước Hong Kong."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA125 New Zealand pro main draws",
+        "vi": "Vào vòng chính PPA125 New Zealand"
+      },
+      "detail": {
+        "en": "Played in the pro women's doubles and mixed doubles main draws at the PPA125 New Zealand in Wellington in June 2026.",
+        "vi": "Thi đấu ở vòng chính đôi nữ và đôi nam nữ chuyên nghiệp tại PPA125 New Zealand ở Wellington tháng 6 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Australia champion with the Brisbane Breakers",
+        "vi": "Vô địch MLP Australia cùng Brisbane Breakers"
+      },
+      "detail": {
+        "en": "Won the MLP Australia 2026 title with the Brisbane Breakers, beating Pacific Flame 3-2 in the Sydney final on November 29, 2026, with a 21-13 DreamBreaker win. Yang and Joey Wild won the first mixed doubles 11-4.",
+        "vi": "Vô địch MLP Australia 2026 cùng Brisbane Breakers, thắng Pacific Flame 3-2 trong trận chung kết Sydney ngày 29 tháng 11 năm 2026 với chiến thắng DreamBreaker 21-13. Yang và Joey Wild thắng trận đôi nam nữ đầu tiên 11-4."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Brittany Yang?",
+        "a": "Brittany Yang is a professional pickleball player from New Zealand, ranked No. 132 in the women's WPR. She is New Zealand's top woman player, grew up in the United States, and played Division I tennis at Liberty University."
+      },
+      {
+        "q": "What is Brittany Yang's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 132 in the women's WPR with 283.4 points."
+      },
+      {
+        "q": "What did Brittany Yang win in 2026?",
+        "a": "The MLP Australia 2026 title with the Brisbane Breakers, beating Pacific Flame 3-2 in the Sydney final on November 29, 2026, with a 21-13 DreamBreaker win."
+      },
+      {
+        "q": "What is Brittany Yang's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      },
+      {
+        "q": "Is Brittany Yang the same person as Vivian Yang?",
+        "a": "No. Vivian Yang is a New Zealand tennis player at Pepperdine University, while Brittany Yang is a professional pickleball player and New Zealand's top woman player. They are two different people. Brittany Yang is also listed as Brittany Yang Stayt after her marriage to Tristan Stayt."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Brittany Yang là ai?",
+        "a": "Brittany Yang là vận động viên pickleball chuyên nghiệp người New Zealand, xếp hạng 132 trên bảng WPR nữ. Cô là tay vợt nữ số 1 New Zealand, lớn lên tại Hoa Kỳ và chơi quần vợt Division I tại Đại học Liberty."
+      },
+      {
+        "q": "Brittany Yang xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 132 trên bảng WPR nữ với 283,4 điểm."
+      },
+      {
+        "q": "Brittany Yang đã giành được gì trong năm 2026?",
+        "a": "Danh hiệu MLP Australia 2026 cùng Brisbane Breakers, thắng Pacific Flame 3-2 trong trận chung kết Sydney ngày 29 tháng 11 năm 2026 với chiến thắng DreamBreaker 21-13."
+      },
+      {
+        "q": "Điểm DUPR của Brittany Yang là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Brittany Yang có phải là Vivian Yang không?",
+        "a": "Không. Vivian Yang là tay vợt quần vợt New Zealand tại Đại học Pepperdine, còn Brittany Yang là vận động viên pickleball chuyên nghiệp và là tay vợt nữ số 1 New Zealand. Đây là hai người khác nhau. Brittany Yang cũng được ghi là Brittany Yang Stayt sau khi kết hôn với Tristan Stayt."
+      }
+    ]
+  },
+  "newsSlugToken": "yang",
+  "newsTitleToken": "Yang"
+};
+
+export const MASA_GRGAN: PlayerProfile = {
+  "slug": "masa-grgan",
+  "name": "Masa Grgan",
+  "hasVi": true,
+  "country": {
+    "en": "Slovenia",
+    "vi": "Slovenia"
+  },
+  "countryCode": "si",
+  "tourLabel": "PPA Tour",
+  "wprRank": 133,
+  "wprPoints": "274.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Height",
+        "vi": "Chiều cao"
+      },
+      "value": {
+        "en": "5 ft 6 in (168 cm)",
+        "vi": "5 ft 6 in (168 cm)"
+      },
+      "sub": {
+        "en": "Per her Selkirk profile",
+        "vi": "Theo hồ sơ Selkirk của cô"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger women's singles ranking",
+        "vi": "Thứ hạng đơn nữ PPA Challenger"
+      },
+      "value": {
+        "en": "No. 2, 448 points",
+        "vi": "Hạng 2, 448 điểm"
+      },
+      "sub": {
+        "en": "Updated Oct 6, 2026",
+        "vi": "Cập nhật ngày 6 tháng 10 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Maribor, Slovenia",
+    "vi": "Maribor, Slovenia"
+  },
+  "heroImage": "/images/players/masa-grgan-hero.webp",
+  "heroImage768": "/images/players/masa-grgan-hero-768.webp",
+  "heroAlt": {
+    "en": "Masa Grgan smiles alone, wearing a green tank top against a white background.",
+    "vi": "Masa Grgan cười một mình, mặc áo ba lỗ xanh lá, trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Masa Grgan - Profile, Ranking and Titles",
+      "description": "Masa Grgan profile: WPR world No. 133 with 274.3 points, Slovenian pro from Maribor, No. 2 in the PPA Challenger women's singles rankings, former Georgia State tennis player and Emory Healthcare manager who picked up pickleball in 2025, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Masa Grgan - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Masa Grgan: số 133 thế giới WPR với 274,3 điểm, tay vợt chuyên nghiệp người Slovenia đến từ Maribor, hạng 2 đơn nữ PPA Challenger, cựu tay vợt quần vợt Georgia State và quản lý tại Emory Healthcare, bắt đầu chơi pickleball năm 2025, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Masa Grgan is a Slovenian professional pickleball player from Maribor, Slovenia. As of December 4, 2026, she is ranked No. 133 in the women's World Pickleball Rankings with 274.3 points, and she competes on the PPA Tour. She is 35 years old, 5 feet 6 inches tall, right-handed, and a Selkirk Emerging Pro.",
+      "Grgan started playing tennis at the age of six in Maribor, won multiple Slovenian national junior championships in singles and doubles, and represented the Slovenian National Team throughout the junior age divisions. At 19 she moved to the United States to play college tennis at Georgia State University, where she spent four years with the Panthers and reached a career-high ITA national doubles ranking of No. 11. She then earned a master's degree in Clinical Mental Health Counseling and became a manager of Behavioral Health Crisis Services at Emory Healthcare.",
+      "She picked up a pickleball paddle for the first time in the summer of 2025 and quickly rose on the PPA Challenger Tour, reaching No. 2 in the women's singles rankings with 448 points and winning two singles silver medals. At the 2026 World Championships she lost in the women's singles round of 64 to Catherine Parenteau 11-0, 11-1 and reached the women's doubles main draw with Maddy Rasmusen. Her career prize money stands at $1,200. She has no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Masa Grgan là vận động viên pickleball chuyên nghiệp người Slovenia đến từ Maribor, Slovenia. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 133 trên bảng xếp hạng WPR nữ với 274,3 điểm, thi đấu trên PPA Tour. Cô 35 tuổi, cao 5 foot 6 inch, thuận tay phải và là tay vợt Selkirk Emerging Pro.",
+      "Grgan bắt đầu chơi quần vợt từ năm sáu tuổi tại Maribor, nhiều lần vô địch quốc gia trẻ Slovenia ở nội dung đơn và đôi, và khoác áo đội tuyển quốc gia Slovenia ở các nhóm tuổi trẻ. Năm 19 tuổi, cô sang Hoa Kỳ chơi quần vợt đại học tại Đại học Georgia State, gắn bó bốn năm cùng đội Panthers và đạt thứ hạng đôi ITA quốc gia cao nhất là hạng 11. Sau đó cô lấy bằng thạc sĩ Tư vấn Sức khỏe Tâm thần Lâm sàng và trở thành quản lý Dịch vụ Khủng hoảng Sức khỏe Hành vi tại Emory Healthcare.",
+      "Cô cầm vợt pickleball lần đầu vào mùa hè năm 2025 và nhanh chóng vươn lên trên hệ thống PPA Challenger, đạt hạng 2 đơn nữ với 448 điểm và giành hai huy chương bạc đơn. Tại World Championships 2026, cô thua ở vòng 64 đơn nữ trước Catherine Parenteau 11-0, 11-1 và vào vòng chính đôi nữ cùng Maddy Rasmusen. Tổng tiền thưởng sự nghiệp của cô là 1.200 đô la Mỹ. Cô không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger women's singles No. 2",
+        "vi": "Hạng 2 đơn nữ PPA Challenger"
+      },
+      "detail": {
+        "en": "Ranked No. 2 in the PPA Challenger women's singles rankings with 448 points, updated October 6, 2026, two points behind Jessica Ho.",
+        "vi": "Xếp hạng 2 trên bảng xếp hạng đơn nữ PPA Challenger với 448 điểm, cập nhật ngày 6 tháng 10 năm 2026, kém Jessica Ho hai điểm."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Grand Rapids Challenger women's singles silver medallist",
+        "vi": "Huy chương bạc đơn nữ PPA Challenger Grand Rapids"
+      },
+      "detail": {
+        "en": "Won women's singles silver at the Grand Rapids Challenger, losing the final to Jessica Ho 11-0, 13-11. One of two Challenger singles silver medals she won in 2026.",
+        "vi": "Giành huy chương bạc đơn nữ tại PPA Challenger Grand Rapids, thua trận chung kết trước Jessica Ho 11-0, 13-11. Đây là một trong hai huy chương bạc đơn Challenger cô giành được trong năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "World Championships women's doubles main draw",
+        "vi": "Vào vòng chính đôi nữ World Championships"
+      },
+      "detail": {
+        "en": "Qualified for the women's doubles main draw at the 2026 Opendoor Pickleball World Championships with Maddy Rasmusen, and topped the women's doubles qualifier at the Daytona Beach Open with Rasmusen.",
+        "vi": "Giành quyền vào vòng chính đôi nữ tại Opendoor Pickleball World Championships 2026 cùng Maddy Rasmusen, và đứng đầu vòng loại đôi nữ tại Daytona Beach Open cùng Rasmusen."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Masa Grgan?",
+        "a": "Masa Grgan is a Slovenian professional pickleball player from Maribor, Slovenia, who played college tennis at Georgia State University and worked as a manager of Behavioral Health Crisis Services at Emory Healthcare before picking up pickleball in the summer of 2025."
+      },
+      {
+        "q": "What is Masa Grgan's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 133 in the women's WPR with 274.3 points, and No. 2 in the PPA Challenger women's singles rankings with 448 points."
+      },
+      {
+        "q": "How do you spell Masa Grgan's surname?",
+        "a": "Her surname is spelled Grgan, with no vowel between the G and the r. It is sometimes misspelled as Gargan, which is wrong."
+      },
+      {
+        "q": "What is Masa Grgan's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      },
+      {
+        "q": "What was Masa Grgan's tennis background?",
+        "a": "She started tennis at six in Maribor, won multiple Slovenian national junior titles in singles and doubles, played for the Slovenian National Team as a junior, then played four years at Georgia State University, reaching a career-high ITA national doubles ranking of No. 11."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Masa Grgan là ai?",
+        "a": "Masa Grgan là vận động viên pickleball chuyên nghiệp người Slovenia đến từ Maribor, Slovenia, từng chơi quần vợt đại học tại Đại học Georgia State và làm quản lý Dịch vụ Khủng hoảng Sức khỏe Hành vi tại Emory Healthcare trước khi bắt đầu chơi pickleball vào mùa hè năm 2025."
+      },
+      {
+        "q": "Masa Grgan xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 133 trên bảng WPR nữ với 274,3 điểm, và hạng 2 đơn nữ PPA Challenger với 448 điểm."
+      },
+      {
+        "q": "Họ của Masa Grgan viết như thế nào?",
+        "a": "Họ của cô viết là Grgan, không có nguyên âm giữa chữ G và chữ r. Họ này đôi khi bị viết nhầm thành Gargan, là sai."
+      },
+      {
+        "q": "Điểm DUPR của Masa Grgan là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Masa Grgan có nền tảng quần vợt như thế nào?",
+        "a": "Cô bắt đầu chơi quần vợt từ năm sáu tuổi tại Maribor, nhiều lần vô địch quốc gia trẻ Slovenia ở nội dung đơn và đôi, khoác áo đội tuyển quốc gia Slovenia thời trẻ, rồi chơi bốn năm tại Đại học Georgia State, đạt thứ hạng đôi ITA quốc gia cao nhất là hạng 11."
+      }
+    ]
+  },
+  "newsSlugToken": "grgan",
+  "newsTitleToken": "Grgan"
+};
+
+export const MARTINA_FRANTOVA: PlayerProfile = {
+  "slug": "martina-frantova",
+  "name": "Martina Frantova",
+  "hasVi": true,
+  "country": {
+    "en": "Slovakia",
+    "vi": "Slovakia"
+  },
+  "countryCode": "sk",
+  "tourLabel": "PPA Tour",
+  "wprRank": 134,
+  "wprPoints": "273.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career record, all pro tours (2023-present)",
+        "vi": "Thành tích sự nghiệp, mọi giải chuyên nghiệp (2023-nay)"
+      },
+      "value": {
+        "en": "143-198 (41.9%)",
+        "vi": "143-198 (41,9%)"
+      },
+      "sub": {
+        "en": "233 opponents, PickleWave Nov 2026",
+        "vi": "233 đối thủ, PickleWave tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Career earnings",
+        "vi": "Tổng thu nhập sự nghiệp"
+      },
+      "value": {
+        "en": "$215,085",
+        "vi": "215.085 đô la Mỹ"
+      },
+      "sub": {
+        "en": "Including UPA contracts, DinkBank Nov 26, 2026",
+        "vi": "Bao gồm hợp đồng UPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "born": {
+    "en": "September 17, 1992, in Bratislava, Slovakia",
+    "vi": "Ngày 17 tháng 9 năm 1992 tại Bratislava, Slovakia"
+  },
+  "birthDateISO": "1992-09-17",
+  "heroImage": "/images/players/martina-frantova-hero.webp",
+  "heroImage768": "/images/players/martina-frantova-hero-768.webp",
+  "heroAlt": {
+    "en": "Martina Frantova smiles alone, wearing a pink top against a white background.",
+    "vi": "Martina Frantova cười một mình, mặc áo hồng, trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Martina Frantova - Profile, Ranking and Titles",
+      "description": "Martina Frantova profile: WPR world No. 134 with 273.1 points, Slovak pro from Bratislava, former pro tennis player (WTA high No. 837) and NC State All-ACC star who turned pro in pickleball in 2023, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Martina Frantova - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Martina Frantova: số 134 thế giới WPR với 273,1 điểm, tay vợt chuyên nghiệp người Slovakia đến từ Bratislava, cựu tay vợt quần vợt chuyên nghiệp (WTA cao nhất hạng 837) và ngôi sao All-ACC của NC State, chuyển sang pickleball chuyên nghiệp năm 2023, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Martina Frantova is a Slovak professional pickleball player from Bratislava, Slovakia. As of December 4, 2026, she is ranked No. 134 in the women's World Pickleball Rankings with 273.1 points, and she competes on the PPA Tour in women's singles, women's doubles and mixed doubles. She was born on September 17, 1992, and turned professional in pickleball in 2023.",
+      "Before pickleball, Frantova was a professional tennis player. She started tennis at the age of 10, reached a career-high WTA singles ranking of No. 837 and a doubles high of No. 694, played one season at Mississippi State University, then transferred to NC State University, where she earned All-ACC honours twice and reached the Sweet 16 of the NCAA Doubles Championship with Anna Rogers. She owns and operates ProAm Tennis and Pickleball, a retail store in Naples, Florida, speaks three languages, and is sponsored by ProXR.",
+      "In pickleball, her career record across all pro tours is 143-198 since 2023. Her best results include beating the No. 11 seeds Tyra Black and Dylan Frazier with Patrick Kawka in mixed doubles at the Veolia Houston Open in May 2024, and topping the mixed doubles qualifier with Freddie Powell at the Daytona Beach Open in November 2026. She has played in Major League Pickleball for the Frisco Pandas, the Florida Smash and the Brooklyn Aces. She has no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Martina Frantova là vận động viên pickleball chuyên nghiệp người Slovakia đến từ Bratislava, Slovakia. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 134 trên bảng xếp hạng WPR nữ với 273,1 điểm, thi đấu trên PPA Tour ở nội dung đơn nữ, đôi nữ và đôi nam nữ. Cô sinh ngày 17 tháng 9 năm 1992 và chuyển sang thi đấu pickleball chuyên nghiệp năm 2023.",
+      "Trước khi chơi pickleball, Frantova là vận động viên quần vợt chuyên nghiệp. Cô bắt đầu chơi quần vợt từ năm 10 tuổi, đạt thứ hạng đơn WTA cao nhất là hạng 837 và hạng 694 ở nội dung đôi, chơi một mùa giải tại Đại học Mississippi State rồi chuyển sang Đại học NC State, nơi cô hai lần nhận danh hiệu All-ACC và vào vòng 16 đội giải đôi NCAA cùng Anna Rogers. Cô sở hữu và điều hành cửa hàng ProAm Tennis and Pickleball tại Naples, Florida, nói ba ngôn ngữ và được ProXR tài trợ.",
+      "Ở môn pickleball, thành tích sự nghiệp của cô trên mọi giải chuyên nghiệp là 143-198 kể từ năm 2023. Các kết quả tốt nhất của cô gồm chiến thắng trước cặp hạt giống số 11 Tyra Black và Dylan Frazier cùng Patrick Kawka ở nội dung đôi nam nữ tại Veolia Houston Open tháng 5 năm 2024, và đứng đầu vòng loại đôi nam nữ cùng Freddie Powell tại Daytona Beach Open tháng 11 năm 2026. Cô đã thi đấu tại Major League Pickleball cho Frisco Pandas, Florida Smash và Brooklyn Aces. Cô không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Turned professional in pickleball",
+        "vi": "Chuyển sang thi đấu pickleball chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Started competing professionally in pickleball in 2023 after playing the sport since 2019.",
+        "vi": "Bắt đầu thi đấu pickleball chuyên nghiệp năm 2023 sau khi chơi môn này từ năm 2019."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Veolia Houston Open mixed doubles upset of the No. 11 seeds",
+        "vi": "Gây bất ngờ trước hạt giống số 11 ở đôi nam nữ Veolia Houston Open"
+      },
+      "detail": {
+        "en": "With Patrick Kawka, defeated the No. 11 seeds Tyra Black and Dylan Frazier in a three-game match at the Veolia Houston Open in May 2024.",
+        "vi": "Cùng Patrick Kawka, thắng cặp hạt giống số 11 Tyra Black và Dylan Frazier trong trận đấu ba ván tại Veolia Houston Open tháng 5 năm 2024."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Drafted by the Florida Smash in Major League Pickleball",
+        "vi": "Được Florida Smash chọn tại Major League Pickleball"
+      },
+      "detail": {
+        "en": "Drafted by the Florida Smash in 2024 after playing in the MLP Challenger League for the Frisco Pandas.",
+        "vi": "Được Florida Smash chọn năm 2024 sau khi thi đấu tại MLP Challenger League cho Frisco Pandas."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Daytona Beach Open mixed doubles qualifier winner",
+        "vi": "Đứng đầu vòng loại đôi nam nữ Daytona Beach Open"
+      },
+      "detail": {
+        "en": "Topped the mixed doubles qualifier with Freddie Powell at the Daytona Beach Open in November 2026, winning three matches.",
+        "vi": "Đứng đầu vòng loại đôi nam nữ cùng Freddie Powell tại Daytona Beach Open tháng 11 năm 2026, thắng ba trận."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Martina Frantova?",
+        "a": "Martina Frantova is a Slovak professional pickleball player from Bratislava, Slovakia, born September 17, 1992. She is a former professional tennis player who reached No. 837 in the WTA singles rankings and played Division I tennis at NC State University before turning pro in pickleball in 2023."
+      },
+      {
+        "q": "What is Martina Frantova's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 134 in the women's WPR with 273.1 points."
+      },
+      {
+        "q": "What did Martina Frantova achieve in tennis?",
+        "a": "She reached a WTA singles high of No. 837 and a doubles high of No. 694, played one season at Mississippi State, then earned All-ACC honours twice at NC State and reached the Sweet 16 of the NCAA Doubles Championship with Anna Rogers. These are tennis achievements, not pickleball titles."
+      },
+      {
+        "q": "What is Martina Frantova's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      },
+      {
+        "q": "Are Martina Frantova and Martina Frantová the same person?",
+        "a": "Yes. Martina Frantová, with the accent on the a, is the same person as Martina Frantova: the PPA Tour listings drop the accent, while other sources keep it."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Martina Frantova là ai?",
+        "a": "Martina Frantova là vận động viên pickleball chuyên nghiệp người Slovakia đến từ Bratislava, Slovakia, sinh ngày 17 tháng 9 năm 1992. Cô từng là vận động viên quần vợt chuyên nghiệp đạt hạng 837 đơn WTA và chơi quần vợt Division I tại Đại học NC State trước khi chuyển sang pickleball chuyên nghiệp năm 2023."
+      },
+      {
+        "q": "Martina Frantova xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 134 trên bảng WPR nữ với 273,1 điểm."
+      },
+      {
+        "q": "Martina Frantova đã đạt được gì trong quần vợt?",
+        "a": "Cô đạt hạng đơn WTA cao nhất là 837 và hạng 694 ở nội dung đôi, chơi một mùa giải tại Mississippi State, rồi hai lần nhận danh hiệu All-ACC tại NC State và vào vòng 16 đội giải đôi NCAA cùng Anna Rogers. Đây là thành tích quần vợt, không phải danh hiệu pickleball."
+      },
+      {
+        "q": "Điểm DUPR của Martina Frantova là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Martina Frantova và Martina Frantová có phải là một người không?",
+        "a": "Đúng. Martina Frantová, với dấu sắc trên chữ a, là cùng một người với Martina Frantova: bảng xếp hạng PPA Tour bỏ dấu, còn các nguồn khác giữ dấu."
+      }
+    ]
+  },
+  "newsSlugToken": "frantova",
+  "newsTitleToken": "Frantova"
+};
+
+export const SAMANTHA_BUYCKX: PlayerProfile = {
+  "slug": "samantha-buyckx",
+  "name": "Samantha Buyckx",
+  "hasVi": true,
+  "country": {
+    "en": "Belgium",
+    "vi": "Bỉ"
+  },
+  "countryCode": "be",
+  "tourLabel": "PPA Tour",
+  "wprRank": 135,
+  "wprPoints": "270.7",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "doubles": "5.440",
+    "note": {
+      "en": "DUPR women's doubles rating 5.440, ranked No. 39 on the Open women's doubles table on dupr.com, read Dec 4, 2026. Her singles rating is not on the public top-50 table.",
+      "vi": "Điểm DUPR đôi nữ 5,440, xếp hạng 39 trên bảng đôi nữ Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026. Điểm đơn của cô không nằm trong top 50 công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger women's singles ranking",
+        "vi": "Thứ hạng đơn nữ PPA Challenger"
+      },
+      "value": {
+        "en": "No. 4, 377 points",
+        "vi": "Hạng 4, 377 điểm"
+      },
+      "sub": {
+        "en": "Updated Oct 6, 2026",
+        "vi": "Cập nhật ngày 6 tháng 10 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$5,356",
+        "vi": "5.356 đô la Mỹ"
+      },
+      "sub": {
+        "en": "DinkBank, Nov 26, 2026",
+        "vi": "DinkBank, ngày 26 tháng 11 năm 2026"
+      }
+    }
+  ],
+  "born": {
+    "en": "January 24, 2002",
+    "vi": "Ngày 24 tháng 1 năm 2002"
+  },
+  "birthDateISO": "2002-01-24",
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Marietta, Georgia",
+    "vi": "Marietta, Georgia"
+  },
+  "heroImage": "/images/players/samantha-buyckx-hero.webp",
+  "heroImage768": "/images/players/samantha-buyckx-hero-768.webp",
+  "heroAlt": {
+    "en": "Samantha Buyckx smiles alone, wearing a black top against a grey background.",
+    "vi": "Samantha Buyckx cười một mình, mặc áo đen, trên nền xám."
+  },
+  "meta": {
+    "en": {
+      "title": "Samantha Buyckx - Profile, Ranking and Titles",
+      "description": "Samantha Buyckx profile: WPR world No. 135 with 270.7 points, Belgian pro from Marietta, Georgia, DUPR women's doubles 5.440 ranked No. 39, Charlotte Challenger women's singles champion and Belgian national women's doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Samantha Buyckx - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Samantha Buyckx: số 135 thế giới WPR với 270,7 điểm, tay vợt chuyên nghiệp người Bỉ đến từ Marietta, Georgia, DUPR đôi nữ 5,440 xếp hạng 39, vô địch đơn nữ PPA Challenger Charlotte và vô địch đôi nữ quốc gia Bỉ, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Samantha Buyckx is a Belgian professional pickleball player based in Marietta, Georgia. As of December 4, 2026, she is ranked No. 135 in the women's World Pickleball Rankings with 270.7 points, and her DUPR women's doubles rating is 5.440, ranked No. 39 on the public table. She was born on January 24, 2002, is right-handed, and competes on the PPA Tour.",
+      "Before pickleball, Buyckx played college tennis in the United States. She started at Louisiana State University as a freshman in the 2020-21 season, then transferred to Clemson University, where she went 22-9 in singles in 2021-22, qualified for the NCAA Doubles Tournament with Ali DeSpain, and earned ITA Scholar-Athlete honours with a perfect 4.0 GPA. She also won the Belgian national women's doubles title with Emma Van Hee in 2026 after losing the singles final to Van Hee.",
+      "Her best result so far is the women's singles gold at the Charlotte PPA Challenger on September 25-27, 2026, where she beat Kelsey Laurente 4-11, 11-8, 11-9 in the final after recovering from a game down in both the semifinal and the final. She finished fourth in women's doubles at the same event with Lauren Cole and is ranked No. 4 in the PPA Challenger women's singles rankings with 377 points. At the Cape Coral Open in February 2026 she upset the No. 18 seed Ting Chieh Wei and the No. 16 seed Jalina Ingram to reach the round of 16. Her career prize money stands at $5,356."
+    ],
+    "vi": [
+      "Samantha Buyckx là vận động viên pickleball chuyên nghiệp người Bỉ, sinh sống tại Marietta, Georgia. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 135 trên bảng xếp hạng WPR nữ với 270,7 điểm, và điểm DUPR đôi nữ của cô là 5,440, xếp hạng 39 trên bảng công khai. Cô sinh ngày 24 tháng 1 năm 2002, thuận tay phải và thi đấu trên PPA Tour.",
+      "Trước khi chơi pickleball, Buyckx chơi quần vợt đại học tại Hoa Kỳ. Cô bắt đầu tại Đại học Louisiana State với tư cách tân sinh viên mùa giải 2020-21, rồi chuyển sang Đại học Clemson, nơi cô đạt thành tích 22-9 ở nội dung đơn mùa giải 2021-22, dự giải đôi NCAA cùng Ali DeSpain và nhận danh hiệu ITA Scholar-Athlete với điểm trung bình tuyệt đối 4.0. Cô cũng vô địch đôi nữ quốc gia Bỉ cùng Emma Van Hee năm 2026 sau khi thua Van Hee ở chung kết đơn.",
+      "Kết quả tốt nhất của cô cho đến nay là huy chương vàng đơn nữ tại PPA Challenger Charlotte ngày 25-27 tháng 9 năm 2026, nơi cô thắng Kelsey Laurente 4-11, 11-8, 11-9 trong trận chung kết sau khi lội ngược dòng từ thế thua một ván ở cả bán kết và chung kết. Cô xếp hạng tư đôi nữ tại cùng giải đấu cùng Lauren Cole và đứng hạng 4 đơn nữ PPA Challenger với 377 điểm. Tại Cape Coral Open tháng 2 năm 2026, cô gây bất ngờ khi thắng hạt giống số 18 Ting Chieh Wei và hạt giống số 16 Jalina Ingram để vào vòng 16 đội. Tổng tiền thưởng sự nghiệp của cô là 5.356 đô la Mỹ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Cape Coral Open women's singles round of 16",
+        "vi": "Vào vòng 16 đơn nữ Cape Coral Open"
+      },
+      "detail": {
+        "en": "As the No. 47 seed, beat the No. 18 seed Ting Chieh Wei and the No. 16 seed Jalina Ingram to reach the round of 16, where she took the first game 13-11 against the No. 2 seed Kaitlyn Christian.",
+        "vi": "Với tư cách hạt giống số 47, thắng hạt giống số 18 Ting Chieh Wei và hạt giống số 16 Jalina Ingram để vào vòng 16 đội, nơi cô thắng ván đầu 13-11 trước hạt giống số 2 Kaitlyn Christian."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Belgian national women's doubles champion",
+        "vi": "Vô địch đôi nữ quốc gia Bỉ"
+      },
+      "detail": {
+        "en": "Won the women's doubles title at the 2026 Belgian national pickleball championships with Emma Van Hee, after losing the singles final to Van Hee.",
+        "vi": "Vô địch đôi nữ tại giải vô địch pickleball quốc gia Bỉ 2026 cùng Emma Van Hee, sau khi thua Van Hee ở chung kết đơn."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Charlotte PPA Challenger women's singles champion",
+        "vi": "Vô địch đơn nữ PPA Challenger Charlotte"
+      },
+      "detail": {
+        "en": "Won women's singles gold at the Charlotte PPA Challenger on September 25-27, 2026, beating Kelsey Laurente 4-11, 11-8, 11-9 in the final.",
+        "vi": "Giành huy chương vàng đơn nữ tại PPA Challenger Charlotte ngày 25-27 tháng 9 năm 2026, thắng Kelsey Laurente 4-11, 11-8, 11-9 trong trận chung kết."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Samantha Buyckx?",
+        "a": "Samantha Buyckx is a Belgian professional pickleball player based in Marietta, Georgia, born January 24, 2002. She played college tennis at Louisiana State University and Clemson University before switching to pickleball."
+      },
+      {
+        "q": "What is Samantha Buyckx's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 135 in the women's WPR with 270.7 points."
+      },
+      {
+        "q": "What is Samantha Buyckx's DUPR rating?",
+        "a": "Her DUPR women's doubles rating is 5.440, ranked No. 39 on the public dupr.com table read on December 4, 2026. Her singles rating is not on the public top-50 table."
+      },
+      {
+        "q": "What was Samantha Buyckx's best result in 2026?",
+        "a": "Women's singles gold at the Charlotte PPA Challenger on September 25-27, 2026, beating Kelsey Laurente 4-11, 11-8, 11-9 in the final, plus the Belgian national women's doubles title with Emma Van Hee."
+      },
+      {
+        "q": "Does Samantha Buyckx represent Belgium or the United States?",
+        "a": "She represents Belgium in pickleball: the PPA Tour and pickleball.com both list her as Belgian. Her tennis profiles on the WTA site and Sportradar list the United States, so Bot QA should confirm her competition nationality before merging."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Samantha Buyckx là ai?",
+        "a": "Samantha Buyckx là vận động viên pickleball chuyên nghiệp người Bỉ, sinh sống tại Marietta, Georgia, sinh ngày 24 tháng 1 năm 2002. Cô chơi quần vợt đại học tại Đại học Louisiana State và Đại học Clemson trước khi chuyển sang pickleball."
+      },
+      {
+        "q": "Samantha Buyckx xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 135 trên bảng WPR nữ với 270,7 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Samantha Buyckx là bao nhiêu?",
+        "a": "Điểm DUPR đôi nữ của cô là 5,440, xếp hạng 39 trên bảng công khai dupr.com đọc ngày 4 tháng 12 năm 2026. Điểm đơn của cô không nằm trong top 50 công khai."
+      },
+      {
+        "q": "Kết quả tốt nhất của Samantha Buyckx trong năm 2026 là gì?",
+        "a": "Huy chương vàng đơn nữ tại PPA Challenger Charlotte ngày 25-27 tháng 9 năm 2026, thắng Kelsey Laurente 4-11, 11-8, 11-9 trong trận chung kết, cùng danh hiệu đôi nữ quốc gia Bỉ với Emma Van Hee."
+      },
+      {
+        "q": "Samantha Buyckx đại diện cho Bỉ hay Hoa Kỳ?",
+        "a": "Cô đại diện cho Bỉ ở môn pickleball: PPA Tour và pickleball.com đều ghi cô là người Bỉ. Hồ sơ quần vợt của cô trên trang WTA và Sportradar ghi Hoa Kỳ, vì vậy Bot QA nên xác nhận quốc tịch thi đấu của cô trước khi gộp."
+      }
+    ]
+  },
+  "newsSlugToken": "buyckx",
+  "newsTitleToken": "Buyckx"
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -40170,6 +41864,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "maddy-rasmusen", name: "Maddy Rasmusen", countryCode: "us", status: "live", hasVi: true },
   { slug: "sarah-jane-lim", name: "Sarah Jane Lim", countryCode: "ph", status: "live", hasVi: true },
   { slug: "victoria-simon", name: "Victoria Simon", countryCode: "us", status: "live", hasVi: true },
+  { slug: "purav-raja", name: "Purav Raja", countryCode: "in", status: "live", hasVi: true },
+  { slug: "ryan-torresin", name: "Ryan Torresin", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "spartak-rahachou", name: "Spartak Rahachou", countryCode: "by", status: "live", hasVi: true },
+  { slug: "prycen-haas", name: "Prycen Haas", countryCode: "at", status: "live", hasVi: true },
+  { slug: "chuck-taylor", name: "Chuck Taylor", countryCode: "", status: "live", hasVi: true },
+  { slug: "allie-reichert", name: "Allie Reichert", countryCode: "us", status: "live", hasVi: true },
+  { slug: "brittany-yang", name: "Brittany Yang", countryCode: "nz", status: "live", hasVi: true },
+  { slug: "masa-grgan", name: "Masa Grgan", countryCode: "si", status: "live", hasVi: true },
+  { slug: "martina-frantova", name: "Martina Frantova", countryCode: "sk", status: "live", hasVi: true },
+  { slug: "samantha-buyckx", name: "Samantha Buyckx", countryCode: "be", status: "live", hasVi: true },
   { slug: "chloe-diskin", name: "Chloe Diskin", countryCode: "us", status: "live", hasVi: true },
   { slug: "indigo-dagnall", name: "Indigo Dagnall", countryCode: "us", status: "live", hasVi: true },
   { slug: "jason-taylor", name: "Jason Taylor", countryCode: "au", status: "live", hasVi: true },
@@ -40421,6 +42125,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [MADDY_RASMUSEN.slug]: MADDY_RASMUSEN,
   [SARAH_JANE_LIM.slug]: SARAH_JANE_LIM,
   [VICTORIA_SIMON.slug]: VICTORIA_SIMON,
+  [PURAV_RAJA.slug]: PURAV_RAJA,
+  [RYAN_TORRESIN.slug]: RYAN_TORRESIN,
+  [SPARTAK_RAHACHOU.slug]: SPARTAK_RAHACHOU,
+  [PRYCEN_HAAS.slug]: PRYCEN_HAAS,
+  [CHUCK_TAYLOR.slug]: CHUCK_TAYLOR,
+  [ALLIE_REICHERT.slug]: ALLIE_REICHERT,
+  [BRITTANY_YANG.slug]: BRITTANY_YANG,
+  [MASA_GRGAN.slug]: MASA_GRGAN,
+  [MARTINA_FRANTOVA.slug]: MARTINA_FRANTOVA,
+  [SAMANTHA_BUYCKX.slug]: SAMANTHA_BUYCKX,
   [CHLOE_DISKIN.slug]: CHLOE_DISKIN,
   [INDIGO_DAGNALL.slug]: INDIGO_DAGNALL,
   [JASON_TAYLOR.slug]: JASON_TAYLOR,
@@ -40700,5 +42414,8 @@ export const PLAYERS_HUB_COPY = {
     id: { en: "Indonesia", vi: "Indonesia" },
     ve: { en: "Venezuela", vi: "Venezuela" },
     my: { en: "Malaysia", vi: "Malaysia" },
+    by: { en: "Belarus", vi: "Belarus" },
+    nz: { en: "New Zealand", vi: "New Zealand" },
+    at: { en: "Austria", vi: "Áo" },
   },
 } as const;
