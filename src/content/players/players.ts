@@ -38569,6 +38569,1379 @@ export const ZEFENG_LI: PlayerProfile = {
   }
 };
 
+export const ALEXANDER_CRUM: PlayerProfile = {
+  "slug": "alexander-crum",
+  "name": "Alexander Crum",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 124,
+  "wprPoints": "376.25",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "doubles": "6.014",
+    "note": {
+      "en": "DUPR doubles rating from the dupr.com open men's doubles rankings (rank 43), read Dec 4, 2026. His singles rating is not in the public top 50 open men's singles table or the North America continental top 50 singles table, so no singles value is listed.",
+      "vi": "Điểm DUPR đôi theo bảng xếp hạng đôi nam mở của dupr.com (hạng 43), đọc ngày 4 tháng 12 năm 2026. Điểm đơn của anh không nằm trong top 50 của bảng đơn nam mở công khai và bảng đơn nam Bắc Mỹ nên không ghi giá trị đơn."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Veolia Atlanta Pickleball Championships 2025",
+        "vi": "Veolia Atlanta Pickleball Championships 2025"
+      },
+      "value": {
+        "en": "Men's singles quarterfinal from qualifying, beating world No. 1 Federico Staksrud",
+        "vi": "Tứ kết đơn nam từ vòng loại, đánh bại tay vợt số 1 thế giới Federico Staksrud"
+      }
+    },
+    {
+      "label": {
+        "en": "Veolia Pickleball National Championships 2026",
+        "vi": "Veolia Pickleball National Championships 2026"
+      },
+      "value": {
+        "en": "Men's singles round of 16 as the No. 58 seed, beating No. 5 seed Connor Garnett",
+        "vi": "Vòng 16 đơn nam với tư cách hạt giống số 58, đánh bại hạt giống số 5 Connor Garnett"
+      }
+    },
+    {
+      "label": {
+        "en": "Paddle",
+        "vi": "Vợt thi đấu"
+      },
+      "value": {
+        "en": "Proton Series Three Flamingo",
+        "vi": "Proton Series Three Flamingo"
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "heightCm": 183,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Prospect, Kentucky",
+    "vi": "Prospect, Kentucky"
+  },
+  "heroImage": "/images/players/alexander-crum-hero.webp",
+  "heroImage768": "/images/players/alexander-crum-hero-768.webp",
+  "heroAlt": {
+    "en": "Alexander Crum poses alone, smiling, in a backwards dark navy cap and a navy patterned polo shirt with his arms crossed, against a black background.",
+    "vi": "Alexander Crum tạo dáng một mình, mỉm cười, đội mũ lưỡi trai xanh navy đậm ngược và mặc áo polo xanh navy có họa tiết, khoanh tay trước ngực, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Alexander Crum - Profile, Rankings, Titles and News",
+      "description": "Alexander Crum is a 34-year-old United States pro ranked No. 124 in the WPR with 376.25 points, a former tennis player with a DUPR open doubles rating of 6.014 and a 2025 Atlanta quarterfinal run."
+    },
+    "vi": {
+      "title": "Alexander Crum - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Alexander Crum là tay vợt chuyên nghiệp 34 tuổi của Hoa Kỳ, xếp hạng 124 WPR với 376,25 điểm, cựu tay vợt quần vợt với điểm DUPR đôi mở 6,014 và từng vào tứ kết Atlanta 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Alexander Crum is a 34-year-old professional pickleball player representing the United States and based in Prospect, Kentucky. The right-handed player turned pro in 2025 and is ranked No. 124 in the Men's World Pickleball Rankings with 376.25 points. His DUPR open doubles rating is 6.014, and he plays the Proton Series Three Flamingo.",
+      "Crum is a lifelong tennis competitor from Louisville, Kentucky. He was a four-star tennis recruit in the class of 2010, hovered around the 100th national ranking through high school, and played one year of collegiate tennis at the University of Dayton. After college he coached tennis in Germany and at clubs in the United States. He discovered pickleball at the end of 2023 and quickly rose through the pro ranks, known for his explosive backhand passing shot and fearless singles play.",
+      "Crum's breakout came at the Veolia Atlanta Pickleball Championships in May 2025, where he came through qualifying and reached the men's singles quarterfinals, upsetting world No. 1 Federico Staksrud 11-9, 5-11, 11-6 along the way before losing to Dylan Frazier. At the Veolia Pickleball National Championships in Cary in September 2026, the No. 58 seed beat No. 5 seed Connor Garnett and Mota Alhouni to reach the round of 16. He has also recorded wins over established pros including Pablo Tellez, Chris Haworth and John Lucian Goins. Away from the court he records music under the name AC Baby and released the album 'Just for Fun' in 2022."
+    ],
+    "vi": [
+      "Alexander Crum là tay vợt pickleball chuyên nghiệp 34 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Prospect, Kentucky. Anh thuận tay phải, chuyển sang thi đấu chuyên nghiệp vào năm 2025 và đang xếp hạng 124 trên bảng xếp hạng WPR nam với 376,25 điểm. Điểm DUPR đôi mở của anh là 6,014, và anh sử dụng vợt Proton Series Three Flamingo.",
+      "Crum là tay vợt quần vợt lâu năm đến từ Louisville, Kentucky. Anh từng là tài năng quần vợt bốn sao khóa 2010, giữ quanh hạng 100 toàn quốc suốt thời trung học và chơi một năm quần vợt đại học tại Đại học Dayton. Sau khi tốt nghiệp, anh huấn luyện quần vợt tại Đức và ở các câu lạc bộ tại Hoa Kỳ. Anh biết đến pickleball vào cuối năm 2023 rồi nhanh chóng vươn lên ở đấu trường chuyên nghiệp, nổi tiếng với cú đánh dọc dây trái tay đầy uy lực và lối chơi đơn đầy táo bạo.",
+      "Bước đột phá của Crum đến tại Veolia Atlanta Pickleball Championships tháng 5 năm 2025, nơi anh vượt qua vòng loại và vào tứ kết đơn nam, đánh bại tay vợt số 1 thế giới Federico Staksrud với tỷ số 11-9, 5-11, 11-6 trước khi thua Dylan Frazier. Tại Veolia Pickleball National Championships ở Cary tháng 9 năm 2026, với tư cách hạt giống số 58, anh đánh bại hạt giống số 5 Connor Garnett và Mota Alhouni để vào vòng 16. Anh cũng từng thắng các tay vợt tên tuổi như Pablo Tellez, Chris Haworth và John Lucian Goins. Ngoài sân đấu, anh thu âm nhạc với nghệ danh AC Baby và phát hành album 'Just for Fun' vào năm 2022."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Alexander Crum represent?",
+        "a": "Alexander Crum represents the United States."
+      },
+      {
+        "q": "What is Alexander Crum's DUPR rating?",
+        "a": "His DUPR open doubles rating is 6.014, ranked 43rd. His singles rating is not in the public top 50 open table."
+      },
+      {
+        "q": "When did Alexander Crum turn pro?",
+        "a": "He turned pro in 2025, after discovering pickleball at the end of 2023 following a career in tennis."
+      },
+      {
+        "q": "What paddle does Alexander Crum use?",
+        "a": "He plays the Proton Series Three Flamingo."
+      },
+      {
+        "q": "What is Alexander Crum's biggest win?",
+        "a": "He upset world No. 1 Federico Staksrud 11-9, 5-11, 11-6 at the Veolia Atlanta Pickleball Championships in May 2025 on his way to the men's singles quarterfinals."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Alexander Crum đại diện quốc gia nào?",
+        "a": "Alexander Crum đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Alexander Crum là bao nhiêu?",
+        "a": "Điểm DUPR đôi mở của anh là 6,014, xếp hạng 43. Điểm đơn của anh không nằm trong top 50 của bảng mở công khai."
+      },
+      {
+        "q": "Alexander Crum chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp vào năm 2025, sau khi biết đến pickleball vào cuối năm 2023 sau sự nghiệp quần vợt."
+      },
+      {
+        "q": "Alexander Crum sử dụng vợt nào?",
+        "a": "Anh sử dụng vợt Proton Series Three Flamingo."
+      },
+      {
+        "q": "Chiến thắng lớn nhất của Alexander Crum là gì?",
+        "a": "Anh đánh bại tay vợt số 1 thế giới Federico Staksrud với tỷ số 11-9, 5-11, 11-6 tại Veolia Atlanta Pickleball Championships tháng 5 năm 2025 trên đường vào tứ kết đơn nam."
+      }
+    ]
+  },
+  "newsSlugToken": "alexander-crum",
+  "newsTitleToken": "Alexander Crum"
+};
+
+export const CC_ELEVEN_SACCA: PlayerProfile = {
+  "slug": "cc-eleven-sacca",
+  "name": "CC Eleven Sacca",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 122,
+  "wprPoints": "365",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 doubles or singles tables nor in the North America continental top 50 tables, so no DUPR value is listed. Her junior-table ratings are not open-table values and are noted in the fact pack only.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi lẫn top 50 châu lục Bắc Mỹ, nên không ghi giá trị DUPR. Điểm ở bảng trẻ của cô không phải giá trị bảng mở và chỉ ghi trong fact pack."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Junior PPA golds 2026",
+        "vi": "Huy chương vàng trẻ PPA 2026"
+      },
+      "value": {
+        "en": "3 junior golds: Junior Mixed Doubles U18 and Junior Girls Doubles U18 at the PPA Zion Cup, and Girls Doubles 18U at the Carvana Mesa Cup with Leah Jones",
+        "vi": "3 huy chương vàng trẻ: đôi nam nữ U18 và đôi nữ U18 tại PPA Zion Cup, và đôi nữ 18U tại Carvana Mesa Cup cùng Leah Jones"
+      }
+    },
+    {
+      "label": {
+        "en": "DUPR Junior Girls Doubles",
+        "vi": "DUPR đôi nữ trẻ"
+      },
+      "value": {
+        "en": "No. 15, 5.215, in the DUPR junior rankings",
+        "vi": "Hạng 15, 5,215, ở bảng xếp hạng trẻ của DUPR"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour status",
+        "vi": "Tình trạng PPA Tour"
+      },
+      "value": {
+        "en": "Signed PPA Tour pro",
+        "vi": "Tay vợt chuyên nghiệp đã ký hợp đồng với PPA Tour"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Montana, United States",
+    "vi": "Montana, Hoa Kỳ"
+  },
+  "meta": {
+    "en": {
+      "title": "CC Eleven Sacca - Profile, Rankings, Titles and News",
+      "description": "CC Eleven Sacca is a 15-year-old United States pro ranked No. 122 in the WPR with 365 points, a three-time Junior PPA gold medallist who signed with the PPA Tour."
+    },
+    "vi": {
+      "title": "CC Eleven Sacca - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "CC Eleven Sacca là tay vợt chuyên nghiệp 15 tuổi của Hoa Kỳ, xếp hạng 122 WPR với 365 điểm, ba lần giành huy chương vàng trẻ PPA và đã ký hợp đồng với PPA Tour."
+    }
+  },
+  "bio": {
+    "en": [
+      "CC Eleven Sacca is a 15-year-old professional pickleball player representing the United States and based in Montana. She is ranked No. 122 in the Women's World Pickleball Rankings with 365 points. She has signed with the PPA Tour and has no PPA Tour pro title yet, and her DUPR rating does not appear in the public dupr.com open rankings.",
+      "Sacca comes from a pickleball family that discovered the sport together in 2020. Her younger sister Circa Luna Sacca, 13, is also a signed PPA Tour pro, and their grandfather Jerry Sacca, 79, partnered Circa Luna in a mixed doubles split pro age event at the Opendoor Pickleball World Championships. In March 2026, at the PPA Zion Cup at Black Desert Resort, Sacca won gold in both the Junior Mixed Doubles U18 and Junior Girls Doubles U18 events, and she qualified for the Mixed Doubles Pro Main Draw, falling in the first round to Tina Pisnik and Eric Oncins. At the Carvana Mesa Cup she and Leah Jones won the Girls Doubles 18U title, rallying from a game down to win 7-11, 11-3, 11-7. She is ranked No. 15 in the DUPR Junior Girls Doubles rankings with 5.215.",
+      "In 2026 Sacca has played pro main draws across the PPA Tour. At the Seattle PPA Challenger in August 2026 she played women's doubles with Carlota Trevino and mixed doubles with Andre Mercado. At the Rate Las Vegas Open she played women's doubles with Carlota Trevino, losing in the round of 32 to Layne Sleeth and Alix Truong 11-2, 11-1. At the Proton Daytona Beach Open in November 2026 she played women's doubles with Ella Yeh and mixed doubles with Francis Chi."
+    ],
+    "vi": [
+      "CC Eleven Sacca là tay vợt pickleball chuyên nghiệp 15 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Montana. Cô đang xếp hạng 122 trên bảng xếp hạng WPR nữ với 365 điểm. Cô đã ký hợp đồng với PPA Tour và chưa có danh hiệu PPA Tour chuyên nghiệp nào, và điểm DUPR của cô không có trong các bảng xếp hạng mở công khai của dupr.com.",
+      "Sacca xuất thân từ một gia đình chơi pickleball, cả nhà cùng biết đến môn này vào năm 2020. Em gái cô là Circa Luna Sacca, 13 tuổi, cũng là tay vợt chuyên nghiệp đã ký hợp đồng với PPA Tour, và ông ngoại Jerry Sacca, 79 tuổi, từng đánh cặp cùng Circa Luna ở nội dung đôi nam nữ chuyên nghiệp chia theo nhóm tuổi tại Opendoor Pickleball World Championships. Tháng 3 năm 2026, tại PPA Zion Cup ở Black Desert Resort, Sacca giành huy chương vàng ở cả hai nội dung đôi nam nữ U18 và đôi nữ U18 trẻ, đồng thời giành quyền vào vòng đấu chính đôi nam nữ chuyên nghiệp và dừng bước ở vòng một trước Tina Pisnik và Eric Oncins. Tại Carvana Mesa Cup, cô cùng Leah Jones vô địch đôi nữ 18U sau khi lội ngược dòng thắng 7-11, 11-3, 11-7. Cô đang xếp hạng 15 ở bảng đôi nữ trẻ của DUPR với 5,215 điểm.",
+      "Trong năm 2026, Sacca đã thi đấu ở các vòng đấu chính chuyên nghiệp trên PPA Tour. Tại Seattle PPA Challenger tháng 8 năm 2026, cô đánh đôi nữ cùng Carlota Trevino và đôi nam nữ cùng Andre Mercado. Tại Rate Las Vegas Open, cô đánh đôi nữ cùng Carlota Trevino và thua ở vòng 32 trước Layne Sleeth và Alix Truong 11-2, 11-1. Tại Proton Daytona Beach Open tháng 11 năm 2026, cô đánh đôi nữ cùng Ella Yeh và đôi nam nữ cùng Francis Chi."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does CC Eleven Sacca represent?",
+        "a": "CC Eleven Sacca represents the United States."
+      },
+      {
+        "q": "How old is CC Eleven Sacca?",
+        "a": "She is 15 years old, listed at age 15 in the DUPR junior rankings updated October 28, 2026."
+      },
+      {
+        "q": "What is CC Eleven Sacca's WPR ranking?",
+        "a": "She is ranked No. 122 in the Women's World Pickleball Rankings with 365 points."
+      },
+      {
+        "q": "What junior titles has CC Eleven Sacca won?",
+        "a": "She won three junior golds in 2026: Junior Mixed Doubles U18 and Junior Girls Doubles U18 at the PPA Zion Cup, and Girls Doubles 18U at the Carvana Mesa Cup with Leah Jones."
+      },
+      {
+        "q": "What is CC Eleven Sacca's DUPR rating?",
+        "a": "She has no rating in the public dupr.com open top 50 tables or the North America continental top 50. In the DUPR junior tables she is No. 15 in Junior Girls Doubles with 5.215."
+      }
+    ],
+    "vi": [
+      {
+        "q": "CC Eleven Sacca đại diện quốc gia nào?",
+        "a": "CC Eleven Sacca đại diện Hoa Kỳ."
+      },
+      {
+        "q": "CC Eleven Sacca bao nhiêu tuổi?",
+        "a": "Cô 15 tuổi, được ghi 15 tuổi trong bảng xếp hạng trẻ của DUPR cập nhật ngày 28 tháng 10 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của CC Eleven Sacca là bao nhiêu?",
+        "a": "Cô đang xếp hạng 122 trên bảng xếp hạng WPR nữ với 365 điểm."
+      },
+      {
+        "q": "CC Eleven Sacca đã giành những danh hiệu trẻ nào?",
+        "a": "Cô đã giành ba huy chương vàng trẻ trong năm 2026: đôi nam nữ U18 và đôi nữ U18 tại PPA Zion Cup, và đôi nữ 18U tại Carvana Mesa Cup cùng Leah Jones."
+      },
+      {
+        "q": "Điểm DUPR của CC Eleven Sacca là bao nhiêu?",
+        "a": "Cô không có điểm trong top 50 mở công khai của dupr.com hay top 50 châu lục Bắc Mỹ. Ở bảng trẻ của DUPR, cô xếp hạng 15 đôi nữ trẻ với 5,215 điểm."
+      }
+    ]
+  },
+  "newsSlugToken": "cc-eleven-sacca",
+  "newsTitleToken": "CC Eleven Sacca"
+};
+
+export const COLIN_WONG: PlayerProfile = {
+  "slug": "colin-wong",
+  "name": "Colin Wong",
+  "hasVi": true,
+  "country": {
+    "en": "Malaysia",
+    "vi": "Malaysia"
+  },
+  "countryCode": "my",
+  "tourLabel": "PPA Tour",
+  "wprRank": 123,
+  "wprPoints": "376.275",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 doubles or singles tables nor in the Asia continental top 50 tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi lẫn top 50 châu lục châu Á, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Asia",
+        "vi": "PPA Tour Asia"
+      },
+      "value": {
+        "en": "Season 2 UPA Asia Trailblazer; men's singles and doubles quarterfinalist at the Panas Malaysia Open 2025",
+        "vi": "Trailblazer mùa 2 của UPA Asia; vào tứ kết đơn nam và đôi nam tại Panas Malaysia Open 2025"
+      }
+    },
+    {
+      "label": {
+        "en": "Sponsor",
+        "vi": "Nhà tài trợ"
+      },
+      "value": {
+        "en": "JOOLA-sponsored player",
+        "vi": "Tay vợt được JOOLA tài trợ"
+      }
+    },
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$1,573, all on the PPA Tour",
+        "vi": "1.573 đô la Mỹ, toàn bộ tại PPA Tour"
+      }
+    }
+  ],
+  "heightCm": 178,
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Thuận tay trái"
+  },
+  "residence": {
+    "en": "Shah Alam, Selangor",
+    "vi": "Shah Alam, Selangor"
+  },
+  "meta": {
+    "en": {
+      "title": "Colin Wong - Profile, Rankings, Titles and News",
+      "description": "Colin Wong is a 30-year-old Malaysian pro ranked No. 123 in the WPR with 376.275 points, a left-handed Season 2 UPA Asia Trailblazer who reached the singles and doubles quarterfinals at the Panas Malaysia Open 2025."
+    },
+    "vi": {
+      "title": "Colin Wong - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Colin Wong là tay vợt chuyên nghiệp 30 tuổi của Malaysia, xếp hạng 123 WPR với 376,275 điểm, thuận tay trái, Trailblazer mùa 2 của UPA Asia, từng vào tứ kết đơn và đôi tại Panas Malaysia Open 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Colin Wong is a 30-year-old professional pickleball player representing Malaysia and based in Shah Alam, Selangor. The left-handed player, 5 feet 10 inches tall, is ranked No. 123 in the Men's World Pickleball Rankings with 376.275 points. He has no PPA Tour title yet, and his DUPR rating does not appear in the public dupr.com rankings.",
+      "Wong has built his career on the PPA Tour Asia circuit, where he is a Season 2 UPA Asia Trailblazer and a JOOLA-sponsored player. At the inaugural PPA Tour Asia Panas Malaysia Open in 2025, played at 9Pickle in Setia Alam, he reached the men's singles quarterfinals, losing to Hong Kit Wong 11-5, 11-3, and the men's doubles quarterfinals with Aryaan Bhatia, losing 11-1, 11-4 to Vanshik Kapadia and Harsh Mehta.",
+      "In 2026 Wong kept playing on both circuits. At the Panas Kuala Lumpur Open in May 2026 he lost in the men's singles round of 32 to Marco Leung 11-7, 11-5, then won his men's doubles round of 32 match with Roman Estareja, beating Ho Hoan and Nguyen Hung Anh 11-8, 11-9. He also played the Leapmotor Kuala Lumpur Cup in September 2026 and the Veolia Atlanta Pickleball Championships on the PPA Tour in the United States, where he played singles against Ari Chandra, men's doubles with Syed Uzair Sufi and mixed doubles with Nok Yiu Tang. His career prize money stands at $1,573, all earned on the PPA Tour."
+    ],
+    "vi": [
+      "Colin Wong là tay vợt pickleball chuyên nghiệp 30 tuổi đại diện Malaysia, hiện sinh sống tại Shah Alam, Selangor. Anh thuận tay trái, cao 5 foot 10 inch và đang xếp hạng 123 trên bảng xếp hạng WPR nam với 376,275 điểm. Anh chưa có danh hiệu PPA Tour nào, và điểm DUPR của anh không có trong các bảng xếp hạng công khai của dupr.com.",
+      "Wong xây dựng sự nghiệp trên hệ thống PPA Tour Asia, nơi anh là Trailblazer mùa 2 của UPA Asia và là tay vợt được JOOLA tài trợ. Tại Panas Malaysia Open 2025, giải PPA Tour Asia đầu tiên tổ chức tại 9Pickle ở Setia Alam, anh vào tứ kết đơn nam và thua Hong Kit Wong 11-5, 11-3, đồng thời vào tứ kết đôi nam cùng Aryaan Bhatia và thua 11-1, 11-4 trước Vanshik Kapadia và Harsh Mehta.",
+      "Trong năm 2026, Wong tiếp tục thi đấu ở cả hai hệ thống. Tại Panas Kuala Lumpur Open tháng 5 năm 2026, anh thua ở vòng 32 đơn nam trước Marco Leung 11-7, 11-5, sau đó thắng trận vòng 32 đôi nam cùng Roman Estareja, đánh bại Ho Hoan và Nguyen Hung Anh 11-8, 11-9. Anh cũng thi đấu Leapmotor Kuala Lumpur Cup tháng 9 năm 2026 và Veolia Atlanta Pickleball Championships thuộc PPA Tour tại Hoa Kỳ, nơi anh đánh đơn gặp Ari Chandra, đôi nam cùng Syed Uzair Sufi và đôi nam nữ cùng Nok Yiu Tang. Tổng tiền thưởng sự nghiệp của anh là 1.573 đô la Mỹ, toàn bộ kiếm được tại PPA Tour."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Colin Wong represent?",
+        "a": "Colin Wong represents Malaysia."
+      },
+      {
+        "q": "What is Colin Wong's WPR ranking?",
+        "a": "He is ranked No. 123 in the Men's World Pickleball Rankings with 376.275 points."
+      },
+      {
+        "q": "Where is Colin Wong based and how does he play?",
+        "a": "He is based in Shah Alam, Selangor, and plays left-handed."
+      },
+      {
+        "q": "What are Colin Wong's best results on PPA Tour Asia?",
+        "a": "He is a Season 2 UPA Asia Trailblazer. At the Panas Malaysia Open 2025 he reached the men's singles and men's doubles quarterfinals, and at the Panas Kuala Lumpur Open 2026 he won his men's doubles round of 32 match with Roman Estareja."
+      },
+      {
+        "q": "What is Colin Wong's DUPR rating?",
+        "a": "He has no rating in the public dupr.com open top 50 tables or the Asia continental top 50."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Colin Wong đại diện quốc gia nào?",
+        "a": "Colin Wong đại diện Malaysia."
+      },
+      {
+        "q": "Thứ hạng WPR của Colin Wong là bao nhiêu?",
+        "a": "Anh đang xếp hạng 123 trên bảng xếp hạng WPR nam với 376,275 điểm."
+      },
+      {
+        "q": "Colin Wong sinh sống ở đâu và thi đấu tay nào?",
+        "a": "Anh sinh sống tại Shah Alam, Selangor, và thi đấu thuận tay trái."
+      },
+      {
+        "q": "Thành tích tốt nhất của Colin Wong tại PPA Tour Asia là gì?",
+        "a": "Anh là Trailblazer mùa 2 của UPA Asia. Tại Panas Malaysia Open 2025, anh vào tứ kết đơn nam và đôi nam, và tại Panas Kuala Lumpur Open 2026, anh thắng trận vòng 32 đôi nam cùng Roman Estareja."
+      },
+      {
+        "q": "Điểm DUPR của Colin Wong là bao nhiêu?",
+        "a": "Anh không có điểm trong top 50 mở công khai của dupr.com hay top 50 châu lục châu Á."
+      }
+    ]
+  },
+  "newsSlugToken": "colin-wong",
+  "newsTitleToken": "Colin Wong"
+};
+
+export const JACKSON_AYOTTE: PlayerProfile = {
+  "slug": "jackson-ayotte",
+  "name": "Jackson Ayotte",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 125,
+  "wprPoints": "375.025",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR value is listed: his singles and doubles ratings do not appear in the public top 50 open men's tables or the North America continental top 50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi giá trị DUPR: điểm đơn và điểm đôi của anh không có trong top 50 của các bảng nam mở công khai và các bảng nam Bắc Mỹ trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown 2026"
+      },
+      "value": {
+        "en": "Men's doubles semifinal with Eli Steiner",
+        "vi": "Bán kết đôi nam cùng Eli Steiner"
+      }
+    },
+    {
+      "label": {
+        "en": "APP Next Men 2025",
+        "vi": "APP Next Men 2025"
+      },
+      "value": {
+        "en": "Ranked No. 18 with 4,544 points",
+        "vi": "Xếp hạng 18 với 4.544 điểm"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Mesa, Arizona",
+    "vi": "Mesa, Arizona"
+  },
+  "meta": {
+    "en": {
+      "title": "Jackson Ayotte - Profile, Rankings, Titles and News",
+      "description": "Jackson Ayotte is a 24-year-old United States pro ranked No. 125 in the WPR with 375.025 points, a Mesa-based right-hander who reached the 2026 PPA Challenger Showdown men's doubles semifinals."
+    },
+    "vi": {
+      "title": "Jackson Ayotte - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Jackson Ayotte là tay vợt chuyên nghiệp 24 tuổi của Hoa Kỳ, xếp hạng 125 WPR với 375,025 điểm, tay vợt thuận tay phải ở Mesa từng vào bán kết đôi nam tại PPA Challenger Showdown 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jackson Ayotte is a 24-year-old professional pickleball player representing the United States and based in Mesa, Arizona. The right-handed player is ranked No. 125 in the Men's World Pickleball Rankings with 375.025 points. His DUPR ratings do not appear in the public top 50 tables, so no DUPR value is listed.",
+      "Ayotte came up through the APP Next program, ranking No. 18 in the APP Next Men standings in 2025 with 4,544 points. He plays on the PPA Challenger Series, the pathway tour to the PPA Tour, and qualified for the season-ending PPA Challenger Showdown in 2026.",
+      "At the PPA Challenger Showdown in November 2026 at Brookhaven Country Club, Ayotte and Eli Steiner won their men's doubles pool and reached the semifinals, where they lost to Connor McCartney and Wade Heerboth 6-11, 11-9, 11-3, with eight 2027 PPA Tour contracts at stake. He also qualified for the Tucson Open men's doubles main draw with Wil Shaffer and played mixed doubles with Yolena Carlon at the Seattle PPA Challenger in August 2026."
+    ],
+    "vi": [
+      "Jackson Ayotte là tay vợt pickleball chuyên nghiệp 24 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Mesa, Arizona. Anh thuận tay phải và đang xếp hạng 125 trên bảng xếp hạng WPR nam với 375,025 điểm. Điểm DUPR của anh không có trong các bảng top 50 công khai nên không ghi giá trị DUPR.",
+      "Ayotte trưởng thành từ chương trình APP Next, xếp hạng 18 trên bảng APP Next Men năm 2025 với 4.544 điểm. Anh thi đấu tại PPA Challenger Series, hệ thống giải đấu dẫn lên PPA Tour, và đã giành quyền dự PPA Challenger Showdown cuối mùa năm 2026.",
+      "Tại PPA Challenger Showdown tháng 11 năm 2026 ở Brookhaven Country Club, Ayotte cùng Eli Steiner thắng bảng đấu đôi nam rồi vào bán kết, nơi họ thua Connor McCartney và Wade Heerboth với tỷ số 6-11, 11-9, 11-3, trong khi có 8 hợp đồng PPA Tour 2027 được trao. Anh cũng vượt qua vòng loại để vào vòng đấu chính đôi nam tại Tucson Open cùng Wil Shaffer và thi đấu đôi nam nữ cùng Yolena Carlon tại Seattle PPA Challenger tháng 8 năm 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Jackson Ayotte represent?",
+        "a": "Jackson Ayotte represents the United States."
+      },
+      {
+        "q": "What is Jackson Ayotte's DUPR rating?",
+        "a": "No DUPR value is listed: his singles and doubles ratings do not appear in the public top 50 open or North America tables on dupr.com."
+      },
+      {
+        "q": "Where is Jackson Ayotte based?",
+        "a": "He is based in Mesa, Arizona."
+      },
+      {
+        "q": "How did Jackson Ayotte do at the 2026 PPA Challenger Showdown?",
+        "a": "He reached the men's doubles semifinals with Eli Steiner, losing to Connor McCartney and Wade Heerboth 6-11, 11-9, 11-3."
+      },
+      {
+        "q": "What was Jackson Ayotte's APP Next ranking in 2025?",
+        "a": "He ranked No. 18 in the APP Next Men standings with 4,544 points."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jackson Ayotte đại diện quốc gia nào?",
+        "a": "Jackson Ayotte đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Jackson Ayotte là bao nhiêu?",
+        "a": "Không ghi giá trị DUPR: điểm đơn và điểm đôi của anh không có trong top 50 của các bảng mở công khai và các bảng Bắc Mỹ trên dupr.com."
+      },
+      {
+        "q": "Jackson Ayotte sinh sống ở đâu?",
+        "a": "Anh sinh sống tại Mesa, Arizona."
+      },
+      {
+        "q": "Jackson Ayotte thi đấu ra sao tại PPA Challenger Showdown 2026?",
+        "a": "Anh vào bán kết đôi nam cùng Eli Steiner và thua Connor McCartney và Wade Heerboth với tỷ số 6-11, 11-9, 11-3."
+      },
+      {
+        "q": "Jackson Ayotte xếp hạng bao nhiêu ở APP Next năm 2025?",
+        "a": "Anh xếp hạng 18 trên bảng APP Next Men với 4.544 điểm."
+      }
+    ]
+  },
+  "newsSlugToken": "jackson-ayotte",
+  "newsTitleToken": "Jackson Ayotte"
+};
+
+export const JANET_LIU: PlayerProfile = {
+  "slug": "janet-liu",
+  "name": "Janet Liu",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 125,
+  "wprPoints": "341.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.113",
+    "note": {
+      "en": "DUPR singles rating from the dupr.com North America continental rankings (rank 41), read Dec 4, 2026. Her doubles rating is not in the public top 50 open women's doubles table or the North America continental top 50 doubles table, so no doubles value is listed.",
+      "vi": "Điểm DUPR đơn theo bảng xếp hạng châu lục Bắc Mỹ của dupr.com (hạng 41), đọc ngày 4 tháng 12 năm 2026. Điểm đôi của cô không nằm trong top 50 của bảng đôi nữ mở công khai và bảng đôi nữ Bắc Mỹ nên không ghi giá trị đôi."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Series women's singles",
+        "vi": "Đơn nữ PPA Challenger Series"
+      },
+      "value": {
+        "en": "Ranked No. 10 with 236 points",
+        "vi": "Xếp hạng 10 với 236 điểm"
+      }
+    },
+    {
+      "label": {
+        "en": "Tucson PPA Challenger 2026",
+        "vi": "Tucson PPA Challenger 2026"
+      },
+      "value": {
+        "en": "Women's singles finalist",
+        "vi": "Á quân đơn nữ"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown 2026"
+      },
+      "value": {
+        "en": "Qualified in women's singles and women's doubles",
+        "vi": "Giành quyền dự đơn nữ và đôi nữ"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Janet Liu - Profile, Rankings, Titles and News",
+      "description": "Janet Liu is a 33-year-old United States pro ranked No. 125 in the WPR with 341.3 points, a PPA Challenger Series regular with a DUPR North America singles rating of 5.113."
+    },
+    "vi": {
+      "title": "Janet Liu - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Janet Liu là tay vợt chuyên nghiệp 33 tuổi của Hoa Kỳ, xếp hạng 125 WPR với 341,3 điểm, gương mặt quen thuộc của PPA Challenger Series với điểm DUPR đơn Bắc Mỹ 5,113."
+    }
+  },
+  "bio": {
+    "en": [
+      "Janet Liu is a 33-year-old professional pickleball player representing the United States. The right-handed player is ranked No. 125 in the Women's World Pickleball Rankings with 341.3 points. Her DUPR North America singles rating is 5.113, and she is a regular on the PPA Challenger Series, the pathway tour to the PPA Tour.",
+      "Liu ranked No. 10 in the PPA Challenger Series women's singles standings with 236 points and qualified for the season-ending PPA Challenger Showdown in November 2026 in both women's singles and women's doubles, partnering Adelie Osher in doubles. Eight 2027 PPA Tour contracts were at stake at the Showdown.",
+      "Her best Challenger result of 2026 was the women's singles final at the Tucson PPA Challenger, where she lost to Keilly Ulery 11-0, 11-5. At the Seattle PPA Challenger in August 2026 she beat Leah Jones in women's singles and, with Jaeda Minniefield, beat Leah Jones and Naomi de Hart 11-1, 11-7 in women's doubles. At the Veolia Chicago Cup in October 2026 she and Chrissie Cruz beat Genie Bouchard and Ava Ignatowich 11-9, 11-6 in women's doubles before losing to Sofia Sewing and Jorja Johnson."
+    ],
+    "vi": [
+      "Janet Liu là tay vợt pickleball chuyên nghiệp 33 tuổi đại diện Hoa Kỳ. Cô thuận tay phải và đang xếp hạng 125 trên bảng xếp hạng WPR nữ với 341,3 điểm. Điểm DUPR đơn Bắc Mỹ của cô là 5,113, và cô là gương mặt quen thuộc của PPA Challenger Series, hệ thống giải đấu dẫn lên PPA Tour.",
+      "Liu xếp hạng 10 trên bảng đơn nữ PPA Challenger Series với 236 điểm và giành quyền dự PPA Challenger Showdown cuối mùa tháng 11 năm 2026 ở cả đơn nữ và đôi nữ, đánh cặp cùng Adelie Osher ở nội dung đôi. Có 8 hợp đồng PPA Tour 2027 được trao tại Showdown.",
+      "Thành tích Challenger tốt nhất của cô trong năm 2026 là trận chung kết đơn nữ tại Tucson PPA Challenger, nơi cô thua Keilly Ulery với tỷ số 11-0, 11-5. Tại Seattle PPA Challenger tháng 8 năm 2026, cô thắng Leah Jones ở đơn nữ và cùng Jaeda Minniefield thắng Leah Jones và Naomi de Hart 11-1, 11-7 ở đôi nữ. Tại Veolia Chicago Cup tháng 10 năm 2026, cô cùng Chrissie Cruz thắng Genie Bouchard và Ava Ignatowich 11-9, 11-6 ở đôi nữ trước khi thua Sofia Sewing và Jorja Johnson."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Janet Liu represent?",
+        "a": "Janet Liu represents the United States."
+      },
+      {
+        "q": "What is Janet Liu's DUPR rating?",
+        "a": "Her DUPR North America singles rating is 5.113, ranked 41st in North America. Her doubles rating does not appear in the public top 50 tables."
+      },
+      {
+        "q": "What was Janet Liu's best 2026 Challenger result?",
+        "a": "She reached the women's singles final at the Tucson PPA Challenger, losing to Keilly Ulery 11-0, 11-5."
+      },
+      {
+        "q": "Did Janet Liu qualify for the 2026 PPA Challenger Showdown?",
+        "a": "Yes. She qualified in women's singles and in women's doubles, partnering Adelie Osher."
+      },
+      {
+        "q": "What is Janet Liu's PPA Challenger Series singles ranking?",
+        "a": "She ranked No. 10 in women's singles with 236 points, as of October 6, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Janet Liu đại diện quốc gia nào?",
+        "a": "Janet Liu đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Janet Liu là bao nhiêu?",
+        "a": "Điểm DUPR đơn Bắc Mỹ của cô là 5,113, xếp hạng 41 Bắc Mỹ. Điểm đôi của cô không có trong các bảng top 50 công khai."
+      },
+      {
+        "q": "Thành tích Challenger tốt nhất của Janet Liu năm 2026 là gì?",
+        "a": "Cô vào chung kết đơn nữ tại Tucson PPA Challenger và thua Keilly Ulery với tỷ số 11-0, 11-5."
+      },
+      {
+        "q": "Janet Liu có giành quyền dự PPA Challenger Showdown 2026 không?",
+        "a": "Có. Cô giành quyền dự ở đơn nữ và đôi nữ, đánh cặp cùng Adelie Osher."
+      },
+      {
+        "q": "Janet Liu xếp hạng bao nhiêu ở đơn nữ PPA Challenger Series?",
+        "a": "Cô xếp hạng 10 đơn nữ với 236 điểm, tính đến ngày 6 tháng 10 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "janet-liu",
+  "newsTitleToken": "Janet Liu"
+};
+
+export const JOSE_FARIAS: PlayerProfile = {
+  "slug": "jose-farias",
+  "name": "Jose Farias",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 121,
+  "wprPoints": "391.7",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 doubles or singles tables nor in the North America continental top 50 tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi lẫn top 50 châu lục Bắc Mỹ, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Former world No. 1 men's doubles",
+        "vi": "Cựu số 1 thế giới đôi nam"
+      },
+      "value": {
+        "en": "Former world No. 1 in men's doubles; USA Pickleball National Champion in men's doubles",
+        "vi": "Từng giữ vị trí số 1 thế giới đôi nam; vô địch quốc gia Hoa Kỳ đôi nam"
+      }
+    },
+    {
+      "label": {
+        "en": "Texas Open 2020 and 2021",
+        "vi": "Texas Open 2020 và 2021"
+      },
+      "value": {
+        "en": "Men's doubles third place with Steve Deakin in both years",
+        "vi": "Đứng thứ ba đôi nam cùng Steve Deakin trong cả hai năm"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour Australia Brisbane Pickleball Cup 2025",
+        "vi": "PPA Tour Australia Brisbane Pickleball Cup 2025"
+      },
+      "value": {
+        "en": "Men's doubles bronze with Louis Laville",
+        "vi": "Huy chương đồng đôi nam cùng Louis Laville"
+      }
+    }
+  ],
+  "heightCm": 178,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Summerville, SC",
+    "vi": "Summerville, SC"
+  },
+  "meta": {
+    "en": {
+      "title": "Jose Farias - Profile, Rankings, Titles and News",
+      "description": "Jose Farias is a 39-year-old United States pro ranked No. 121 in the WPR with 391.7 points, a former world No. 1 in men's doubles and USA Pickleball national champion who now mentors players in Malaysia."
+    },
+    "vi": {
+      "title": "Jose Farias - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Jose Farias là tay vợt chuyên nghiệp 39 tuổi của Hoa Kỳ, xếp hạng 121 WPR với 391,7 điểm, cựu số 1 thế giới đôi nam và vô địch quốc gia Hoa Kỳ đôi nam, hiện huấn luyện các tay vợt tại Malaysia."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jose Farias is a 39-year-old professional pickleball player representing the United States and based in Summerville, South Carolina. The right-handed player, 5 feet 10 inches tall, is ranked No. 121 in the Men's World Pickleball Rankings with 391.7 points. He has not yet won a PPA Tour title, and his DUPR rating does not appear in the public dupr.com rankings.",
+      "Farias comes from an elite tennis background. From age 13 to 18 he was a top-10 junior tennis player in the United States every year, competing against Novak Djokovic and Juan Martin del Potro as a youth and against John Isner in college. Back microfractures ended his tennis career in 2011. He found pickleball in 2015 while teaching tennis at the Michigan Athletic Club in East Lansing, then practiced with Simone Jardim and Corrine Carr. He became one of the sport's original top professionals, a former world No. 1 in men's doubles and a USA Pickleball National Champion in men's doubles. He won gold in men's doubles 5.0 at the 2016 US Open and gold in men's doubles 30+ at the 2017 US Open.",
+      "On the PPA Tour, Farias finished third in men's doubles at the Texas Open in both 2020 and 2021 with Steve Deakin. In July 2025 he won men's doubles bronze with Louis Laville at the PPA Tour Australia Brisbane Pickleball Cup. He played for the CLEAN team in Major League Pickleball in 2022. In 2026 he moved into a mentorship role, coaching Malaysian players directly in 9Pickle's 'Road to Malaysia Hero' program in Kuala Lumpur after the Leapmotor APP Kuala Lumpur Open 2026."
+    ],
+    "vi": [
+      "Jose Farias là tay vợt pickleball chuyên nghiệp 39 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Summerville, South Carolina. Anh thuận tay phải, cao 5 foot 10 inch, đang xếp hạng 121 trên bảng xếp hạng WPR nam với 391,7 điểm. Anh chưa giành danh hiệu PPA Tour nào và điểm DUPR của anh không có trong các bảng xếp hạng công khai của dupr.com.",
+      "Farias xuất thân từ quần vợt đỉnh cao. Từ 13 đến 18 tuổi, anh luôn nằm trong top 10 tay vợt trẻ Hoa Kỳ, từng đối đầu Novak Djokovic và Juan Martin del Potro thời trẻ và John Isner ở đại học. Chấn thương rạn xương ở lưng năm 2011 đã chấm dứt sự nghiệp quần vợt của anh. Anh biết đến pickleball năm 2015 khi đang dạy quần vợt tại Michigan Athletic Club ở East Lansing, rồi tập luyện cùng Simone Jardim và Corrine Carr. Anh trở thành một trong những tay vợt chuyên nghiệp đầu tiên của môn này, từng giữ vị trí số 1 thế giới đôi nam và vô địch quốc gia Hoa Kỳ đôi nam. Anh giành huy chương vàng đôi nam 5.0 tại US Open 2016 và vàng đôi nam 30+ tại US Open 2017.",
+      "Tại PPA Tour, Farias hai lần đứng thứ ba đôi nam tại Texas Open, năm 2020 và 2021, cùng Steve Deakin. Tháng 7 năm 2025, anh cùng Louis Laville giành huy chương đồng đôi nam tại PPA Tour Australia Brisbane Pickleball Cup. Anh từng thi đấu cho đội CLEAN tại Major League Pickleball năm 2022. Năm 2026, anh chuyển sang vai trò cố vấn, trực tiếp huấn luyện các tay vợt Malaysia trong chương trình 'Road to Malaysia Hero' của 9Pickle tại Kuala Lumpur sau giải Leapmotor APP Kuala Lumpur Open 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Jose Farias represent?",
+        "a": "Jose Farias represents the United States."
+      },
+      {
+        "q": "What is Jose Farias's DUPR rating?",
+        "a": "He has no rating in the public dupr.com rankings read on December 4, 2026, neither in the open top 50 nor in the North America continental top 50."
+      },
+      {
+        "q": "What was Jose Farias's tennis background?",
+        "a": "He was a top-10 junior tennis player in the United States from age 13 to 18, competing against Novak Djokovic and Juan Martin del Potro as a youth and John Isner in college, before back microfractures ended his tennis career in 2011."
+      },
+      {
+        "q": "Has Jose Farias won a PPA Tour title?",
+        "a": "Not yet. He has no PPA Tour title, but he was a former world No. 1 in men's doubles and a USA Pickleball National Champion in men's doubles, and he finished third in men's doubles at the Texas Open in 2020 and 2021 with Steve Deakin."
+      },
+      {
+        "q": "What is Jose Farias doing in Malaysia?",
+        "a": "In 2026 he is mentoring Malaysian players in 9Pickle's 'Road to Malaysia Hero' program in Kuala Lumpur."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jose Farias đại diện quốc gia nào?",
+        "a": "Jose Farias đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Jose Farias là bao nhiêu?",
+        "a": "Anh không có điểm trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở lẫn top 50 châu lục Bắc Mỹ."
+      },
+      {
+        "q": "Jose Farias từng chơi quần vợt ở đẳng cấp nào?",
+        "a": "Anh từng nằm trong top 10 tay vợt trẻ Hoa Kỳ từ 13 đến 18 tuổi, từng đối đầu Novak Djokovic, Juan Martin del Potro và John Isner trước khi chấn thương rạn xương ở lưng chấm dứt sự nghiệp quần vợt năm 2011."
+      },
+      {
+        "q": "Jose Farias đã giành danh hiệu PPA Tour nào chưa?",
+        "a": "Chưa. Anh chưa có danh hiệu PPA Tour nào, nhưng từng là số 1 thế giới đôi nam và vô địch quốc gia Hoa Kỳ đôi nam, đồng thời hai lần đứng thứ ba đôi nam tại Texas Open 2020 và 2021 cùng Steve Deakin."
+      },
+      {
+        "q": "Jose Farias đang làm gì tại Malaysia?",
+        "a": "Năm 2026, anh huấn luyện các tay vợt Malaysia trong chương trình 'Road to Malaysia Hero' của 9Pickle tại Kuala Lumpur."
+      }
+    ]
+  },
+  "newsSlugToken": "jose-farias",
+  "newsTitleToken": "Jose Farias"
+};
+
+export const JUAN_VARON: PlayerProfile = {
+  "slug": "juan-varon",
+  "name": "Juan Varon",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 122,
+  "wprPoints": "380.425",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 doubles or singles tables nor in the North America continental top 50 tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi lẫn top 50 châu lục Bắc Mỹ, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour titles",
+        "vi": "Danh hiệu PPA Tour"
+      },
+      "value": {
+        "en": "1 title, 0 finals, 0 semifinals",
+        "vi": "1 danh hiệu, 0 trận chung kết, 0 trận bán kết"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown 2026"
+      },
+      "value": {
+        "en": "Mixed doubles title with Anne-Sophie Courteau; earned a 2027 PPA Tour contract",
+        "vi": "Vô địch đôi nam nữ cùng Anne-Sophie Courteau; giành hợp đồng PPA Tour 2027"
+      }
+    },
+    {
+      "label": {
+        "en": "The Kitchen Open Atlanta 2025",
+        "vi": "The Kitchen Open Atlanta 2025"
+      },
+      "value": {
+        "en": "Won the $25,000 winners' check, funding his 2026 PPA Tour and Challenger season",
+        "vi": "Nhận 25.000 đô la tiền thưởng, tài trợ cho mùa giải PPA Tour và Challenger 2026"
+      }
+    }
+  ],
+  "heightCm": 178,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Armenia, QUI",
+    "vi": "Armenia, QUI"
+  },
+  "meta": {
+    "en": {
+      "title": "Juan Varon - Profile, Rankings, Titles and News",
+      "description": "Juan Varon is a 25-year-old United States pro ranked No. 122 in the WPR with 380.425 points who won the 2026 PPA Challenger Showdown mixed doubles title with Anne-Sophie Courteau to earn a 2027 PPA Tour contract."
+    },
+    "vi": {
+      "title": "Juan Varon - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Juan Varon là tay vợt chuyên nghiệp 25 tuổi của Hoa Kỳ, xếp hạng 122 WPR với 380,425 điểm, đã vô địch đôi nam nữ PPA Challenger Showdown 2026 cùng Anne-Sophie Courteau để giành hợp đồng PPA Tour 2027."
+    }
+  },
+  "bio": {
+    "en": [
+      "Juan Varon is a 25-year-old professional pickleball player representing the United States and listed by the PPA Tour as based in Armenia, QUI. The right-handed player, 5 feet 10 inches tall, is ranked No. 122 in the Men's World Pickleball Rankings with 380.425 points. He has won one PPA Tour title, in mixed doubles, and his DUPR rating does not appear in the public dupr.com rankings.",
+      "Varon is from Colombia and works as a tennis and pickleball coach. His older brother, Juan David Varon, was once the best junior tennis player in Colombia and came to the United States to play in college, but died in a traffic accident in 2014 while attending Bethune-Cookman University. Varon followed his brother into high-level tennis and earned a scholarship to play at Xavier University of Louisiana. After his college tennis career ended, he turned to pickleball, and he carries tattoos in memory of his brother, thinking of him between points in the biggest moments.",
+      "Varon won The Kitchen Open Atlanta in 2025, taking the $25,000 winners' check and using it to pay entry fees and travel for PPA Tour and PPA Challenger events throughout 2026. He also signed sponsorship agreements with Warping Point, Pickleball Drop Shop and Wringer Wear. After failing to qualify in men's doubles and mixed doubles at the Pickleball World Championships in November 2026, he bounced back days later at the PPA Challenger Showdown, winning the mixed doubles final with Anne-Sophie Courteau against Garrison Eaby and Madalina Grigoriu, 11-6, 10-12, 11-7, at Brookhaven Country Club in Farmers Branch, Texas. The win earned both players a PPA Tour contract for the 2027 season."
+    ],
+    "vi": [
+      "Juan Varon là tay vợt pickleball chuyên nghiệp 25 tuổi đại diện Hoa Kỳ, được PPA Tour ghi nhận sinh sống tại Armenia, QUI. Anh thuận tay phải, cao 5 foot 10 inch, đang xếp hạng 122 trên bảng xếp hạng WPR nam với 380,425 điểm. Anh đã giành một danh hiệu PPA Tour ở nội dung đôi nam nữ và điểm DUPR của anh không có trong các bảng xếp hạng công khai của dupr.com.",
+      "Varon đến từ Colombia và làm huấn luyện viên quần vợt và pickleball. Anh trai của anh, Juan David Varon, từng là tay vợt trẻ hay nhất Colombia và sang Hoa Kỳ học đại học, nhưng đã qua đời trong một tai nạn giao thông năm 2014 khi đang học tại Đại học Bethune-Cookman. Varon noi theo anh trai chơi quần vợt đỉnh cao và giành học bổng thi đấu tại Đại học Xavier ở Louisiana. Sau khi sự nghiệp quần vợt đại học khép lại, anh chuyển sang pickleball, và anh mang những hình xăm tưởng nhớ anh trai, nghĩ về anh trong những thời khắc quan trọng nhất.",
+      "Varon vô địch The Kitchen Open Atlanta năm 2025, nhận 25.000 đô la tiền thưởng và dùng số tiền này để trang trải phí tham dự và đi lại cho các giải PPA Tour và PPA Challenger trong suốt năm 2026. Anh cũng ký hợp đồng tài trợ với Warping Point, Pickleball Drop Shop và Wringer Wear. Sau khi không vượt qua vòng loại đôi nam và đôi nam nữ tại Pickleball World Championships tháng 11 năm 2026, anh trở lại mạnh mẽ vài ngày sau tại PPA Challenger Showdown, thắng trận chung kết đôi nam nữ cùng Anne-Sophie Courteau trước Garrison Eaby và Madalina Grigoriu với tỷ số 11-6, 10-12, 11-7 tại Brookhaven Country Club ở Farmers Branch, Texas. Chiến thắng này mang về cho cả hai một hợp đồng PPA Tour cho mùa giải 2027."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown Mixed Doubles",
+        "vi": "Đôi nam nữ PPA Challenger Showdown"
+      },
+      "detail": {
+        "en": "Won gold with Anne-Sophie Courteau, beating Garrison Eaby and Madalina Grigoriu 11-6, 10-12, 11-7 in the final. The win earned both players a PPA Tour contract for the 2027 season.",
+        "vi": "Giành huy chương vàng cùng Anne-Sophie Courteau, đánh bại Garrison Eaby và Madalina Grigoriu 11-6, 10-12, 11-7 ở chung kết. Chiến thắng mang về cho cả hai một hợp đồng PPA Tour cho mùa giải 2027."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Juan Varon represent?",
+        "a": "Juan Varon represents the United States, according to his PPA Tour profile. He is from Colombia."
+      },
+      {
+        "q": "What is Juan Varon's DUPR rating?",
+        "a": "He has no rating in the public dupr.com rankings read on December 4, 2026, neither in the open top 50 nor in the North America continental top 50."
+      },
+      {
+        "q": "How did Juan Varon earn a PPA Tour contract for 2027?",
+        "a": "He won the 2026 PPA Challenger Showdown mixed doubles title with Anne-Sophie Courteau, beating Garrison Eaby and Madalina Grigoriu 11-6, 10-12, 11-7 in the final."
+      },
+      {
+        "q": "What did Juan Varon win at The Kitchen Open Atlanta?",
+        "a": "He won the event in 2025, taking a $25,000 winners' check that funded his 2026 PPA Tour and Challenger season."
+      },
+      {
+        "q": "What is Juan Varon's tennis background?",
+        "a": "He played college tennis at Xavier University of Louisiana, following his older brother Juan David, who was once the best junior tennis player in Colombia."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Juan Varon đại diện quốc gia nào?",
+        "a": "Juan Varon đại diện Hoa Kỳ, theo hồ sơ PPA Tour của anh. Anh đến từ Colombia."
+      },
+      {
+        "q": "Điểm DUPR của Juan Varon là bao nhiêu?",
+        "a": "Anh không có điểm trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở lẫn top 50 châu lục Bắc Mỹ."
+      },
+      {
+        "q": "Juan Varon giành hợp đồng PPA Tour 2027 bằng cách nào?",
+        "a": "Anh vô địch đôi nam nữ PPA Challenger Showdown 2026 cùng Anne-Sophie Courteau, đánh bại Garrison Eaby và Madalina Grigoriu 11-6, 10-12, 11-7 ở chung kết."
+      },
+      {
+        "q": "Juan Varon đã giành được gì tại The Kitchen Open Atlanta?",
+        "a": "Anh vô địch giải năm 2025, nhận 25.000 đô la tiền thưởng để tài trợ cho mùa giải PPA Tour và Challenger 2026 của mình."
+      },
+      {
+        "q": "Juan Varon có nền tảng quần vợt ra sao?",
+        "a": "Anh chơi quần vợt đại học tại Đại học Xavier ở Louisiana, noi theo anh trai Juan David, người từng là tay vợt trẻ hay nhất Colombia."
+      }
+    ]
+  },
+  "newsSlugToken": "juan-varon",
+  "newsTitleToken": "Juan Varon"
+};
+
+export const MADDY_RASMUSEN: PlayerProfile = {
+  "slug": "maddy-rasmusen",
+  "name": "Maddy Rasmusen",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 121,
+  "wprPoints": "387.125",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 doubles or singles tables nor in the North America continental top 50 tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi lẫn top 50 châu lục Bắc Mỹ, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Veolia Sacramento Open 2024",
+        "vi": "Veolia Sacramento Open 2024"
+      },
+      "value": {
+        "en": "Women's singles Round of 32 against Anna Leigh Waters",
+        "vi": "Vòng 32 đơn nữ gặp Anna Leigh Waters"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown 2026"
+      },
+      "value": {
+        "en": "Women's doubles qualifier with Masa Grgan",
+        "vi": "Giành quyền dự đôi nữ cùng Masa Grgan"
+      }
+    },
+    {
+      "label": {
+        "en": "Rock City Rally PPA Challenger 2025",
+        "vi": "Rock City Rally PPA Challenger 2025"
+      },
+      "value": {
+        "en": "12 wins at the event",
+        "vi": "12 trận thắng tại giải"
+      }
+    }
+  ],
+  "heightCm": 163,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Eagle Mountain, UT",
+    "vi": "Eagle Mountain, UT"
+  },
+  "heroImage": "/images/players/maddy-rasmusen-hero.webp",
+  "heroImage768": "/images/players/maddy-rasmusen-hero-768.webp",
+  "heroAlt": {
+    "en": "Maddy Rasmusen poses alone, smiling, with long dark hair, wearing a gray short-sleeve top and black leggings, hands on her hips, against a black background.",
+    "vi": "Maddy Rasmusen tạo dáng một mình, mỉm cười, tóc dài sẫm màu, mặc áo ngắn tay xám và quần legging đen, hai tay chống hông, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Maddy Rasmusen - Profile, Rankings, Titles and News",
+      "description": "Maddy Rasmusen is a 32-year-old United States pro ranked No. 121 in the WPR with 387.125 points, a PPA Challenger Series regular who faced Anna Leigh Waters at the 2024 Sacramento Open."
+    },
+    "vi": {
+      "title": "Maddy Rasmusen - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Maddy Rasmusen là tay vợt chuyên nghiệp 32 tuổi của Hoa Kỳ, xếp hạng 121 WPR với 387,125 điểm, tay vợt thường xuyên thi đấu PPA Challenger Series từng đối đầu Anna Leigh Waters tại Sacramento Open 2024."
+    }
+  },
+  "bio": {
+    "en": [
+      "Maddy Rasmusen is a 32-year-old professional pickleball player representing the United States and based in Eagle Mountain, Utah. The right-handed player, 5 feet 4 inches tall, is ranked No. 121 in the Women's World Pickleball Rankings with 387.125 points. She has not yet won a PPA Tour title, and her DUPR rating does not appear in the public dupr.com rankings.",
+      "Rasmusen's full name is Madeleine Rasmusen, and she competes as Maddy Rasmusen. Her first big PPA spotlight came at the Veolia Sacramento Open in June 2024, when she met world No. 1 Anna Leigh Waters in the women's singles Round of 32. At the time she was 30 years old and ranked No. 134 with 50 points, and the match lasted about eight minutes, but her determination and sportsmanship against the sport's dominant player drew praise. She also played women's doubles at the event with Brenna Murray.",
+      "Rasmusen built her 2025 and 2026 seasons on the PPA Challenger Series, recording 12 wins at the Rock City Rally PPA Challenger in 2025 and playing the Seattle, Boise and Macon Challengers in 2026. She qualified for the 2026 PPA Challenger Showdown in women's doubles with Masa Grgan, and she played the Proton Daytona Beach Open in November 2026, contesting women's doubles with Grgan and mixed doubles with Ethan Bakalinsky. She also played mixed doubles with Usama Khalid at the 2026 Opendoor Pickleball World Championships."
+    ],
+    "vi": [
+      "Maddy Rasmusen là tay vợt pickleball chuyên nghiệp 32 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Eagle Mountain, Utah. Cô thuận tay phải, cao 5 foot 4 inch, đang xếp hạng 121 trên bảng xếp hạng WPR nữ với 387,125 điểm. Cô chưa giành danh hiệu PPA Tour nào và điểm DUPR của cô không có trong các bảng xếp hạng công khai của dupr.com.",
+      "Tên đầy đủ của Rasmusen là Madeleine Rasmusen và cô thi đấu với tên Maddy Rasmusen. Lần đầu tiên cô gây chú ý tại PPA là tại Veolia Sacramento Open tháng 6 năm 2024, khi gặp tay vợt số 1 thế giới Anna Leigh Waters ở vòng 32 đơn nữ. Khi đó cô 30 tuổi và xếp hạng 134 với 50 điểm, trận đấu chỉ kéo dài khoảng tám phút, nhưng quyết tâm và tinh thần thể thao của cô trước tay vợt thống trị môn này đã nhận được nhiều lời khen. Cô cũng thi đấu đôi nữ tại giải cùng Brenna Murray.",
+      "Rasmusen xây dựng mùa giải 2025 và 2026 tại PPA Challenger Series, giành 12 trận thắng tại Rock City Rally PPA Challenger năm 2025 và thi đấu các giải Challenger ở Seattle, Boise và Macon năm 2026. Cô giành quyền dự PPA Challenger Showdown 2026 ở nội dung đôi nữ cùng Masa Grgan, và thi đấu Proton Daytona Beach Open tháng 11 năm 2026, đánh đôi nữ cùng Grgan và đôi nam nữ cùng Ethan Bakalinsky. Cô cũng đánh đôi nam nữ cùng Usama Khalid tại Opendoor Pickleball World Championships 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Maddy Rasmusen represent?",
+        "a": "Maddy Rasmusen represents the United States."
+      },
+      {
+        "q": "What is Maddy Rasmusen's full name?",
+        "a": "Her full name is Madeleine Rasmusen. Her PPA Tour profile is listed under madeleine-rasmusen and she competes as Maddy Rasmusen."
+      },
+      {
+        "q": "What is Maddy Rasmusen's DUPR rating?",
+        "a": "She has no rating in the public dupr.com rankings read on December 4, 2026, neither in the open top 50 nor in the North America continental top 50."
+      },
+      {
+        "q": "When did Maddy Rasmusen play Anna Leigh Waters?",
+        "a": "At the Veolia Sacramento Open in June 2024, in the women's singles Round of 32."
+      },
+      {
+        "q": "What did Maddy Rasmusen achieve in the 2026 PPA Challenger season?",
+        "a": "She qualified for the PPA Challenger Showdown in women's doubles with Masa Grgan and played the Seattle, Boise and Macon Challengers and the Daytona Beach Open."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Maddy Rasmusen đại diện quốc gia nào?",
+        "a": "Maddy Rasmusen đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Tên đầy đủ của Maddy Rasmusen là gì?",
+        "a": "Tên đầy đủ của cô là Madeleine Rasmusen. Hồ sơ PPA Tour của cô nằm ở đường dẫn madeleine-rasmusen và cô thi đấu với tên Maddy Rasmusen."
+      },
+      {
+        "q": "Điểm DUPR của Maddy Rasmusen là bao nhiêu?",
+        "a": "Cô không có điểm trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở lẫn top 50 châu lục Bắc Mỹ."
+      },
+      {
+        "q": "Maddy Rasmusen gặp Anna Leigh Waters khi nào?",
+        "a": "Tại Veolia Sacramento Open tháng 6 năm 2024, ở vòng 32 đơn nữ."
+      },
+      {
+        "q": "Maddy Rasmusen đã đạt được gì trong mùa PPA Challenger 2026?",
+        "a": "Cô giành quyền dự PPA Challenger Showdown ở nội dung đôi nữ cùng Masa Grgan và thi đấu các giải Challenger ở Seattle, Boise và Macon cùng Daytona Beach Open."
+      }
+    ]
+  },
+  "newsSlugToken": "maddy-rasmusen",
+  "newsTitleToken": "Maddy Rasmusen"
+};
+
+export const SARAH_JANE_LIM: PlayerProfile = {
+  "slug": "sarah-jane-lim",
+  "name": "Sarah Jane Lim",
+  "hasVi": true,
+  "country": {
+    "en": "Philippines",
+    "vi": "Philippines"
+  },
+  "countryCode": "ph",
+  "tourLabel": "PPA Tour",
+  "wprRank": 124,
+  "wprPoints": "346.25",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "doubles": "5.095",
+    "note": {
+      "en": "DUPR doubles rating from the dupr.com Asia continental rankings (rank 38), read Dec 4, 2026. Her singles rating is not in the public top 50 open women's singles table or the Asia continental top 50 singles table, so no singles value is listed.",
+      "vi": "Điểm DUPR đôi theo bảng xếp hạng châu lục châu Á của dupr.com (hạng 38), đọc ngày 4 tháng 12 năm 2026. Điểm đơn của cô không nằm trong top 50 của bảng đơn nữ mở công khai và bảng đơn nữ châu Á nên không ghi giá trị đơn."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Philippines women's No. 1",
+        "vi": "Nữ số 1 Philippines"
+      },
+      "value": {
+        "en": "Regarded as the Philippines' top-ranked female pickleball player",
+        "vi": "Được xem là nữ tay vợt pickleball số 1 Philippines"
+      }
+    },
+    {
+      "label": {
+        "en": "Macao Open 2026",
+        "vi": "Macao Open 2026"
+      },
+      "value": {
+        "en": "Women's doubles quarterfinal with Naimi Mehta",
+        "vi": "Tứ kết đôi nữ cùng Naimi Mehta"
+      }
+    },
+    {
+      "label": {
+        "en": "Maharlika Pilipinas Pickleball Tour",
+        "vi": "Maharlika Pilipinas Pickleball Tour"
+      },
+      "value": {
+        "en": "Parañaque Titans roster for the inaugural MPPT season",
+        "vi": "Đội hình Parañaque Titans cho mùa giải MPPT đầu tiên"
+      }
+    }
+  ],
+  "heightCm": 163,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Makati City, Philippines",
+    "vi": "Thành phố Makati, Philippines"
+  },
+  "meta": {
+    "en": {
+      "title": "Sarah Jane Lim - Profile, Rankings, Titles and News",
+      "description": "Sarah Jane Lim is a 34-year-old Philippines pro ranked No. 124 in the WPR with 346.25 points, the Philippines' top-ranked female player with a DUPR Asia doubles rating of 5.095."
+    },
+    "vi": {
+      "title": "Sarah Jane Lim - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Sarah Jane Lim là tay vợt chuyên nghiệp 34 tuổi của Philippines, xếp hạng 124 WPR với 346,25 điểm, nữ tay vợt số 1 Philippines với điểm DUPR đôi châu Á 5,095."
+    }
+  },
+  "bio": {
+    "en": [
+      "Sarah Jane Lim is a 34-year-old professional pickleball player representing the Philippines and based in Makati City. The right-handed player is ranked No. 124 in the Women's World Pickleball Rankings with 346.25 points. Her DUPR Asia doubles rating is 5.095, and she is regarded as the Philippines' top-ranked female pickleball player.",
+      "Lim is a former tennis player who started the sport at age nine and later competed at university level and in various tennis tournaments. She turned to pickleball after the pandemic and became a regular on the PPA Tour Asia circuit, where her smaller build is an advantage against taller opponents from Europe and other regions, in her own words.",
+      "On the 2026 PPA Tour Asia circuit Lim reached the women's doubles quarterfinals at the Macao Open with Naimi Mehta and at the Panas Malaysia Open in 2025 with Aiko Yoshitomi, and the round of 16 at the Leapmotor Kuala Lumpur Cup with Pei-Yu Lai. At the Panas Kuala Lumpur Open in 2026 she came through mixed doubles qualifying with Leander Lazaro and won their round-of-32 match. At home she plays for the Parañaque Titans in the Maharlika Pilipinas Pickleball Tour, the pro league founded by Manny Pacquiao, and she has spoken publicly for pickleball to join the Palarong Pambansa school games and the UAAP."
+    ],
+    "vi": [
+      "Sarah Jane Lim là tay vợt pickleball chuyên nghiệp 34 tuổi đại diện Philippines, hiện sinh sống tại thành phố Makati. Cô thuận tay phải và đang xếp hạng 124 trên bảng xếp hạng WPR nữ với 346,25 điểm. Điểm DUPR đôi châu Á của cô là 5,095, và cô được xem là nữ tay vợt pickleball số 1 Philippines.",
+      "Lim từng là tay vợt quần vợt, bắt đầu chơi môn này từ năm 9 tuổi rồi thi đấu ở cấp đại học và nhiều giải quần vợt khác nhau. Cô chuyển sang pickleball sau đại dịch và trở thành gương mặt quen thuộc của hệ thống PPA Tour Asia, nơi theo lời cô, thể hình nhỏ con lại là lợi thế khi đối đầu các đối thủ cao lớn hơn từ châu Âu và các khu vực khác.",
+      "Tại PPA Tour Asia mùa 2026, Lim vào tứ kết đôi nữ tại Macao Open cùng Naimi Mehta và tại Panas Malaysia Open 2025 cùng Aiko Yoshitomi, đồng thời vào vòng 16 tại Leapmotor Kuala Lumpur Cup cùng Pei-Yu Lai. Tại Panas Kuala Lumpur Open 2026, cô vượt qua vòng loại đôi nam nữ cùng Leander Lazaro và thắng trận vòng 32. Ở trong nước, cô thi đấu cho Parañaque Titans tại Maharlika Pilipinas Pickleball Tour, giải đấu chuyên nghiệp do Manny Pacquiao sáng lập, và cô đã công khai ủng hộ việc đưa pickleball vào Đại hội thể thao học sinh Palarong Pambansa và giải đại học UAAP."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Sarah Jane Lim represent?",
+        "a": "Sarah Jane Lim represents the Philippines."
+      },
+      {
+        "q": "What is Sarah Jane Lim's DUPR rating?",
+        "a": "Her DUPR Asia doubles rating is 5.095, ranked 38th in Asia. Her singles rating does not appear in the public top 50 tables."
+      },
+      {
+        "q": "What did Sarah Jane Lim play before pickleball?",
+        "a": "She played tennis, starting at age nine and competing at university level before turning to pickleball after the pandemic."
+      },
+      {
+        "q": "What was Sarah Jane Lim's best PPA Tour Asia result in 2026?",
+        "a": "She reached the women's doubles quarterfinals at the Macao Open with Naimi Mehta."
+      },
+      {
+        "q": "Which team does Sarah Jane Lim play for in the Philippines?",
+        "a": "She plays for the Parañaque Titans in the Maharlika Pilipinas Pickleball Tour, the pro league founded by Manny Pacquiao."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Sarah Jane Lim đại diện quốc gia nào?",
+        "a": "Sarah Jane Lim đại diện Philippines."
+      },
+      {
+        "q": "Điểm DUPR của Sarah Jane Lim là bao nhiêu?",
+        "a": "Điểm DUPR đôi châu Á của cô là 5,095, xếp hạng 38 châu Á. Điểm đơn của cô không có trong các bảng top 50 công khai."
+      },
+      {
+        "q": "Sarah Jane Lim chơi môn gì trước khi đến với pickleball?",
+        "a": "Cô chơi quần vợt, bắt đầu từ năm 9 tuổi và thi đấu ở cấp đại học trước khi chuyển sang pickleball sau đại dịch."
+      },
+      {
+        "q": "Thành tích tốt nhất của Sarah Jane Lim tại PPA Tour Asia 2026 là gì?",
+        "a": "Cô vào tứ kết đôi nữ tại Macao Open cùng Naimi Mehta."
+      },
+      {
+        "q": "Sarah Jane Lim thi đấu cho đội nào tại Philippines?",
+        "a": "Cô thi đấu cho Parañaque Titans tại Maharlika Pilipinas Pickleball Tour, giải đấu chuyên nghiệp do Manny Pacquiao sáng lập."
+      }
+    ]
+  },
+  "newsSlugToken": "sarah-jane-lim",
+  "newsTitleToken": "Sarah Jane Lim"
+};
+
+export const VICTORIA_SIMON: PlayerProfile = {
+  "slug": "victoria-simon",
+  "name": "Victoria Simon",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 123,
+  "wprPoints": "352.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 doubles or singles tables nor in the North America continental top 50 tables, so no DUPR value is listed. Her junior-table ratings are not open-table values and are noted in the fact pack only.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi lẫn top 50 châu lục Bắc Mỹ, nên không ghi giá trị DUPR. Điểm ở bảng trẻ của cô không phải giá trị bảng mở và chỉ ghi trong fact pack."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Junior and amateur medals",
+        "vi": "Huy chương trẻ và phong trào"
+      },
+      "value": {
+        "en": "12 career medals: 4 gold, 7 silver, 1 bronze",
+        "vi": "12 huy chương sự nghiệp: 4 vàng, 7 bạc, 1 đồng"
+      }
+    },
+    {
+      "label": {
+        "en": "Junior PPA Finals",
+        "vi": "Chung kết trẻ PPA"
+      },
+      "value": {
+        "en": "Qualified for the Junior PPA Finals in every category",
+        "vi": "Giành quyền dự Chung kết trẻ PPA ở mọi nội dung"
+      }
+    },
+    {
+      "label": {
+        "en": "Serve for Strength",
+        "vi": "Serve for Strength"
+      },
+      "value": {
+        "en": "Co-founder of Serve for Strength, a 501(c)(3) nonprofit",
+        "vi": "Đồng sáng lập Serve for Strength, tổ chức phi lợi nhuận 501(c)(3)"
+      }
+    },
+    {
+      "label": {
+        "en": "Teen Athlete Files",
+        "vi": "Teen Athlete Files"
+      },
+      "value": {
+        "en": "Founder and host of the Teen Athlete Files podcast",
+        "vi": "Người sáng lập và dẫn chương trình podcast Teen Athlete Files"
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "residence": {
+    "en": "Tampa, Florida",
+    "vi": "Tampa, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Victoria Simon - Profile, Rankings, Titles and News",
+      "description": "Victoria Simon is a 16-year-old United States pro ranked No. 123 in the WPR with 352.3 points, a 12-time junior and amateur medallist who turned pro in 2026 and co-founded the Serve for Strength nonprofit."
+    },
+    "vi": {
+      "title": "Victoria Simon - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Victoria Simon là tay vợt chuyên nghiệp 16 tuổi của Hoa Kỳ, xếp hạng 123 WPR với 352,3 điểm, từng giành 12 huy chương trẻ và phong trào, chuyển sang thi đấu chuyên nghiệp năm 2026 và đồng sáng lập tổ chức phi lợi nhuận Serve for Strength."
+    }
+  },
+  "bio": {
+    "en": [
+      "Victoria Simon is a 16-year-old professional pickleball player representing the United States and based in Tampa, Florida. She turned pro in 2026 and is ranked No. 123 in the Women's World Pickleball Rankings with 352.3 points. She has no PPA Tour title yet, and her DUPR rating does not appear in the public dupr.com open rankings.",
+      "Simon is one of the top-ranked junior players in the sport. She has earned 12 career medals, four gold, seven silver and one bronze, across junior and amateur divisions, medalled in four of the five Junior PPA tournaments she has played, and qualified for the Junior PPA Finals in every category. In Next Gen events she finished second in singles, fourth in doubles and fifth overall. She regularly plays women's doubles with her older sister Valerie Simon, who is ranked No. 126 in the WPR, and the sisters signed with the PPA together while both still in high school.",
+      "Off the court, Simon co-founded Serve for Strength, a 501(c)(3) nonprofit, with her sisters Valerie and Vanessa, turning Valerie's recovery from two major foot and ankle surgeries into advocacy through inclusive pickleball clinics and fundraisers for medical research. She is also the founder and host of Teen Athlete Files, a podcast about life as a young athlete. At the Proton Daytona Beach Open in November 2026 she beat Ava Ignatowich 11-7, 11-1 in the women's singles round of 64, lost to Milan Rane 11-1, 11-2 in the round of 32, and played women's doubles with Valerie, losing in the round of 32 to Alix Truong and Jessie Irvine 12-10, 11-3."
+    ],
+    "vi": [
+      "Victoria Simon là tay vợt pickleball chuyên nghiệp 16 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Tampa, Florida. Cô chuyển sang thi đấu chuyên nghiệp vào năm 2026 và đang xếp hạng 123 trên bảng xếp hạng WPR nữ với 352,3 điểm. Cô chưa có danh hiệu PPA Tour nào, và điểm DUPR của cô không có trong các bảng xếp hạng mở công khai của dupr.com.",
+      "Simon là một trong những tay vợt trẻ hàng đầu của môn này. Cô đã giành 12 huy chương sự nghiệp, gồm 4 vàng, 7 bạc và 1 đồng, ở các nội dung trẻ và phong trào, giành huy chương ở 4 trong 5 giải trẻ PPA mà cô từng tham dự và giành quyền dự Chung kết trẻ PPA ở mọi nội dung. Tại các giải Next Gen, cô xếp thứ hai ở nội dung đơn, thứ tư ở nội dung đôi và thứ năm chung cuộc. Cô thường đánh đôi nữ cùng chị gái Valerie Simon, người đang xếp hạng 126 WPR, và hai chị em cùng ký hợp đồng với PPA khi cả hai vẫn còn học trung học.",
+      "Ngoài sân đấu, Simon đồng sáng lập Serve for Strength, tổ chức phi lợi nhuận 501(c)(3), cùng hai chị em Valerie và Vanessa, biến quá trình hồi phục của Valerie sau hai ca phẫu thuật lớn ở bàn chân và mắt cá chân thành hoạt động vận động qua các buổi tập pickleball hòa nhập và gây quỹ nghiên cứu y học. Cô cũng là người sáng lập và dẫn chương trình podcast Teen Athlete Files về cuộc sống của vận động viên trẻ. Tại Proton Daytona Beach Open tháng 11 năm 2026, cô đánh bại Ava Ignatowich 11-7, 11-1 ở vòng 64 đơn nữ, thua Milan Rane 11-1, 11-2 ở vòng 32 và đánh đôi nữ cùng Valerie, thua ở vòng 32 trước Alix Truong và Jessie Irvine 12-10, 11-3."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Victoria Simon represent?",
+        "a": "Victoria Simon represents the United States."
+      },
+      {
+        "q": "What is Victoria Simon's WPR ranking?",
+        "a": "She is ranked No. 123 in the Women's World Pickleball Rankings with 352.3 points."
+      },
+      {
+        "q": "When did Victoria Simon turn pro?",
+        "a": "She turned pro in 2026, signing with the PPA Tour while still in high school."
+      },
+      {
+        "q": "What has Victoria Simon won as a junior?",
+        "a": "She has earned 12 career medals across junior and amateur divisions: four gold, seven silver and one bronze. She medalled in four of the five Junior PPA tournaments she played and qualified for the Junior PPA Finals in every category."
+      },
+      {
+        "q": "What is Victoria Simon's DUPR rating?",
+        "a": "She has no rating in the public dupr.com open top 50 tables or the North America continental top 50. In the DUPR junior tables she is No. 23 in Junior Girls Doubles with 5.042 and No. 32 in Junior Girls Singles with 4.522."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Victoria Simon đại diện quốc gia nào?",
+        "a": "Victoria Simon đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Thứ hạng WPR của Victoria Simon là bao nhiêu?",
+        "a": "Cô đang xếp hạng 123 trên bảng xếp hạng WPR nữ với 352,3 điểm."
+      },
+      {
+        "q": "Victoria Simon chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2026, ký hợp đồng với PPA Tour khi vẫn còn học trung học."
+      },
+      {
+        "q": "Victoria Simon đã giành được gì ở cấp độ trẻ?",
+        "a": "Cô đã giành 12 huy chương sự nghiệp ở các nội dung trẻ và phong trào: 4 vàng, 7 bạc và 1 đồng. Cô giành huy chương ở 4 trong 5 giải trẻ PPA đã tham dự và giành quyền dự Chung kết trẻ PPA ở mọi nội dung."
+      },
+      {
+        "q": "Điểm DUPR của Victoria Simon là bao nhiêu?",
+        "a": "Cô không có điểm trong top 50 mở công khai của dupr.com hay top 50 châu lục Bắc Mỹ. Ở bảng trẻ của DUPR, cô xếp hạng 23 đôi nữ trẻ với 5,042 điểm và hạng 32 đơn nữ trẻ với 4,522 điểm."
+      }
+    ]
+  },
+  "newsSlugToken": "victoria-simon",
+  "newsTitleToken": "Victoria Simon"
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -38787,6 +40160,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "keilly-ulery", name: "Keilly Ulery", countryCode: "us", status: "live", hasVi: true },
   { slug: "eric-roddy", name: "Eric Roddy", countryCode: "us", status: "live", hasVi: true },
   { slug: "brooke-caruso", name: "Brooke Caruso", countryCode: "us", status: "live", hasVi: true },
+  { slug: "alexander-crum", name: "Alexander Crum", countryCode: "us", status: "live", hasVi: true },
+  { slug: "cc-eleven-sacca", name: "CC Eleven Sacca", countryCode: "us", status: "live", hasVi: true },
+  { slug: "colin-wong", name: "Colin Wong", countryCode: "my", status: "live", hasVi: true },
+  { slug: "jackson-ayotte", name: "Jackson Ayotte", countryCode: "us", status: "live", hasVi: true },
+  { slug: "janet-liu", name: "Janet Liu", countryCode: "us", status: "live", hasVi: true },
+  { slug: "jose-farias", name: "Jose Farias", countryCode: "us", status: "live", hasVi: true },
+  { slug: "juan-varon", name: "Juan Varon", countryCode: "us", status: "live", hasVi: true },
+  { slug: "maddy-rasmusen", name: "Maddy Rasmusen", countryCode: "us", status: "live", hasVi: true },
+  { slug: "sarah-jane-lim", name: "Sarah Jane Lim", countryCode: "ph", status: "live", hasVi: true },
+  { slug: "victoria-simon", name: "Victoria Simon", countryCode: "us", status: "live", hasVi: true },
   { slug: "chloe-diskin", name: "Chloe Diskin", countryCode: "us", status: "live", hasVi: true },
   { slug: "indigo-dagnall", name: "Indigo Dagnall", countryCode: "us", status: "live", hasVi: true },
   { slug: "jason-taylor", name: "Jason Taylor", countryCode: "au", status: "live", hasVi: true },
@@ -39028,6 +40411,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [KEILLY_ULERY.slug]: KEILLY_ULERY,
   [ERIC_RODDY.slug]: ERIC_RODDY,
   [BROOKE_CARUSO.slug]: BROOKE_CARUSO,
+  [ALEXANDER_CRUM.slug]: ALEXANDER_CRUM,
+  [CC_ELEVEN_SACCA.slug]: CC_ELEVEN_SACCA,
+  [COLIN_WONG.slug]: COLIN_WONG,
+  [JACKSON_AYOTTE.slug]: JACKSON_AYOTTE,
+  [JANET_LIU.slug]: JANET_LIU,
+  [JOSE_FARIAS.slug]: JOSE_FARIAS,
+  [JUAN_VARON.slug]: JUAN_VARON,
+  [MADDY_RASMUSEN.slug]: MADDY_RASMUSEN,
+  [SARAH_JANE_LIM.slug]: SARAH_JANE_LIM,
+  [VICTORIA_SIMON.slug]: VICTORIA_SIMON,
   [CHLOE_DISKIN.slug]: CHLOE_DISKIN,
   [INDIGO_DAGNALL.slug]: INDIGO_DAGNALL,
   [JASON_TAYLOR.slug]: JASON_TAYLOR,
@@ -39306,5 +40699,6 @@ export const PLAYERS_HUB_COPY = {
     pl: { en: "Poland", vi: "Ba Lan" },
     id: { en: "Indonesia", vi: "Indonesia" },
     ve: { en: "Venezuela", vi: "Venezuela" },
+    my: { en: "Malaysia", vi: "Malaysia" },
   },
 } as const;
