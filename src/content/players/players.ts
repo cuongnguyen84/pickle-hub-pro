@@ -36891,6 +36891,1720 @@ export const AUDREY_ADELE_BROWN: PlayerProfile = {
   "newsTitleToken": "Audrey Brown"
 };
 
+export const CHLOE_DISKIN: PlayerProfile = {
+  "slug": "chloe-diskin",
+  "name": "Chloe Diskin",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 112,
+  "wprPoints": "469.125",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger women's singles No. 15",
+        "vi": "Đơn nữ PPA Challenger số 15"
+      },
+      "value": {
+        "en": "178 points, October 6, 2026",
+        "vi": "178 điểm, ngày 6 tháng 10 năm 2026"
+      },
+      "sub": {
+        "en": "Challenger ranking snapshot.",
+        "vi": "Ảnh chụp bảng xếp hạng Challenger."
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Las Vegas, NV",
+    "vi": "Las Vegas, NV"
+  },
+  "heroImage": "/images/players/chloe-diskin-hero.webp",
+  "heroImage768": "/images/players/chloe-diskin-hero-768.webp",
+  "heroAlt": {
+    "en": "A portrait of Chloe Diskin alone.",
+    "vi": "Ảnh chân dung Chloe Diskin một mình."
+  },
+  "heroImage": "/images/players/chloe-diskin-hero.webp",
+  "heroImage768": "/images/players/chloe-diskin-hero-768.webp",
+  "heroAlt": {
+    "en": "Chloe Diskin poses alone, smiling, wearing a black shirt and shorts against a black background.",
+    "vi": "Chloe Diskin tạo dáng một mình, mỉm cười, mặc áo và quần short đen, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Chloe Diskin - Profile, Rankings, Titles and News",
+      "description": "Chloe Diskin is an American pickleball player from Las Vegas, a Selkirk Sparta Pro and the women's world No. 112 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Chloe Diskin - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Chloe Diskin là tay vợt pickleball người Mỹ đến từ Las Vegas, một Selkirk Sparta Pro và đứng số 112 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Chloe Diskin is an American professional pickleball player from Las Vegas, Nevada. As of December 4, 2026, she is No. 112 in the Women's World Pickleball Rankings with 469.125 points. She turned professional in January 2026 and plays right-handed.",
+      "Diskin picked up a racquet at six years old, competed nationally as a junior tennis player and earned Division I college offers. She spent seven years teaching children before pickleball, and she now coaches youth and adults full time in Las Vegas, running the Drill to Kill Pickleball Academy. Four months into her professional career she became a Sparta Pro with Selkirk, an achievement her academy site says is shared by only nine other athletes worldwide.",
+      "In 2026, Diskin competed at the PPA Challenger Combine in May, then finished fourth in women's doubles with Kiora Kunimoto at the Sansan Tokyo Open on July 1-4, losing the semifinal to Sahra Dennehy and Danni-Elle Townsend and the bronze-medal match to Yu-Chieh Hsieh and Sophia Nhi Huynh. She played the Seattle PPA Challenger in August and the World Championships in November, and at the Challenger Showdown on November 5-7 she reached the women's doubles semifinal with Anne-Sophie Courteau. She earned her first professional medal in Italy about six months into her career."
+    ],
+    "vi": [
+      "Chloe Diskin là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Las Vegas, Nevada. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 112 trên bảng xếp hạng pickleball nữ thế giới với 469.125 điểm. Cô chuyển sang thi đấu chuyên nghiệp vào tháng 1 năm 2026 và thuận tay phải.",
+      "Diskin cầm vợt từ năm sáu tuổi, từng thi đấu quần vợt trẻ cấp quốc gia và nhận được nhiều lời mời vào các trường đại học Division I. Cô dạy trẻ em bảy năm trước khi đến với pickleball, và hiện huấn luyện trẻ em cùng người lớn toàn thời gian tại Las Vegas, điều hành Học viện Pickleball Drill to Kill. Bốn tháng sau khi chuyển sang thi đấu chuyên nghiệp, cô trở thành Sparta Pro của Selkirk, thành tích mà trang học viện của cô cho biết chỉ có chín vận động viên khác trên thế giới đạt được.",
+      "Năm 2026, Diskin thi đấu tại PPA Challenger Combine tháng 5, rồi xếp hạng 4 nội dung đôi nữ cùng Kiora Kunimoto tại Sansan Tokyo Open từ ngày 1 đến ngày 4 tháng 7, thua trận bán kết trước Sahra Dennehy và Danni-Elle Townsend và thua trận tranh huy chương đồng trước Yu-Chieh Hsieh và Sophia Nhi Huynh. Cô thi đấu giải Seattle PPA Challenger tháng 8 và World Championships tháng 11, và tại Challenger Showdown từ ngày 5 đến ngày 7 tháng 11, cô vào bán kết đôi nữ cùng Anne-Sophie Courteau. Cô giành huy chương chuyên nghiệp đầu tiên tại Ý khoảng sáu tháng sau khi bắt đầu sự nghiệp."
+    ]
+  },
+  "newsSlugToken": "chloe-diskin",
+  "newsTitleToken": "Chloe Diskin",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned professional in January 2026.",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp vào tháng 1 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "First professional medal in Italy",
+        "vi": "Huy chương chuyên nghiệp đầu tiên tại Ý"
+      },
+      "detail": {
+        "en": "Earned her first professional medal in Italy about six months into her career; the event, discipline and colour are not stated on the source.",
+        "vi": "Giành huy chương chuyên nghiệp đầu tiên tại Ý khoảng sáu tháng sau khi bắt đầu sự nghiệp; nguồn không ghi rõ giải đấu, nội dung thi đấu hay màu huy chương."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Selkirk Sparta Pro",
+        "vi": "Selkirk Sparta Pro"
+      },
+      "detail": {
+        "en": "Became a Sparta Pro with Selkirk four months into her professional career.",
+        "vi": "Trở thành Sparta Pro của Selkirk bốn tháng sau khi chuyển sang thi đấu chuyên nghiệp."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Chloe Diskin?",
+        "a": "Chloe Diskin is an American professional pickleball player from Las Vegas, Nevada, who turned professional in January 2026 after a junior tennis background."
+      },
+      {
+        "q": "What is Chloe Diskin's world ranking?",
+        "a": "As of December 4, 2026, she is No. 112 in the Women's World Pickleball Rankings with 469.125 points."
+      },
+      {
+        "q": "What are Chloe Diskin's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What does Diskin do besides playing?",
+        "a": "She coaches youth and adults full time in Las Vegas and runs the Drill to Kill Pickleball Academy, after seven years teaching children before pickleball."
+      },
+      {
+        "q": "What has Diskin achieved in 2026?",
+        "a": "She turned professional in January 2026, became a Selkirk Sparta Pro, finished fourth in women's doubles with Kiora Kunimoto at the Tokyo Open, reached the women's doubles semifinal at the Challenger Showdown with Anne-Sophie Courteau, and earned her first professional medal in Italy."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Chloe Diskin là ai?",
+        "a": "Chloe Diskin là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Las Vegas, Nevada, chuyển sang thi đấu chuyên nghiệp vào tháng 1 năm 2026 sau nền tảng quần vợt trẻ."
+      },
+      {
+        "q": "Chloe Diskin xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 112 trên bảng xếp hạng pickleball nữ thế giới với 469.125 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Chloe Diskin là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của cô."
+      },
+      {
+        "q": "Ngoài thi đấu, Diskin còn làm gì?",
+        "a": "Cô huấn luyện trẻ em và người lớn toàn thời gian tại Las Vegas và điều hành Học viện Pickleball Drill to Kill, sau bảy năm dạy trẻ em trước khi đến với pickleball."
+      },
+      {
+        "q": "Diskin đã đạt được những gì trong năm 2026?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào tháng 1 năm 2026, trở thành Selkirk Sparta Pro, xếp hạng 4 nội dung đôi nữ cùng Kiora Kunimoto tại Tokyo Open, vào bán kết đôi nữ tại Challenger Showdown cùng Anne-Sophie Courteau và giành huy chương chuyên nghiệp đầu tiên tại Ý."
+      }
+    ]
+  }
+};
+
+export const INDIGO_DAGNALL: PlayerProfile = {
+  "slug": "indigo-dagnall",
+  "name": "Indigo Dagnall",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 114,
+  "wprPoints": "440.075",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.491",
+    "doubles": "5.781",
+    "note": {
+      "en": "DUPR ratings from his DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Junior Boys Singles - rose to No. 10",
+        "vi": "Đơn nam trẻ - vươn lên số 10"
+      },
+      "value": {
+        "en": "From No. 24, November 2025",
+        "vi": "Từ số 24, tháng 11 năm 2025"
+      },
+      "sub": {
+        "en": "After a strong PPA World Championships run.",
+        "vi": "Sau màn trình diễn mạnh tại World Championships của PPA."
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "heightCm": 187,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Temecula, CA",
+    "vi": "Temecula, CA"
+  },
+  "heroImage": "/images/players/indigo-dagnall-hero.webp",
+  "heroImage768": "/images/players/indigo-dagnall-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Indigo Dagnall alone.",
+    "vi": "Ảnh chân dung cận mặt Indigo Dagnall một mình."
+  },
+  "heroImage": "/images/players/indigo-dagnall-hero.webp",
+  "heroImage768": "/images/players/indigo-dagnall-hero-768.webp",
+  "heroAlt": {
+    "en": "Indigo Dagnall poses alone, wearing a navy cap and a black shirt against a black background.",
+    "vi": "Indigo Dagnall tạo dáng một mình, đội mũ lưỡi trai xanh navy và mặc áo đen, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Indigo Dagnall - Profile, Rankings, Titles and News",
+      "description": "Indigo Dagnall, known as Indy, is an American junior pickleball star, the first junior Triple Crown winner at the US Open and the men's world No. 114 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Indigo Dagnall - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Indigo Dagnall, thường được gọi là Indy, là ngôi sao pickleball trẻ người Mỹ, người đầu tiên giành cú ăn ba trẻ tại US Open và đứng số 114 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Indigo Dagnall, known as Indy, is an American professional pickleball player from Temecula, California. As of December 4, 2026, the 17-year-old is No. 114 in the Men's World Pickleball Rankings with 440.075 points. He turned professional in 2025 and plays right-handed.",
+      "Dagnall won the first-ever junior Triple Crown at the 2025 Minto US Open Pickleball Championships, the JOOLA Junior Championships in Naples, Florida on April 26-27, 2025, taking gold in singles, doubles and mixed doubles: Junior Boys Singles 15-16 gold, Junior Boys Doubles 13-15 gold with Rex Thais, and Junior Mixed Doubles 16-18 gold with Jaeda Minniefield. He also won the Junior PPA Finals Boys Doubles 16U title with Andrew Angulo, and he rose from No. 24 to No. 10 in Junior Boys Singles after a strong PPA World Championships run in November 2025, beating Edward Perez and pushing Adam Harvey in a close match.",
+      "In 2026, Dagnall moved into the adult ranks, playing the World Championships in November, where he lost the men's singles pro qualifier to Jose Martinez and played the men's doubles pro main draw with Andre Mercado, and he played PPA Challenger events in Houston, Boise and Seattle. His DUPR ratings are 5.491 in singles and 5.781 in doubles."
+    ],
+    "vi": [
+      "Indigo Dagnall, thường được gọi là Indy, là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Temecula, California. Tính đến ngày 4 tháng 12 năm 2026, tay vợt 17 tuổi này đứng số 114 trên bảng xếp hạng pickleball nam thế giới với 440.075 điểm. Anh chuyển sang thi đấu chuyên nghiệp năm 2025 và thuận tay phải.",
+      "Dagnall giành cú ăn ba trẻ đầu tiên trong lịch sử tại Giải vô địch pickleball US Open Minto 2025, giải JOOLA Junior Championships ở Naples, Florida, từ ngày 26 đến ngày 27 tháng 4 năm 2025, với huy chương vàng ở cả ba nội dung đơn, đôi và đôi nam nữ: vàng đơn nam trẻ 15-16, vàng đôi nam trẻ 13-15 cùng Rex Thais và vàng đôi nam nữ trẻ 16-18 cùng Jaeda Minniefield. Anh cũng vô địch đôi nam 16U tại Junior PPA Finals cùng Andrew Angulo, và vươn từ số 24 lên số 10 ở nội dung đơn nam trẻ sau màn trình diễn mạnh tại World Championships của PPA tháng 11 năm 2025, đánh bại Edward Perez và gây khó khăn cho Adam Harvey trong một trận đấu sít sao.",
+      "Năm 2026, Dagnall bước lên thi đấu ở hệ thống người lớn, tham dự World Championships tháng 11, nơi anh thua trận vòng loại đơn nam chuyên nghiệp trước Jose Martinez và đánh vòng đấu chính đôi nam chuyên nghiệp cùng Andre Mercado, đồng thời thi đấu các giải PPA Challenger tại Houston, Boise và Seattle. Điểm DUPR của anh là 5.491 ở nội dung đơn và 5.781 ở nội dung đôi."
+    ]
+  },
+  "newsSlugToken": "indigo-dagnall",
+  "newsTitleToken": "Indigo Dagnall",
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Minto US Open - Junior Triple Crown",
+        "vi": "Minto US Open - Cú ăn ba trẻ"
+      },
+      "detail": {
+        "en": "First-ever junior Triple Crown: gold in singles, doubles and mixed doubles at the JOOLA Junior Championships in Naples, Florida.",
+        "vi": "Cú ăn ba trẻ đầu tiên trong lịch sử: huy chương vàng ở cả ba nội dung đơn, đôi và đôi nam nữ tại JOOLA Junior Championships ở Naples, Florida."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Junior PPA Finals - Boys Doubles 16U Gold",
+        "vi": "Junior PPA Finals - Vàng đôi nam 16U"
+      },
+      "detail": {
+        "en": "Won the Boys Doubles 16U title with Andrew Angulo.",
+        "vi": "Vô địch đôi nam 16U cùng Andrew Angulo."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Indigo Dagnall?",
+        "a": "Indigo Dagnall, known as Indy, is a 17-year-old American professional pickleball player from Temecula, California, who turned professional in 2025."
+      },
+      {
+        "q": "What is Indigo Dagnall's world ranking?",
+        "a": "As of December 4, 2026, he is No. 114 in the Men's World Pickleball Rankings with 440.075 points."
+      },
+      {
+        "q": "What are Indigo Dagnall's DUPR ratings?",
+        "a": "His DUPR ratings are 5.491 in singles and 5.781 in doubles, according to his DUPR-powered pickleball.com record read on December 4, 2026."
+      },
+      {
+        "q": "What is Dagnall's junior Triple Crown?",
+        "a": "At the 2025 Minto US Open in Naples, Florida, he won the first-ever junior Triple Crown, taking gold in singles, doubles and mixed doubles at the JOOLA Junior Championships."
+      },
+      {
+        "q": "How did Dagnall do in adult events in 2026?",
+        "a": "He played the World Championships in November 2026, reaching the men's doubles pro main draw with Andre Mercado, and he played PPA Challenger events in Houston, Boise and Seattle."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Indigo Dagnall là ai?",
+        "a": "Indigo Dagnall, thường được gọi là Indy, là tay vợt pickleball chuyên nghiệp người Mỹ 17 tuổi đến từ Temecula, California, chuyển sang thi đấu chuyên nghiệp năm 2025."
+      },
+      {
+        "q": "Indigo Dagnall xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 114 trên bảng xếp hạng pickleball nam thế giới với 440.075 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Indigo Dagnall là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 5.491 ở nội dung đơn và 5.781 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Cú ăn ba trẻ của Dagnall là gì?",
+        "a": "Tại giải Minto US Open 2025 ở Naples, Florida, anh giành cú ăn ba trẻ đầu tiên trong lịch sử, với huy chương vàng ở cả ba nội dung đơn, đôi và đôi nam nữ tại JOOLA Junior Championships."
+      },
+      {
+        "q": "Dagnall thi đấu ra sao ở các giải người lớn năm 2026?",
+        "a": "Anh tham dự World Championships tháng 11 năm 2026, vào vòng đấu chính đôi nam chuyên nghiệp cùng Andre Mercado, và thi đấu các giải PPA Challenger tại Houston, Boise và Seattle."
+      }
+    ]
+  }
+};
+
+export const JASON_TAYLOR: PlayerProfile = {
+  "slug": "jason-taylor",
+  "name": "Jason Taylor",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 115,
+  "wprPoints": "428.95",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "ATP doubles career high",
+        "vi": "Thứ hạng đôi ATP cao nhất sự nghiệp"
+      },
+      "value": {
+        "en": "No. 160, August 2023",
+        "vi": "Số 160, tháng 8 năm 2023"
+      },
+      "sub": {
+        "en": "Former ATP tennis pro; 2 Challenger and 10 Futures doubles titles.",
+        "vi": "Cựu tay vợt đôi chuyên nghiệp ATP; 2 danh hiệu đôi Challenger và 10 danh hiệu đôi Futures."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Bonny Hills, NSW",
+    "vi": "Bonny Hills, NSW"
+  },
+  "born": {
+    "en": "February 23, 1994, in Port Macquarie, Australia",
+    "vi": "Ngày 23 tháng 2 năm 1994 tại Port Macquarie, Úc"
+  },
+  "birthDateISO": "1994-02-23",
+  "meta": {
+    "en": {
+      "title": "Jason Taylor - Profile, Rankings, Titles and News",
+      "description": "Jason Taylor is an Australian pickleball player, a former ATP tennis pro and MLP Australia captain, and the men's world No. 115 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Jason Taylor - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Jason Taylor là tay vợt pickleball người Úc, cựu tay vợt quần vợt chuyên nghiệp ATP và đội trưởng MLP Australia, đứng số 115 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jason Taylor, known as JT, is an Australian professional pickleball player from Bonny Hills, New South Wales. As of December 4, 2026, he is No. 115 in the Men's World Pickleball Rankings with 428.95 points. Born on February 23, 1994, in Port Macquarie, he plays right-handed.",
+      "Taylor was a professional tennis player before pickleball, reaching a career-high ATP doubles ranking of No. 160 on August 7, 2023. He made his ATP main-draw debut at the 2022 Adelaide International 1 with his brother Adam Taylor, won his maiden Challenger title at the 2023 Play In Challenger in Lille, France, partnering Max Purcell, and reached 19 career doubles finals with 11 titles, including 2 Challenger and 10 Futures titles. He had been playing pickleball for less than six months when he reached the mixed doubles quarterfinals at the Monsoon Championships 2024 in Mumbai, and at the PWR DUPR India Masters in New Delhi in October 2024 he and Jai Grewal reached the men's pro doubles semifinal.",
+      "Taylor won the Pro Men's Singles gold at the PPA Tour Australia Melbourne Championships in November 2024, beating Tom Evans 6-11, 15-13, 11-8 in the final, and he was ranked No. 14 in Open Men's Singles in Australia in May 2025. In 2026 he took men's doubles bronze at the PPA125 Sydney with Jose Farias and played the PPA Australia Pickleball Cup in Brisbane in October. He is the captain of The Bondi Pickleball Club in MLP Australia 2026, leading the defending champions, and his next event is the PPA125 Adelaide on December 11-13, 2026."
+    ],
+    "vi": [
+      "Jason Taylor, thường được gọi là JT, là tay vợt pickleball chuyên nghiệp người Úc đến từ Bonny Hills, New South Wales. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 115 trên bảng xếp hạng pickleball nam thế giới với 428.95 điểm. Sinh ngày 23 tháng 2 năm 1994 tại Port Macquarie, anh thuận tay phải.",
+      "Taylor từng là tay vợt quần vợt chuyên nghiệp trước khi chơi pickleball, đạt thứ hạng đôi ATP cao nhất sự nghiệp là số 160 vào ngày 7 tháng 8 năm 2023. Anh ra mắt vòng đấu chính ATP tại Adelaide International 1 năm 2022 cùng anh trai Adam Taylor, giành danh hiệu Challenger đầu tiên tại Play In Challenger 2023 ở Lille, Pháp, cùng Max Purcell, và vào 19 trận chung kết đôi trong sự nghiệp với 11 danh hiệu, gồm 2 danh hiệu Challenger và 10 danh hiệu Futures. Anh mới chơi pickleball chưa đầy sáu tháng khi vào tứ kết đôi nam nữ tại Monsoon Championships 2024 ở Mumbai, và tại PWR DUPR India Masters ở New Delhi tháng 10 năm 2024, anh cùng Jai Grewal vào bán kết đôi nam chuyên nghiệp.",
+      "Taylor vô địch đơn nam chuyên nghiệp tại PPA Tour Australia Melbourne Championships tháng 11 năm 2024, đánh bại Tom Evans 6-11, 15-13, 11-8 trong trận chung kết, và được xếp số 14 đơn nam mở rộng tại Úc tháng 5 năm 2025. Năm 2026, anh giành huy chương đồng đôi nam tại PPA125 Sydney cùng Jose Farias và thi đấu PPA Australia Pickleball Cup ở Brisbane tháng 10. Anh là đội trưởng của The Bondi Pickleball Club tại MLP Australia 2026, dẫn dắt đội đương kim vô địch, và giải đấu tiếp theo của anh là PPA125 Adelaide từ ngày 11 đến ngày 13 tháng 12 năm 2026."
+    ]
+  },
+  "nextEvent": {
+    "name": "PPA125 Adelaide",
+    "dates": {
+      "en": "Dec 11-13, 2026",
+      "vi": "Ngày 11-13 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "Elizabeth East, SA, Australia",
+      "vi": "Elizabeth East, SA, Úc"
+    }
+  },
+  "newsSlugToken": "jason-taylor",
+  "newsTitleToken": "Jason Taylor",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA125 Sydney - Men's Doubles Bronze",
+        "vi": "PPA125 Sydney - Đồng đôi nam"
+      },
+      "detail": {
+        "en": "Took bronze with Jose Farias at the 2026 season opener.",
+        "vi": "Giành huy chương đồng cùng Jose Farias tại giải mở màn mùa 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Australia - Captain, Bondi Pickleball Club",
+        "vi": "MLP Australia - Đội trưởng, Bondi Pickleball Club"
+      },
+      "detail": {
+        "en": "Captain of the defending champions in MLP Australia 2026.",
+        "vi": "Đội trưởng đội đương kim vô địch tại MLP Australia 2026."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "PPA Tour Australia Melbourne Championships - Men's Singles Gold",
+        "vi": "PPA Tour Australia Melbourne Championships - Vàng đơn nam"
+      },
+      "detail": {
+        "en": "Beat Tom Evans 6-11, 15-13, 11-8 in the final in November 2024.",
+        "vi": "Đánh bại Tom Evans 6-11, 15-13, 11-8 trong trận chung kết tháng 11 năm 2024."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jason Taylor?",
+        "a": "Jason Taylor, known as JT, is an Australian professional pickleball player from Bonny Hills, New South Wales, and a former ATP tennis pro."
+      },
+      {
+        "q": "What is Jason Taylor's world ranking?",
+        "a": "As of December 4, 2026, he is No. 115 in the Men's World Pickleball Rankings with 428.95 points."
+      },
+      {
+        "q": "What are Jason Taylor's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What was Taylor's tennis career?",
+        "a": "He was a professional tennis player who reached a career-high ATP doubles ranking of No. 160 in August 2023, won a Challenger title in Lille in 2023 with Max Purcell, and won 11 doubles titles in 19 finals."
+      },
+      {
+        "q": "What does Taylor do in MLP Australia?",
+        "a": "He is the captain of The Bondi Pickleball Club, the defending champions, in MLP Australia 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jason Taylor là ai?",
+        "a": "Jason Taylor, thường được gọi là JT, là tay vợt pickleball chuyên nghiệp người Úc đến từ Bonny Hills, New South Wales, và từng là tay vợt quần vợt chuyên nghiệp ATP."
+      },
+      {
+        "q": "Jason Taylor xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 115 trên bảng xếp hạng pickleball nam thế giới với 428.95 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Jason Taylor là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Sự nghiệp quần vợt của Taylor như thế nào?",
+        "a": "Anh từng là tay vợt quần vợt chuyên nghiệp, đạt thứ hạng đôi ATP cao nhất sự nghiệp là số 160 vào tháng 8 năm 2023, vô địch một giải Challenger tại Lille năm 2023 cùng Max Purcell và giành 11 danh hiệu đôi sau 19 lần vào chung kết."
+      },
+      {
+        "q": "Taylor làm gì tại MLP Australia?",
+        "a": "Anh là đội trưởng của The Bondi Pickleball Club, đội đương kim vô địch, tại MLP Australia 2026."
+      }
+    ]
+  }
+};
+
+export const JULIAN_CHOW: PlayerProfile = {
+  "slug": "julian-chow",
+  "name": "Julian Chow",
+  "hasVi": true,
+  "country": {
+    "en": "Hong Kong",
+    "vi": "Hồng Kông"
+  },
+  "countryCode": "hk",
+  "tourLabel": "PPA Tour",
+  "wprRank": 111,
+  "wprPoints": "463.675",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "4.969",
+    "doubles": "5.517",
+    "note": {
+      "en": "DUPR ratings from his DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "UPA Asia Trailblazer, Class of 2026",
+        "vi": "UPA Asia Trailblazer, khóa 2026"
+      },
+      "value": {
+        "en": "One of eight selected",
+        "vi": "Một trong tám người được chọn"
+      },
+      "sub": {
+        "en": "Two-year UPA Asia Pro Contract and six-week US training immersion.",
+        "vi": "Hợp đồng chuyên nghiệp UPA Asia hai năm và khóa tập huấn sáu tuần tại Mỹ."
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Hong Kong",
+    "vi": "Hồng Kông"
+  },
+  "meta": {
+    "en": {
+      "title": "Julian Chow - Profile, Rankings, Titles and News",
+      "description": "Julian Chow is a Hong Kong pickleball player, a UPA Asia Trailblazer and the men's world No. 111 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Julian Chow - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Julian Chow là tay vợt pickleball người Hồng Kông, một UPA Asia Trailblazer và đứng số 111 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Julian Jo-Yi Chow, known as Julian Chow, is a professional pickleball player from Hong Kong S.A.R. As of December 4, 2026, he is No. 111 in the Men's World Pickleball Rankings with 463.675 points. The left-handed player turned professional in 2026.",
+      "Chow was selected as one of eight UPA Asia Trailblazers in the Class of 2026, announced on January 14, 2026, earning a two-year UPA Asia Pro Contract and a six-week training immersion in the United States beginning in March 2026. At the Greater Zion Cup in Utah in March 2026, the first PPA Tour event of the immersion, he won the men's singles 5.0 gold in a clean Trailblazers sweep ahead of Colin Wong and Syed Uzair. At the Sacramento Open in 2026 he won men's doubles 5.0 gold with Dang Ngo and mixed doubles 5.0 gold with Tya Karina Aditya.",
+      "On the PPA Tour Asia circuit in 2026, Chow reached the men's doubles quarterfinals at the Skechers Shenzhen Open with Easton Horricks and the round of 16 at the Leapmotor Kuala Lumpur Cup with Horricks, and he lost in the men's singles round of 64 at the Hong Kong Slam to Tyson McGuffin 11-2, 11-1. At the PPA Asia 125 events he won mixed doubles silver at the Tomaz Cup in Malaysia with Mihae Kwon, and at the Skechers Shandong Challenger he took mixed doubles bronze with Mayu Ito and men's doubles silver with Eunggwon Kim."
+    ],
+    "vi": [
+      "Julian Jo-Yi Chow, thường được gọi là Julian Chow, là tay vợt pickleball chuyên nghiệp đến từ Hồng Kông. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 111 trên bảng xếp hạng pickleball nam thế giới với 463.675 điểm. Tay vợt thuận tay trái này chuyển sang thi đấu chuyên nghiệp năm 2026.",
+      "Chow được chọn là một trong tám UPA Asia Trailblazers khóa 2026, công bố ngày 14 tháng 1 năm 2026, nhận hợp đồng chuyên nghiệp UPA Asia hai năm và khóa tập huấn sáu tuần tại Hoa Kỳ bắt đầu từ tháng 3 năm 2026. Tại Greater Zion Cup ở Utah tháng 3 năm 2026, giải PPA Tour đầu tiên của khóa tập huấn, anh vô địch đơn nam 5.0 trong một lần quét sạch bục nhận giải của các Trailblazer, xếp trên Colin Wong và Syed Uzair. Tại Sacramento Open năm 2026, anh vô địch đôi nam 5.0 cùng Dang Ngo và vô địch đôi nam nữ 5.0 cùng Tya Karina Aditya.",
+      "Trên hệ thống PPA Tour Asia năm 2026, Chow vào tứ kết đôi nam tại Skechers Shenzhen Open cùng Easton Horricks và vào vòng 16 tại Leapmotor Kuala Lumpur Cup cùng Horricks, đồng thời thua ở vòng 64 đơn nam tại Hong Kong Slam trước Tyson McGuffin 11-2, 11-1. Tại các giải PPA Asia 125, anh giành huy chương bạc đôi nam nữ tại Tomaz Cup ở Malaysia cùng Mihae Kwon, và tại Skechers Shandong Challenger, anh giành huy chương đồng đôi nam nữ cùng Mayu Ito và huy chương bạc đôi nam cùng Eunggwon Kim."
+    ]
+  },
+  "newsSlugToken": "julian-chow",
+  "newsTitleToken": "Julian Chow",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Greater Zion Cup - Men's Singles 5.0 Gold",
+        "vi": "Greater Zion Cup - Vàng đơn nam 5.0"
+      },
+      "detail": {
+        "en": "Won gold in March 2026 in a clean UPA Asia Trailblazers sweep ahead of Colin Wong and Syed Uzair.",
+        "vi": "Vô địch tháng 3 năm 2026 trong lần quét sạch bục nhận giải của các UPA Asia Trailblazer, xếp trên Colin Wong và Syed Uzair."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Sacramento Open - Men's Doubles 5.0 Gold",
+        "vi": "Sacramento Open - Vàng đôi nam 5.0"
+      },
+      "detail": {
+        "en": "Won with Dang Ngo in 2026.",
+        "vi": "Vô địch cùng Dang Ngo năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Sacramento Open - Mixed Doubles 5.0 Gold",
+        "vi": "Sacramento Open - Vàng đôi nam nữ 5.0"
+      },
+      "detail": {
+        "en": "Won with Tya Karina Aditya in 2026.",
+        "vi": "Vô địch cùng Tya Karina Aditya năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Tomaz Cup - Mixed Doubles Silver",
+        "vi": "Tomaz Cup - Bạc đôi nam nữ"
+      },
+      "detail": {
+        "en": "Lost the final to Sarah Jane Lim and Leander Lazaro 9-11, 11-6, 11-5 with Mihae Kwon.",
+        "vi": "Thua Sarah Jane Lim và Leander Lazaro 9-11, 11-6, 11-5 trong trận chung kết cùng Mihae Kwon."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Shandong Challenger - Men's Doubles Silver",
+        "vi": "Shandong Challenger - Bạc đôi nam"
+      },
+      "detail": {
+        "en": "Lost the final to Yaxuann Miao and Zefeng Li 11-3, 11-4 with Eunggwon Kim.",
+        "vi": "Thua Yaxuann Miao và Zefeng Li 11-3, 11-4 trong trận chung kết cùng Eunggwon Kim."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Julian Chow?",
+        "a": "Julian Jo-Yi Chow, known as Julian Chow, is a professional pickleball player from Hong Kong S.A.R. who turned professional in 2026 and was selected as a UPA Asia Trailblazer."
+      },
+      {
+        "q": "What is Julian Chow's world ranking?",
+        "a": "As of December 4, 2026, he is No. 111 in the Men's World Pickleball Rankings with 463.675 points."
+      },
+      {
+        "q": "What are Julian Chow's DUPR ratings?",
+        "a": "His DUPR ratings are 4.969 in singles and 5.517 in doubles, according to his DUPR-powered pickleball.com record read on December 4, 2026."
+      },
+      {
+        "q": "What is the UPA Asia Trailblazers programme?",
+        "a": "Chow was one of eight players selected for the UPA Asia Trailblazers Class of 2026, earning a two-year UPA Asia Pro Contract and a six-week training immersion in the United States."
+      },
+      {
+        "q": "Why does his PPA athlete page use the slug jo-yi-chow?",
+        "a": "The PPA athlete page URL uses the slug jo-yi-chow, while every competition source calls him Julian Chow. His full name is Julian Jo-Yi Chow, and this profile uses the competition name as its slug."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Julian Chow là ai?",
+        "a": "Julian Jo-Yi Chow, thường được gọi là Julian Chow, là tay vợt pickleball chuyên nghiệp đến từ Hồng Kông, chuyển sang thi đấu chuyên nghiệp năm 2026 và được chọn làm UPA Asia Trailblazer."
+      },
+      {
+        "q": "Julian Chow xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 111 trên bảng xếp hạng pickleball nam thế giới với 463.675 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Julian Chow là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 4.969 ở nội dung đơn và 5.517 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Chương trình UPA Asia Trailblazers là gì?",
+        "a": "Chow là một trong tám tay vợt được chọn vào khóa UPA Asia Trailblazers 2026, nhận hợp đồng chuyên nghiệp UPA Asia hai năm và khóa tập huấn sáu tuần tại Hoa Kỳ."
+      },
+      {
+        "q": "Vì sao trang vận động viên PPA của anh dùng slug jo-yi-chow?",
+        "a": "Đường dẫn trang vận động viên PPA dùng slug jo-yi-chow, trong khi mọi nguồn thi đấu đều gọi anh là Julian Chow. Tên đầy đủ của anh là Julian Jo-Yi Chow, và hồ sơ này dùng tên thi đấu làm slug."
+      }
+    ]
+  }
+};
+
+export const MADALINA_GRIGORIU: PlayerProfile = {
+  "slug": "madalina-grigoriu",
+  "name": "Madalina Grigoriu",
+  "hasVi": true,
+  "country": {
+    "en": "Romania",
+    "vi": "Romania"
+  },
+  "countryCode": "ro",
+  "tourLabel": "PPA Tour / APP Tour",
+  "wprRank": 113,
+  "wprPoints": "469",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Challenger Showdown 2026 - women's doubles gold",
+        "vi": "Challenger Showdown 2026 - vàng đôi nữ"
+      },
+      "value": {
+        "en": "With Allie Reichert; 5 of 5 doubles matches won",
+        "vi": "Cùng Allie Reichert; thắng 5 trên 5 trận đôi"
+      },
+      "sub": {
+        "en": "Offered a 2027 PPA Tour contract.",
+        "vi": "Được mời hợp đồng PPA Tour 2027."
+      }
+    }
+  ],
+  "turnedPro": 2024,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Jacksonville, FL",
+    "vi": "Jacksonville, FL"
+  },
+  "born": {
+    "en": "June 10, 1997, in Targu Jiu, Romania",
+    "vi": "Ngày 10 tháng 6 năm 1997 tại Targu Jiu, Romania"
+  },
+  "birthDateISO": "1997-06-10",
+  "heroImage": "/images/players/madalina-grigoriu-hero.webp",
+  "heroImage768": "/images/players/madalina-grigoriu-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Madalina Grigoriu alone.",
+    "vi": "Ảnh chân dung cận mặt Madalina Grigoriu một mình."
+  },
+  "heroImage": "/images/players/madalina-grigoriu-hero.webp",
+  "heroImage768": "/images/players/madalina-grigoriu-hero-768.webp",
+  "heroAlt": {
+    "en": "Madalina Grigoriu poses alone, smiling, wearing a maroon shirt against a white background.",
+    "vi": "Madalina Grigoriu tạo dáng một mình, mỉm cười, mặc áo đỏ rượu, trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Madalina Grigoriu - Profile, Rankings, Titles and News",
+      "description": "Madalina Grigoriu is a Romanian pickleball player, a 2026 Challenger Showdown champion and the women's world No. 113 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Madalina Grigoriu - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Madalina Grigoriu là tay vợt pickleball người Romania, nhà vô địch Challenger Showdown 2026 và đứng số 113 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Madalina Grigoriu is a Romanian professional pickleball player based in Jacksonville, Florida. As of December 4, 2026, she is No. 113 in the Women's World Pickleball Rankings with 469 points. Born on June 10, 1997, in Targu Jiu, Romania, she turned professional in 2024 and plays right-handed.",
+      "Grigoriu began her tennis career in Romania and played Division I college tennis at the University of Louisiana Monroe, where she helped the program secure its first-ever Sun Belt Championship in women's tennis and its first NCAA Tournament berth. She was introduced to pickleball in the summer of 2023 and was immediately hooked; within a month of training she won a DUPR 16 and a DUPR 18 Minor League Pickleball event in Naples. She trains at the Fruit Cove Recreation Club under coach Yohann Nograbat and competes mainly on the APP Tour in women's singles.",
+      "In 2025, Grigoriu reached the women's singles final at the APP Sacramento Open as a first-time finalist, falling to Sofia Sewing, and at the APP Fort Lauderdale Open she beat Alia Brown in the round of 32 before losing to Sewing in the round of 16. In 2026 she won the women's doubles gold at the Charlotte PPA Challenger with Jaeda Minniefield in September, then won the women's doubles gold at the Challenger Showdown with Allie Reichert in November, adding mixed doubles silver with Garrison Eaby, and she was offered a 2027 PPA Tour contract as one of the eight Showdown gold medallists."
+    ],
+    "vi": [
+      "Madalina Grigoriu là tay vợt pickleball chuyên nghiệp người Romania, hiện sống tại Jacksonville, Florida. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 113 trên bảng xếp hạng pickleball nữ thế giới với 469 điểm. Sinh ngày 10 tháng 6 năm 1997 tại Targu Jiu, Romania, cô chuyển sang thi đấu chuyên nghiệp năm 2024 và thuận tay phải.",
+      "Grigoriu bắt đầu sự nghiệp quần vợt tại Romania và chơi quần vợt đại học Division I tại University of Louisiana Monroe, nơi cô góp phần giúp chương trình giành chức vô địch Sun Belt đầu tiên trong lịch sử quần vợt nữ và suất dự NCAA Tournament đầu tiên. Cô biết đến pickleball vào mùa hè năm 2023 và mê mẩn ngay lập tức; trong vòng một tháng tập luyện, cô thắng một giải DUPR 16 và một giải DUPR 18 Minor League Pickleball ở Naples. Cô tập luyện tại Fruit Cove Recreation Club dưới sự huấn luyện của Yohann Nograbat và thi đấu chủ yếu tại APP Tour ở nội dung đơn nữ.",
+      "Năm 2025, Grigoriu vào chung kết đơn nữ tại APP Sacramento Open với tư cách tay vợt lần đầu vào chung kết, thua Sofia Sewing, và tại APP Fort Lauderdale Open, cô thắng Alia Brown ở vòng 32 rồi thua Sewing ở vòng 16. Năm 2026, cô vô địch đôi nữ tại giải Charlotte PPA Challenger cùng Jaeda Minniefield tháng 9, rồi vô địch đôi nữ tại Challenger Showdown cùng Allie Reichert tháng 11, giành thêm huy chương bạc đôi nam nữ cùng Garrison Eaby, và được mời hợp đồng PPA Tour 2027 với tư cách một trong tám nhà vô địch vàng tại Showdown."
+    ]
+  },
+  "newsSlugToken": "madalina-grigoriu",
+  "newsTitleToken": "Madalina Grigoriu",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown - Women's Doubles Gold",
+        "vi": "PPA Challenger Showdown - Vàng đôi nữ"
+      },
+      "detail": {
+        "en": "Beat Marisa Ruiz and Kelsey Laurente 9-11, 11-8, 11-0 in the final with Allie Reichert, winning 5 of 5 doubles matches.",
+        "vi": "Cùng Allie Reichert đánh bại Marisa Ruiz và Kelsey Laurente 9-11, 11-8, 11-0 trong trận chung kết, thắng 5 trên 5 trận đôi."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Charlotte PPA Challenger - Women's Doubles Gold",
+        "vi": "Charlotte PPA Challenger - Vàng đôi nữ"
+      },
+      "detail": {
+        "en": "Beat Marisa Ruiz and Kelsey Laurente 11-6, 3-11, 11-9 in the final with Jaeda Minniefield.",
+        "vi": "Cùng Jaeda Minniefield đánh bại Marisa Ruiz và Kelsey Laurente 11-6, 3-11, 11-9 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown - Mixed Doubles Silver",
+        "vi": "PPA Challenger Showdown - Bạc đôi nam nữ"
+      },
+      "detail": {
+        "en": "Lost the final 11-6, 10-12, 11-7 to Anne-Sophie Courteau and Juan Varon with Garrison Eaby.",
+        "vi": "Cùng Garrison Eaby thua Anne-Sophie Courteau và Juan Varon 11-6, 10-12, 11-7 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "APP Sacramento Open - Women's Singles Final",
+        "vi": "APP Sacramento Open - Chung kết đơn nữ"
+      },
+      "detail": {
+        "en": "Reached the women's singles final as a first-time finalist, falling to Sofia Sewing.",
+        "vi": "Vào chung kết đơn nữ với tư cách tay vợt lần đầu vào chung kết, thua Sofia Sewing."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Madalina Grigoriu?",
+        "a": "Madalina Grigoriu is a Romanian professional pickleball player based in Jacksonville, Florida, who turned professional in 2024 after playing Division I college tennis."
+      },
+      {
+        "q": "What is Madalina Grigoriu's world ranking?",
+        "a": "As of December 4, 2026, she is No. 113 in the Women's World Pickleball Rankings with 469 points."
+      },
+      {
+        "q": "What are Madalina Grigoriu's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What did Grigoriu win in 2026?",
+        "a": "She won the women's doubles gold at the Charlotte PPA Challenger with Jaeda Minniefield and at the Challenger Showdown with Allie Reichert, adding mixed doubles silver with Garrison Eaby, and she was offered a 2027 PPA Tour contract."
+      },
+      {
+        "q": "What was Grigoriu's background before pickleball?",
+        "a": "She played Division I college tennis at the University of Louisiana Monroe, helping the program win its first Sun Belt Championship, before discovering pickleball in the summer of 2023."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Madalina Grigoriu là ai?",
+        "a": "Madalina Grigoriu là tay vợt pickleball chuyên nghiệp người Romania, hiện sống tại Jacksonville, Florida, chuyển sang thi đấu chuyên nghiệp năm 2024 sau khi chơi quần vợt đại học Division I."
+      },
+      {
+        "q": "Madalina Grigoriu xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 113 trên bảng xếp hạng pickleball nữ thế giới với 469 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Madalina Grigoriu là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của cô."
+      },
+      {
+        "q": "Grigoriu đã giành được những gì trong năm 2026?",
+        "a": "Cô vô địch đôi nữ tại giải Charlotte PPA Challenger cùng Jaeda Minniefield và tại Challenger Showdown cùng Allie Reichert, giành thêm huy chương bạc đôi nam nữ cùng Garrison Eaby và được mời hợp đồng PPA Tour 2027."
+      },
+      {
+        "q": "Grigoriu có nền tảng thể thao như thế nào trước khi chơi pickleball?",
+        "a": "Cô chơi quần vợt đại học Division I tại University of Louisiana Monroe, góp phần giúp chương trình giành chức vô địch Sun Belt đầu tiên, trước khi biết đến pickleball vào mùa hè năm 2023."
+      }
+    ]
+  }
+};
+
+export const MAYU_ITO: PlayerProfile = {
+  "slug": "mayu-ito",
+  "name": "Mayu Ito",
+  "hasVi": true,
+  "country": {
+    "en": "Japan",
+    "vi": "Nhật Bản"
+  },
+  "countryCode": "jp",
+  "tourLabel": "PPA Tour",
+  "wprRank": 111,
+  "wprPoints": "469.975",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "4.060",
+    "doubles": "4.859",
+    "note": {
+      "en": "DUPR ratings from her DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP Asia 2026 - Manila Helios",
+        "vi": "MLP Asia 2026 - Manila Helios"
+      },
+      "value": {
+        "en": "Drafted round 3, pick 15",
+        "vi": "Được chọn vòng 3, lượt 15"
+      },
+      "sub": {
+        "en": "International Draft pick.",
+        "vi": "Lượt chọn tại kỳ tuyển chọn quốc tế."
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "heightCm": 170,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "born": {
+    "en": "April 29, 2000, in Kitahiroshima, Hokkaido, Japan",
+    "vi": "Ngày 29 tháng 4 năm 2000 tại Kitahiroshima, Hokkaido, Nhật Bản"
+  },
+  "birthDateISO": "2000-04-29",
+  "heroImage": "/images/players/mayu-ito-hero.webp",
+  "heroImage768": "/images/players/mayu-ito-hero-768.webp",
+  "heroAlt": {
+    "en": "A portrait of Mayu Ito alone.",
+    "vi": "Ảnh chân dung Mayu Ito một mình."
+  },
+  "heroImage": "/images/players/mayu-ito-hero.webp",
+  "heroImage768": "/images/players/mayu-ito-hero-768.webp",
+  "heroAlt": {
+    "en": "Mayu Ito plays a forehand on court, holding a paddle, wearing a navy dress.",
+    "vi": "Mayu Ito đánh trái tay trên sân, cầm vợt, mặc váy xanh navy."
+  },
+  "meta": {
+    "en": {
+      "title": "Mayu Ito - Profile, Rankings, Titles and News",
+      "description": "Mayu Ito is a Japanese pickleball player, a UPA Asia Trailblazer and the women's world No. 111 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Mayu Ito - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Mayu Ito là tay vợt pickleball người Nhật Bản, một UPA Asia Trailblazer và đứng số 111 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mayu Ito is a Japanese professional pickleball player from Kitahiroshima, Hokkaido. As of December 4, 2026, she is No. 111 in the Women's World Pickleball Rankings with 469.975 points. Born on April 29, 2000, she turned professional in July 2025 and plays right-handed.",
+      "Ito played soft tennis from the age of seven through junior high school, then switched to regular tennis in high school, and she studied at Ritsumeikan Asia Pacific University. An American friend introduced her to pickleball, which she first took up as a hobby in Tokyo, and after about ten months in the sport she left corporate work to pursue pickleball professionally. She was one of 11 players in the inaugural 2025 UPA Asia Trailblazers class from eight Asian countries, and she trained at Arizona Athletic Grounds in Mesa, Arizona from the beginning of April 2025, coached by Jordan Briones.",
+      "In 2026, Ito took mixed doubles bronze at the PPA Asia 125 Skechers Shandong Challenger with Julian Chow, losing the semifinal to Eunggwon Kim and Mihae Kwon 3-11, 11-8, 4-11. She was drafted by Manila Helios in round 3, pick 15, of the MLP Asia 2026 International Draft, and she also played for the Southern Stars in MLP Australia. She also won mixed doubles gold and women's doubles silver in the 5.0 divisions at a PPA event in San Clemente."
+    ],
+    "vi": [
+      "Mayu Ito là tay vợt pickleball chuyên nghiệp người Nhật Bản đến từ Kitahiroshima, Hokkaido. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 111 trên bảng xếp hạng pickleball nữ thế giới với 469.975 điểm. Sinh ngày 29 tháng 4 năm 2000, cô chuyển sang thi đấu chuyên nghiệp vào tháng 7 năm 2025 và thuận tay phải.",
+      "Ito chơi soft tennis từ năm bảy tuổi đến hết trung học cơ sở, rồi chuyển sang quần vợt thường ở trung học phổ thông, và học tại Ritsumeikan Asia Pacific University. Một người bạn Mỹ giới thiệu cô đến với pickleball, môn mà cô ban đầu chỉ chơi như sở thích ở Tokyo, rồi sau khoảng mười tháng chơi môn này, cô nghỉ việc văn phòng để theo đuổi pickleball chuyên nghiệp. Cô là một trong 11 tay vợt của khóa UPA Asia Trailblazers đầu tiên năm 2025 đến từ tám quốc gia châu Á, và tập luyện tại Arizona Athletic Grounds ở Mesa, Arizona từ đầu tháng 4 năm 2025 dưới sự huấn luyện của Jordan Briones.",
+      "Năm 2026, Ito giành huy chương đồng đôi nam nữ tại giải PPA Asia 125 Skechers Shandong Challenger cùng Julian Chow, thua trận bán kết trước Eunggwon Kim và Mihae Kwon 3-11, 11-8, 4-11. Cô được Manila Helios chọn ở vòng 3, lượt 15, tại kỳ tuyển chọn quốc tế MLP Asia 2026, đồng thời thi đấu cho Southern Stars tại MLP Australia. Cô cũng từng vô địch đôi nam nữ và giành huy chương bạc đôi nữ ở các nội dung 5.0 tại một giải PPA ở San Clemente."
+    ]
+  },
+  "newsSlugToken": "mayu-ito",
+  "newsTitleToken": "Mayu Ito",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Shandong Challenger - Mixed Doubles Bronze",
+        "vi": "Shandong Challenger - Đồng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won bronze with Julian Chow, losing the semifinal to Eunggwon Kim and Mihae Kwon 3-11, 11-8, 4-11.",
+        "vi": "Giành huy chương đồng cùng Julian Chow, thua trận bán kết trước Eunggwon Kim và Mihae Kwon 3-11, 11-8, 4-11."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "UPA Asia Trailblazer - inaugural class",
+        "vi": "UPA Asia Trailblazer - khóa đầu tiên"
+      },
+      "detail": {
+        "en": "One of 11 players in the inaugural 2025 UPA Asia Trailblazers class from eight Asian countries.",
+        "vi": "Một trong 11 tay vợt của khóa UPA Asia Trailblazers đầu tiên năm 2025 đến từ tám quốc gia châu Á."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned professional in July 2025.",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp vào tháng 7 năm 2025."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Mayu Ito?",
+        "a": "Mayu Ito is a Japanese professional pickleball player from Kitahiroshima, Hokkaido, who turned professional in July 2025 after a soft tennis and tennis background."
+      },
+      {
+        "q": "What is Mayu Ito's world ranking?",
+        "a": "As of December 4, 2026, she is No. 111 in the Women's World Pickleball Rankings with 469.975 points."
+      },
+      {
+        "q": "What are Mayu Ito's DUPR ratings?",
+        "a": "Her DUPR ratings are 4.060 in singles and 4.859 in doubles, according to her DUPR-powered pickleball.com record read on December 4, 2026."
+      },
+      {
+        "q": "How did Ito get into pickleball?",
+        "a": "An American friend introduced her to pickleball in Tokyo. After about ten months in the sport she left corporate work to pursue it professionally, and she was one of 11 players in the inaugural 2025 UPA Asia Trailblazers class."
+      },
+      {
+        "q": "Which league teams does Ito play for?",
+        "a": "She was drafted by Manila Helios in round 3, pick 15, of the MLP Asia 2026 International Draft, and she also played for the Southern Stars in MLP Australia."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mayu Ito là ai?",
+        "a": "Mayu Ito là tay vợt pickleball chuyên nghiệp người Nhật Bản đến từ Kitahiroshima, Hokkaido, chuyển sang thi đấu chuyên nghiệp vào tháng 7 năm 2025 sau nền tảng soft tennis và quần vợt."
+      },
+      {
+        "q": "Mayu Ito xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 111 trên bảng xếp hạng pickleball nữ thế giới với 469.975 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Mayu Ito là bao nhiêu?",
+        "a": "Điểm DUPR của cô là 4.060 ở nội dung đơn và 4.859 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Ito đến với pickleball như thế nào?",
+        "a": "Một người bạn Mỹ giới thiệu cô đến với pickleball ở Tokyo. Sau khoảng mười tháng chơi môn này, cô nghỉ việc văn phòng để theo đuổi pickleball chuyên nghiệp, và là một trong 11 tay vợt của khóa UPA Asia Trailblazers đầu tiên năm 2025."
+      },
+      {
+        "q": "Ito thi đấu cho những đội league nào?",
+        "a": "Cô được Manila Helios chọn ở vòng 3, lượt 15, tại kỳ tuyển chọn quốc tế MLP Asia 2026, đồng thời thi đấu cho Southern Stars tại MLP Australia."
+      }
+    ]
+  }
+};
+
+export const RACHEL_RETTGER: PlayerProfile = {
+  "slug": "rachel-rettger",
+  "name": "Rachel Rettger",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 115,
+  "wprPoints": "454.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Collegiate tennis - Elmhurst University",
+        "vi": "Quần vợt sinh viên - Elmhurst University"
+      },
+      "value": {
+        "en": "2015-19, pre-med / biochemistry",
+        "vi": "2015-19, y khoa dự bị / hóa sinh"
+      },
+      "sub": {
+        "en": "Graduate assistant coach while completing an MBA.",
+        "vi": "Trợ lý huấn luyện viên sau đại học trong lúc học thạc sĩ quản trị kinh doanh."
+      }
+    }
+  ],
+  "residence": {
+    "en": "Scottsdale, AZ",
+    "vi": "Scottsdale, AZ"
+  },
+  "meta": {
+    "en": {
+      "title": "Rachel Rettger - Profile, Rankings, Titles and News",
+      "description": "Rachel Rettger is an American pickleball player, a first-time international champion at the 2026 PPA Canada Toronto 125 and the women's world No. 115 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Rachel Rettger - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Rachel Rettger là tay vợt pickleball người Mỹ, nhà vô địch quốc tế lần đầu tại PPA Canada Toronto 125 năm 2026 và đứng số 115 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Rachel Rettger is an American professional pickleball player originally from Chicago, Illinois. As of December 4, 2026, she is No. 115 in the Women's World Pickleball Rankings with 454.8 points.",
+      "Rettger attended Glenbard South High School in Glen Ellyn, where she was a two-time state qualifier in tennis doubles with partner Jenna Brambora and also competed in badminton, advancing to state in singles. She played four years of collegiate tennis at Elmhurst University in Illinois from 2015 to 2019, earning a pre-med and biochemistry degree in 2019, and she served as a graduate assistant coach at Elmhurst while completing a master's degree in business administration. A friend who was a former professional racquetball player introduced her to pickleball a little over a year before December 2021, and her first tournament was the Chicago Open in September 2020. She works as a Sales and Marketing Associate at JOOLA and was signed to JOOLA's pro roster in April 2022.",
+      "At the 2021 Margaritaville USA Pickleball National Championship in Indian Wells on December 12, 2021, Rettger won the 5.0 mixed doubles national title for players 19 and over with Casey Cullen of Michigan, going 4-0 and coming back from 6-2 down in game two to win 11-0 in the deciding game. At the PPA Canada Toronto 125 in November 2026 she earned her first international title, winning the pro mixed doubles gold with Eric Oncins. She formerly played for the Atlanta Bouncers in Major League Pickleball and was dropped at the February 15, 2026 keeper deadline."
+    ],
+    "vi": [
+      "Rachel Rettger là tay vợt pickleball chuyên nghiệp người Mỹ, quê gốc ở Chicago, Illinois. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 115 trên bảng xếp hạng pickleball nữ thế giới với 454.8 điểm.",
+      "Rettger học tại trường trung học Glenbard South ở Glen Ellyn, nơi cô hai lần vượt qua vòng loại cấp bang ở nội dung đôi quần vợt cùng đối tác Jenna Brambora và cũng thi đấu cầu lông, vào đến vòng cấp bang ở nội dung đơn. Cô chơi bốn năm quần vợt sinh viên tại Elmhurst University ở Illinois từ năm 2015 đến năm 2019, lấy bằng y khoa dự bị và hóa sinh năm 2019, rồi làm trợ lý huấn luyện viên sau đại học tại Elmhurst trong lúc hoàn thành bằng thạc sĩ quản trị kinh doanh. Một người bạn từng là tay vợt racquetball chuyên nghiệp giới thiệu cô đến với pickleball hơn một năm trước tháng 12 năm 2021, và giải đấu đầu tiên của cô là Chicago Open tháng 9 năm 2020. Cô làm việc với vai trò cộng tác viên bán hàng và tiếp thị tại JOOLA và được ký vào đội hình chuyên nghiệp của JOOLA tháng 4 năm 2022.",
+      "Tại Giải vô địch quốc gia pickleball Mỹ Margaritaville 2021 ở Indian Wells ngày 12 tháng 12 năm 2021, Rettger vô địch quốc gia đôi nam nữ 5.0 cho nhóm 19 tuổi trở lên cùng Casey Cullen của Michigan, toàn thắng 4-0 và lội ngược dòng từ chỗ bị dẫn 6-2 ở ván hai để thắng 11-0 trong ván quyết định. Tại giải PPA Canada Toronto 125 tháng 11 năm 2026, cô giành danh hiệu quốc tế đầu tiên, vô địch đôi nam nữ chuyên nghiệp cùng Eric Oncins. Cô từng thi đấu cho Atlanta Bouncers tại Major League Pickleball và bị loại khỏi đội tại hạn chót giữ cầu thủ ngày 15 tháng 2 năm 2026."
+    ]
+  },
+  "newsSlugToken": "rachel-rettger",
+  "newsTitleToken": "Rachel Rettger",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Canada Toronto 125 - Mixed Doubles Gold",
+        "vi": "PPA Canada Toronto 125 - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won her first international title with Eric Oncins, beating Kelly Goodnow and Zane Navratil in the final.",
+        "vi": "Giành danh hiệu quốc tế đầu tiên cùng Eric Oncins, đánh bại Kelly Goodnow và Zane Navratil trong trận chung kết."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "JOOLA pro roster",
+        "vi": "Đội hình chuyên nghiệp JOOLA"
+      },
+      "detail": {
+        "en": "Signed to JOOLA's pro roster in April 2022.",
+        "vi": "Được ký vào đội hình chuyên nghiệp của JOOLA tháng 4 năm 2022."
+      }
+    },
+    {
+      "year": 2021,
+      "title": {
+        "en": "USA Pickleball National Championships - 5.0 Mixed Doubles Gold",
+        "vi": "Giải vô địch quốc gia Mỹ - Vàng đôi nam nữ 5.0"
+      },
+      "detail": {
+        "en": "Won the 5.0 mixed doubles title for players 19 and over with Casey Cullen, going 4-0.",
+        "vi": "Vô địch đôi nam nữ 5.0 cho nhóm 19 tuổi trở lên cùng Casey Cullen với thành tích toàn thắng 4-0."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Rachel Rettger?",
+        "a": "Rachel Rettger is an American professional pickleball player originally from Chicago, Illinois, who played collegiate tennis at Elmhurst University and works at JOOLA."
+      },
+      {
+        "q": "What is Rachel Rettger's world ranking?",
+        "a": "As of December 4, 2026, she is No. 115 in the Women's World Pickleball Rankings with 454.8 points."
+      },
+      {
+        "q": "What are Rachel Rettger's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What was Rettger's first international title?",
+        "a": "She won the pro mixed doubles gold with Eric Oncins at the PPA Canada Toronto 125 in November 2026, her first international title."
+      },
+      {
+        "q": "What was Rettger's background before pickleball?",
+        "a": "She played four years of collegiate tennis at Elmhurst University, earning a pre-med and biochemistry degree in 2019, and she was a two-time state qualifier in high school tennis doubles."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Rachel Rettger là ai?",
+        "a": "Rachel Rettger là tay vợt pickleball chuyên nghiệp người Mỹ, quê gốc ở Chicago, Illinois, từng chơi quần vợt sinh viên tại Elmhurst University và làm việc tại JOOLA."
+      },
+      {
+        "q": "Rachel Rettger xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 115 trên bảng xếp hạng pickleball nữ thế giới với 454.8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Rachel Rettger là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của cô."
+      },
+      {
+        "q": "Danh hiệu quốc tế đầu tiên của Rettger là gì?",
+        "a": "Cô vô địch đôi nam nữ chuyên nghiệp cùng Eric Oncins tại giải PPA Canada Toronto 125 tháng 11 năm 2026, danh hiệu quốc tế đầu tiên của cô."
+      },
+      {
+        "q": "Rettger có nền tảng thể thao như thế nào trước khi chơi pickleball?",
+        "a": "Cô chơi bốn năm quần vợt sinh viên tại Elmhurst University, lấy bằng y khoa dự bị và hóa sinh năm 2019, và hai lần vượt qua vòng loại cấp bang ở nội dung đôi quần vợt trung học."
+      }
+    ]
+  }
+};
+
+export const RILEY_INN: PlayerProfile = {
+  "slug": "riley-inn",
+  "name": "Riley Inn",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 110,
+  "wprPoints": "463.95",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2025 Orange County Cup - men's doubles 5th",
+        "vi": "Orange County Cup 2025 - hạng 5 đôi nam"
+      },
+      "value": {
+        "en": "With Luke Williams, 300 PPA points",
+        "vi": "Cùng Luke Williams, 300 điểm PPA"
+      },
+      "sub": {
+        "en": "Lucky losers who beat the No. 12 seeds before the quarterfinal.",
+        "vi": "Cặp lucky loser thắng hạt giống số 12 trước vòng tứ kết."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Seattle, WA",
+    "vi": "Seattle, WA"
+  },
+  "heroImage": "/images/players/riley-inn-hero.webp",
+  "heroImage768": "/images/players/riley-inn-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Riley Inn alone.",
+    "vi": "Ảnh chân dung cận mặt Riley Inn một mình."
+  },
+  "heroImage": "/images/players/riley-inn-hero.webp",
+  "heroImage768": "/images/players/riley-inn-hero-768.webp",
+  "heroAlt": {
+    "en": "Riley Inn smiles alone in a black-and-white portrait, wearing a cap and a black shirt.",
+    "vi": "Riley Inn cười một mình trong ảnh chân dung đen trắng, đội mũ lưỡi trai và mặc áo đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Riley Inn - Profile, Rankings, Titles and News",
+      "description": "Riley Inn is an American pickleball player from Seattle, a two-time PPA Challenger men's doubles champion in 2026 and the men's world No. 110 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Riley Inn - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Riley Inn là tay vợt pickleball người Mỹ đến từ Seattle, hai lần vô địch đôi nam PPA Challenger năm 2026 và đứng số 110 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Riley Inn is an American professional pickleball player based in Seattle, Washington. As of December 4, 2026, he is No. 110 in the Men's World Pickleball Rankings with 463.95 points.",
+      "Inn plays right-handed and has made his mark in men's doubles. At the 2025 PPA Select Medical Orange County Cup in San Clemente, he and Luke Williams entered the main draw as lucky losers after losing in the final round of qualifying, then beat Ross Whittaker and Mota Alhouni 11-4, 11-5 and the No. 12 seeds Spencer Smith and Tyler Loong 11-2, 11-9 before losing the quarterfinal to Federico Staksrud and Hayden Patriquin 11-4, 11-5, finishing fifth and earning 300 PPA points.",
+      "In 2026, Inn won two PPA Challenger men's doubles titles: the Tucson Challenger in January with Tama Shimabukuro, beating Joel Poland and Eduardo Santini Ayon 4-11, 11-0, 15-13 in the semifinal, and the Challenger Showdown in November with Alex Emery, beating Connor McCartney and Wade Heerboth 6-11, 11-7, 11-6 in the final. The Showdown win earned both players offers of 2027 PPA Tour contracts. His next event is the Veolia Malibu Showcase on December 14-20, 2026."
+    ],
+    "vi": [
+      "Riley Inn là tay vợt pickleball chuyên nghiệp người Mỹ, hiện sống tại Seattle, Washington. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 110 trên bảng xếp hạng pickleball nam thế giới với 463.95 điểm.",
+      "Inn thuận tay phải và gây dấu ấn ở nội dung đôi nam. Tại giải PPA Select Medical Orange County Cup 2025 ở San Clemente, anh cùng Luke Williams vào vòng đấu chính với tư cách lucky loser sau khi thua ở vòng loại cuối cùng, rồi thắng Ross Whittaker và Mota Alhouni 11-4, 11-5 và cặp hạt giống số 12 Spencer Smith và Tyler Loong 11-2, 11-9, trước khi thua trận tứ kết trước Federico Staksrud và Hayden Patriquin 11-4, 11-5, xếp hạng 5 chung cuộc và giành 300 điểm PPA.",
+      "Năm 2026, Inn giành hai danh hiệu đôi nam tại PPA Challenger: giải Tucson Challenger tháng 1 cùng Tama Shimabukuro, thắng Joel Poland và Eduardo Santini Ayon 4-11, 11-0, 15-13 ở bán kết, và giải Challenger Showdown tháng 11 cùng Alex Emery, thắng Connor McCartney và Wade Heerboth 6-11, 11-7, 11-6 trong trận chung kết. Chiến thắng tại Showdown mang về cho cả hai lời mời hợp đồng PPA Tour 2027. Giải đấu tiếp theo của anh là Veolia Malibu Showcase từ ngày 14 đến ngày 20 tháng 12 năm 2026."
+    ]
+  },
+  "nextEvent": {
+    "name": "Veolia Malibu Showcase",
+    "dates": {
+      "en": "Dec 14-20, 2026",
+      "vi": "Ngày 14-20 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "Malibu, CA",
+      "vi": "Malibu, CA"
+    }
+  },
+  "newsSlugToken": "riley-inn",
+  "newsTitleToken": "Riley Inn",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown - Men's Doubles Gold",
+        "vi": "PPA Challenger Showdown - Vàng đôi nam"
+      },
+      "detail": {
+        "en": "Beat Connor McCartney and Wade Heerboth 6-11, 11-7, 11-6 in the final with Alex Emery, earning offers of 2027 PPA Tour contracts.",
+        "vi": "Cùng Alex Emery đánh bại Connor McCartney và Wade Heerboth 6-11, 11-7, 11-6 trong trận chung kết, giành lời mời hợp đồng PPA Tour 2027."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Tucson PPA Challenger - Men's Doubles Gold",
+        "vi": "Tucson PPA Challenger - Vàng đôi nam"
+      },
+      "detail": {
+        "en": "Won with Tama Shimabukuro in January 2026, beating Joel Poland and Eduardo Santini Ayon 4-11, 11-0, 15-13 in the semifinal.",
+        "vi": "Vô địch cùng Tama Shimabukuro tháng 1 năm 2026, thắng Joel Poland và Eduardo Santini Ayon 4-11, 11-0, 15-13 ở bán kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Orange County Cup - Men's Doubles Quarterfinal",
+        "vi": "Orange County Cup - Tứ kết đôi nam"
+      },
+      "detail": {
+        "en": "With Luke Williams, entered as lucky losers and finished fifth, beating the No. 12 seeds Spencer Smith and Tyler Loong in the round of 16.",
+        "vi": "Cùng Luke Williams vào vòng chính với tư cách lucky loser và xếp hạng 5, thắng cặp hạt giống số 12 Spencer Smith và Tyler Loong ở vòng 16."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Riley Inn?",
+        "a": "Riley Inn is an American professional pickleball player based in Seattle, Washington, who plays right-handed and has made his mark in men's doubles."
+      },
+      {
+        "q": "What is Riley Inn's world ranking?",
+        "a": "As of December 4, 2026, he is No. 110 in the Men's World Pickleball Rankings with 463.95 points."
+      },
+      {
+        "q": "What are Riley Inn's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What did Inn win in 2026?",
+        "a": "He won two PPA Challenger men's doubles titles: the Tucson Challenger in January with Tama Shimabukuro and the Challenger Showdown in November with Alex Emery, which earned both players offers of 2027 PPA Tour contracts."
+      },
+      {
+        "q": "What is Riley Inn's next event?",
+        "a": "The Veolia Malibu Showcase on December 14-20, 2026, in Malibu, California."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Riley Inn là ai?",
+        "a": "Riley Inn là tay vợt pickleball chuyên nghiệp người Mỹ, hiện sống tại Seattle, Washington, thuận tay phải và gây dấu ấn ở nội dung đôi nam."
+      },
+      {
+        "q": "Riley Inn xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 110 trên bảng xếp hạng pickleball nam thế giới với 463.95 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Riley Inn là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Inn đã giành được những gì trong năm 2026?",
+        "a": "Anh giành hai danh hiệu đôi nam tại PPA Challenger: giải Tucson Challenger tháng 1 cùng Tama Shimabukuro và giải Challenger Showdown tháng 11 cùng Alex Emery, mang về cho cả hai lời mời hợp đồng PPA Tour 2027."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Riley Inn là gì?",
+        "a": "Veolia Malibu Showcase, diễn ra từ ngày 14 đến ngày 20 tháng 12 năm 2026 tại Malibu, California."
+      }
+    ]
+  }
+};
+
+export const TALIA_SAUNDERS: PlayerProfile = {
+  "slug": "talia-saunders",
+  "name": "Talia Saunders",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 110,
+  "wprPoints": "479.2",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026. Match-level records on pickleball.com show her doubles rating around 5.51-5.52 in late November 2026; no singles value was found.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026. Các bản ghi trận đấu trên pickleball.com cho thấy điểm đôi của cô khoảng 5.51-5.52 vào cuối tháng 11 năm 2026; không tìm thấy điểm đơn."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP Australia 2026 - best women's doubles pair",
+        "vi": "MLP Australia 2026 - cặp đôi nữ hay nhất"
+      },
+      "value": {
+        "en": "15-4 with Andie Dikosavljevic",
+        "vi": "15-4 cùng Andie Dikosavljevic"
+      },
+      "sub": {
+        "en": "Northern Crocs, 26-10 overall.",
+        "vi": "Northern Crocs, thành tích chung 26-10."
+      }
+    },
+    {
+      "label": {
+        "en": "No. 5 in Australia",
+        "vi": "Số 5 tại Úc"
+      },
+      "value": {
+        "en": "Australian pickleball ranking, 2026",
+        "vi": "Bảng xếp hạng pickleball Úc, 2026"
+      },
+      "sub": {
+        "en": "Town of Walkerville newsletter, Spring 2026.",
+        "vi": "Bản tin Town of Walkerville, mùa xuân 2026."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Adelaide, SA",
+    "vi": "Adelaide, SA"
+  },
+  "born": {
+    "en": "October 24, 1986, in Adelaide, Australia",
+    "vi": "Ngày 24 tháng 10 năm 1986 tại Adelaide, Úc"
+  },
+  "birthDateISO": "1986-10-24",
+  "heroImage": "/images/players/talia-saunders-hero.webp",
+  "heroImage768": "/images/players/talia-saunders-hero-768.webp",
+  "heroAlt": {
+    "en": "A headshot portrait of Talia Saunders alone.",
+    "vi": "Ảnh chân dung cận mặt Talia Saunders một mình."
+  },
+  "heroImage": "/images/players/talia-saunders-hero.webp",
+  "heroImage768": "/images/players/talia-saunders-hero-768.webp",
+  "heroAlt": {
+    "en": "Talia Saunders smiles alone at an event, wearing a grey sweatshirt.",
+    "vi": "Talia Saunders cười một mình tại một sự kiện, mặc áo nỉ xám."
+  },
+  "meta": {
+    "en": {
+      "title": "Talia Saunders - Profile, Rankings, Titles and News",
+      "description": "Talia Saunders is an Australian pickleball player, a former national badminton champion and the women's world No. 110 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Talia Saunders - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Talia Saunders là tay vợt pickleball người Úc, cựu vô địch cầu lông quốc gia và đứng số 110 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Talia Jay Saunders is an Australian professional pickleball player from Adelaide, South Australia. As of December 4, 2026, she is No. 110 in the Women's World Pickleball Rankings with 479.2 points.",
+      "Saunders, born on October 24, 1986, in Adelaide, came to pickleball from a successful professional badminton career. She was a national badminton champion, reaching career-high world rankings of No. 259 in women's singles in May 2012, No. 144 in women's doubles in March 2014 and No. 141 in mixed doubles in March 2014. She won silver in women's doubles at the 2015 Oceania Championships with Jennifer Tam, bronze in women's singles in 2015, bronze in women's doubles in 2012, 2014 and 2019, and bronze in mixed doubles in 2014 and 2015, and she won the Australian national mixed doubles title with three different partners in 2011, 2013, 2014 and 2015.",
+      "In pickleball, Saunders won the Open women's doubles title at the Australian Pickleball Championships with Bernadette Massih in both 2025 and 2026. At the PPA125 Sydney in 2026 she took women's doubles bronze with Massih, and at the PPA250 Melbourne on July 19, 2026 she won women's doubles silver with Massih and mixed doubles bronze with Jose Farias. She played for the Northern Crocs in MLP Australia 2026, posting a 26-10 overall record with the league's best women's doubles pair alongside Andie Dikosavljevic at 15-4, and she represented Australia at the 2025 Pickleball World Cup. Her next event is the PPA125 Adelaide on December 11-13, 2026."
+    ],
+    "vi": [
+      "Talia Jay Saunders là tay vợt pickleball chuyên nghiệp người Úc đến từ Adelaide, Nam Úc. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 110 trên bảng xếp hạng pickleball nữ thế giới với 479.2 điểm.",
+      "Saunders, sinh ngày 24 tháng 10 năm 1986 tại Adelaide, đến với pickleball từ sự nghiệp cầu lông chuyên nghiệp thành công. Cô từng vô địch cầu lông quốc gia, đạt thứ hạng thế giới cao nhất sự nghiệp là số 259 đơn nữ vào tháng 5 năm 2012, số 144 đôi nữ vào tháng 3 năm 2014 và số 141 đôi nam nữ vào tháng 3 năm 2014. Cô giành huy chương bạc đôi nữ tại Giải vô địch châu Đại Dương 2015 cùng Jennifer Tam, huy chương đồng đơn nữ năm 2015, huy chương đồng đôi nữ các năm 2012, 2014 và 2019, huy chương đồng đôi nam nữ các năm 2014 và 2015, và vô địch đôi nam nữ quốc gia Úc cùng ba đối tác khác nhau vào các năm 2011, 2013, 2014 và 2015.",
+      "Ở môn pickleball, Saunders vô địch đôi nữ mở rộng tại Giải vô địch pickleball Úc cùng Bernadette Massih trong cả hai năm 2025 và 2026. Tại giải PPA125 Sydney năm 2026, cô giành huy chương đồng đôi nữ cùng Massih, và tại PPA250 Melbourne ngày 19 tháng 7 năm 2026, cô giành huy chương bạc đôi nữ cùng Massih và huy chương đồng đôi nam nữ cùng Jose Farias. Cô thi đấu cho Northern Crocs tại MLP Australia 2026 với thành tích chung 26-10, cùng Andie Dikosavljevic tạo thành cặp đôi nữ hay nhất giải với thành tích 15-4, và khoác áo Úc tại Pickleball World Cup 2025. Giải đấu tiếp theo của cô là PPA125 Adelaide từ ngày 11 đến ngày 13 tháng 12 năm 2026."
+    ]
+  },
+  "nextEvent": {
+    "name": "PPA125 Adelaide",
+    "dates": {
+      "en": "Dec 11-13, 2026",
+      "vi": "Ngày 11-13 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "Elizabeth East, SA, Australia",
+      "vi": "Elizabeth East, SA, Úc"
+    }
+  },
+  "newsSlugToken": "talia-saunders",
+  "newsTitleToken": "Talia Saunders",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Australian Pickleball Championships - Open Women's Doubles Gold",
+        "vi": "Giải vô địch pickleball Úc - Vàng đôi nữ mở rộng"
+      },
+      "detail": {
+        "en": "Won the Open women's doubles title with Bernadette Massih for the second straight year.",
+        "vi": "Vô địch đôi nữ mở rộng cùng Bernadette Massih năm thứ hai liên tiếp."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA250 Melbourne - Women's Doubles Silver",
+        "vi": "PPA250 Melbourne - Bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Lost the final to Andie Dikosavljevic and Sarah Burr with Bernadette Massih on July 19, 2026.",
+        "vi": "Thua Andie Dikosavljevic và Sarah Burr trong trận chung kết ngày 19 tháng 7 năm 2026 cùng Bernadette Massih."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA125 Sydney - Women's Doubles Bronze",
+        "vi": "PPA125 Sydney - Đồng đôi nữ"
+      },
+      "detail": {
+        "en": "Took bronze with Bernadette Massih at the 2026 season opener.",
+        "vi": "Giành huy chương đồng cùng Bernadette Massih tại giải mở màn mùa 2026."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Australian Pickleball Championships - Open Women's Doubles Gold",
+        "vi": "Giải vô địch pickleball Úc - Vàng đôi nữ mở rộng"
+      },
+      "detail": {
+        "en": "Won the Open women's doubles title with Bernadette Massih.",
+        "vi": "Vô địch đôi nữ mở rộng cùng Bernadette Massih."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Talia Saunders?",
+        "a": "Talia Jay Saunders is an Australian professional pickleball player from Adelaide, South Australia, and a former national badminton champion."
+      },
+      {
+        "q": "What is Talia Saunders' world ranking?",
+        "a": "As of December 4, 2026, she is No. 110 in the Women's World Pickleball Rankings with 479.2 points."
+      },
+      {
+        "q": "What are Talia Saunders' DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026. Match-level records show her doubles rating around 5.51-5.52 in late November 2026."
+      },
+      {
+        "q": "What was Saunders' background before pickleball?",
+        "a": "She was a professional badminton player and national champion, reaching a career-high world ranking of No. 259 in women's singles, No. 144 in women's doubles and No. 141 in mixed doubles."
+      },
+      {
+        "q": "What has Saunders won in pickleball?",
+        "a": "She won the Open women's doubles title at the Australian Pickleball Championships with Bernadette Massih in both 2025 and 2026, and she played for the Northern Crocs in MLP Australia 2026 with the league's best women's doubles record alongside Andie Dikosavljevic."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Talia Saunders là ai?",
+        "a": "Talia Jay Saunders là tay vợt pickleball chuyên nghiệp người Úc đến từ Adelaide, Nam Úc, và từng là nhà vô địch cầu lông quốc gia."
+      },
+      {
+        "q": "Talia Saunders xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 110 trên bảng xếp hạng pickleball nữ thế giới với 479.2 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Talia Saunders là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026. Các bản ghi trận đấu cho thấy điểm đôi của cô khoảng 5.51-5.52 vào cuối tháng 11 năm 2026."
+      },
+      {
+        "q": "Saunders có nền tảng thể thao như thế nào trước khi chơi pickleball?",
+        "a": "Cô từng là tay vợt cầu lông chuyên nghiệp và vô địch quốc gia, đạt thứ hạng thế giới cao nhất sự nghiệp là số 259 đơn nữ, số 144 đôi nữ và số 141 đôi nam nữ."
+      },
+      {
+        "q": "Saunders đã giành được những gì ở môn pickleball?",
+        "a": "Cô vô địch đôi nữ mở rộng tại Giải vô địch pickleball Úc cùng Bernadette Massih trong cả hai năm 2025 và 2026, và thi đấu cho Northern Crocs tại MLP Australia 2026 với thành tích đôi nữ tốt nhất giải cùng Andie Dikosavljevic."
+      }
+    ]
+  }
+};
+
+export const ZEFENG_LI: PlayerProfile = {
+  "slug": "zefeng-li",
+  "name": "Zefeng Li",
+  "hasVi": true,
+  "country": {
+    "en": "China",
+    "vi": "Trung Quốc"
+  },
+  "countryCode": "cn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 112,
+  "wprPoints": "460.375",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Shandong Challenger 2026 - two golds",
+        "vi": "Shandong Challenger 2026 - hai huy chương vàng"
+      },
+      "value": {
+        "en": "Mixed doubles with Yufei Long; men's doubles with Yaxuann Miao",
+        "vi": "Đôi nam nữ cùng Yufei Long; đôi nam cùng Yaxuann Miao"
+      },
+      "sub": {
+        "en": "PPA Asia 125, November 5, 2026.",
+        "vi": "PPA Asia 125, ngày 5 tháng 11 năm 2026."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Zefeng Li - Profile, Rankings, Titles and News",
+      "description": "Zefeng Li is a Chinese pickleball player, a two-time gold medallist at the 2026 PPA Asia 125 Shandong Challenger and the men's world No. 112 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Zefeng Li - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Zefeng Li là tay vợt pickleball người Trung Quốc, hai lần giành huy chương vàng tại giải PPA Asia 125 Shandong Challenger 2026 và đứng số 112 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Zefeng Li is a Chinese professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, he is No. 112 in the Men's World Pickleball Rankings with 460.375 points. The 22-year-old plays right-handed.",
+      "Li's breakout came at the PPA Asia 125 Malaysia Tomaz Cup in Subang Jaya on August 27-29, 2026, where he won the men's singles gold, beating Jose Maria Pague of the Philippines 9-11, 11-9, 11-8 in the final after beating Kelvin Lam of Hong Kong 2-11, 11-9, 12-10 in the semifinal. He also took mixed doubles bronze at the same event with Pui Long Fan of Hong Kong, losing the semifinal to Sarah Jane Lim and Leander Lazaro 9-11, 11-6, 11-5.",
+      "At the PPA Asia 125 Skechers Shandong Challenger on November 5, 2026, Li won two gold medals: the mixed doubles title with Yufei Long, beating Mihae Kwon and Eunggwon Kim in the final, and the men's doubles title with Yaxuann Miao, beating Eunggwon Kim and Julian Chow 11-3, 11-4 in the final. He also entered the 2026 main-tour stops in Beijing, Shenzhen and Hong Kong, with no medal found at those events. No verified background, prior sport, education or turned-pro year was found for Li in the sources read."
+    ],
+    "vi": [
+      "Zefeng Li là tay vợt pickleball chuyên nghiệp người Trung Quốc thi đấu tại hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 112 trên bảng xếp hạng pickleball nam thế giới với 460.375 điểm. Tay vợt 22 tuổi này thuận tay phải.",
+      "Bước đột phá của Li đến tại giải PPA Asia 125 Malaysia Tomaz Cup ở Subang Jaya từ ngày 27 đến ngày 29 tháng 8 năm 2026, nơi anh vô địch đơn nam, đánh bại Jose Maria Pague của Philippines 9-11, 11-9, 11-8 trong trận chung kết sau khi thắng Kelvin Lam của Hồng Kông 2-11, 11-9, 12-10 ở bán kết. Anh cũng giành huy chương đồng đôi nam nữ tại giải này cùng Pui Long Fan của Hồng Kông, thua trận bán kết trước Sarah Jane Lim và Leander Lazaro 9-11, 11-6, 11-5.",
+      "Tại giải PPA Asia 125 Skechers Shandong Challenger ngày 5 tháng 11 năm 2026, Li giành hai huy chương vàng: chức vô địch đôi nam nữ cùng Yufei Long, đánh bại Mihae Kwon và Eunggwon Kim trong trận chung kết, và chức vô địch đôi nam cùng Yaxuann Miao, đánh bại Eunggwon Kim và Julian Chow 11-3, 11-4 trong trận chung kết. Anh cũng tham dự các chặng chính của hệ thống năm 2026 tại Bắc Kinh, Thâm Quyến và Hồng Kông nhưng không có huy chương nào được ghi nhận tại các giải đó. Không tìm thấy thông tin nền tảng, môn thể thao trước đây, học vấn hay năm chuyển sang thi đấu chuyên nghiệp đã xác minh của Li trong các nguồn đã đọc."
+    ]
+  },
+  "newsSlugToken": "zefeng-li",
+  "newsTitleToken": "Zefeng Li",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Shandong Challenger - Mixed Doubles Gold",
+        "vi": "Shandong Challenger - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won with Yufei Long, beating Mihae Kwon and Eunggwon Kim in the final.",
+        "vi": "Vô địch cùng Yufei Long, đánh bại Mihae Kwon và Eunggwon Kim trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Shandong Challenger - Men's Doubles Gold",
+        "vi": "Shandong Challenger - Vàng đôi nam"
+      },
+      "detail": {
+        "en": "Won with Yaxuann Miao, beating Eunggwon Kim and Julian Chow 11-3, 11-4 in the final.",
+        "vi": "Vô địch cùng Yaxuann Miao, đánh bại Eunggwon Kim và Julian Chow 11-3, 11-4 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Tomaz Cup - Men's Singles Gold",
+        "vi": "Tomaz Cup - Vàng đơn nam"
+      },
+      "detail": {
+        "en": "Beat Jose Maria Pague 9-11, 11-9, 11-8 in the final in Subang Jaya, Malaysia.",
+        "vi": "Đánh bại Jose Maria Pague 9-11, 11-9, 11-8 trong trận chung kết tại Subang Jaya, Malaysia."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Tomaz Cup - Mixed Doubles Bronze",
+        "vi": "Tomaz Cup - Đồng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Took bronze with Pui Long Fan, losing the semifinal to Sarah Jane Lim and Leander Lazaro.",
+        "vi": "Giành huy chương đồng cùng Pui Long Fan, thua trận bán kết trước Sarah Jane Lim và Leander Lazaro."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Zefeng Li?",
+        "a": "Zefeng Li is a Chinese professional pickleball player on the PPA Tour Asia circuit who plays right-handed."
+      },
+      {
+        "q": "What is Zefeng Li's world ranking?",
+        "a": "As of December 4, 2026, he is No. 112 in the Men's World Pickleball Rankings with 460.375 points."
+      },
+      {
+        "q": "What are Zefeng Li's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What did Li win in 2026?",
+        "a": "He won the men's singles gold and mixed doubles bronze at the PPA Asia 125 Tomaz Cup in Malaysia in August 2026, then two gold medals at the PPA Asia 125 Shandong Challenger in November 2026, in mixed doubles with Yufei Long and men's doubles with Yaxuann Miao."
+      },
+      {
+        "q": "What is known about Li's background?",
+        "a": "No verified background, prior sport, education, job or turned-pro year was found for Li in the sources read on December 4, 2026. His profile rests on his PPA page and his 2026 PPA Asia 125 medals."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Zefeng Li là ai?",
+        "a": "Zefeng Li là tay vợt pickleball chuyên nghiệp người Trung Quốc thi đấu tại hệ thống PPA Tour Asia, thuận tay phải."
+      },
+      {
+        "q": "Zefeng Li xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 112 trên bảng xếp hạng pickleball nam thế giới với 460.375 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Zefeng Li là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Li đã giành được những gì trong năm 2026?",
+        "a": "Anh vô địch đơn nam và giành huy chương đồng đôi nam nữ tại giải PPA Asia 125 Tomaz Cup ở Malaysia tháng 8 năm 2026, rồi giành hai huy chương vàng tại giải PPA Asia 125 Shandong Challenger tháng 11 năm 2026, ở nội dung đôi nam nữ cùng Yufei Long và đôi nam cùng Yaxuann Miao."
+      },
+      {
+        "q": "Người ta biết gì về nền tảng của Li?",
+        "a": "Không tìm thấy thông tin nền tảng, môn thể thao trước đây, học vấn, nghề nghiệp hay năm chuyển sang thi đấu chuyên nghiệp đã xác minh của Li trong các nguồn đọc ngày 4 tháng 12 năm 2026. Hồ sơ của anh dựa trên trang PPA và các huy chương PPA Asia 125 năm 2026 của anh."
+      }
+    ]
+  }
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -37109,6 +38823,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "keilly-ulery", name: "Keilly Ulery", countryCode: "us", status: "live", hasVi: true },
   { slug: "eric-roddy", name: "Eric Roddy", countryCode: "us", status: "live", hasVi: true },
   { slug: "brooke-caruso", name: "Brooke Caruso", countryCode: "us", status: "live", hasVi: true },
+  { slug: "chloe-diskin", name: "Chloe Diskin", countryCode: "us", status: "live", hasVi: true },
+  { slug: "indigo-dagnall", name: "Indigo Dagnall", countryCode: "us", status: "live", hasVi: true },
+  { slug: "jason-taylor", name: "Jason Taylor", countryCode: "au", status: "live", hasVi: true },
+  { slug: "julian-chow", name: "Julian Chow", countryCode: "hk", status: "live", hasVi: true },
+  { slug: "madalina-grigoriu", name: "Madalina Grigoriu", countryCode: "ro", status: "live", hasVi: true },
+  { slug: "mayu-ito", name: "Mayu Ito", countryCode: "jp", status: "live", hasVi: true },
+  { slug: "rachel-rettger", name: "Rachel Rettger", countryCode: "us", status: "live", hasVi: true },
+  { slug: "riley-inn", name: "Riley Inn", countryCode: "us", status: "live", hasVi: true },
+  { slug: "talia-saunders", name: "Talia Saunders", countryCode: "au", status: "live", hasVi: true },
+  { slug: "zefeng-li", name: "Zefeng Li", countryCode: "cn", status: "live", hasVi: true },
   { slug: "edward-perez", name: "Edward Perez", countryCode: "us", status: "live", hasVi: true },
   { slug: "emma-nelson", name: "Emma Nelson", countryCode: "us", status: "live", hasVi: true },
   { slug: "armaan-jiwa-mawji", name: "Armaan Jiwa Mawji", countryCode: "ca", status: "live", hasVi: true },
@@ -37340,6 +39064,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [KEILLY_ULERY.slug]: KEILLY_ULERY,
   [ERIC_RODDY.slug]: ERIC_RODDY,
   [BROOKE_CARUSO.slug]: BROOKE_CARUSO,
+  [CHLOE_DISKIN.slug]: CHLOE_DISKIN,
+  [INDIGO_DAGNALL.slug]: INDIGO_DAGNALL,
+  [JASON_TAYLOR.slug]: JASON_TAYLOR,
+  [JULIAN_CHOW.slug]: JULIAN_CHOW,
+  [MADALINA_GRIGORIU.slug]: MADALINA_GRIGORIU,
+  [MAYU_ITO.slug]: MAYU_ITO,
+  [RACHEL_RETTGER.slug]: RACHEL_RETTGER,
+  [RILEY_INN.slug]: RILEY_INN,
+  [TALIA_SAUNDERS.slug]: TALIA_SAUNDERS,
+  [ZEFENG_LI.slug]: ZEFENG_LI,
   [EDWARD_PEREZ.slug]: EDWARD_PEREZ,
   [EMMA_NELSON.slug]: EMMA_NELSON,
   [ARMAAN_JIWA_MAWJI.slug]: ARMAAN_JIWA_MAWJI,
