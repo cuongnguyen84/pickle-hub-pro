@@ -33594,6 +33594,1369 @@ export const LUANA_STANCIU: PlayerProfile = {
   "newsTitleToken": "Stanciu"
 };
 
+export const RIO_NEWCOMBE: PlayerProfile = {
+  "slug": "rio-newcombe",
+  "name": "Rio Newcombe",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 100,
+  "wprPoints": "567.875",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Tucson 2026",
+        "vi": "PPA Challenger Tucson năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles silver",
+        "vi": "Huy chương bạc đôi nam"
+      },
+      "sub": {
+        "en": "With Connor McCartney",
+        "vi": "Cùng Connor McCartney"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "residence": {
+    "en": "Gilbert, Arizona",
+    "vi": "Gilbert, Arizona"
+  },
+  "heroImage": "/images/players/rio-newcombe-hero.webp",
+  "heroImage768": "/images/players/rio-newcombe-hero-768.webp",
+  "heroAlt": {
+    "en": "Rio Newcombe poses alone, smiling, wearing a cream polo shirt indoors in front of a framed 'We Love Pickleball' poster.",
+    "vi": "Rio Newcombe tạo dáng một mình, mỉm cười, mặc áo polo kem trong nhà, trước tấm áp phích 'We Love Pickleball'."
+  },
+  "meta": {
+    "en": {
+      "title": "Rio Newcombe - Profile, Ranking and Titles",
+      "description": "Rio Newcombe profile: American pro ranked WPR world No. 100 with 567.875 points, former UCCS college golfer, PPA Challenger Tucson men's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Rio Newcombe - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Rio Newcombe: tay vợt Hoa Kỳ xếp hạng 100 thế giới WPR với 567,875 điểm, cựu vận động viên golf đại học UCCS, huy chương bạc đôi nam PPA Challenger Tucson, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Rio Newcombe is a professional pickleball player representing the United States on the PPA Tour. As of December 4, 2026, he is ranked No. 100 in the men's World Pickleball Rankings with 567.875 points, and he is based in Gilbert, Arizona.",
+      "Newcombe discovered pickleball in 2021 and turned professional two years later, in 2023. Before pickleball he played college golf at the University of Colorado Colorado Springs, where he competed for the Mountain Lions as a freshman in the 2022 season.",
+      "In January 2026 he reached the men's doubles final at the PPA Challenger event in Tucson with Connor McCartney, finishing with the silver medal behind Tama Shimabukuro and Riley Inn. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Rio Newcombe là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 100 trên bảng xếp hạng WPR nam với 567,875 điểm và sinh sống tại Gilbert, Arizona.",
+      "Newcombe biết đến pickleball vào năm 2021 và chuyển sang thi đấu chuyên nghiệp hai năm sau đó, vào năm 2023. Trước pickleball, anh chơi golf đại học tại University of Colorado Colorado Springs, nơi anh thi đấu cho đội Mountain Lions khi là sinh viên năm nhất vào mùa giải 2022.",
+      "Tháng 1 năm 2026, anh vào chung kết đôi nam tại giải PPA Challenger ở Tucson cùng Connor McCartney và giành huy chương bạc, xếp sau Tama Shimabukuro và Riley Inn. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Discovered pickleball in 2021 and turned professional two years later.",
+        "vi": "Biết đến pickleball vào năm 2021 và chuyển sang thi đấu chuyên nghiệp hai năm sau đó."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Tucson men's doubles silver",
+        "vi": "Huy chương bạc đôi nam PPA Challenger Tucson"
+      },
+      "detail": {
+        "en": "Finished second with Connor McCartney, behind champions Tama Shimabukuro and Riley Inn.",
+        "vi": "Về nhì cùng Connor McCartney, xếp sau nhà vô địch Tama Shimabukuro và Riley Inn."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Rio Newcombe?",
+        "a": "Rio Newcombe is an American professional pickleball player on the PPA Tour based in Gilbert, Arizona, and a former college golfer at the University of Colorado Colorado Springs."
+      },
+      {
+        "q": "What is Rio Newcombe's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 100 in the men's WPR with 567.875 points."
+      },
+      {
+        "q": "When did Rio Newcombe turn professional?",
+        "a": "He discovered pickleball in 2021 and turned professional in 2023."
+      },
+      {
+        "q": "What are Rio Newcombe's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Rio Newcombe achieve at the PPA Challenger in Tucson?",
+        "a": "He won the men's doubles silver medal with Connor McCartney in January 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Rio Newcombe là ai?",
+        "a": "Rio Newcombe là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour, sinh sống tại Gilbert, Arizona, từng là vận động viên golf đại học tại University of Colorado Colorado Springs."
+      },
+      {
+        "q": "Rio Newcombe xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 100 trên bảng WPR nam với 567,875 điểm."
+      },
+      {
+        "q": "Rio Newcombe chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh biết đến pickleball vào năm 2021 và chuyển sang thi đấu chuyên nghiệp vào năm 2023."
+      },
+      {
+        "q": "Điểm DUPR của Rio Newcombe là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Rio Newcombe đã đạt được gì tại PPA Challenger ở Tucson?",
+        "a": "Anh giành huy chương bạc đôi nam cùng Connor McCartney vào tháng 1 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "newcombe",
+  "newsTitleToken": "Newcombe"
+};
+
+export const PEI_YU_LAI: PlayerProfile = {
+  "slug": "pei-yu-lai",
+  "name": "Pei-Yu Lai",
+  "hasVi": true,
+  "country": {
+    "en": "Taiwan",
+    "vi": "Đài Loan"
+  },
+  "countryCode": "tw",
+  "tourLabel": "PPA Tour",
+  "wprRank": 100,
+  "wprPoints": "561.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PickleSlam 2026",
+        "vi": "PickleSlam năm 2026"
+      },
+      "value": {
+        "en": "Singles and women's doubles silver",
+        "vi": "Huy chương bạc đơn và đôi nữ"
+      },
+      "sub": {
+        "en": "PPA Asia 125 event in Singapore",
+        "vi": "Giải PPA Asia 125 tại Singapore"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Pei-Yu Lai - Profile, Ranking and Titles",
+      "description": "Pei-Yu Lai profile: Taiwan pro ranked WPR world No. 100 with 561.8 points, UPA Asia Rising Star and PickleSlam 2026 double silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Pei-Yu Lai - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Pei-Yu Lai: tay vợt Đài Loan xếp hạng 100 thế giới WPR với 561,8 điểm, Rising Star của UPA Asia và hai huy chương bạc PickleSlam 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Pei-Yu Lai is a professional pickleball player representing Taiwan on the PPA Tour Asia circuit. As of December 4, 2026, she is ranked No. 100 in the women's World Pickleball Rankings with 561.8 points.",
+      "Lai was named one of eight UPA Asia Rising Stars in the Class of 2026, a group awarded one-year UPA Asia pro contracts along with athlete pathway support, development guidance and media training as they establish themselves on PPA Tour Asia.",
+      "In April 2026 she won two silver medals at PickleSlam in Singapore, the first PPA Asia 125 event, finishing runner-up in women's singles to Sophia Tran and in women's doubles alongside Tran. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Pei-Yu Lai là vận động viên pickleball chuyên nghiệp đại diện Đài Loan trên hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 100 trên bảng xếp hạng WPR nữ với 561,8 điểm.",
+      "Lai là một trong tám Rising Star của UPA Asia thuộc khóa 2026, nhóm vận động viên nhận hợp đồng chuyên nghiệp một năm cùng hỗ trợ phát triển sự nghiệp, hướng dẫn chuyên môn và đào tạo truyền thông khi khẳng định vị trí tại PPA Tour Asia.",
+      "Tháng 4 năm 2026, cô giành hai huy chương bạc tại PickleSlam ở Singapore, giải PPA Asia 125 đầu tiên, về nhì ở nội dung đơn nữ sau Sophia Tran và ở nội dung đôi nữ khi đánh cặp cùng Tran. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "UPA Asia Rising Star, Class of 2026",
+        "vi": "Rising Star của UPA Asia, khóa 2026"
+      },
+      "detail": {
+        "en": "Named one of eight Rising Stars awarded one-year UPA Asia pro contracts with athlete pathway support.",
+        "vi": "Được chọn là một trong tám Rising Star nhận hợp đồng chuyên nghiệp một năm của UPA Asia cùng hỗ trợ phát triển sự nghiệp."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PickleSlam singles and women's doubles silver",
+        "vi": "Huy chương bạc đơn và đôi nữ PickleSlam"
+      },
+      "detail": {
+        "en": "Finished runner-up in women's singles to Sophia Tran and in women's doubles with Tran at the PPA Asia 125 event in Singapore in April 2026.",
+        "vi": "Về nhì ở nội dung đơn nữ sau Sophia Tran và ở nội dung đôi nữ cùng Tran tại giải PPA Asia 125 ở Singapore vào tháng 4 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Pei-Yu Lai?",
+        "a": "Pei-Yu Lai is a professional pickleball player from Taiwan who competes on PPA Tour Asia and was named a UPA Asia Rising Star in the Class of 2026."
+      },
+      {
+        "q": "What is Pei-Yu Lai's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 100 in the women's WPR with 561.8 points."
+      },
+      {
+        "q": "What are Pei-Yu Lai's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Pei-Yu Lai achieve at PickleSlam 2026?",
+        "a": "She won silver medals in both women's singles and women's doubles at the PPA Asia 125 event in Singapore in April 2026."
+      },
+      {
+        "q": "What is the UPA Asia Rising Stars programme?",
+        "a": "The Rising Stars are eight athletes awarded one-year UPA Asia pro contracts with athlete pathway support, development guidance and media training."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Pei-Yu Lai là ai?",
+        "a": "Pei-Yu Lai là vận động viên pickleball chuyên nghiệp người Đài Loan thi đấu tại PPA Tour Asia và được chọn là Rising Star của UPA Asia thuộc khóa 2026."
+      },
+      {
+        "q": "Pei-Yu Lai xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 100 trên bảng WPR nữ với 561,8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Pei-Yu Lai là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Pei-Yu Lai đã đạt được gì tại PickleSlam 2026?",
+        "a": "Cô giành huy chương bạc ở cả nội dung đơn nữ và đôi nữ tại giải PPA Asia 125 ở Singapore vào tháng 4 năm 2026."
+      },
+      {
+        "q": "Chương trình Rising Stars của UPA Asia là gì?",
+        "a": "Rising Stars là nhóm tám vận động viên nhận hợp đồng chuyên nghiệp một năm của UPA Asia cùng hỗ trợ phát triển sự nghiệp, hướng dẫn chuyên môn và đào tạo truyền thông."
+      }
+    ]
+  },
+  "newsSlugToken": "lai",
+  "newsTitleToken": "Lai"
+};
+
+export const MOTA_ALHOUNI: PlayerProfile = {
+  "slug": "mota-alhouni",
+  "name": "Mota Alhouni",
+  "hasVi": true,
+  "country": {
+    "en": "Libya",
+    "vi": "Libya"
+  },
+  "countryCode": "ly",
+  "tourLabel": "PPA Tour",
+  "wprRank": 101,
+  "wprPoints": "552.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Daytona Beach Open 2026",
+        "vi": "PPA Daytona Beach Open năm 2026"
+      },
+      "value": {
+        "en": "Beat top seed Chris Haworth",
+        "vi": "Thắng hạt giống số một Chris Haworth"
+      },
+      "sub": {
+        "en": "Men's singles round of 32",
+        "vi": "Vòng 32 đơn nam"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "residence": {
+    "en": "Minneapolis, Minnesota",
+    "vi": "Minneapolis, Minnesota"
+  },
+  "heroImage": "/images/players/mota-alhouni-hero.webp",
+  "heroImage768": "/images/players/mota-alhouni-hero-768.webp",
+  "heroAlt": {
+    "en": "Mota Alhouni poses alone, wearing a white shirt against a black background.",
+    "vi": "Mota Alhouni tạo dáng một mình, mặc áo trắng, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Mota Alhouni - Profile, Ranking and Titles",
+      "description": "Mota Alhouni profile: Libyan pro ranked WPR world No. 101 with 552.5 points, former Gustavus Adolphus college tennis player, upset win over top seed Chris Haworth at Daytona Beach, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Mota Alhouni - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Mota Alhouni: tay vợt Libya xếp hạng 101 thế giới WPR với 552,5 điểm, cựu vận động viên quần vợt đại học Gustavus Adolphus, chiến thắng trước hạt giống số một Chris Haworth tại Daytona Beach, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mota Alhouni is a professional pickleball player representing Libya on the PPA Tour. As of December 4, 2026, he is ranked No. 101 in the men's World Pickleball Rankings with 552.5 points, and he is based in Minneapolis, Minnesota.",
+      "Alhouni came to pickleball from tennis. He played junior tennis at events including the Australian Open Juniors and ITF tournaments, earned a scholarship to Gustavus Adolphus College in Minnesota, and was his college team's number one singles and doubles player with three All-American honours.",
+      "He took up pickleball in early 2023, encouraged by friends and family including his brother Mo, and won the 5.0 division at his first tournament, the Lakeville PPA in Minnesota. In November 2026 he produced one of the biggest upsets of the PPA Daytona Beach Open, beating top seed and defending champion Chris Haworth in straight games in the men's singles round of 32 before losing to Cason Campbell in the round of 16. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Mota Alhouni là vận động viên pickleball chuyên nghiệp đại diện Libya trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 101 trên bảng xếp hạng WPR nam với 552,5 điểm và sinh sống tại Minneapolis, Minnesota.",
+      "Alhouni đến với pickleball từ quần vợt. Anh thi đấu quần vợt trẻ tại các giải như Australian Open Juniors và các giải ITF, nhận học bổng tại Gustavus Adolphus College ở Minnesota, và là tay vợt đơn và đôi số một của đội đại học với ba lần được vinh danh All-American.",
+      "Anh bắt đầu chơi pickleball vào đầu năm 2023 với sự khích lệ của bạn bè và gia đình, trong đó có anh em trai Mo, và vô địch hạng 5.0 tại giải đầu tiên của mình, Lakeville PPA ở Minnesota. Tháng 11 năm 2026, anh tạo một trong những bất ngờ lớn nhất tại PPA Daytona Beach Open khi thắng hạt giống số một và đương kim vô địch Chris Haworth sau hai ván tại vòng 32 đơn nam, trước khi thua Cason Campbell ở vòng 16. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Took up pickleball and won first tournament division",
+        "vi": "Bắt đầu chơi pickleball và vô địch hạng đấu ở giải đầu tiên"
+      },
+      "detail": {
+        "en": "Started playing in early 2023 and won the 5.0 division at his first tournament, the Lakeville PPA in Minnesota.",
+        "vi": "Bắt đầu chơi vào đầu năm 2023 và vô địch hạng 5.0 tại giải đầu tiên của mình, Lakeville PPA ở Minnesota."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Upset win over top seed at Daytona Beach",
+        "vi": "Chiến thắng bất ngờ trước hạt giống số một tại Daytona Beach"
+      },
+      "detail": {
+        "en": "Beat top seed and defending champion Chris Haworth in straight games in the men's singles round of 32 at the PPA Daytona Beach Open.",
+        "vi": "Thắng hạt giống số một và đương kim vô địch Chris Haworth sau hai ván tại vòng 32 đơn nam của PPA Daytona Beach Open."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Mota Alhouni?",
+        "a": "Mota Alhouni is a Libyan professional pickleball player on the PPA Tour based in Minneapolis, Minnesota, and a former college tennis player at Gustavus Adolphus College."
+      },
+      {
+        "q": "What is Mota Alhouni's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 101 in the men's WPR with 552.5 points."
+      },
+      {
+        "q": "Is Mota Alhouni the same person as Mohaned Alhouni?",
+        "a": "No. Mota Alhouni and Mohaned Alhouni are brothers and two different players. This profile covers Mota Alhouni only."
+      },
+      {
+        "q": "What are Mota Alhouni's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Mota Alhouni achieve at the PPA Daytona Beach Open?",
+        "a": "He beat top seed and defending champion Chris Haworth in straight games in the men's singles round of 32 in November 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mota Alhouni là ai?",
+        "a": "Mota Alhouni là vận động viên pickleball chuyên nghiệp người Libya trên PPA Tour, sinh sống tại Minneapolis, Minnesota, từng là vận động viên quần vợt đại học tại Gustavus Adolphus College."
+      },
+      {
+        "q": "Mota Alhouni xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 101 trên bảng WPR nam với 552,5 điểm."
+      },
+      {
+        "q": "Mota Alhouni có phải là Mohaned Alhouni không?",
+        "a": "Không. Mota Alhouni và Mohaned Alhouni là anh em và là hai vận động viên khác nhau. Hồ sơ này chỉ viết về Mota Alhouni."
+      },
+      {
+        "q": "Điểm DUPR của Mota Alhouni là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Mota Alhouni đã đạt được gì tại PPA Daytona Beach Open?",
+        "a": "Anh thắng hạt giống số một và đương kim vô địch Chris Haworth sau hai ván tại vòng 32 đơn nam vào tháng 11 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "alhouni",
+  "newsTitleToken": "Alhouni"
+};
+
+export const PIERINA_IMPARATO: PlayerProfile = {
+  "slug": "pierina-imparato",
+  "name": "Pierina Imparato",
+  "hasVi": true,
+  "country": {
+    "en": "Venezuela",
+    "vi": "Venezuela"
+  },
+  "countryCode": "ve",
+  "tourLabel": "PPA Tour",
+  "wprRank": 101,
+  "wprPoints": "552.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Columbia Challenger 2025",
+        "vi": "PPA Columbia Challenger năm 2025"
+      },
+      "value": {
+        "en": "Women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ"
+      },
+      "sub": {
+        "en": "With Helena Jansen",
+        "vi": "Cùng Helena Jansen"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Charlotte, North Carolina",
+    "vi": "Charlotte, North Carolina"
+  },
+  "heroImage": "/images/players/pierina-imparato-hero.webp",
+  "heroImage768": "/images/players/pierina-imparato-hero-768.webp",
+  "heroAlt": {
+    "en": "Pierina Imparato poses alone, smiling, wearing a black shirt against a light background.",
+    "vi": "Pierina Imparato tạo dáng một mình, mỉm cười, mặc áo đen, trên nền sáng."
+  },
+  "meta": {
+    "en": {
+      "title": "Pierina Imparato - Profile, Ranking and Titles",
+      "description": "Pierina Imparato profile: Venezuelan pro ranked WPR world No. 101 with 552.3 points, former UNC Charlotte tennis player and PPA Columbia Challenger women's doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Pierina Imparato - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Pierina Imparato: tay vợt Venezuela xếp hạng 101 thế giới WPR với 552,3 điểm, cựu vận động viên quần vợt UNC Charlotte và vô địch đôi nữ PPA Columbia Challenger, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Pierina Imparato is a professional pickleball player representing Venezuela on the PPA Tour, competing in women's singles, women's doubles and mixed doubles. As of December 4, 2026, she is ranked No. 101 in the women's World Pickleball Rankings with 552.3 points, and she is based in Charlotte, North Carolina.",
+      "Born and raised in Venezuela, Imparato moved to the United States in 2010. She began playing tennis at age seven and played collegiately at the University of North Carolina at Charlotte for four years before graduating in 2020.",
+      "Imparato was introduced to pickleball in 2022 while coaching at a tennis club and bought her first paddle the same day. Within her first year she was winning tournaments at the 5.0 level, and in March 2025 she won the women's doubles gold medal at the first PPA Challenger Series event in Columbia with Helena Jansen. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Pierina Imparato là vận động viên pickleball chuyên nghiệp đại diện Venezuela trên PPA Tour, thi đấu ở các nội dung đơn nữ, đôi nữ và đôi nam nữ. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 101 trên bảng xếp hạng WPR nữ với 552,3 điểm và sinh sống tại Charlotte, North Carolina.",
+      "Sinh ra và lớn lên tại Venezuela, Imparato chuyển đến Hoa Kỳ vào năm 2010. Cô bắt đầu chơi quần vợt từ năm bảy tuổi và thi đấu bốn năm cho Đại học North Carolina tại Charlotte trước khi tốt nghiệp năm 2020.",
+      "Imparato biết đến pickleball vào năm 2022 khi đang huấn luyện tại một câu lạc bộ quần vợt và mua cây vợt đầu tiên ngay trong ngày hôm đó. Chỉ trong năm đầu tiên, cô đã vô địch các giải ở trình độ 5.0, và vào tháng 3 năm 2025 cô giành huy chương vàng đôi nữ tại giải PPA Challenger Series đầu tiên ở Columbia cùng Helena Jansen. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Columbia Challenger women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ PPA Columbia Challenger"
+      },
+      "detail": {
+        "en": "Won the women's doubles title with Helena Jansen at the first PPA Challenger Series event in Columbia, South Carolina, in March 2025.",
+        "vi": "Vô địch đôi nữ cùng Helena Jansen tại giải PPA Challenger Series đầu tiên ở Columbia, South Carolina, vào tháng 3 năm 2025."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Pierina Imparato?",
+        "a": "Pierina Imparato is a Venezuelan professional pickleball player on the PPA Tour and a former college tennis player at UNC Charlotte."
+      },
+      {
+        "q": "What is Pierina Imparato's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 101 in the women's WPR with 552.3 points."
+      },
+      {
+        "q": "What are Pierina Imparato's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "When did Pierina Imparato start playing pickleball?",
+        "a": "She was introduced to pickleball in 2022 while coaching at a tennis club and bought her first paddle the same day."
+      },
+      {
+        "q": "What title has Pierina Imparato won?",
+        "a": "She won the women's doubles gold medal with Helena Jansen at the PPA Columbia Challenger in March 2025."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Pierina Imparato là ai?",
+        "a": "Pierina Imparato là vận động viên pickleball chuyên nghiệp người Venezuela trên PPA Tour và từng là vận động viên quần vợt đại học tại UNC Charlotte."
+      },
+      {
+        "q": "Pierina Imparato xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 101 trên bảng WPR nữ với 552,3 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Pierina Imparato là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Pierina Imparato bắt đầu chơi pickleball khi nào?",
+        "a": "Cô biết đến pickleball vào năm 2022 khi đang huấn luyện tại một câu lạc bộ quần vợt và mua cây vợt đầu tiên ngay trong ngày hôm đó."
+      },
+      {
+        "q": "Pierina Imparato đã giành danh hiệu nào?",
+        "a": "Cô giành huy chương vàng đôi nữ cùng Helena Jansen tại PPA Columbia Challenger vào tháng 3 năm 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "imparato",
+  "newsTitleToken": "Imparato"
+};
+
+export const GABRIEL_JOSEPH: PlayerProfile = {
+  "slug": "gabriel-joseph",
+  "name": "Gabriel Joseph",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 102,
+  "wprPoints": "550.575",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "6.299",
+    "note": {
+      "en": "DUPR singles rating from the Open men's singles rankings on dupr.com, read Dec 4, 2026. His doubles rating is not on the public top-50 table.",
+      "vi": "Điểm DUPR đơn lấy từ bảng đơn nam mở trên dupr.com, đọc ngày 4 tháng 12 năm 2026. Điểm đôi của anh không nằm trong top 50 công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Takeya Showcase 2023",
+        "vi": "PPA Takeya Showcase năm 2023"
+      },
+      "value": {
+        "en": "Men's singles gold",
+        "vi": "Huy chương vàng đơn nam"
+      },
+      "sub": {
+        "en": "Beat Federico Staksrud in the final",
+        "vi": "Thắng Federico Staksrud ở chung kết"
+      }
+    }
+  ],
+  "turnedPro": 2019,
+  "residence": {
+    "en": "Westlake, California",
+    "vi": "Westlake, California"
+  },
+  "heroImage": "/images/players/gabriel-joseph-hero.webp",
+  "heroImage768": "/images/players/gabriel-joseph-hero-768.webp",
+  "heroAlt": {
+    "en": "Gabriel Joseph poses alone, smiling, wearing a black 6.0 Pickleball shirt and gold chains against a black background.",
+    "vi": "Gabriel Joseph tạo dáng một mình, mỉm cười, mặc áo đen 6.0 Pickleball và đeo dây chuyền vàng, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Gabriel Joseph - Profile, Ranking and Titles",
+      "description": "Gabriel Joseph profile: American pro ranked WPR world No. 102 with 550.575 points, 2023 Takeya Showcase men's singles champion, DUPR singles 6.299, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Gabriel Joseph - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Gabriel Joseph: tay vợt Hoa Kỳ xếp hạng 102 thế giới WPR với 550,575 điểm, vô địch đơn nam Takeya Showcase 2023, DUPR đơn 6,299, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Gabriel Joseph is a professional pickleball player representing the United States on the PPA Tour, where he competes in men's singles, men's doubles and mixed doubles. As of December 4, 2026, he is ranked No. 102 in the men's World Pickleball Rankings with 550.575 points, and he is based in Westlake, California.",
+      "Born in West Hills, California, Joseph began playing pickleball in 2019 with friends and quickly developed a deep passion for the game. He is a graduate of California State University, Northridge with a degree in Nutrition and Dietetics, and he serves as the Director of Pickleball at the Calabasas Pickleball Club.",
+      "Joseph rose to national prominence at the 2023 Takeya Showcase on the PPA Tour, where he captured the men's singles gold medal with a victory over Federico Staksrud in the final. He has also recorded notable wins over top-ranked players including Tyson McGuffin, Connor Garnett, JW Johnson and Christian Alshon. His DUPR singles rating is 6.299 from the Open men's singles rankings on dupr.com read on December 4, 2026, while his doubles rating is not on the public top-50 table."
+    ],
+    "vi": [
+      "Gabriel Joseph là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour, nơi anh thi đấu đơn nam, đôi nam và đôi nam nữ. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 102 trên bảng xếp hạng WPR nam với 550,575 điểm và sinh sống tại Westlake, California.",
+      "Sinh ra tại West Hills, California, Joseph bắt đầu chơi pickleball vào năm 2019 cùng bạn bè và nhanh chóng có niềm đam mê sâu sắc với môn này. Anh tốt nghiệp California State University, Northridge với bằng Dinh dưỡng và Chế độ ăn, và là Giám đốc Pickleball tại Calabasas Pickleball Club.",
+      "Joseph nổi lên trên toàn quốc tại Takeya Showcase 2023 trên PPA Tour, nơi anh giành huy chương vàng đơn nam với chiến thắng trước Federico Staksrud ở chung kết. Anh cũng có những chiến thắng đáng chú ý trước các tay vợt hàng đầu như Tyson McGuffin, Connor Garnett, JW Johnson và Christian Alshon. Điểm DUPR đơn của anh là 6,299 lấy từ bảng đơn nam mở trên dupr.com đọc ngày 4 tháng 12 năm 2026, trong khi điểm đôi của anh không nằm trong top 50 công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "PPA Takeya Showcase men's singles gold",
+        "vi": "Huy chương vàng đơn nam PPA Takeya Showcase"
+      },
+      "detail": {
+        "en": "Captured the singles gold medal with a victory over Federico Staksrud in the final.",
+        "vi": "Giành huy chương vàng đơn với chiến thắng trước Federico Staksrud ở chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Gabriel Joseph?",
+        "a": "Gabriel Joseph is an American professional pickleball player on the PPA Tour who serves as the Director of Pickleball at the Calabasas Pickleball Club."
+      },
+      {
+        "q": "What is Gabriel Joseph's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 102 in the men's WPR with 550.575 points."
+      },
+      {
+        "q": "What are Gabriel Joseph's DUPR ratings?",
+        "a": "His DUPR singles rating is 6.299 from the Open men's singles rankings on dupr.com read on December 4, 2026. His doubles rating is not on the public top-50 table."
+      },
+      {
+        "q": "What did Gabriel Joseph win at the 2023 Takeya Showcase?",
+        "a": "He captured the men's singles gold medal with a victory over Federico Staksrud in the final."
+      },
+      {
+        "q": "When did Gabriel Joseph start playing pickleball?",
+        "a": "He began playing pickleball in 2019 with friends."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Gabriel Joseph là ai?",
+        "a": "Gabriel Joseph là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour, là Giám đốc Pickleball tại Calabasas Pickleball Club."
+      },
+      {
+        "q": "Gabriel Joseph xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 102 trên bảng WPR nam với 550,575 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Gabriel Joseph là bao nhiêu?",
+        "a": "Điểm DUPR đơn của anh là 6,299 lấy từ bảng đơn nam mở trên dupr.com đọc ngày 4 tháng 12 năm 2026. Điểm đôi của anh không nằm trong top 50 công khai."
+      },
+      {
+        "q": "Gabriel Joseph đã giành được gì tại Takeya Showcase 2023?",
+        "a": "Anh giành huy chương vàng đơn nam với chiến thắng trước Federico Staksrud ở chung kết."
+      },
+      {
+        "q": "Gabriel Joseph bắt đầu chơi pickleball khi nào?",
+        "a": "Anh bắt đầu chơi pickleball vào năm 2019 cùng bạn bè."
+      }
+    ]
+  },
+  "newsSlugToken": "joseph",
+  "newsTitleToken": "Joseph"
+};
+
+export const DARIA_WALCZAK: PlayerProfile = {
+  "slug": "daria-walczak",
+  "name": "Daria Walczak",
+  "hasVi": true,
+  "country": {
+    "en": "Poland",
+    "vi": "Ba Lan"
+  },
+  "countryCode": "pl",
+  "tourLabel": "PPA Tour",
+  "wprRank": 102,
+  "wprPoints": "540.625",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "APP Women's Open 2025",
+        "vi": "APP Women's Open năm 2025"
+      },
+      "value": {
+        "en": "Split-age women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ kết hợp độ tuổi"
+      },
+      "sub": {
+        "en": "With Lee Whitwell, her first career APP Tour gold",
+        "vi": "Cùng Lee Whitwell, huy chương vàng APP Tour đầu tiên trong sự nghiệp"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Phoenix, Arizona",
+    "vi": "Phoenix, Arizona"
+  },
+  "heroImage": "/images/players/daria-walczak-hero.webp",
+  "heroImage768": "/images/players/daria-walczak-hero-768.webp",
+  "heroAlt": {
+    "en": "Daria Walczak poses alone, wearing a white headband and a white tank top against a black background.",
+    "vi": "Daria Walczak tạo dáng một mình, đội băng đô trắng và mặc áo ba lỗ trắng, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Daria Walczak - Profile, Ranking and Titles",
+      "description": "Daria Walczak profile: Polish pro ranked WPR world No. 102 with 540.625 points, former Drake University tennis player and 2025 APP Women's Open split-age doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Daria Walczak - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Daria Walczak: tay vợt Ba Lan xếp hạng 102 thế giới WPR với 540,625 điểm, cựu vận động viên quần vợt Drake University và vô địch đôi nữ kết hợp độ tuổi tại APP Women's Open năm 2025, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Daria Walczak is a professional pickleball player representing Poland on the PPA Tour, competing in women's doubles, mixed doubles and women's singles. As of December 4, 2026, she is ranked No. 102 in the women's World Pickleball Rankings with 540.625 points, and she is based in Phoenix, Arizona.",
+      "Walczak came to the United States from Lodz, Poland, to play college tennis at Drake University in Des Moines, Iowa. She was introduced to pickleball between her junior and senior years of college and began playing in the summer of 2022 after graduating, while also working full-time as an actuary.",
+      "Walczak played her first professional tournament at APP St. Louis in 2023 and reached the mixed doubles final at the 2024 APP Sacramento Open with Patrick Kawka after coming through the qualifiers. In October 2025 she won her first career APP Tour gold medal in split-age women's doubles with Lee Whitwell at the APP Women's Open. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Daria Walczak là vận động viên pickleball chuyên nghiệp đại diện Ba Lan trên PPA Tour, thi đấu ở các nội dung đôi nữ, đôi nam nữ và đơn nữ. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 102 trên bảng xếp hạng WPR nữ với 540,625 điểm và sinh sống tại Phoenix, Arizona.",
+      "Walczak đến Hoa Kỳ từ Lodz, Ba Lan, để chơi quần vợt đại học tại Drake University ở Des Moines, Iowa. Cô biết đến pickleball vào khoảng giữa năm ba và năm cuối đại học và bắt đầu chơi vào mùa hè năm 2022 sau khi tốt nghiệp, đồng thời làm việc toàn thời gian với nghề chuyên viên tính toán bảo hiểm.",
+      "Walczak thi đấu giải chuyên nghiệp đầu tiên tại APP St. Louis vào năm 2023 và vào chung kết đôi nam nữ tại APP Sacramento Open năm 2024 cùng Patrick Kawka sau khi vượt qua vòng loại. Tháng 10 năm 2025, cô giành huy chương vàng APP Tour đầu tiên trong sự nghiệp ở nội dung đôi nữ kết hợp độ tuổi cùng Lee Whitwell tại APP Women's Open. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "APP Sacramento Open mixed doubles silver",
+        "vi": "Huy chương bạc đôi nam nữ APP Sacramento Open"
+      },
+      "detail": {
+        "en": "Reached the final with Patrick Kawka after coming through the qualifiers, losing 11-5, 11-2 to Jorja Johnson and JW Johnson.",
+        "vi": "Vào chung kết cùng Patrick Kawka sau khi vượt qua vòng loại, thua Jorja Johnson và JW Johnson với tỷ số 11-5, 11-2."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "APP Women's Open split-age women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ kết hợp độ tuổi APP Women's Open"
+      },
+      "detail": {
+        "en": "Won her first career APP Tour gold medal with Lee Whitwell, beating Shelby Bates and Cantillon Endara in three games in Columbus in October 2025.",
+        "vi": "Giành huy chương vàng APP Tour đầu tiên trong sự nghiệp cùng Lee Whitwell, thắng Shelby Bates và Cantillon Endara sau ba ván tại Columbus vào tháng 10 năm 2025."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Daria Walczak?",
+        "a": "Daria Walczak is a Polish professional pickleball player on the PPA Tour based in Phoenix, Arizona, and a former college tennis player at Drake University."
+      },
+      {
+        "q": "What is Daria Walczak's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 102 in the women's WPR with 540.625 points."
+      },
+      {
+        "q": "What are Daria Walczak's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "When did Daria Walczak start playing professional pickleball?",
+        "a": "She began playing pickleball in the summer of 2022 after graduating from Drake University and played her first professional tournament at APP St. Louis in 2023."
+      },
+      {
+        "q": "What title has Daria Walczak won?",
+        "a": "She won her first career APP Tour gold medal in split-age women's doubles with Lee Whitwell at the 2025 APP Women's Open."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Daria Walczak là ai?",
+        "a": "Daria Walczak là vận động viên pickleball chuyên nghiệp người Ba Lan trên PPA Tour, sinh sống tại Phoenix, Arizona, từng là vận động viên quần vợt đại học tại Drake University."
+      },
+      {
+        "q": "Daria Walczak xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 102 trên bảng WPR nữ với 540,625 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Daria Walczak là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Daria Walczak bắt đầu thi đấu pickleball chuyên nghiệp khi nào?",
+        "a": "Cô bắt đầu chơi pickleball vào mùa hè năm 2022 sau khi tốt nghiệp Drake University và thi đấu giải chuyên nghiệp đầu tiên tại APP St. Louis vào năm 2023."
+      },
+      {
+        "q": "Daria Walczak đã giành danh hiệu nào?",
+        "a": "Cô giành huy chương vàng APP Tour đầu tiên trong sự nghiệp ở nội dung đôi nữ kết hợp độ tuổi cùng Lee Whitwell tại APP Women's Open năm 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "walczak",
+  "newsTitleToken": "Walczak"
+};
+
+export const CADEN_NEMOFF: PlayerProfile = {
+  "slug": "caden-nemoff",
+  "name": "Caden Nemoff",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 103,
+  "wprPoints": "525.85",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Daytona Beach Open 2026",
+        "vi": "PPA Daytona Beach Open năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles round of 16",
+        "vi": "Vòng 16 đôi nam"
+      },
+      "sub": {
+        "en": "Beat No. 7 seeds with Jace Morris",
+        "vi": "Thắng cặp hạt giống số 7 cùng Jace Morris"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "residence": {
+    "en": "Tempe, Arizona",
+    "vi": "Tempe, Arizona"
+  },
+  "heroImage": "/images/players/caden-nemoff-hero.webp",
+  "heroImage768": "/images/players/caden-nemoff-hero-768.webp",
+  "heroAlt": {
+    "en": "Caden Nemoff poses alone, wearing a grey and black shirt against a black background.",
+    "vi": "Caden Nemoff tạo dáng một mình, mặc áo xám đen, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Caden Nemoff - Profile, Ranking and Titles",
+      "description": "Caden Nemoff profile: American pro ranked WPR world No. 103 with 525.85 points, San Francisco native turned full-time pro in 2023, two-time national champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Caden Nemoff - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Caden Nemoff: tay vợt Hoa Kỳ xếp hạng 103 thế giới WPR với 525,85 điểm, người gốc San Francisco chuyển sang thi đấu chuyên nghiệp toàn thời gian năm 2023, hai lần vô địch quốc gia, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Caden Nemoff is a professional pickleball player representing the United States on the PPA Tour, where he competes in men's singles, men's doubles and mixed doubles. As of December 4, 2026, he is ranked No. 103 in the men's World Pickleball Rankings with 525.85 points, and he is based in Tempe, Arizona.",
+      "Nemoff first picked up a paddle in the Bay Area in 2017, though his early dreams were on the baseball diamond. After COVID canceled his baseball season, he dove deeper into pickleball and discovered a passion for teaching the game as well as playing it. A native of San Francisco, he moved to Arizona in 2022 to manage a major facility and train alongside top-tier talent, and by 2023 he had made the leap to full-time professional play. He is a two-time national champion at the Nationals annual pickleball event.",
+      "Nemoff has also taken his game to Asia, spending a summer in Vietnam to compete in PPA Asia events while coaching at the Elite Sports Academy, after previously coaching the UPA Trailblazers. In November 2026, he and Jace Morris, the 25th seeds, beat seventh seeds Braden Jacobson and Collin Johns at the PPA Daytona Beach Open to reach the men's doubles round of 16. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Caden Nemoff là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour, nơi anh thi đấu đơn nam, đôi nam và đôi nam nữ. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 103 trên bảng xếp hạng WPR nam với 525,85 điểm và sinh sống tại Tempe, Arizona.",
+      "Nemoff lần đầu cầm vợt pickleball ở vùng Bay Area vào năm 2017, dù ước mơ ban đầu của anh là trên sân bóng chày. Sau khi COVID khiến mùa bóng chày của anh bị hủy, anh gắn bó sâu hơn với pickleball và khám phá niềm đam mê dạy môn này bên cạnh thi đấu. Là người gốc San Francisco, anh chuyển đến Arizona vào năm 2022 để quản lý một cơ sở lớn và tập luyện cùng các tay vợt hàng đầu, và đến năm 2023 anh đã chuyển sang thi đấu chuyên nghiệp toàn thời gian. Anh là nhà vô địch quốc gia hai lần tại sự kiện Nationals thường niên.",
+      "Nemoff cũng đã đưa lối chơi của mình sang châu Á, dành một mùa hè ở Việt Nam để thi đấu các giải PPA Asia trong khi huấn luyện tại Elite Sports Academy, sau khi trước đó từng huấn luyện nhóm UPA Trailblazers. Tháng 11 năm 2026, anh cùng Jace Morris, cặp hạt giống số 25, đã thắng cặp hạt giống số 7 Braden Jacobson và Collin Johns tại PPA Daytona Beach Open để vào vòng 16 đôi nam. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "First picked up a paddle in the Bay Area in 2017 and made the leap to full-time professional play in 2023.",
+        "vi": "Lần đầu cầm vợt ở vùng Bay Area vào năm 2017 và chuyển sang thi đấu chuyên nghiệp toàn thời gian vào năm 2023."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Daytona Beach Open men's doubles upset win",
+        "vi": "Chiến thắng bất ngờ ở đôi nam PPA Daytona Beach Open"
+      },
+      "detail": {
+        "en": "With Jace Morris, beat seventh seeds Braden Jacobson and Collin Johns 13-15, 11-4, 11-6 to reach the round of 16.",
+        "vi": "Cùng Jace Morris, thắng cặp hạt giống số 7 Braden Jacobson và Collin Johns với tỉ số 13-15, 11-4, 11-6 để vào vòng 16."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Caden Nemoff?",
+        "a": "Caden Nemoff is an American professional pickleball player on the PPA Tour based in Tempe, Arizona, who first picked up a paddle in the Bay Area in 2017."
+      },
+      {
+        "q": "What is Caden Nemoff's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 103 in the men's WPR with 525.85 points."
+      },
+      {
+        "q": "What are Caden Nemoff's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "When did Caden Nemoff turn professional?",
+        "a": "He first picked up a paddle in 2017 and made the leap to full-time professional play in 2023."
+      },
+      {
+        "q": "What did Caden Nemoff achieve at the 2026 Daytona Beach Open?",
+        "a": "He and Jace Morris beat seventh seeds Braden Jacobson and Collin Johns to reach the men's doubles round of 16."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Caden Nemoff là ai?",
+        "a": "Caden Nemoff là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour, sinh sống tại Tempe, Arizona, lần đầu cầm vợt ở vùng Bay Area vào năm 2017."
+      },
+      {
+        "q": "Caden Nemoff xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 103 trên bảng WPR nam với 525,85 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Caden Nemoff là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Caden Nemoff chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh lần đầu cầm vợt vào năm 2017 và chuyển sang thi đấu chuyên nghiệp toàn thời gian vào năm 2023."
+      },
+      {
+        "q": "Caden Nemoff đã đạt được gì tại Daytona Beach Open 2026?",
+        "a": "Anh cùng Jace Morris đã thắng cặp hạt giống số 7 Braden Jacobson và Collin Johns để vào vòng 16 đôi nam."
+      }
+    ]
+  },
+  "newsSlugToken": "nemoff",
+  "newsTitleToken": "Nemoff"
+};
+
+export const KEILLY_ULERY: PlayerProfile = {
+  "slug": "keilly-ulery",
+  "name": "Keilly Ulery",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 103,
+  "wprPoints": "521.15",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.663",
+    "note": {
+      "en": "DUPR singles rating from the Open women's singles rankings on dupr.com, read Dec 4, 2026. Her doubles rating is not on the public top-50 table.",
+      "vi": "Điểm DUPR đơn lấy từ bảng đơn nữ mở trên dupr.com, đọc ngày 4 tháng 12 năm 2026. Điểm đôi của cô không nằm trong top 50 công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tucson Challenger 2026",
+        "vi": "PPA Tucson Challenger năm 2026"
+      },
+      "value": {
+        "en": "Women's singles gold",
+        "vi": "Huy chương vàng đơn nữ"
+      },
+      "sub": {
+        "en": "Beat Janet Liu 11-0, 11-5 in the final",
+        "vi": "Thắng Janet Liu 11-0, 11-5 ở chung kết"
+      }
+    }
+  ],
+  "heroImage": "/images/players/keilly-ulery-hero.webp",
+  "heroImage768": "/images/players/keilly-ulery-hero-768.webp",
+  "heroAlt": {
+    "en": "Keilly Ulery poses alone, smiling, wearing an orange tank top and a black Adidas visor against a black background.",
+    "vi": "Keilly Ulery tạo dáng một mình, mỉm cười, mặc áo ba lỗ cam và đội mũ lưỡi trai đen Adidas, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Keilly Ulery - Profile, Ranking and Titles",
+      "description": "Keilly Ulery profile: American pro ranked WPR world No. 103 with 521.15 points, former Vanderbilt tennis player and 2026 Tucson and Atlanta PPA Challenger women's singles champion, DUPR singles 5.663, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Keilly Ulery - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Keilly Ulery: tay vợt Hoa Kỳ xếp hạng 103 thế giới WPR với 521,15 điểm, cựu vận động viên quần vợt Vanderbilt và vô địch đơn nữ PPA Challenger Tucson và Atlanta năm 2026, DUPR đơn 5,663, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Keilly Ulery is a professional pickleball player representing the United States on the PPA Tour, competing in women's singles, women's doubles and mixed doubles. As of December 4, 2026, she is ranked No. 103 in the women's World Pickleball Rankings with 521.15 points.",
+      "A Florida native, Ulery signed to play women's tennis at Vanderbilt beginning in the fall of 2007 after reaching the national top 20 as a junior competitor. She later moved into professional pickleball and built her results through the PPA Challenger Series.",
+      "In January 2026, Ulery won her first career PPA Challenger title in women's singles at Tucson, beating Janet Liu 11-0, 11-5 in the final after medaling at four previous Challenger events. She added a second PPA Challenger gold in Atlanta later in 2026. Her DUPR singles rating is 5.663 from the Open women's singles rankings on dupr.com read on December 4, 2026, while her doubles rating is not on the public top-50 table."
+    ],
+    "vi": [
+      "Keilly Ulery là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour, thi đấu ở các nội dung đơn nữ, đôi nữ và đôi nam nữ. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 103 trên bảng xếp hạng WPR nữ với 521,15 điểm.",
+      "Là người gốc Florida, Ulery ký cam kết thi đấu quần vợt nữ cho Vanderbilt từ mùa thu năm 2007 sau khi vào top 20 quốc gia ở cấp độ trẻ. Sau này cô chuyển sang pickleball chuyên nghiệp và tích lũy thành tích qua PPA Challenger Series.",
+      "Vào tháng 1 năm 2026, Ulery giành danh hiệu PPA Challenger đầu tiên trong sự nghiệp ở nội dung đơn nữ tại Tucson, thắng Janet Liu 11-0, 11-5 ở chung kết sau bốn lần có huy chương tại các giải Challenger trước đó. Cô giành thêm huy chương vàng PPA Challenger thứ hai tại Atlanta vào cuối năm 2026. Điểm DUPR đơn của cô là 5,663 lấy từ bảng đơn nữ mở trên dupr.com đọc ngày 4 tháng 12 năm 2026, trong khi điểm đôi của cô không nằm trong top 50 công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tucson Challenger women's singles gold",
+        "vi": "Huy chương vàng đơn nữ PPA Tucson Challenger"
+      },
+      "detail": {
+        "en": "Won her first career PPA Challenger title with an 11-0, 11-5 victory over Janet Liu in the final in Tucson, Arizona, in January 2026.",
+        "vi": "Giành danh hiệu PPA Challenger đầu tiên trong sự nghiệp với chiến thắng 11-0, 11-5 trước Janet Liu ở chung kết tại Tucson, Arizona, vào tháng 1 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Atlanta Challenger women's singles gold",
+        "vi": "Huy chương vàng đơn nữ PPA Atlanta Challenger"
+      },
+      "detail": {
+        "en": "Won her second PPA Challenger gold in Atlanta in 2026.",
+        "vi": "Giành huy chương vàng PPA Challenger thứ hai tại Atlanta vào năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Keilly Ulery?",
+        "a": "Keilly Ulery is an American professional pickleball player on the PPA Tour and a former Vanderbilt women's tennis player."
+      },
+      {
+        "q": "What is Keilly Ulery's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 103 in the women's WPR with 521.15 points."
+      },
+      {
+        "q": "What are Keilly Ulery's DUPR ratings?",
+        "a": "Her DUPR singles rating is 5.663 from the Open women's singles rankings on dupr.com read on December 4, 2026. Her doubles rating is not on the public top-50 table."
+      },
+      {
+        "q": "What titles has Keilly Ulery won?",
+        "a": "She won the women's singles gold medal at the PPA Tucson Challenger in January 2026 and a second PPA Challenger gold in Atlanta in 2026."
+      },
+      {
+        "q": "Where did Keilly Ulery play college tennis?",
+        "a": "She signed to play women's tennis at Vanderbilt beginning in the fall of 2007."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Keilly Ulery là ai?",
+        "a": "Keilly Ulery là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour và từng là vận động viên quần vợt nữ tại Vanderbilt."
+      },
+      {
+        "q": "Keilly Ulery xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 103 trên bảng WPR nữ với 521,15 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Keilly Ulery là bao nhiêu?",
+        "a": "Điểm DUPR đơn của cô là 5,663 lấy từ bảng đơn nữ mở trên dupr.com đọc ngày 4 tháng 12 năm 2026. Điểm đôi của cô không nằm trong top 50 công khai."
+      },
+      {
+        "q": "Keilly Ulery đã giành danh hiệu nào?",
+        "a": "Cô giành huy chương vàng đơn nữ tại PPA Tucson Challenger vào tháng 1 năm 2026 và huy chương vàng PPA Challenger thứ hai tại Atlanta vào năm 2026."
+      },
+      {
+        "q": "Keilly Ulery chơi quần vợt đại học ở đâu?",
+        "a": "Cô ký cam kết thi đấu quần vợt nữ cho Vanderbilt từ mùa thu năm 2007."
+      }
+    ]
+  },
+  "newsSlugToken": "ulery",
+  "newsTitleToken": "Ulery"
+};
+
+export const ERIC_RODDY: PlayerProfile = {
+  "slug": "eric-roddy",
+  "name": "Eric Roddy",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 104,
+  "wprPoints": "515.275",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Charlotte 2026",
+        "vi": "PPA Challenger Charlotte năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles silver",
+        "vi": "Huy chương bạc đôi nam"
+      },
+      "sub": {
+        "en": "With Collin Shick",
+        "vi": "Cùng Collin Shick"
+      }
+    }
+  ],
+  "turnedPro": 2022,
+  "residence": {
+    "en": "Charlotte, North Carolina",
+    "vi": "Charlotte, North Carolina"
+  },
+  "heroImage": "/images/players/eric-roddy-hero.webp",
+  "heroImage768": "/images/players/eric-roddy-hero-768.webp",
+  "heroAlt": {
+    "en": "Eric Roddy poses alone, smiling, wearing a black shirt against a light background.",
+    "vi": "Eric Roddy tạo dáng một mình, mỉm cười, mặc áo đen, trên nền sáng."
+  },
+  "meta": {
+    "en": {
+      "title": "Eric Roddy - Profile, Ranking and Titles",
+      "description": "Eric Roddy profile: American pro ranked WPR world No. 104 with 515.275 points, former Sewanee college tennis All-American, PPA Challenger Charlotte men's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Eric Roddy - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Eric Roddy: tay vợt Hoa Kỳ xếp hạng 104 thế giới WPR với 515.275,275 điểm, cựu vận động viên tennis đại học Sewanee từng đạt danh hiệu All-American, huy chương bạc đôi nam PPA Challenger Charlotte, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Eric Roddy is a professional pickleball player representing the United States on the PPA Tour, where he competes in men's singles, men's doubles and mixed doubles. As of December 4, 2026, he is ranked No. 104 in the men's World Pickleball Rankings with 515.275 points, and he is based in Charlotte, North Carolina.",
+      "Roddy played college tennis at Sewanee: The University of the South, where he finished his career as a Division III All-American in doubles, ranked as high as No. 2 nationally in doubles and inside the top 40 in singles. He later coached as the men's head tennis coach at Swarthmore College and as an assistant coach for the University of Georgia women's tennis team while completing his MBA, and he discovered pickleball in Athens before moving to Charlotte in 2022. He balances his playing career with a full-time role at Bank of America.",
+      "At the 2023 North Carolina Open, Roddy and Jim Dobran upset No. 5 seeds Jack Sock and Tyson McGuffin 11-5, 11-2 in the men's doubles first round. In September 2026 he reached the men's doubles final at the PPA Challenger event in Charlotte with Collin Shick, finishing with the silver medal behind James Delgado and Anderson Scarpa. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Eric Roddy là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour, nơi anh thi đấu đơn nam, đôi nam và đôi nam nữ. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 104 trên bảng xếp hạng WPR nam với 515.275,275 điểm và sinh sống tại Charlotte, North Carolina.",
+      "Roddy chơi tennis đại học tại Sewanee: The University of the South, nơi anh kết thúc sự nghiệp với danh hiệu All-American hạng III ở nội dung đôi, từng xếp hạng 2 toàn quốc ở nội dung đôi và trong top 40 ở nội dung đơn. Sau đó anh làm huấn luyện viên trưởng tennis nam tại Swarthmore College và trợ lý huấn luyện viên đội tennis nữ University of Georgia trong thời gian học MBA, đồng thời biết đến pickleball tại Athens trước khi chuyển đến Charlotte vào năm 2022. Anh cân bằng sự nghiệp thi đấu với công việc toàn thời gian tại Bank of America.",
+      "Tại North Carolina Open năm 2023, Roddy cùng Jim Dobran gây bất ngờ khi thắng cặp hạt giống số 5 Jack Sock và Tyson McGuffin với tỷ số 11-5, 11-2 ở vòng đầu đôi nam. Tháng 9 năm 2026, anh vào chung kết đôi nam tại giải PPA Challenger ở Charlotte cùng Collin Shick và giành huy chương bạc, xếp sau James Delgado và Anderson Scarpa. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2022,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Moved to Charlotte in 2022 after completing his MBA at the University of Georgia and pursued professional pickleball.",
+        "vi": "Chuyển đến Charlotte vào năm 2022 sau khi hoàn thành MBA tại University of Georgia và theo đuổi pickleball chuyên nghiệp."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "PPA North Carolina Open men's doubles upset win",
+        "vi": "Chiến thắng bất ngờ đôi nam PPA North Carolina Open"
+      },
+      "detail": {
+        "en": "With Jim Dobran, beat No. 5 seeds Jack Sock and Tyson McGuffin 11-5, 11-2 in the first round.",
+        "vi": "Cùng Jim Dobran, thắng cặp hạt giống số 5 Jack Sock và Tyson McGuffin với tỷ số 11-5, 11-2 ở vòng đầu."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Charlotte men's doubles silver",
+        "vi": "Huy chương bạc đôi nam PPA Challenger Charlotte"
+      },
+      "detail": {
+        "en": "Finished second with Collin Shick, behind champions James Delgado and Anderson Scarpa.",
+        "vi": "Về nhì cùng Collin Shick, xếp sau nhà vô địch James Delgado và Anderson Scarpa."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Eric Roddy?",
+        "a": "Eric Roddy is an American professional pickleball player on the PPA Tour based in Charlotte, North Carolina, and a former Sewanee college tennis All-American who balances his career with a full-time role at Bank of America."
+      },
+      {
+        "q": "What is Eric Roddy's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 104 in the men's WPR with 515.275 points."
+      },
+      {
+        "q": "When did Eric Roddy turn professional?",
+        "a": "He turned professional in 2022, after moving to Charlotte following his MBA at the University of Georgia."
+      },
+      {
+        "q": "What are Eric Roddy's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Eric Roddy achieve at the PPA Challenger in Charlotte?",
+        "a": "He won the men's doubles silver medal with Collin Shick in September 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Eric Roddy là ai?",
+        "a": "Eric Roddy là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour, sinh sống tại Charlotte, North Carolina, từng là vận động viên tennis đại học Sewanee đạt danh hiệu All-American và cân bằng sự nghiệp với công việc toàn thời gian tại Bank of America."
+      },
+      {
+        "q": "Eric Roddy xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 104 trên bảng WPR nam với 515.275,275 điểm."
+      },
+      {
+        "q": "Eric Roddy chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp vào năm 2022, sau khi hoàn thành MBA tại University of Georgia và chuyển đến Charlotte."
+      },
+      {
+        "q": "Điểm DUPR của Eric Roddy là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Eric Roddy đã đạt được gì tại PPA Challenger ở Charlotte?",
+        "a": "Anh giành huy chương bạc đôi nam cùng Collin Shick vào tháng 9 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "roddy",
+  "newsTitleToken": "Roddy"
+};
+
+export const BROOKE_CARUSO: PlayerProfile = {
+  "slug": "brooke-caruso",
+  "name": "Brooke Caruso",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 104,
+  "wprPoints": "520.325",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Columbia Challenger 2025",
+        "vi": "PPA Columbia Challenger năm 2025"
+      },
+      "value": {
+        "en": "Women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ"
+      },
+      "sub": {
+        "en": "With Ashley Griffith",
+        "vi": "Cùng Ashley Griffith"
+      }
+    }
+  ],
+  "residence": {
+    "en": "St. Petersburg, Florida",
+    "vi": "St. Petersburg, Florida"
+  },
+  "heroImage": "/images/players/brooke-caruso-hero.webp",
+  "heroImage768": "/images/players/brooke-caruso-hero-768.webp",
+  "heroAlt": {
+    "en": "Brooke Caruso poses alone, smiling, wearing a navy shirt against a black background.",
+    "vi": "Brooke Caruso tạo dáng một mình, mỉm cười, mặc áo xanh navy, trên nền đen."
+  },
+  "meta": {
+    "en": {
+      "title": "Brooke Caruso - Profile, Ranking and Titles",
+      "description": "Brooke Caruso profile: United States pro ranked WPR world No. 104 with 520.325 points, former Division 1 lacrosse player and PPA Columbia Challenger women's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Brooke Caruso - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Brooke Caruso: tay vợt Hoa Kỳ xếp hạng 104 thế giới WPR với 520,325 điểm, cựu vận động viên lacrosse Division 1 và huy chương bạc đôi nữ PPA Columbia Challenger, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Brooke Caruso is a professional pickleball player representing the United States on the PPA Tour, competing in women's singles, women's doubles and mixed doubles. As of December 4, 2026, she is ranked No. 104 in the women's World Pickleball Rankings with 520.325 points, and she is based in St. Petersburg, Florida.",
+      "A natural left-hander, Caruso came to pickleball from a background as a former Division 1 lacrosse player. She competed for the Miami Blaze during Season 1 of the All Florida Pro League, helping the team finish third overall, and she is listed among the league players who went on to earn PPA Tour contracts.",
+      "In March 2025 she won the women's doubles silver medal at the first PPA Challenger Series event in Columbia with Ashley Griffith, losing the final 12-10, 11-1 to Pierina Imparato and Helena Jansen. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Brooke Caruso là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour, thi đấu ở các nội dung đơn nữ, đôi nữ và đôi nam nữ. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 104 trên bảng xếp hạng WPR nữ với 520,325 điểm và sinh sống tại St. Petersburg, Florida.",
+      "Thuận tay trái, Caruso đến với pickleball từ nền tảng cựu vận động viên lacrosse Division 1. Cô thi đấu cho Miami Blaze ở mùa 1 của All Florida Pro League, giúp đội xếp hạng ba chung cuộc, và nằm trong nhóm vận động viên của giải giành được hợp đồng PPA Tour.",
+      "Tháng 3 năm 2025, cô giành huy chương bạc đôi nữ tại giải PPA Challenger Series đầu tiên ở Columbia cùng Ashley Griffith, thua trận chung kết 12-10, 11-1 trước Pierina Imparato và Helena Jansen. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Columbia Challenger women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ PPA Columbia Challenger"
+      },
+      "detail": {
+        "en": "Finished runner-up in women's doubles with Ashley Griffith at the first PPA Challenger Series event in Columbia, South Carolina, in March 2025, losing the final to Pierina Imparato and Helena Jansen.",
+        "vi": "Về nhì ở nội dung đôi nữ cùng Ashley Griffith tại giải PPA Challenger Series đầu tiên ở Columbia, South Carolina, vào tháng 3 năm 2025, thua trận chung kết trước Pierina Imparato và Helena Jansen."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Brooke Caruso?",
+        "a": "Brooke Caruso is a United States professional pickleball player on the PPA Tour and a former Division 1 lacrosse player based in St. Petersburg, Florida."
+      },
+      {
+        "q": "What is Brooke Caruso's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 104 in the women's WPR with 520.325 points."
+      },
+      {
+        "q": "What are Brooke Caruso's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What is Brooke Caruso's background before pickleball?",
+        "a": "She is a former Division 1 lacrosse player and competed for the Miami Blaze in Season 1 of the All Florida Pro League."
+      },
+      {
+        "q": "What medal has Brooke Caruso won?",
+        "a": "She won the women's doubles silver medal with Ashley Griffith at the PPA Columbia Challenger in March 2025."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Brooke Caruso là ai?",
+        "a": "Brooke Caruso là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour và là cựu vận động viên lacrosse Division 1 sinh sống tại St. Petersburg, Florida."
+      },
+      {
+        "q": "Brooke Caruso xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 104 trên bảng WPR nữ với 520,325 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Brooke Caruso là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Brooke Caruso có nền tảng gì trước pickleball?",
+        "a": "Cô là cựu vận động viên lacrosse Division 1 và từng thi đấu cho Miami Blaze ở mùa 1 của All Florida Pro League."
+      },
+      {
+        "q": "Brooke Caruso đã giành huy chương nào?",
+        "a": "Cô giành huy chương bạc đôi nữ cùng Ashley Griffith tại PPA Columbia Challenger vào tháng 3 năm 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "caruso",
+  "newsTitleToken": "Caruso"
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -33802,6 +35165,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "seina-shima", name: "Seina Shima", countryCode: "jp", status: "live", hasVi: true },
   { slug: "andrew-caldarella", name: "Andrew Caldarella", countryCode: "us", status: "live", hasVi: true },
   { slug: "luana-stanciu", name: "Luana Stanciu", countryCode: "ro", status: "live", hasVi: true },
+  { slug: "rio-newcombe", name: "Rio Newcombe", countryCode: "us", status: "live", hasVi: true },
+  { slug: "pei-yu-lai", name: "Pei-Yu Lai", countryCode: "tw", status: "live", hasVi: true },
+  { slug: "mota-alhouni", name: "Mota Alhouni", countryCode: "ly", status: "live", hasVi: true },
+  { slug: "pierina-imparato", name: "Pierina Imparato", countryCode: "ve", status: "live", hasVi: true },
+  { slug: "gabriel-joseph", name: "Gabriel Joseph", countryCode: "us", status: "live", hasVi: true },
+  { slug: "daria-walczak", name: "Daria Walczak", countryCode: "pl", status: "live", hasVi: true },
+  { slug: "caden-nemoff", name: "Caden Nemoff", countryCode: "us", status: "live", hasVi: true },
+  { slug: "keilly-ulery", name: "Keilly Ulery", countryCode: "us", status: "live", hasVi: true },
+  { slug: "eric-roddy", name: "Eric Roddy", countryCode: "us", status: "live", hasVi: true },
+  { slug: "brooke-caruso", name: "Brooke Caruso", countryCode: "us", status: "live", hasVi: true },
   { slug: "zoeya-khan", name: "Zoeya Khan", countryCode: "us", status: "live", hasVi: true },
 ];
 
@@ -34013,6 +35386,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [SEINA_SHIMA.slug]: SEINA_SHIMA,
   [ANDREW_CALDARELLA.slug]: ANDREW_CALDARELLA,
   [LUANA_STANCIU.slug]: LUANA_STANCIU,
+  [RIO_NEWCOMBE.slug]: RIO_NEWCOMBE,
+  [PEI_YU_LAI.slug]: PEI_YU_LAI,
+  [MOTA_ALHOUNI.slug]: MOTA_ALHOUNI,
+  [PIERINA_IMPARATO.slug]: PIERINA_IMPARATO,
+  [GABRIEL_JOSEPH.slug]: GABRIEL_JOSEPH,
+  [DARIA_WALCZAK.slug]: DARIA_WALCZAK,
+  [CADEN_NEMOFF.slug]: CADEN_NEMOFF,
+  [KEILLY_ULERY.slug]: KEILLY_ULERY,
+  [ERIC_RODDY.slug]: ERIC_RODDY,
+  [BROOKE_CARUSO.slug]: BROOKE_CARUSO,
   [ZOEYA_KHAN.slug]: ZOEYA_KHAN,
 };
 
@@ -34270,5 +35653,6 @@ export const PLAYERS_HUB_COPY = {
     gb: { en: "United Kingdom", vi: "Vương quốc Anh" },
     pl: { en: "Poland", vi: "Ba Lan" },
     id: { en: "Indonesia", vi: "Indonesia" },
+    ve: { en: "Venezuela", vi: "Venezuela" },
   },
 } as const;
