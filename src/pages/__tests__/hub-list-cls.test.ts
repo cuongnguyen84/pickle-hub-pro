@@ -74,6 +74,19 @@ describe("hub list routes reserve their loaded geometry", () => {
     }
   });
 
+  it("/players keeps the country filter to one scrollable chip row", () => {
+    const hub = source("src/pages/ProPlayersHub.tsx");
+    // The regression (2026-12-04): ~40 country chips wrapped into ~15 rows on
+    // mobile and pushed every player card below the fold. The filter is now a
+    // single non-wrapping, horizontally scrollable row with the All chip
+    // pinned outside the scroll area, plus a one-row skeleton before mount.
+    expect(hub).toContain("overflow-x-auto");
+    expect(hub).toContain("scrollbar-hide");
+    expect(hub).toContain("flex-nowrap");
+    expect(hub).not.toContain("mt-4 flex flex-wrap gap-2");
+    expect(hub).toContain("chipsReady");
+  });
+
   it("reserves about a viewport, not the whole page size", () => {
     // Reserving all 60 rows would overshoot every short result set and shift
     // the other way, which is not an improvement.
