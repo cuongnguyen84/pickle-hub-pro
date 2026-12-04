@@ -51,5 +51,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v216:${human ? "human:" : ""}${pathname}`;
+  return `pr:v217:${human ? "human:" : ""}${pathname}`;
 }
