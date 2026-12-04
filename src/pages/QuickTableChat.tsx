@@ -26,8 +26,8 @@ import { localePath } from "@/lib/locale-path";
 import { cn } from "@/lib/utils";
 import { seriesLine, seriesName, seriesPlan, slot as seriesSlot, type SeriesStyle } from "@/lib/quick-table-series";
 import {
-  affirmsDraftName, applyPatch, applySpokenEdit, buildRoster, chatFacts, clarifyDoublesCount, cleanTournamentName, customSeries, defaultName, draftSeriesPlan, dropInventedRoster, duplicateIndexes, entryCount, entryLabel, factualAck, findGroupOption, googleSheetRef, groupChoices, groupSuggestion, headcountAsk, headcountChoices, headcountResolvedNote,
-  fallbackReply, groupCourtsLine, mergeTm, nameAnswer, nameConfirmAsk, nextTmSlot, tmAnswer, tmDefaultName, tmKnockoutOk, tmPlayoffCount, typedTournamentName, wantsTeamMatch, divisionsAsked, divisionBase, divisionDraft, divisionLists, divisionNote, nextDivisionDraft, pendingDoublesHeadcount, rankSeriesOffer, unmetWantsDivisions, teamLists, pairTeamLists, type TeamList, groupSizes, groupLists, groupDraft, groupNote, keepOrAssign, localSlotPatch, lockAdvance, looksLikeNameList, MAX_CHAT_ENTRIES, mergeRoster, messageNeedsModel, needsPairing, nextSlot, pairEntries, parseSheet, playoffSummary, previewAssignments, replyFromDraft, seriesCap, trustPatch, chainSummaryText,
+  affirmsDraftName, applyPatch, applySpokenEdit, assignmentsFor, buildRoster, chatCreateLog, chatFacts, clarifyDoublesCount, cleanTournamentName, configRecap, customSeries, defaultName, draftSeriesPlan, dropInventedRoster, duplicateIndexes, entryCount, entryLabel, factualAck, findGroupOption, googleSheetRef, groupChoices, groupSuggestion, headcountAsk, headcountChoices, headcountResolvedNote,
+  fallbackReply, groupCourtsLine, mergeTm, nameAnswer, nameConfirmAsk, nextTmSlot, tmAnswer, tmDefaultName, tmKnockoutOk, tmPlayoffCount, typedTournamentName, wantsRedo, wantsTeamMatch, divisionsAsked, divisionBase, divisionDraft, divisionLists, divisionNote, nextDivisionDraft, pendingDoublesHeadcount, rankSeriesOffer, unmetWantsDivisions, teamLists, pairTeamLists, type TeamList, groupSizes, groupLists, groupDraft, groupNote, localSlotPatch, lockAdvance, looksLikeNameList, MAX_CHAT_ENTRIES, mergeRoster, messageNeedsModel, needsPairing, nextSlot, pairEntries, parseSheet, playoffSummary, previewAssignments, replyFromDraft, seriesCap, trustPatch, chainSummaryText,
   type Draft, type Entry, type GroupOption, type PairingMode, type Slot, type TmDraft, type TmFormat,
 } from "@/lib/quick-table-chat";
 import { createTeamMatchTournament } from "@/hooks/useTeamMatch";
@@ -522,7 +522,7 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
       groupsRef.current = g;
       return;
     }
-    setAssignments((prev) => keepOrAssign(prev, count, groupsRef.current, g) ?? previewAssignments(draft));
+    setAssignments((prev) => assignmentsFor(draft, prev, groupsRef.current));
     groupsRef.current = g;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [rosterKey]);
@@ -632,8 +632,10 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
     // Lệnh gõ tay, xử lý tại chỗ không gọi AI.
     if (!out && !isRetry) {
       const cmd = msg.text.toLocaleLowerCase("vi").replace(/[.!]+$/, "").trim();
-      if (/^(làm lại|lam lai|xoá hết|xóa hết|xoa het|reset|start over|restart)$/.test(cmd)) { setInput(""); void resetAll(); return; }
+      if (/^(xoá hết|xóa hết|xoa het|reset|restart)$/.test(cmd)) { setInput(""); void resetAll(); return; }
       if (/^(quay lại|quay lai|undo|back)$/.test(cmd)) { setInput(""); undo(); return; }
+      // "ok làm lại đi" không xoá nháp: nhắc lại cấu hình và hỏi muốn sửa gì.
+      if (!tm && wantsRedo(msg.text)) { setInput(""); pushUser(msg.text); pushBot(configRecap(draft, lang)); return; }
       const lists = tm ? null : teamLists(msg.text);
       const tmSeed: TmDraft = lists ? { team_count: lists.length, roster: Math.max(...lists.map((l) => l.names.length)) } : {};
       setTeamPaste(null);
@@ -658,7 +660,7 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
         setInput("");
         pushUser(msg.text);
         const next = groupDraft(draft, byGroup);
-        advance(next, `${groupNote(byGroup, lang)}. ${rosterAck(c, c.unit(next), 0, next.entries!.length, next.entries!.length, next.entries)}`);
+        advance(next, groupNote(byGroup, lang));
         return;
       }
       // Câu đòi nhiều hạng đi qua AI để giữ các thông tin khác; câu trả lời kèm luật mỗi hạng một giải.
@@ -692,6 +694,11 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
         let sheetEntries: Entry[] = [];
         try { sheetEntries = parseSheet(await rowsFromCsv(csv), { doubles: draft.is_doubles === true }); } catch { /* bảng lạ thì để AI đọc chữ */ }
         if (sheetEntries.length >= 2) {
+          const grouped = groupLists(csv);
+          if (grouped) {
+            advance(groupDraft(draft, grouped), groupNote(grouped, lang));
+            return;
+          }
           const entries = mergeRoster(draft.entries, sheetEntries);
           const doubles = draft.is_doubles === undefined && entries.every((e) => e.p2);
           const next = applyPatch(draft, { entries, ...(doubles ? { is_doubles: true } : {}) });
@@ -742,6 +749,15 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
       }
     }
     if (msg.entries?.length) {
+      const grouped = tm ? null : groupLists(msg.text);
+      if (grouped) {
+        if (!msg.echoed) {
+          snap();
+          setMessages((m) => [...m, { id: uid(), role: "user", text: msg.text, label: msg.label }]);
+        }
+        advance(groupDraft(draft, grouped), groupNote(grouped, lang));
+        return;
+      }
       if (!msg.echoed) {
         snap();
         setMessages((m) => [...m, { id: uid(), role: "user", text: msg.text, label: msg.label }]);
@@ -816,6 +832,12 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
           : ` Name from the photo: “${next.name}” — I'll ask you to confirm it before creating.`;
       }
       advance(next, ack);
+      return;
+    }
+    const groupedLate = tm ? null : groupLists(msg.text);
+    if (groupedLate) {
+      setBusy(false);
+      advance(groupDraft(draft, groupedLate), groupNote(groupedLate, lang));
       return;
     }
     const history = [...prior, { role: "user" as const, text: msg.text }]
@@ -1159,6 +1181,10 @@ function ChatScreen({ userId, lang }: { userId: string; lang: Lang }) {
     }
     setCreating(false);
     setCreated({ table, rosterOk });
+    // Cột action đã có sẵn — không migration. Lỗi ghi log không chặn giải vừa tạo.
+    void supabase.functions.invoke("quick-table-chat", {
+      body: { chat_log: chatCreateLog(draft, table, lang, rosterOk) },
+    });
     if (!div || div.done === 0) chainRef.current = [];
     if (div) setDiv({ ...div, done: div.done + 1 });
     // Tin nhắn xác nhận ngay trong luồng chat: nêu rõ giải nào + link, để người
