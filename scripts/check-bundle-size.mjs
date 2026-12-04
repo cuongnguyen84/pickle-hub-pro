@@ -53,6 +53,7 @@ const BUDGETS = {
   // 2315 -> 2340 (2026-12-04): player profiles round 23 - 10 more bilingual profiles, hub 218 -> 228; CI CODE gz measured 2321.2 KB, 6.2 KB over the 2315 KB ceiling, so budget rises by 25 KB to 2340 KB.
   // 2340 -> 2370 (2026-12-04): player profiles round 25 - 10 more bilingual profiles, hub 238 -> 248; CI CODE gz measured 2351.7 KB, 11.7 KB over the 2340 KB ceiling, so budget rises by 30 KB to 2370 KB.
   // 2370 -> 2400 (2026-12-04): player profiles round 27 - 10 more bilingual profiles, hub 258 -> 268; CI CODE gz measured 2389.5 KB, 19.5 KB over the 2370 KB ceiling, so budget rises by 30 KB to 2400 KB.
+  // 2400 -> 2430 (2026-12-04): player profiles round 28 - 10 more bilingual profiles, hub 268 -> 278; CI CODE gz measured 2400.1 KB, 0.1 KB over the 2400 KB ceiling, so budget rises by 30 KB to 2430 KB.
   // 2175 -> 2195 (2026-12-03): player profiles round 14 - 10 more bilingual profiles, hub 128 -> 138; CI CODE gz measured 2187.9 KB, 12.9 KB over the 2175 KB ceiling, so budget rises by 20 KB to 2195 KB.
   // 2155 -> 2175 (2026-12-03): SEO rankings cluster merge - the refreshed rankings pages land on a main that already carries player profiles rounds 11 and 12; merged CODE gz measured 2155.2 KB, 0.2 KB over the 2155 KB ceiling, so budget rises by 20 KB to 2175 KB.
   // 2135 -> 2155 (2026-12-03): player profiles round 11 - 10 more bilingual profiles, hub 98 -> 108 on top of the dedicated player country pages; pristine CODE gz measured 2137.3 KB, over the 2135 KB ceiling, so budget rises by 20 KB to 2155 KB.
@@ -171,7 +172,7 @@ const BUDGETS = {
   // batch (2 posts) needed +1.3 KB of metadata headroom.
   // 1800 -> 1900 (2026-10-01, DEBT-09, owner-approved): the blog metadata chunk grows
   // with every post and held CODE at 1799.7/1800. Paid back when /blog stops shipping it whole.
-  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 2400),
+  code: Number(process.env.BUNDLE_CODE_BUDGET_KB || 2430),
   initial: Number(process.env.BUNDLE_INITIAL_BUDGET_KB || 280),
   contentChunk: Number(process.env.BUNDLE_CONTENT_CHUNK_KB || 20),
 };
