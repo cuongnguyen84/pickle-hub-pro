@@ -27088,6 +27088,1799 @@ export const CASEY_DIAMOND: PlayerProfile = {
   "newsTitleToken": "Casey Diamond"
 };
 
+export const ANDERSON_SCARPA: PlayerProfile = {
+  "slug": "anderson-scarpa",
+  "name": "Anderson Scarpa",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 65,
+  "wprPoints": "1083.125",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "doubles": "6.197",
+    "note": {
+      "en": "DUPR doubles rating from the Open men's doubles rankings on dupr.com, read Dec 3, 2026. His singles rating is not on the public top-50 table.",
+      "vi": "Điểm DUPR đôi lấy từ bảng 'Open men's doubles rankings' trên dupr.com, đọc ngày 3 tháng 12 năm 2026. Điểm đơn của anh không nằm trong top 50 công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour record (since June 2023)",
+        "vi": "Thành tích PPA Tour (từ tháng 6 năm 2023)"
+      },
+      "value": {
+        "en": "136-119 (53%)",
+        "vi": "136-119 (53%)"
+      },
+      "sub": {
+        "en": "63-35 in 2026",
+        "vi": "63-35 trong năm 2026"
+      }
+    }
+  ],
+  "tripleCrowns": 1,
+  "turnedPro": 2021,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Charleston, South Carolina",
+    "vi": "Charleston, South Carolina"
+  },
+  "meta": {
+    "en": {
+      "title": "Anderson Scarpa - Profile, Ranking and Titles",
+      "description": "Anderson Scarpa profile: WPR world No. 65 with 1,083.125 points, PPA Tour and MLP Nashville Chefs pro from Charleston, South Carolina, triple crown winner, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Anderson Scarpa - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Anderson Scarpa: số 65 thế giới WPR với 1.083,125 điểm, tay vợt PPA Tour và MLP Nashville Chefs đến từ Charleston, South Carolina, từng giành cú ăn ba, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Anderson Scarpa is a professional pickleball player from Charleston, South Carolina. As of December 3, 2026, he is ranked No. 65 in the men's World Pickleball Rankings with 1,083.125 points, and he plays on the PPA Tour and in Major League Pickleball, most recently with the Nashville Chefs.",
+      "Scarpa played Division 1 collegiate tennis at Mercer University before working in his family's business resurfacing tennis courts. He took up pickleball in 2020 after painting pickleball courts, began competing in tournaments in 2021, and has won six medals on the APP Tour in men's and mixed doubles. A right-handed player, he plays the CRBN TRUFOAM BARRAGE 4 paddle.",
+      "His career highlight is a triple crown at the New England PPA Challenger in May 2025, winning singles, men's doubles with Greg Dow, and mixed doubles with Angie Walker. His best PPA Tour finishes also include fifth place in singles at the 2023 Desert Ridge Championship, fifth place in men's doubles at the 2022 PPA North Carolina event, and a quarterfinal at the 2024 PPA Bristol Cup. His PPA Tour record since June 2023 is 136-119, including 63-35 in 2026, and his DUPR doubles rating is 6.197."
+    ],
+    "vi": [
+      "Anderson Scarpa là vận động viên pickleball chuyên nghiệp đến từ Charleston, South Carolina. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 65 trên bảng xếp hạng WPR nam với 1.083,125 điểm, thi đấu trên PPA Tour và tại Major League Pickleball, gần nhất trong màu áo Nashville Chefs.",
+      "Scarpa từng chơi quần vợt Division 1 tại Đại học Mercer trước khi làm việc trong công ty gia đình chuyên tái tạo mặt sân quần vợt. Anh bắt đầu chơi pickleball vào năm 2020 sau khi sơn các sân pickleball, thi đấu giải từ năm 2021 và đã giành sáu huy chương tại APP Tour ở nội dung đôi nam và đôi nam nữ. Anh thuận tay phải và dùng vợt CRBN TRUFOAM BARRAGE 4.",
+      "Dấu ấn lớn nhất trong sự nghiệp của anh là cú ăn ba tại New England PPA Challenger vào tháng 5 năm 2025, khi anh vô địch đơn nam, đôi nam cùng Greg Dow và đôi nam nữ cùng Angie Walker. Các thành tích tốt nhất khác của anh trên PPA Tour gồm hạng 5 đơn nam tại Desert Ridge Championship 2023, hạng 5 đôi nam tại giải PPA North Carolina 2022 và tứ kết tại PPA Bristol Cup 2024. Thành tích PPA Tour của anh từ tháng 6 năm 2023 là 136-119, trong đó 63-35 trong năm 2026, và điểm DUPR đôi của anh là 6,197."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2020,
+      "title": {
+        "en": "Started playing pickleball",
+        "vi": "Bắt đầu chơi pickleball"
+      },
+      "detail": {
+        "en": "Took up pickleball in 2020 after painting pickleball courts while working in his family's tennis-court resurfacing business.",
+        "vi": "Bắt đầu chơi pickleball vào năm 2020 sau khi sơn các sân pickleball trong lúc làm việc cho công ty gia đình chuyên tái tạo mặt sân quần vợt."
+      }
+    },
+    {
+      "year": 2021,
+      "title": {
+        "en": "Began competing in tournaments",
+        "vi": "Bắt đầu thi đấu giải"
+      },
+      "detail": {
+        "en": "Started actively competing in tournaments in 2021 and went on to win six medals on the APP Tour in men's and mixed doubles.",
+        "vi": "Bắt đầu thi đấu giải tích cực từ năm 2021 và sau đó giành sáu huy chương tại APP Tour ở nội dung đôi nam và đôi nam nữ."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Triple Crown at the New England PPA Challenger",
+        "vi": "Cú ăn ba tại New England PPA Challenger"
+      },
+      "detail": {
+        "en": "Won singles, men's doubles with Greg Dow, and mixed doubles with Angie Walker at Westbrook, Maine, on May 9-11, 2025. The mixed doubles final was won against Neely Sullivan and Robert Laidlaw, 11-8, 11-2.",
+        "vi": "Vô địch đơn nam, đôi nam cùng Greg Dow và đôi nam nữ cùng Angie Walker tại Westbrook, Maine, ngày 9-11 tháng 5 năm 2025. Trận chung kết đôi nam nữ thắng Neely Sullivan và Robert Laidlaw với tỷ số 11-8, 11-2."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Anderson Scarpa?",
+        "a": "Anderson Scarpa is a professional pickleball player from Charleston, South Carolina, on the PPA Tour and in Major League Pickleball, most recently with the Nashville Chefs."
+      },
+      {
+        "q": "What is Anderson Scarpa's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 65 in the men's WPR with 1,083.125 points."
+      },
+      {
+        "q": "What is Anderson Scarpa's DUPR rating?",
+        "a": "His DUPR doubles rating is 6.197 on the public dupr.com table read on December 3, 2026. His singles rating is not on the public top-50 table, so no singles rating is listed for him."
+      },
+      {
+        "q": "What is Anderson Scarpa's biggest career achievement?",
+        "a": "His triple crown at the New England PPA Challenger in May 2025, when he won singles, men's doubles with Greg Dow, and mixed doubles with Angie Walker."
+      },
+      {
+        "q": "Which Major League Pickleball team does Anderson Scarpa play for?",
+        "a": "He most recently played for the Nashville Chefs in the 2025 MLP season. He has played for seven MLP teams, including two at premier level."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Anderson Scarpa là ai?",
+        "a": "Anderson Scarpa là vận động viên pickleball chuyên nghiệp đến từ Charleston, South Carolina, thi đấu trên PPA Tour và tại Major League Pickleball, gần nhất trong màu áo Nashville Chefs."
+      },
+      {
+        "q": "Anderson Scarpa xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 65 trên bảng WPR nam với 1.083,125 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Anderson Scarpa là bao nhiêu?",
+        "a": "Điểm DUPR đôi của anh là 6,197 trên bảng công khai dupr.com đọc ngày 3 tháng 12 năm 2026. Điểm đơn của anh không nằm trong top 50 công khai, nên hồ sơ không ghi điểm đơn."
+      },
+      {
+        "q": "Thành tích lớn nhất trong sự nghiệp của Anderson Scarpa là gì?",
+        "a": "Cú ăn ba tại New England PPA Challenger vào tháng 5 năm 2025, khi anh vô địch đơn nam, đôi nam cùng Greg Dow và đôi nam nữ cùng Angie Walker."
+      },
+      {
+        "q": "Anderson Scarpa thi đấu cho đội Major League Pickleball nào?",
+        "a": "Anh gần nhất thi đấu cho Nashville Chefs ở mùa giải MLP 2025. Anh đã thi đấu cho bảy đội MLP, trong đó có hai đội ở cấp premier."
+      }
+    ]
+  },
+  "newsSlugToken": "scarpa",
+  "newsTitleToken": "Scarpa"
+};
+
+export const KARA_WHEATLEY: PlayerProfile = {
+  "slug": "kara-wheatley",
+  "name": "Kara Wheatley",
+  "hasVi": true,
+  "country": {
+    "en": "",
+    "vi": ""
+  },
+  "countryCode": "",
+  "tourLabel": "PPA Tour",
+  "wprRank": 65,
+  "wprPoints": "1053.75",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "doubles": "5.797",
+    "note": {
+      "en": "DUPR doubles rating from the Open women's doubles rankings on dupr.com, read Dec 3, 2026. Her singles rating is not on the public top-50 table.",
+      "vi": "Điểm DUPR đôi lấy từ bảng 'Open women's doubles rankings' trên dupr.com, đọc ngày 3 tháng 12 năm 2026. Điểm đơn của cô không nằm trong top 50 công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour record (2025-2026)",
+        "vi": "Thành tích PPA Tour (2025-2026)"
+      },
+      "value": {
+        "en": "37-21",
+        "vi": "37-21"
+      },
+      "sub": {
+        "en": "26-12 in 2026",
+        "vi": "26-12 trong năm 2026"
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Boynton Beach, Florida",
+    "vi": "Boynton Beach, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Kara Wheatley - Profile, Ranking and Titles",
+      "description": "Kara Wheatley profile: WPR world No. 65 with 1,053.75 points, PPA Tour and PPA Tour Asia pro based in Boynton Beach, Florida, Singapore Open champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Kara Wheatley - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Kara Wheatley: số 65 thế giới WPR với 1.053,75 điểm, tay vợt PPA Tour và PPA Tour Asia sống tại Boynton Beach, Florida, vô địch Singapore Open, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Kara Wheatley is a professional pickleball player based in Boynton Beach, Florida. As of December 3, 2026, she is ranked No. 65 in the women's World Pickleball Rankings with 1,053.75 points, and she plays on the PPA Tour and PPA Tour Asia. A right-handed player, she played her first PPA Tour season in 2025.",
+      "Wheatley's breakout year was 2026. On PPA Tour Asia she won the women's doubles title at the Leapmotor Singapore Open in July 2026 with Yufei Long, beating Jamie Haas and Lingwei Kong 11-7, 12-10, and the mixed doubles title at the Macao Open in May 2026 with Armaan Bhatia, beating Nok Yiu Tang and Eunggwon Kim 13-11, 11-7. She also took bronze in women's doubles at the Panas Kuala Lumpur Open in May 2026 with Nok Yiu Tang.",
+      "On the APP Tour in 2026 she won silver in women's doubles at the Detroit Open with Megan Fudge and bronze in mixed doubles at the Columbus Open with Richard Livornese Jr. Her PPA Tour record across the 2025 and 2026 seasons is 37-21, including 26-12 in 2026, and her DUPR doubles rating is 5.797."
+    ],
+    "vi": [
+      "Kara Wheatley là vận động viên pickleball chuyên nghiệp sống tại Boynton Beach, Florida. Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 65 trên bảng xếp hạng WPR nữ với 1.053,75 điểm, thi đấu trên PPA Tour và PPA Tour Asia. Cô thuận tay phải và có mùa giải PPA Tour đầu tiên vào năm 2025.",
+      "Năm 2026 là năm đột phá của Wheatley. Tại PPA Tour Asia, cô vô địch đôi nữ tại Leapmotor Singapore Open vào tháng 7 năm 2026 cùng Yufei Long, đánh bại Jamie Haas và Lingwei Kong với tỷ số 11-7, 12-10, và vô địch đôi nam nữ tại Macao Open vào tháng 5 năm 2026 cùng Armaan Bhatia, đánh bại Nok Yiu Tang và Eunggwon Kim với tỷ số 13-11, 11-7. Cô cũng giành huy chương đồng đôi nữ tại Panas Kuala Lumpur Open vào tháng 5 năm 2026 cùng Nok Yiu Tang.",
+      "Tại APP Tour năm 2026, cô giành huy chương bạc đôi nữ tại Detroit Open cùng Megan Fudge và huy chương đồng đôi nam nữ tại Columbus Open cùng Richard Livornese Jr. Thành tích PPA Tour của cô trong hai mùa 2025 và 2026 là 37-21, trong đó 26-12 trong năm 2026, và điểm DUPR đôi của cô là 5,797."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "First PPA Tour season",
+        "vi": "Mùa giải PPA Tour đầu tiên"
+      },
+      "detail": {
+        "en": "Played her first PPA Tour season in 2025, appearing in 3 events with an 11-9 record.",
+        "vi": "Có mùa giải PPA Tour đầu tiên vào năm 2025, tham dự 3 giải với thành tích 11-9."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Panas Kuala Lumpur Open women's doubles bronze",
+        "vi": "Huy chương đồng đôi nữ Panas Kuala Lumpur Open"
+      },
+      "detail": {
+        "en": "May 2026 - Won bronze with Nok Yiu Tang, beating Albie Huang and Aiko Yoshitomi 11-5, 11-4 in the bronze-medal match.",
+        "vi": "Tháng 5 năm 2026 - Giành huy chương đồng cùng Nok Yiu Tang, đánh bại Albie Huang và Aiko Yoshitomi với tỷ số 11-5, 11-4 trong trận tranh huy chương đồng."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Macao Open mixed doubles champion",
+        "vi": "Vô địch đôi nam nữ Macao Open"
+      },
+      "detail": {
+        "en": "May 2026 - Won with Armaan Bhatia, beating Nok Yiu Tang and Eunggwon Kim 13-11, 11-7 in the final of the PPA Tour Asia 500 event.",
+        "vi": "Tháng 5 năm 2026 - Vô địch cùng Armaan Bhatia, đánh bại Nok Yiu Tang và Eunggwon Kim với tỷ số 13-11, 11-7 trong trận chung kết của giải PPA Tour Asia 500."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Leapmotor Singapore Open women's doubles champion",
+        "vi": "Vô địch đôi nữ Leapmotor Singapore Open"
+      },
+      "detail": {
+        "en": "July 2026 - Won with Yufei Long, beating Jamie Haas and Lingwei Kong 11-7, 12-10 in the final. She also won mixed doubles bronze at the same event with Hong Kit Wong.",
+        "vi": "Tháng 7 năm 2026 - Vô địch cùng Yufei Long, đánh bại Jamie Haas và Lingwei Kong với tỷ số 11-7, 12-10 trong trận chung kết. Cô cũng giành huy chương đồng đôi nam nữ tại cùng giải đấu này cùng Hong Kit Wong."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "APP Detroit Open women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ APP Detroit Open"
+      },
+      "detail": {
+        "en": "October 2026 - Finished runner-up with Megan Fudge, losing the final to Shelby Bates and Christine Maddox 1-11, 12-10, 11-1.",
+        "vi": "Tháng 10 năm 2026 - Về nhì cùng Megan Fudge, thua trận chung kết trước Shelby Bates và Christine Maddox với tỷ số 1-11, 12-10, 11-1."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "APP Columbus Open mixed doubles bronze",
+        "vi": "Huy chương đồng đôi nam nữ APP Columbus Open"
+      },
+      "detail": {
+        "en": "Won bronze with Richard Livornese Jr.",
+        "vi": "Giành huy chương đồng cùng Richard Livornese Jr."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Kara Wheatley?",
+        "a": "Kara Wheatley is a professional pickleball player based in Boynton Beach, Florida, on the PPA Tour and PPA Tour Asia."
+      },
+      {
+        "q": "What is Kara Wheatley's world ranking?",
+        "a": "As of December 3, 2026, she is ranked No. 65 in the women's WPR with 1,053.75 points."
+      },
+      {
+        "q": "What is Kara Wheatley's DUPR rating?",
+        "a": "Her DUPR doubles rating is 5.797 on the public dupr.com table read on December 3, 2026. Her singles rating is not on the public top-50 table, so no singles rating is listed for her."
+      },
+      {
+        "q": "What titles has Kara Wheatley won?",
+        "a": "In 2026 she won the Leapmotor Singapore Open women's doubles title with Yufei Long and the Macao Open mixed doubles title with Armaan Bhatia on PPA Tour Asia."
+      },
+      {
+        "q": "Where is Kara Wheatley from?",
+        "a": "She is based in Boynton Beach, Florida. Her PPA Tour athlete page lists her as from the United States, while PPA Tour Asia event brackets list her under Hong Kong, so no single playing nationality is stated in this profile."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Kara Wheatley là ai?",
+        "a": "Kara Wheatley là vận động viên pickleball chuyên nghiệp sống tại Boynton Beach, Florida, thi đấu trên PPA Tour và PPA Tour Asia."
+      },
+      {
+        "q": "Kara Wheatley xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 65 trên bảng WPR nữ với 1.053,75 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Kara Wheatley là bao nhiêu?",
+        "a": "Điểm DUPR đôi của cô là 5,797 trên bảng công khai dupr.com đọc ngày 3 tháng 12 năm 2026. Điểm đơn của cô không nằm trong top 50 công khai, nên hồ sơ không ghi điểm đơn."
+      },
+      {
+        "q": "Kara Wheatley đã giành những danh hiệu nào?",
+        "a": "Năm 2026, cô vô địch đôi nữ tại Leapmotor Singapore Open cùng Yufei Long và vô địch đôi nam nữ tại Macao Open cùng Armaan Bhatia trên PPA Tour Asia."
+      },
+      {
+        "q": "Kara Wheatley đến từ đâu?",
+        "a": "Cô sống tại Boynton Beach, Florida. Trang vận động viên PPA Tour ghi cô đến từ Hoa Kỳ, trong khi các bảng đấu của PPA Tour Asia ghi cô thuộc Hong Kong, nên hồ sơ này không khẳng định một quốc tịch thi đấu duy nhất."
+      }
+    ]
+  },
+  "newsSlugToken": "wheatley",
+  "newsTitleToken": "Wheatley"
+};
+
+export const IVAN_JAKOVLJEVIC: PlayerProfile = {
+  "slug": "ivan-jakovljevic",
+  "name": "Ivan Jakovljevic",
+  "hasVi": true,
+  "country": {
+    "en": "Croatia",
+    "vi": "Croatia"
+  },
+  "countryCode": "hr",
+  "tourLabel": "PPA Tour",
+  "wprRank": 66,
+  "wprPoints": "1079.825",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour record (since June 2023)",
+        "vi": "Thành tích PPA Tour (từ tháng 6 năm 2023)"
+      },
+      "value": {
+        "en": "82-132 (38%)",
+        "vi": "82-132 (38%)"
+      },
+      "sub": {
+        "en": "27-37 in 2026",
+        "vi": "27-37 trong năm 2026"
+      }
+    }
+  ],
+  "turnedPro": 2022,
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Dallas, Texas",
+    "vi": "Dallas, Texas"
+  },
+  "meta": {
+    "en": {
+      "title": "Ivan Jakovljevic - Profile, Ranking and Titles",
+      "description": "Ivan Jakovljevic profile: WPR world No. 66 with 1079.825 points, Croatian left-hander on the PPA Tour and with the Dallas Flash in Major League Pickleball, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ivan Jakovljevic - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ivan Jakovljevic: số 66 thế giới WPR với 1.079,825 điểm, tay vợt trái tay người Croatia thi đấu trên PPA Tour và trong màu áo Dallas Flash tại Major League Pickleball, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ivan Jakovljevic is a professional pickleball player from Croatia, based in Dallas, Texas. As of December 3, 2026, he is ranked No. 66 in the men's World Pickleball Rankings with 1079.825 points, and he plays on the PPA Tour and in Major League Pickleball with the Dallas Flash. He is a left-handed player who competes in men's singles, men's doubles and mixed doubles.",
+      "Jakovljevic played professional soccer for 23 years, including in the Croatian first division with NK Osijek, before moving to the United States in 2018 to play for Oklahoma City Energy FC and within the Houston Dynamo organization. He was introduced to pickleball in 2021 while teaching tennis in Tyler, Texas, began competing in professional events in 2022, and started playing pickleball full-time in 2023 after relocating from Tyler to Chandler, Texas. He met his wife Katie through pickleball.",
+      "His biggest team honour came in 2025, when he won the MLP Mid-Season Tournament with the Dallas Flash, beating the St. Louis Shock 3-1 in the final on July 13, 2025 in Grand Rapids, Michigan. In 2026 he represented Croatia with Team Europe-East at the inaugural MLP Nations Cup in Dallas. His PPA Tour record since June 2023 is 82-132, including 27-37 in 2026, and his best recent win came at the Veolia Chicago Cup on October 6, 2026, when he beat Donald Young 5-11, 11-9, 11-9 in men's singles. He has not yet won a PPA Tour title, and his DUPR rating is not on the public top-50 table read on December 3, 2026."
+    ],
+    "vi": [
+      "Ivan Jakovljevic là vận động viên pickleball chuyên nghiệp người Croatia, sống tại Dallas, Texas. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 66 trên bảng xếp hạng WPR nam với 1.079,825 điểm, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Dallas Flash. Anh là tay vợt trái tay, thi đấu ở cả ba nội dung đơn nam, đôi nam và đôi nam nữ.",
+      "Jakovljevic chơi bóng đá chuyên nghiệp 23 năm, trong đó có thời gian thi đấu tại giải hạng nhất Croatia trong màu áo NK Osijek, trước khi chuyển sang Hoa Kỳ vào năm 2018 để thi đấu cho Oklahoma City Energy FC và trong hệ thống Houston Dynamo. Anh biết đến pickleball vào năm 2021 khi đang dạy quần vợt tại Tyler, Texas, bắt đầu thi đấu các giải chuyên nghiệp từ năm 2022 và chơi pickleball toàn thời gian từ năm 2023 sau khi chuyển từ Tyler đến Chandler, Texas. Anh gặp vợ mình là Katie qua pickleball.",
+      "Danh hiệu đồng đội lớn nhất của anh đến vào năm 2025, khi anh cùng Dallas Flash vô địch MLP Mid-Season Tournament, đánh bại St. Louis Shock với tỷ số 3-1 trong trận chung kết ngày 13 tháng 7 năm 2025 tại Grand Rapids, Michigan. Năm 2026, anh khoác áo đội Europe-East đại diện cho Croatia tại MLP Nations Cup lần đầu tiên ở Dallas. Thành tích PPA Tour của anh từ tháng 6 năm 2023 là 82-132, trong đó 27-37 trong năm 2026, và chiến thắng đáng chú ý gần nhất là tại Veolia Chicago Cup ngày 6 tháng 10 năm 2026, khi anh thắng Donald Young với tỷ số 5-11, 11-9, 11-9 ở nội dung đơn nam. Anh chưa giành danh hiệu PPA Tour nào, và điểm DUPR của anh không nằm trong top 50 công khai đọc ngày 3 tháng 12 năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2021,
+      "title": {
+        "en": "Discovered pickleball",
+        "vi": "Biết đến pickleball"
+      },
+      "detail": {
+        "en": "Introduced to pickleball while teaching tennis in Tyler, Texas, after a 23-year professional soccer career.",
+        "vi": "Biết đến pickleball khi đang dạy quần vợt tại Tyler, Texas, sau 23 năm chơi bóng đá chuyên nghiệp."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "Began competing in professional events",
+        "vi": "Bắt đầu thi đấu các giải chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Began competing in professional pickleball events after winning numerous amateur tournaments.",
+        "vi": "Bắt đầu thi đấu tại các giải pickleball chuyên nghiệp sau khi thắng nhiều giải nghiệp dư."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "Turned to pickleball full-time",
+        "vi": "Chơi pickleball toàn thời gian"
+      },
+      "detail": {
+        "en": "Relocated from Tyler to Chandler, Texas, and started playing pickleball on a full-time basis.",
+        "vi": "Chuyển từ Tyler đến Chandler, Texas, và bắt đầu chơi pickleball toàn thời gian."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "MLP Mid-Season Tournament champion with Dallas Flash",
+        "vi": "Vô địch MLP Mid-Season Tournament cùng Dallas Flash"
+      },
+      "detail": {
+        "en": "Won the Premier title with the Dallas Flash, beating the St. Louis Shock 3-1 in the final on July 13, 2025 in Grand Rapids, Michigan.",
+        "vi": "Vô địch nội dung Premier cùng Dallas Flash, đánh bại St. Louis Shock với tỷ số 3-1 trong trận chung kết ngày 13 tháng 7 năm 2025 tại Grand Rapids, Michigan."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Nations Cup - Team Europe-East (Croatia)",
+        "vi": "MLP Nations Cup - Đội Europe-East (Croatia)"
+      },
+      "detail": {
+        "en": "Represented Croatia with Team Europe-East at the inaugural MLP Nations Cup, October 30 to November 1, 2026, at Brookhaven Country Club in Dallas.",
+        "vi": "Khoác áo đội Europe-East đại diện cho Croatia tại MLP Nations Cup lần đầu tiên, từ ngày 30 tháng 10 đến ngày 1 tháng 11 năm 2026, tại Brookhaven Country Club ở Dallas."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ivan Jakovljevic?",
+        "a": "Ivan Jakovljevic is a professional pickleball player from Croatia, based in Dallas, Texas, on the PPA Tour and with the Dallas Flash in Major League Pickleball. He played professional soccer for 23 years before switching to pickleball in 2021."
+      },
+      {
+        "q": "What is Ivan Jakovljevic's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 66 in the men's WPR with 1079.825 points."
+      },
+      {
+        "q": "When did Ivan Jakovljevic turn professional?",
+        "a": "He began competing in professional pickleball events in 2022 and started playing full-time in 2023."
+      },
+      {
+        "q": "What is Ivan Jakovljevic's DUPR rating?",
+        "a": "His DUPR rating is not on the public top-50 singles or doubles table on dupr.com read on December 3, 2026, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "Which Major League Pickleball team does Ivan Jakovljevic play for?",
+        "a": "He was on the Dallas Flash roster in the 2026 MLP season, and he won the 2025 MLP Mid-Season Tournament with the Flash."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ivan Jakovljevic là ai?",
+        "a": "Ivan Jakovljevic là vận động viên pickleball chuyên nghiệp người Croatia, sống tại Dallas, Texas, thi đấu trên PPA Tour và trong màu áo Dallas Flash tại Major League Pickleball. Anh chơi bóng đá chuyên nghiệp 23 năm trước khi chuyển sang pickleball vào năm 2021."
+      },
+      {
+        "q": "Ivan Jakovljevic xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 66 trên bảng WPR nam với 1.079,825 điểm."
+      },
+      {
+        "q": "Ivan Jakovljevic chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh bắt đầu thi đấu các giải pickleball chuyên nghiệp từ năm 2022 và chơi toàn thời gian từ năm 2023."
+      },
+      {
+        "q": "Điểm DUPR của Ivan Jakovljevic là bao nhiêu?",
+        "a": "Điểm DUPR của anh không nằm trong top 50 đơn hoặc đôi công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Ivan Jakovljevic thi đấu cho đội Major League Pickleball nào?",
+        "a": "Anh nằm trong đội hình Dallas Flash ở mùa giải MLP 2026, và đã cùng Flash vô địch MLP Mid-Season Tournament 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "jakovljevic",
+  "newsTitleToken": "Jakovljevic"
+};
+
+export const ZANE_FORD: PlayerProfile = {
+  "slug": "zane-ford",
+  "name": "Zane Ford",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 67,
+  "wprPoints": "1054.95",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "6.215",
+    "note": {
+      "en": "DUPR singles rating from the Open men's singles rankings on dupr.com, read Dec 3, 2026, where he ranks No. 20 of 50. His doubles rating is not on the public top-50 table.",
+      "vi": "Điểm DUPR đơn lấy từ bảng 'Open men's singles rankings' trên dupr.com, đọc ngày 3 tháng 12 năm 2026, trong đó anh xếp thứ 20 trên 50. Điểm đôi của anh không nằm trong top 50 công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour record (since June 2023)",
+        "vi": "Thành tích PPA Tour (từ tháng 6 năm 2023)"
+      },
+      "value": {
+        "en": "104-93 (53%)",
+        "vi": "104-93 (53%)"
+      },
+      "sub": {
+        "en": "46-35 in 2026",
+        "vi": "46-35 trong năm 2026"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Zane Ford - Profile, Ranking and Titles",
+      "description": "Zane Ford profile: WPR world No. 67 with 1054.95 points, DUPR singles 6.215, American pro on the PPA Tour and with Miami Pickleball Club in Major League Pickleball, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Zane Ford - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Zane Ford: số 67 thế giới WPR với 1.054,95 điểm, DUPR đơn 6,215, tay vợt người Mỹ thi đấu trên PPA Tour và trong màu áo Miami Pickleball Club tại Major League Pickleball, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Zane Ford is a professional pickleball player from Pittsburgh, Pennsylvania. As of December 3, 2026, he is ranked No. 67 in the men's World Pickleball Rankings with 1054.95 points, and he plays on the PPA Tour and in Major League Pickleball with Miami Pickleball Club. His DUPR singles rating is 6.215, No. 20 in the Open men's singles rankings on dupr.com.",
+      "Ford was a top tennis junior who moved from Pittsburgh to Naples, Florida, at 14 to play on the ITF circuit, reaching No. 137 in the world junior rankings and the top 5 in the United States. He turned down a Division I college scholarship to pursue professional pickleball instead, turning pro in 2023. He is right-handed and plays the Arronax KVL 004 paddle.",
+      "His breakout came at the Daytona Beach Open in December 2024, when the No. 21 seed reached his first PPA Tour singles final, beating Michael Loyd 11-7, 9-11, 12-10 in the semifinal before losing to Federico Staksrud 11-7, 11-3. In March 2025 he upset Ben Johns 11-8, 7-11, 11-3 in the round of 16 at the CIBC Texas Open, and in April 2026 he reached his second PPA singles final at the Sacramento Open, beating Jack Sock 15-13, 11-6 in the semifinal before losing to Staksrud 11-4, 11-2. His PPA Tour record since June 2023 is 104-93, including 46-35 in 2026, and he is 0-3 in PPA Tour finals."
+    ],
+    "vi": [
+      "Zane Ford là vận động viên pickleball chuyên nghiệp đến từ Pittsburgh, Pennsylvania. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 67 trên bảng xếp hạng WPR nam với 1.054,95 điểm, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Miami Pickleball Club. Điểm DUPR đơn của anh là 6,215, xếp thứ 20 trong bảng 'Open men's singles rankings' trên dupr.com.",
+      "Ford từng là tay vợt trẻ quần vợt hàng đầu, chuyển từ Pittsburgh đến Naples, Florida, lúc 14 tuổi để thi đấu hệ thống ITF, đạt hạng 137 trẻ thế giới và top 5 tại Hoa Kỳ. Anh từ chối học bổng đại học Division I để theo đuổi pickleball chuyên nghiệp, chuyển sang thi đấu chuyên nghiệp vào năm 2023. Anh thuận tay phải và dùng vợt Arronax KVL 004.",
+      "Bước đột phá của anh đến tại Daytona Beach Open tháng 12 năm 2024, khi hạt giống số 21 vào chung kết đơn PPA Tour đầu tiên, thắng Michael Loyd với tỷ số 11-7, 9-11, 12-10 ở bán kết trước khi thua Federico Staksrud với tỷ số 11-7, 11-3. Tháng 3 năm 2025, anh gây sốc khi thắng Ben Johns với tỷ số 11-8, 7-11, 11-3 ở vòng 16 tay vợt tại CIBC Texas Open, và tháng 4 năm 2026, anh vào chung kết đơn PPA lần thứ hai tại Sacramento Open, thắng Jack Sock với tỷ số 15-13, 11-6 ở bán kết trước khi thua Staksrud với tỷ số 11-4, 11-2. Thành tích PPA Tour của anh từ tháng 6 năm 2023 là 104-93, trong đó 46-35 trong năm 2026, và anh thua cả 3 trận chung kết PPA Tour đã đấu."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Naples Pickleball Championship singles gold (5.0 Open)",
+        "vi": "Vô địch đơn Naples Pickleball Championship (5.0 Open)"
+      },
+      "detail": {
+        "en": "Won the singles gold medal in the 5.0 Open division at the 2023 Naples Pickleball Championship.",
+        "vi": "Giành huy chương vàng đơn ở nội dung 5.0 Open tại Naples Pickleball Championship 2023."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "APP Next Gen Dallas singles champion",
+        "vi": "Vô địch đơn APP Next Gen Dallas"
+      },
+      "detail": {
+        "en": "Won the men's singles title at the APP Next Gen event in Dallas in 2024.",
+        "vi": "Vô địch nội dung đơn nam tại giải APP Next Gen ở Dallas năm 2024."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "APP Vlasic Classic Cincinnati men's singles silver",
+        "vi": "Huy chương bạc đơn nam APP Vlasic Classic Cincinnati"
+      },
+      "detail": {
+        "en": "Reached the men's singles final at the APP Vlasic Classic in Cincinnati in May 2024, losing to Grayson Goldin.",
+        "vi": "Vào chung kết đơn nam tại APP Vlasic Classic ở Cincinnati tháng 5 năm 2024, thua Grayson Goldin."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Daytona Beach Open men's singles silver",
+        "vi": "Huy chương bạc đơn nam Daytona Beach Open"
+      },
+      "detail": {
+        "en": "As the No. 21 seed, reached his first PPA Tour singles final on December 22, 2024, beating Michael Loyd 11-7, 9-11, 12-10 in the semifinal before losing to Federico Staksrud 11-7, 11-3.",
+        "vi": "Với vị trí hạt giống số 21, anh vào chung kết đơn PPA Tour đầu tiên ngày 22 tháng 12 năm 2024, thắng Michael Loyd với tỷ số 11-7, 9-11, 12-10 ở bán kết trước khi thua Federico Staksrud với tỷ số 11-7, 11-3."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Beat Ben Johns at the CIBC Texas Open",
+        "vi": "Thắng Ben Johns tại CIBC Texas Open"
+      },
+      "detail": {
+        "en": "Upset No. 2 seed Ben Johns 11-8, 7-11, 11-3 in the men's singles round of 16 on March 13, 2025.",
+        "vi": "Gây sốc khi thắng hạt giống số 2 Ben Johns với tỷ số 11-8, 7-11, 11-3 ở vòng 16 tay vợt đơn nam ngày 13 tháng 3 năm 2025."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Sacramento Open men's singles silver",
+        "vi": "Huy chương bạc đơn nam Sacramento Open"
+      },
+      "detail": {
+        "en": "Reached his second PPA Tour singles final on April 19, 2026, beating Jack Sock 15-13, 11-6 in the semifinal before losing to Federico Staksrud 11-4, 11-2.",
+        "vi": "Vào chung kết đơn PPA Tour lần thứ hai ngày 19 tháng 4 năm 2026, thắng Jack Sock với tỷ số 15-13, 11-6 ở bán kết trước khi thua Federico Staksrud với tỷ số 11-4, 11-2."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Zane Ford?",
+        "a": "Zane Ford is a professional pickleball player from Pittsburgh, Pennsylvania, on the PPA Tour and with Miami Pickleball Club in Major League Pickleball. He was a top junior tennis player, ranked No. 137 in the ITF junior world rankings, before switching to pickleball."
+      },
+      {
+        "q": "What is Zane Ford's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 67 in the men's WPR with 1054.95 points."
+      },
+      {
+        "q": "What is Zane Ford's DUPR rating?",
+        "a": "His DUPR singles rating is 6.215, No. 20 in the Open men's singles rankings on dupr.com read on December 3, 2026. His doubles rating is not on the public top-50 table, so no doubles rating is listed for him."
+      },
+      {
+        "q": "When did Zane Ford turn professional?",
+        "a": "He turned professional in 2023, after turning down a Division I college tennis scholarship to pursue pro pickleball."
+      },
+      {
+        "q": "Which Major League Pickleball team does Zane Ford play for?",
+        "a": "He was on the Miami Pickleball Club roster in the 2026 MLP season, after playing for the New York Hustlers in 2025."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Zane Ford là ai?",
+        "a": "Zane Ford là vận động viên pickleball chuyên nghiệp đến từ Pittsburgh, Pennsylvania, thi đấu trên PPA Tour và trong màu áo Miami Pickleball Club tại Major League Pickleball. Anh từng là tay vợt trẻ quần vợt hàng đầu, xếp hạng 137 trẻ thế giới ITF, trước khi chuyển sang pickleball."
+      },
+      {
+        "q": "Zane Ford xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 67 trên bảng WPR nam với 1.054,95 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Zane Ford là bao nhiêu?",
+        "a": "Điểm DUPR đơn của anh là 6,215, xếp thứ 20 trong bảng 'Open men's singles rankings' trên dupr.com đọc ngày 3 tháng 12 năm 2026. Điểm đôi của anh không nằm trong top 50 công khai, nên hồ sơ không ghi điểm đôi."
+      },
+      {
+        "q": "Zane Ford chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp vào năm 2023, sau khi từ chối học bổng quần vợt đại học Division I để theo đuổi pickleball chuyên nghiệp."
+      },
+      {
+        "q": "Zane Ford thi đấu cho đội Major League Pickleball nào?",
+        "a": "Anh nằm trong đội hình Miami Pickleball Club ở mùa giải MLP 2026, sau khi thi đấu cho New York Hustlers vào năm 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "ford",
+  "newsTitleToken": "Ford"
+};
+
+export const ELLA_YEH: PlayerProfile = {
+  "slug": "ella-yeh",
+  "name": "Ella Yeh",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 67,
+  "wprPoints": "1036",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Ella Yeh is not on the public top-50 Open women's singles or doubles tables on dupr.com, read Dec 3, 2026, so no DUPR rating is listed for her. She appears only in a junior girls table on the same page with a 5.675 doubles rating, which is not an Open table and is not used here.",
+      "vi": "Ella Yeh không có tên trong top 50 công khai bảng đơn nữ Open hay đôi nữ Open trên dupr.com, đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Cô chỉ xuất hiện trong một bảng trẻ nữ trên cùng trang với điểm đôi 5,675, không phải bảng Open nên không dùng làm điểm DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP 2026 record (Bay Area Breakers)",
+        "vi": "Thành tích MLP 2026 (Bay Area Breakers)"
+      },
+      "value": {
+        "en": "33.3% in 15 matches",
+        "vi": "33,3% trong 15 trận"
+      },
+      "sub": {
+        "en": "Drafted No. 26 ($10,000); MLP debut in Dallas in May 2026",
+        "vi": "Được chọn ở lượt 26 (10.000 đô la); ra mắt MLP tại Dallas tháng 5 năm 2026"
+      }
+    }
+  ],
+  "turnedPro": 2025,
+  "residence": {
+    "en": "Plano, Texas",
+    "vi": "Plano, Texas"
+  },
+  "meta": {
+    "en": {
+      "title": "Ella Yeh - Profile, Ranking and Titles",
+      "description": "Ella Yeh profile: WPR world No. 67 with 1,036 points, 16-year-old PPA Tour pro from Plano, Texas, and MLP Bay Area Breakers player, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ella Yeh - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ella Yeh: số 67 thế giới WPR với 1.036 điểm, tay vợt 16 tuổi của PPA Tour đến từ Plano, Texas, và cầu thủ MLP Bay Area Breakers, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ella Yeh is a 16-year-old professional pickleball player from Plano, Texas. As of December 3, 2026, she is ranked No. 67 in the women's World Pickleball Rankings with 1,036 points, and she plays on the PPA Tour and in Major League Pickleball with the Bay Area Breakers.",
+      "Yeh started playing pickleball in 2018, when she was eight years old. She rose through the junior ranks, reaching No. 9 in the APP Women's Top 20 Next Gen Series in November 2024 at age 14, then became one half of the youngest duo ever to play a World Championships main draw, with Ella Cosma in Dallas. In September 2025 she signed a Futures developmental contract with the United Pickleball Association running through 2028, and in March 2025, at 15, she qualified for the pro main draw of 32 at the Red Rock Open.",
+      "The 2026 season moved Yeh onto the team stage: the Bay Area Breakers drafted her No. 26 in the February 2026 MLP draft and she made her MLP debut in Dallas in May, partnering Genie Erokhina in women's doubles. At the Proton Daytona Beach Open in November 2026 she beat Elsie Hendershot 10-12, 11-8, 11-2 in the women's singles round of 32."
+    ],
+    "vi": [
+      "Ella Yeh là vận động viên pickleball chuyên nghiệp 16 tuổi sống tại Plano, Texas. Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 67 trên bảng xếp hạng WPR nữ với 1.036 điểm, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Bay Area Breakers.",
+      "Yeh bắt đầu chơi pickleball năm 2018 khi mới 8 tuổi. Cô nổi lên ở nhóm tuổi trẻ với vị trí số 9 trên bảng APP Next Gen nữ vào tháng 11 năm 2024 khi mới 14 tuổi, rồi cùng Ella Cosma trở thành cặp đôi trẻ nhất từng góp mặt ở vòng đấu chính của World Championships tại Dallas. Tháng 9 năm 2025, cô ký hợp đồng phát triển Futures với Hiệp hội Pickleball Hoa Kỳ (UPA) có thời hạn đến năm 2028, và hồi tháng 3 năm 2025 cô đã vượt qua vòng loại để vào vòng đấu chính 32 tay vợt tại Red Rock Open khi mới 15 tuổi.",
+      "Mùa giải 2026 đánh dấu bước tiến của Yeh lên đấu trường đồng đội: cô được Bay Area Breakers chọn ở lượt 26 trong kỳ tuyển chọn MLP tháng 2 năm 2026 và ra mắt MLP tại Dallas vào tháng 5, đánh cặp cùng Genie Erokhina ở nội dung đôi nữ. Tại Proton Daytona Beach Open tháng 11 năm 2026, cô đánh bại Elsie Hendershot với tỷ số 10-12, 11-8, 11-2 ở vòng 32 đơn nữ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2018,
+      "title": {
+        "en": "Started playing pickleball",
+        "vi": "Bắt đầu chơi pickleball"
+      },
+      "detail": {
+        "en": "Began playing pickleball at age eight in 2018.",
+        "vi": "Bắt đầu chơi pickleball năm 8 tuổi vào năm 2018."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Youngest duo in a PPA World Championships main draw",
+        "vi": "Cặp đôi trẻ nhất vào vòng đấu chính World Championships"
+      },
+      "detail": {
+        "en": "At 14, partnered Ella Cosma (15) in women's doubles at the Lapiplasty Pickleball World Championships in Dallas in November 2024, the youngest duo ever in a main draw; lost in the round of 64 to Genie Bouchard and Kaitlyn Christian 5-11, 6-11.",
+        "vi": "Ở tuổi 14, cùng Ella Cosma (15 tuổi) thi đấu đôi nữ tại Lapiplasty Pickleball World Championships ở Dallas tháng 11 năm 2024, cặp đôi trẻ nhất từng góp mặt ở vòng đấu chính; thua ở vòng 64 trước Genie Bouchard và Kaitlyn Christian với tỷ số 5-11, 6-11."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "APP Next Gen women's No. 9",
+        "vi": "Số 9 bảng APP Next Gen nữ"
+      },
+      "detail": {
+        "en": "Ranked No. 9 in the APP Women's Top 20 Next Gen Series in November 2024 with 3,330 points, the youngest player in the top 20 at age 14.",
+        "vi": "Xếp hạng 9 trong Top 20 Next Gen nữ của APP tháng 11 năm 2024 với 3.330 điểm, tay vợt trẻ nhất trong top 20 khi mới 14 tuổi."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Signed UPA Futures developmental contract",
+        "vi": "Ký hợp đồng phát triển Futures với UPA"
+      },
+      "detail": {
+        "en": "Signed a Futures developmental contract with the United Pickleball Association on September 26, 2025, running through 2028.",
+        "vi": "Ký hợp đồng phát triển Futures với Hiệp hội Pickleball Hoa Kỳ ngày 26 tháng 9 năm 2025, có thời hạn đến năm 2028."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP debut with the Bay Area Breakers",
+        "vi": "Ra mắt MLP cùng Bay Area Breakers"
+      },
+      "detail": {
+        "en": "Drafted No. 26 ($10,000) by the Bay Area Breakers in February 2026 and made her MLP debut in Dallas in May 2026, partnering Genie Erokhina in women's doubles.",
+        "vi": "Được Bay Area Breakers chọn ở lượt 26 (10.000 đô la) trong kỳ tuyển chọn MLP tháng 2 năm 2026 và ra mắt MLP tại Dallas tháng 5 năm 2026, đánh cặp cùng Genie Erokhina ở nội dung đôi nữ."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ella Yeh?",
+        "a": "Ella Yeh is a 16-year-old professional pickleball player from Plano, Texas, on the PPA Tour and with the Bay Area Breakers in Major League Pickleball."
+      },
+      {
+        "q": "What is Ella Yeh's world ranking?",
+        "a": "As of December 3, 2026, she is ranked No. 67 in the women's WPR with 1,036 points."
+      },
+      {
+        "q": "When did Ella Yeh turn professional?",
+        "a": "She signed a UPA Futures developmental pro contract in September 2025, after first playing in PPA pro main draws in 2024."
+      },
+      {
+        "q": "What is Ella Yeh's DUPR rating?",
+        "a": "She is not on the public top-50 Open women's singles or doubles tables on dupr.com read on December 3, 2026, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "Which Major League Pickleball team does Ella Yeh play for?",
+        "a": "She was drafted by the Bay Area Breakers at No. 26 in the 2026 MLP draft and made her MLP debut in Dallas in May 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ella Yeh là ai?",
+        "a": "Ella Yeh là vận động viên pickleball chuyên nghiệp 16 tuổi đến từ Plano, Texas, thi đấu trên PPA Tour và trong màu áo Bay Area Breakers tại Major League Pickleball."
+      },
+      {
+        "q": "Ella Yeh xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 67 trên bảng WPR nữ với 1.036 điểm."
+      },
+      {
+        "q": "Ella Yeh chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô ký hợp đồng chuyên nghiệp phát triển Futures với UPA vào tháng 9 năm 2025, sau khi lần đầu góp mặt ở các vòng đấu chính chuyên nghiệp của PPA năm 2024."
+      },
+      {
+        "q": "Điểm DUPR của Ella Yeh là bao nhiêu?",
+        "a": "Cô không có tên trong top 50 công khai bảng đơn nữ Open hay đôi nữ Open trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Ella Yeh thi đấu cho đội Major League Pickleball nào?",
+        "a": "Cô được Bay Area Breakers chọn ở lượt 26 trong kỳ tuyển chọn MLP 2026 và ra mắt MLP tại Dallas vào tháng 5 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "yeh",
+  "newsTitleToken": "Yeh"
+};
+
+export const DARRIAN_YOUNG: PlayerProfile = {
+  "slug": "darrian-young",
+  "name": "Darrian Young",
+  "hasVi": true,
+  "country": {
+    "en": "",
+    "vi": ""
+  },
+  "countryCode": "",
+  "tourLabel": "PPA Tour",
+  "wprRank": 68,
+  "wprPoints": "1032.625",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Darrian Young does not appear on any public top-50 table on dupr.com, read Dec 3, 2026, so no DUPR rating is listed for him.",
+      "vi": "Darrian Young không xuất hiện trong bất kỳ bảng top 50 công khai nào trên dupr.com, đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour doubles record (career)",
+        "vi": "Thành tích đôi nam PPA Tour (sự nghiệp)"
+      },
+      "value": {
+        "en": "147-119",
+        "vi": "147-119"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour podium finishes",
+        "vi": "Thành tích podium PPA Tour"
+      },
+      "value": {
+        "en": "0 titles, 1 doubles final, 6 doubles semifinals",
+        "vi": "0 danh hiệu, 1 trận chung kết đôi, 6 lần bán kết đôi"
+      },
+      "sub": {
+        "en": "Plus 1 mixed doubles semifinal",
+        "vi": "Thêm 1 lần bán kết đôi nam nữ"
+      }
+    }
+  ],
+  "turnedPro": 2021,
+  "residence": {
+    "en": "Austin, Texas",
+    "vi": "Austin, Texas"
+  },
+  "meta": {
+    "en": {
+      "title": "Darrian Young - Profile, Ranking and Titles",
+      "description": "Darrian Young profile: WPR world No. 68 with 1,032.625 points, PPA Tour and MLP Carolina Hogs pro based in Austin, Texas, 2021 World Championships doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Darrian Young - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Darrian Young: số 68 thế giới WPR với 1.032,625 điểm, tay vợt PPA Tour và MLP Carolina Hogs sống tại Austin, Texas, nhà vô địch đôi nam World Championships 2021, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Darrian Young, known as DJ Young, is a professional pickleball player based in Austin, Texas. As of December 3, 2026, he is ranked No. 68 in the men's World Pickleball Rankings with 1,032.625 points, and he plays on the PPA Tour and in Major League Pickleball. He grew up in Burriana, Spain, and moved to Southern California at the age of 13 after a 10-year career in competitive junior tennis.",
+      "Young started playing pickleball at 18 at the Bobby Riggs Tennis Club, where he taught lessons for two years before deciding to play professionally. He won the men's doubles title at the 2021 World Pickleball Championships with Callan Dawson and then made pickleball his full-time job. He won titles on the APP Tour and in MLP in 2022 and 2023 and signed with the PPA for the 2024 through 2026 seasons. His game is built around wrist flexibility, court strategy and natural power, and his PPA Tour doubles record is 147-119.",
+      "His career highlights include the men's doubles final at the PPA showcase event in August 2020, double gold at the APP Philadelphia event in August 2022, and the MLP Newport title with the Texas Ranchers in 2022. In July 2023 he and Patrick Smith upset top seeds Ben and Collin Johns at the PPA Seattle Open on the way to the bronze medal. In 2026 he played for the Carolina Hogs in MLP and reached the men's doubles round of 32 at the World Championships in Dallas with Tyler Loong. His career prize money on the PPA tours is $421,381 across 53 events, per DinkBank."
+    ],
+    "vi": [
+      "Darrian Young, thường được gọi là DJ Young, là vận động viên pickleball chuyên nghiệp sống tại Austin, Texas. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 68 trên bảng xếp hạng WPR nam với 1.032,625 điểm, thi đấu trên PPA Tour và tại Major League Pickleball. Anh lớn lên ở Burriana, Tây Ban Nha, rồi chuyển đến Nam California năm 13 tuổi sau 10 năm thi đấu quần vợt trẻ.",
+      "Young bắt đầu chơi pickleball năm 18 tuổi tại Câu lạc bộ quần vợt Bobby Riggs, nơi anh dạy học hai năm trước khi quyết định thi đấu chuyên nghiệp. Anh vô địch đôi nam tại World Pickleball Championships 2021 cùng Callan Dawson rồi biến pickleball thành công việc toàn thời gian. Anh giành danh hiệu ở APP Tour và MLP trong các năm 2022 và 2023 rồi ký hợp đồng với PPA cho các mùa giải 2024 đến 2026. Lối chơi của anh dựa trên độ linh hoạt của cổ tay, tư duy chiến thuật và sức mạnh tự nhiên, và thành tích đôi nam PPA Tour của anh là 147-119.",
+      "Dấu ấn sự nghiệp của anh gồm trận chung kết đôi nam tại sự kiện PPA Showcase tháng 8 năm 2020, cú đúp huy chương vàng tại giải APP Philadelphia tháng 8 năm 2022 và chức vô địch MLP Newport cùng Texas Ranchers năm 2022. Tháng 7 năm 2023, anh và Patrick Smith gây bất ngờ khi thắng cặp hạt giống số một Ben và Collin Johns tại PPA Seattle Open trên đường giành huy chương đồng. Năm 2026, anh thi đấu cho Carolina Hogs tại MLP và vào vòng 32 đôi nam tại World Championships ở Dallas cùng Tyler Loong. Tổng tiền thưởng sự nghiệp của anh trên các giải PPA là 421.381 đô la qua 53 giải đấu, theo DinkBank."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2020,
+      "title": {
+        "en": "PPA The Showcase men's doubles finalist",
+        "vi": "Á quân đôi nam PPA The Showcase"
+      },
+      "detail": {
+        "en": "Reached the final with Callan Dawson on August 13, 2020, losing to Riley Newman and Tyson McGuffin.",
+        "vi": "Vào chung kết cùng Callan Dawson ngày 13 tháng 8 năm 2020, thua Riley Newman và Tyson McGuffin."
+      }
+    },
+    {
+      "year": 2021,
+      "title": {
+        "en": "World Pickleball Championships men's doubles champion",
+        "vi": "Vô địch đôi nam World Pickleball Championships"
+      },
+      "detail": {
+        "en": "Won with Callan Dawson in Florida in 2021, beating Jay Devilliers and Patrick Smith in the final.",
+        "vi": "Vô địch cùng Callan Dawson tại Florida năm 2021, đánh bại Jay Devilliers và Patrick Smith trong trận chung kết."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "APP Philadelphia double gold",
+        "vi": "Cú đúp huy chương vàng APP Philadelphia"
+      },
+      "detail": {
+        "en": "Won men's doubles gold with Mario Barrientos and mixed doubles gold with Vivienne David at the APP Philadelphia event in August 2022.",
+        "vi": "Vô địch đôi nam cùng Mario Barrientos và đôi nam nữ cùng Vivienne David tại giải APP Philadelphia tháng 8 năm 2022."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "MLP Newport champion with the Texas Ranchers",
+        "vi": "Vô địch MLP Newport cùng Texas Ranchers"
+      },
+      "detail": {
+        "en": "Won the MLP Newport event on August 5-7, 2022 with Anna Bright, James Ignatowich and Jackie Kawamoto, sweeping BLQK 3-0 in the final.",
+        "vi": "Vô địch giải MLP Newport ngày 5-7 tháng 8 năm 2022 cùng Anna Bright, James Ignatowich và Jackie Kawamoto, thắng BLQK 3-0 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "PPA Seattle Open men's doubles bronze",
+        "vi": "Huy chương đồng đôi nam PPA Seattle Open"
+      },
+      "detail": {
+        "en": "With Patrick Smith, upset top seeds Ben and Collin Johns 4-11, 11-5, 11-7 in the quarterfinals in July 2023, then lost the semifinal to Federico Staksrud and Pablo Tellez and took bronze.",
+        "vi": "Cùng Patrick Smith thắng cặp hạt giống số một Ben và Collin Johns với tỷ số 4-11, 11-5, 11-7 ở tứ kết tháng 7 năm 2023, rồi thua bán kết trước Federico Staksrud và Pablo Tellez và nhận huy chương đồng."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Darrian Young?",
+        "a": "Darrian Young, known as DJ Young, is a professional pickleball player based in Austin, Texas, on the PPA Tour and with the Carolina Hogs in Major League Pickleball. He grew up in Burriana, Spain, and played competitive junior tennis for 10 years."
+      },
+      {
+        "q": "What is Darrian Young's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 68 in the men's WPR with 1,032.625 points."
+      },
+      {
+        "q": "When did Darrian Young turn professional?",
+        "a": "He made pickleball his full-time job in 2021 after winning the men's doubles title at the World Pickleball Championships with Callan Dawson."
+      },
+      {
+        "q": "What is Darrian Young's DUPR rating?",
+        "a": "He does not appear on any public top-50 table on dupr.com read on December 3, 2026, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "Which Major League Pickleball team does Darrian Young play for?",
+        "a": "He played for the Carolina Hogs in the 2026 MLP season, after the Bay Area Breakers in 2025 and the Texas Ranchers, with whom he won MLP Newport in 2022."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Darrian Young là ai?",
+        "a": "Darrian Young, thường được gọi là DJ Young, là vận động viên pickleball chuyên nghiệp sống tại Austin, Texas, thi đấu trên PPA Tour và trong màu áo Carolina Hogs tại Major League Pickleball. Anh lớn lên ở Burriana, Tây Ban Nha, và từng chơi quần vợt trẻ thi đấu trong 10 năm."
+      },
+      {
+        "q": "Darrian Young xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 68 trên bảng WPR nam với 1.032,625 điểm."
+      },
+      {
+        "q": "Darrian Young chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh biến pickleball thành công việc toàn thời gian năm 2021 sau khi vô địch đôi nam tại World Pickleball Championships cùng Callan Dawson."
+      },
+      {
+        "q": "Điểm DUPR của Darrian Young là bao nhiêu?",
+        "a": "Anh không xuất hiện trong bất kỳ bảng top 50 công khai nào trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Darrian Young thi đấu cho đội Major League Pickleball nào?",
+        "a": "Anh thi đấu cho Carolina Hogs ở mùa giải MLP 2026, sau Bay Area Breakers năm 2025 và Texas Ranchers, đội mà anh cùng vô địch MLP Newport năm 2022."
+      }
+    ]
+  },
+  "newsSlugToken": "darrian-young",
+  "newsTitleToken": "Darrian Young"
+};
+
+export const PAULA_RIVES: PlayerProfile = {
+  "slug": "paula-rives",
+  "name": "Paula Rives",
+  "hasVi": true,
+  "country": {
+    "en": "Spain",
+    "vi": "Tây Ban Nha"
+  },
+  "countryCode": "es",
+  "tourLabel": "PPA Tour",
+  "wprRank": 68,
+  "wprPoints": "1035.6",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Paula Rives is not on the public top-50 tables on dupr.com read Dec 3, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's singles rankings (cutoff 5.352) and the Open women's doubles rankings (cutoff 5.771).",
+      "vi": "Paula Rives không có tên trong top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Cô vắng mặt ở cả bảng đơn nữ Open (ngưỡng cuối bảng 5,352) và bảng đôi nữ Open (ngưỡng cuối bảng 5,771)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour record (since 2023)",
+        "vi": "Thành tích PPA Tour (từ năm 2023)"
+      },
+      "value": {
+        "en": "73-95",
+        "vi": "73-95"
+      },
+      "sub": {
+        "en": "46-52 in 2026",
+        "vi": "46-52 trong năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Best win",
+        "vi": "Chiến thắng ấn tượng nhất"
+      },
+      "value": {
+        "en": "Over No. 5 seed Caroline Maguire",
+        "vi": "Thắng hạt giống số 5 Caroline Maguire"
+      },
+      "sub": {
+        "en": "Women's singles, Charlotte PPA Challenger",
+        "vi": "Đơn nữ, Charlotte PPA Challenger"
+      }
+    }
+  ],
+  "turnedPro": 2023,
+  "residence": {
+    "en": "Largo, Florida",
+    "vi": "Largo, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Paula Rives - Profile, Ranking and Titles",
+      "description": "Paula Rives profile: WPR world No. 68 with 1035.6 points, Spanish PPA Tour and MLP Florida Smash pro based in Largo, Florida, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Paula Rives - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Paula Rives: số 68 thế giới WPR với 1035,6 điểm, tay vợt người Tây Ban Nha thi đấu PPA Tour và MLP Florida Smash, sống tại Largo, Florida, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Paula Rives is a Spanish professional pickleball player based in Largo, Florida. As of December 3, 2026, she is ranked No. 68 in the women's World Pickleball Rankings with 1035.6 points, and she plays on the PPA Tour and in Major League Pickleball with the Florida Smash, who drafted her sixth overall.",
+      "Rives grew up in Badalona, near Barcelona in Spain, and played college tennis on a scholarship at Brenau University, where she earned a degree in marketing in 2018. She discovered pickleball in 2023 while coaching in Tampa and began competing on the PPA Tour the same year. She is the head pro at Pickle and Pint in Largo, where she trains, and her two-handed backhand is one of her biggest weapons.",
+      "Her highlights include gold in women's doubles and silver in mixed doubles at the 2024 European Championship, two PPA Challenger titles in 2026 - mixed doubles at Punta Gorda in January and women's doubles at Opelika in April - and a women's doubles bronze at the Charlotte PPA Challenger in September 2026 with Mya Bui. Her PPA Tour record since 2023 is 73-95, including 46-52 in 2026."
+    ],
+    "vi": [
+      "Paula Rives là vận động viên pickleball chuyên nghiệp người Tây Ban Nha, sống tại Largo, Florida. Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 68 trên bảng xếp hạng WPR nữ với 1035,6 điểm, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Florida Smash, đội đã chọn cô ở lượt thứ 6.",
+      "Rives lớn lên ở Badalona, gần Barcelona, Tây Ban Nha, và chơi quần vợt đại học theo diện học bổng tại Đại học Brenau, nơi cô tốt nghiệp ngành marketing năm 2018. Cô biết đến pickleball vào năm 2023 khi đang làm huấn luyện viên ở Tampa và bắt đầu thi đấu trên PPA Tour ngay trong năm đó. Cô là huấn luyện viên trưởng tại Pickle and Pint ở Largo, nơi cô tập luyện, và cú trái tay hai tay là một trong những vũ khí mạnh nhất của cô.",
+      "Dấu ấn của cô gồm huy chương vàng đôi nữ và huy chương bạc đôi nam nữ tại Giải vô địch châu Âu 2024, hai danh hiệu PPA Challenger năm 2026 - đôi nam nữ tại Punta Gorda vào tháng 1 và đôi nữ tại Opelika vào tháng 4 - cùng huy chương đồng đôi nữ tại Charlotte PPA Challenger tháng 9 năm 2026 cùng Mya Bui. Thành tích PPA Tour của cô từ năm 2023 là 73-95, trong đó 46-52 trong năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2023,
+      "title": {
+        "en": "Discovered pickleball and began competing on the PPA Tour",
+        "vi": "Biết đến pickleball và bắt đầu thi đấu trên PPA Tour"
+      },
+      "detail": {
+        "en": "Discovered pickleball in 2023 while coaching in Tampa and played her first PPA Tour season, going 3-2 in one event.",
+        "vi": "Biết đến pickleball năm 2023 khi đang làm huấn luyện viên ở Tampa và thi đấu mùa PPA Tour đầu tiên, đạt 3-2 trong một giải."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "European Championship gold in women's doubles and silver in mixed doubles",
+        "vi": "Vô địch đôi nữ và á quân đôi nam nữ tại Giải vô địch châu Âu"
+      },
+      "detail": {
+        "en": "Won gold in women's doubles and silver in mixed doubles at the 2024 European Championship (called the European Cup on her PPA Tour profile).",
+        "vi": "Giành huy chương vàng đôi nữ và huy chương bạc đôi nam nữ tại Giải vô địch châu Âu 2024 (trang hồ sơ PPA Tour gọi là European Cup)."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Punta Gorda PPA Challenger mixed doubles champion",
+        "vi": "Vô địch đôi nam nữ Punta Gorda PPA Challenger"
+      },
+      "detail": {
+        "en": "Won the mixed doubles title at the Punta Gorda PPA Challenger in January 2026. Partner and final score are not confirmed in the sources found.",
+        "vi": "Vô địch đôi nam nữ tại Punta Gorda PPA Challenger tháng 1 năm 2026. Đối tác và tỷ số chung kết chưa được xác nhận trong các nguồn đã tìm."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Opelika PPA Challenger women's doubles champion",
+        "vi": "Vô địch đôi nữ Opelika PPA Challenger"
+      },
+      "detail": {
+        "en": "Won the women's doubles title at the Opelika PPA Challenger in April 2026. Partner and final score are not confirmed in the sources found.",
+        "vi": "Vô địch đôi nữ tại Opelika PPA Challenger tháng 4 năm 2026. Đối tác và tỷ số chung kết chưa được xác nhận trong các nguồn đã tìm."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Charlotte PPA Challenger women's doubles bronze",
+        "vi": "Huy chương đồng đôi nữ Charlotte PPA Challenger"
+      },
+      "detail": {
+        "en": "Won bronze with Mya Bui on September 26, 2026, beating Samantha Buyckx and Lauren Cole 11-9, 11-1 in the bronze-medal match.",
+        "vi": "Giành huy chương đồng cùng Mya Bui ngày 26 tháng 9 năm 2026, đánh bại Samantha Buyckx và Lauren Cole với tỷ số 11-9, 11-1 trong trận tranh huy chương đồng."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Paula Rives?",
+        "a": "Paula Rives is a Spanish professional pickleball player based in Largo, Florida, on the PPA Tour and with the Florida Smash in Major League Pickleball."
+      },
+      {
+        "q": "What is Paula Rives' world ranking?",
+        "a": "As of December 3, 2026, she is ranked No. 68 in the women's WPR with 1035.6 points."
+      },
+      {
+        "q": "When did Paula Rives turn professional?",
+        "a": "She discovered pickleball in 2023 and began competing on the PPA Tour the same year."
+      },
+      {
+        "q": "What is Paula Rives' DUPR rating?",
+        "a": "She is not on the public top-50 tables on dupr.com read on December 3, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "Which Major League Pickleball team does Paula Rives play for?",
+        "a": "She plays for the Florida Smash, who drafted her sixth overall."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Paula Rives là ai?",
+        "a": "Paula Rives là vận động viên pickleball chuyên nghiệp người Tây Ban Nha, sống tại Largo, Florida, thi đấu trên PPA Tour và trong màu áo Florida Smash tại Major League Pickleball."
+      },
+      {
+        "q": "Paula Rives xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 68 trên bảng WPR nữ với 1035,6 điểm."
+      },
+      {
+        "q": "Paula Rives chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô biết đến pickleball vào năm 2023 và bắt đầu thi đấu trên PPA Tour ngay trong năm đó."
+      },
+      {
+        "q": "Điểm DUPR của Paula Rives là bao nhiêu?",
+        "a": "Cô không có tên trong top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Paula Rives thi đấu cho đội Major League Pickleball nào?",
+        "a": "Cô thi đấu cho Florida Smash, đội đã chọn cô ở lượt thứ 6."
+      }
+    ]
+  },
+  "newsSlugToken": "rives",
+  "newsTitleToken": "Rives"
+};
+
+export const ZACHARY_GRABOVIC: PlayerProfile = {
+  "slug": "zachary-grabovic",
+  "name": "Zachary Grabovic",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 69,
+  "wprPoints": "1001.25",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Zachary Grabovic is not on the public top-50 tables on dupr.com read Dec 3, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's singles rankings (cutoff 5.953) and the Open men's doubles rankings (cutoff 6.135).",
+      "vi": "Zachary Grabovic không có tên trong top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Anh vắng mặt ở cả bảng đơn nam Open (ngưỡng cuối bảng 5,953) và bảng đôi nam Open (ngưỡng cuối bảng 6,135)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$5,500",
+        "vi": "5.500 USD"
+      },
+      "sub": {
+        "en": "2025, PPA Tour",
+        "vi": "Năm 2025, PPA Tour"
+      }
+    },
+    {
+      "label": {
+        "en": "MLP Australia team",
+        "vi": "Đội MLP Australia"
+      },
+      "value": {
+        "en": "Melbourne Thunder",
+        "vi": "Melbourne Thunder"
+      },
+      "sub": {
+        "en": "Led the team in the 2026 season",
+        "vi": "Dẫn dắt đội ở mùa giải 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Melbourne, Australia",
+    "vi": "Melbourne, Úc"
+  },
+  "meta": {
+    "en": {
+      "title": "Zachary Grabovic - Profile, Ranking and Titles",
+      "description": "Zachary Grabovic profile: WPR world No. 69 with 1001.25 points, Australian left-handed pro on PPA Tour Australia and Melbourne Thunder captain in MLP Australia, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Zachary Grabovic - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Zachary Grabovic: số 69 thế giới WPR với 1001,25 điểm, tay vợt người Úc thuận tay trái thi đấu PPA Tour Australia, đội trưởng Melbourne Thunder tại MLP Australia, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Zachary Grabovic is an Australian left-handed professional pickleball player from Melbourne. As of December 3, 2026, he is ranked No. 69 in the men's World Pickleball Rankings with 1001.25 points, competing mainly on PPA Tour Australia, and he captained the Melbourne Thunder in MLP Australia in the 2026 season.",
+      "Grabovic played college tennis at Western New Mexico University, where he studied psychology and was named Lone Star Conference Newcomer of the Year. He began playing pickleball while coaching tennis in the United States after growing burnt out on tennis, and he returned from hip surgery in 2024.",
+      "His highlights include men's doubles gold at the PPA Tour New Zealand Cup in April 2025 with Robert Stirling, two silvers at the Panas Malaysia Open in July 2025, men's doubles gold at the WPC Series - Asia Pacific in 2024 with Mitchell Hargreaves, and men's doubles gold at the PPA125 New Zealand event in June 2026 with Hargreaves. His career prize money is $5,500, all earned in 2025."
+    ],
+    "vi": [
+      "Zachary Grabovic là vận động viên pickleball chuyên nghiệp người Úc, thuận tay trái, đến từ Melbourne. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 69 trên bảng xếp hạng WPR nam với 1001,25 điểm, thi đấu chủ yếu tại PPA Tour Australia, và làm đội trưởng Melbourne Thunder tại MLP Australia ở mùa giải 2026.",
+      "Grabovic từng chơi quần vợt đại học tại Đại học Western New Mexico, nơi anh học ngành tâm lý và được bầu là Tân binh của năm của Lone Star Conference. Anh bắt đầu chơi pickleball khi đang làm huấn luyện viên quần vợt tại Hoa Kỳ sau thời gian chán nản với quần vợt, và anh trở lại thi đấu sau ca phẫu thuật hông năm 2024.",
+      "Dấu ấn của anh gồm huy chương vàng đôi nam tại PPA Tour New Zealand Cup tháng 4 năm 2025 cùng Robert Stirling, hai huy chương bạc tại Panas Malaysia Open tháng 7 năm 2025, huy chương vàng đôi nam tại WPC Series - châu Á Thái Bình Dương năm 2024 cùng Mitchell Hargreaves, và huy chương vàng đôi nam tại giải PPA125 New Zealand tháng 6 năm 2026 cùng Hargreaves. Tổng tiền thưởng sự nghiệp của anh là 5.500 USD, toàn bộ kiếm được năm 2025."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "WPC Series - Asia Pacific men's doubles champion",
+        "vi": "Vô địch đôi nam WPC Series - châu Á Thái Bình Dương"
+      },
+      "detail": {
+        "en": "Won the men's doubles gold at the WPC Series - Asia Pacific with Mitchell Hargreaves.",
+        "vi": "Giành huy chương vàng đôi nam tại WPC Series - châu Á Thái Bình Dương cùng Mitchell Hargreaves."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour New Zealand Cup men's doubles champion",
+        "vi": "Vô địch đôi nam PPA Tour New Zealand Cup"
+      },
+      "detail": {
+        "en": "Won with Robert Stirling on April 27, 2025, beating Kim Eungwon and Joseph Wild 11-5, 13-11 in the final in Auckland.",
+        "vi": "Vô địch cùng Robert Stirling ngày 27 tháng 4 năm 2025, đánh bại Kim Eungwon và Joseph Wild với tỷ số 11-5, 13-11 trong trận chung kết tại Auckland."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open men's doubles silver",
+        "vi": "Á quân đôi nam Panas Malaysia Open"
+      },
+      "detail": {
+        "en": "Silver with George Wall at the Panas Malaysia Open, July 3-6, 2025, losing 11-3, 11-6 to Vanshik Kapadia and Harsh Mehta in the final.",
+        "vi": "Giành huy chương bạc cùng George Wall tại Panas Malaysia Open, ngày 3-6 tháng 7 năm 2025, thua 11-3, 11-6 trước Vanshik Kapadia và Harsh Mehta trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open mixed doubles silver",
+        "vi": "Á quân đôi nam nữ Panas Malaysia Open"
+      },
+      "detail": {
+        "en": "Silver with Kaitlynn Hart at the Panas Malaysia Open, July 3-6, 2025, losing 11-3, 11-4 to Vanshik Kapadia and Nicola Schoeman in the final.",
+        "vi": "Giành huy chương bạc cùng Kaitlynn Hart tại Panas Malaysia Open, ngày 3-6 tháng 7 năm 2025, thua 11-3, 11-4 trước Vanshik Kapadia và Nicola Schoeman trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA125 New Zealand men's doubles champion",
+        "vi": "Vô địch đôi nam PPA125 New Zealand"
+      },
+      "detail": {
+        "en": "Won the men's doubles gold with Mitchell Hargreaves at the PPA Tour Australia PPA125 stop in Wellington, June 11-14, 2026.",
+        "vi": "Giành huy chương vàng đôi nam cùng Mitchell Hargreaves tại chặng PPA125 của PPA Tour Australia ở Wellington, ngày 11-14 tháng 6 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA125 Sydney mixed doubles bronze",
+        "vi": "Huy chương đồng đôi nam nữ PPA125 Sydney"
+      },
+      "detail": {
+        "en": "Won mixed doubles bronze with Andie Dikosavljevic at the PPA Tour Australia PPA125 stop in Sydney in 2026.",
+        "vi": "Giành huy chương đồng đôi nam nữ cùng Andie Dikosavljevic tại chặng PPA125 của PPA Tour Australia ở Sydney năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Zachary Grabovic?",
+        "a": "Zachary Grabovic is an Australian left-handed professional pickleball player from Melbourne who competes mainly on PPA Tour Australia."
+      },
+      {
+        "q": "What is Zachary Grabovic's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 69 in the men's WPR with 1001.25 points."
+      },
+      {
+        "q": "What is Zachary Grabovic's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 3, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "What are Zachary Grabovic's biggest titles?",
+        "a": "He won men's doubles gold at the PPA Tour New Zealand Cup in April 2025 with Robert Stirling and at the PPA125 New Zealand event in June 2026 with Mitchell Hargreaves, plus two silvers at the Panas Malaysia Open in July 2025."
+      },
+      {
+        "q": "Which MLP Australia team does Zachary Grabovic play for?",
+        "a": "He captained the Melbourne Thunder in MLP Australia in the 2026 season."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Zachary Grabovic là ai?",
+        "a": "Zachary Grabovic là vận động viên pickleball chuyên nghiệp người Úc, thuận tay trái, đến từ Melbourne, thi đấu chủ yếu tại PPA Tour Australia."
+      },
+      {
+        "q": "Zachary Grabovic xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 69 trên bảng WPR nam với 1001,25 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Zachary Grabovic là bao nhiêu?",
+        "a": "Anh không có tên trong top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Danh hiệu lớn nhất của Zachary Grabovic là gì?",
+        "a": "Anh vô địch đôi nam tại PPA Tour New Zealand Cup tháng 4 năm 2025 cùng Robert Stirling và tại giải PPA125 New Zealand tháng 6 năm 2026 cùng Mitchell Hargreaves, cùng hai huy chương bạc tại Panas Malaysia Open tháng 7 năm 2025."
+      },
+      {
+        "q": "Zachary Grabovic thi đấu cho đội MLP Australia nào?",
+        "a": "Anh làm đội trưởng Melbourne Thunder tại MLP Australia ở mùa giải 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "grabovic",
+  "newsTitleToken": "Grabovic"
+};
+
+export const NICOLE_CONARD: PlayerProfile = {
+  "slug": "nicole-conard",
+  "name": "Nicole Conard",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 69,
+  "wprPoints": "1007.775",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Neither her singles nor her doubles rating is on the public top-50 tables on dupr.com, read Dec 3, 2026, so no DUPR rating is listed for her.",
+      "vi": "Điểm DUPR đơn và đôi của cô đều không nằm trong top 50 công khai trên dupr.com, đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour matches in 2025",
+        "vi": "Số trận PPA Tour năm 2025"
+      },
+      "value": {
+        "en": "90 matches (54.4% wins)",
+        "vi": "90 trận (thắng 54,4%)"
+      },
+      "sub": {
+        "en": "Across all PPA events in 2025",
+        "vi": "Trên toàn bộ các giải PPA năm 2025"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger medals",
+        "vi": "Huy chương PPA Challenger"
+      },
+      "value": {
+        "en": "6",
+        "vi": "6"
+      },
+      "sub": {
+        "en": "Challenger medals in her career",
+        "vi": "Huy chương Challenger trong sự nghiệp"
+      }
+    }
+  ],
+  "turnedPro": 2024,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Nicole Conard - Profile, Ranking and Titles",
+      "description": "Nicole Conard profile: WPR world No. 69 with 1007.775 points, PPA Tour and MLP Carolina Hogs pro, Flower City Challenger mixed doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Nicole Conard - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Nicole Conard: số 69 thế giới WPR với 1.007,775 điểm, tay vợt PPA Tour và MLP Carolina Hogs, vô địch đôi nam nữ Flower City Challenger, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Nicole Conard is a professional pickleball player from the United States. As of December 3, 2026, she is ranked No. 69 in the women's World Pickleball Rankings with 1,007.775 points, and she plays on the PPA Tour and in Major League Pickleball with the Carolina Hogs.",
+      "Conard played tennis before switching to pickleball and turned professional in 2024. She plays right-handed and uses the Luzz TORNAZO paddle. She earned her PPA Tour contract by working her way up through the PPA Challenger Series, where she has won six Challenger medals.",
+      "Her career highlight so far is the mixed doubles title at the PPA Flower City Challenger in June 2025, won with Anouar Braham. She was also part of the World Cup-winning Team USA, and she joined the Carolina Hogs in June 2026 through a waiver claim. In 2025 she played 90 PPA Tour matches and won 54.4 percent of them."
+    ],
+    "vi": [
+      "Nicole Conard là vận động viên pickleball chuyên nghiệp đến từ Hoa Kỳ. Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 69 trên bảng xếp hạng WPR nữ với 1.007,775 điểm, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Carolina Hogs.",
+      "Conard từng chơi quần vợt trước khi chuyển sang pickleball và chuyển sang thi đấu chuyên nghiệp vào năm 2024. Cô chơi tay phải và dùng vợt Luzz TORNAZO. Cô giành được hợp đồng PPA Tour nhờ đi lên từ PPA Challenger Series, nơi cô đã giành sáu huy chương Challenger.",
+      "Dấu ấn lớn nhất trong sự nghiệp của cô đến nay là chức vô địch đôi nam nữ tại PPA Flower City Challenger vào tháng 6 năm 2025, giành được cùng Anouar Braham. Cô cũng từng nằm trong đội tuyển Hoa Kỳ vô địch World Cup và gia nhập Carolina Hogs vào tháng 6 năm 2026 qua đợt waiver claim. Trong năm 2025, cô đã chơi 90 trận PPA Tour và thắng 54,4% số trận."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned pro in 2024 after playing tennis, and earned her PPA Tour contract by working her way up through the Challenger Series.",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp vào năm 2024 sau thời gian chơi quần vợt, và giành hợp đồng PPA Tour nhờ đi lên từ Challenger Series."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Flower City Challenger mixed doubles champion",
+        "vi": "Vô địch đôi nam nữ Flower City Challenger"
+      },
+      "detail": {
+        "en": "Won with Anouar Braham, beating Katherine Allan and Wade Heerboth 11-7, 11-6 in the final at the event held June 27-29, 2025, in Fairport, New York.",
+        "vi": "Vô địch cùng Anouar Braham, đánh bại Katherine Allan và Wade Heerboth với tỷ số 11-7, 11-6 trong trận chung kết tại giải diễn ra ngày 27-29 tháng 6 năm 2025 ở Fairport, New York."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Joined the Carolina Hogs in Major League Pickleball",
+        "vi": "Gia nhập Carolina Hogs tại Major League Pickleball"
+      },
+      "detail": {
+        "en": "Claimed by the Carolina Hogs on waivers on June 2, 2026, and stayed on the team's end-of-season roster.",
+        "vi": "Được Carolina Hogs nhận về qua đợt waiver claim ngày 2 tháng 6 năm 2026 và nằm trong đội hình cuối mùa của đội."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Nicole Conard?",
+        "a": "Nicole Conard is an American professional pickleball player on the PPA Tour and with the Carolina Hogs in Major League Pickleball."
+      },
+      {
+        "q": "What is Nicole Conard's world ranking?",
+        "a": "As of December 3, 2026, she is ranked No. 69 in the women's WPR with 1,007.775 points."
+      },
+      {
+        "q": "When did Nicole Conard turn professional?",
+        "a": "She turned professional in 2024, earning her PPA Tour contract by working her way up through the PPA Challenger Series."
+      },
+      {
+        "q": "What is Nicole Conard's DUPR rating?",
+        "a": "Neither her singles nor her doubles rating is on the public top-50 tables on dupr.com read on December 3, 2026, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "Which Major League Pickleball team does Nicole Conard play for?",
+        "a": "She plays for the Carolina Hogs, who claimed her on waivers on June 2, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Nicole Conard là ai?",
+        "a": "Nicole Conard là vận động viên pickleball chuyên nghiệp người Mỹ, thi đấu trên PPA Tour và trong màu áo Carolina Hogs tại Major League Pickleball."
+      },
+      {
+        "q": "Nicole Conard xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, cô xếp hạng 69 trên bảng WPR nữ với 1.007,775 điểm."
+      },
+      {
+        "q": "Nicole Conard chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2024, giành hợp đồng PPA Tour nhờ đi lên từ PPA Challenger Series."
+      },
+      {
+        "q": "Điểm DUPR của Nicole Conard là bao nhiêu?",
+        "a": "Điểm DUPR đơn và đôi của cô đều không nằm trong top 50 công khai trên dupr.com đọc ngày 3 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Nicole Conard thi đấu cho đội Major League Pickleball nào?",
+        "a": "Cô thi đấu cho Carolina Hogs, đội đã nhận cô về qua đợt waiver claim ngày 2 tháng 6 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "conard",
+  "newsTitleToken": "Conard"
+};
+
+export const CASON_CAMPBELL: PlayerProfile = {
+  "slug": "cason-campbell",
+  "name": "Cason Campbell",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 70,
+  "wprPoints": "995.625",
+  "wprAsOf": {
+    "en": "December 3, 2026",
+    "vi": "Ngày 3 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "6.152",
+    "note": {
+      "en": "DUPR singles rating from the Open men's singles rankings on dupr.com, read Dec 3, 2026, where he is ranked 25th of 50. His doubles rating is not on the public top-50 table.",
+      "vi": "Điểm DUPR đơn lấy từ bảng 'Open men's singles rankings' trên dupr.com, đọc ngày 3 tháng 12 năm 2026, nơi anh xếp thứ 25 trên 50. Điểm đôi của anh không nằm trong top 50 công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour matches in 2025",
+        "vi": "Số trận PPA Tour năm 2025"
+      },
+      "value": {
+        "en": "89 matches (44.9% wins)",
+        "vi": "89 trận (thắng 44,9%)"
+      },
+      "sub": {
+        "en": "Across all PPA events in 2025",
+        "vi": "Trên toàn bộ các giải PPA năm 2025"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour doubles podium finishes",
+        "vi": "Số lần lên bục nhận giải đôi PPA Tour"
+      },
+      "value": {
+        "en": "1 semifinal",
+        "vi": "1 lần vào bán kết"
+      },
+      "sub": {
+        "en": "0 titles and 0 finals in men's doubles",
+        "vi": "0 danh hiệu và 0 lần vào chung kết ở đôi nam"
+      }
+    }
+  ],
+  "turnedPro": 2024,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Palmetto Bay, Florida",
+    "vi": "Palmetto Bay, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Cason Campbell - Profile, Ranking and Titles",
+      "description": "Cason Campbell profile: WPR world No. 70 with 995.625 points, PPA Tour and MLP Florida Smash pro from Palmetto Bay, Florida, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Cason Campbell - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Cason Campbell: số 70 thế giới WPR với 995,625 điểm, tay vợt PPA Tour và MLP Florida Smash đến từ Palmetto Bay, Florida, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Cason Campbell is a professional pickleball player from Palmetto Bay, Florida. As of December 3, 2026, he is ranked No. 70 in the men's World Pickleball Rankings with 995.625 points, and he plays on the PPA Tour and in Major League Pickleball with the Florida Smash.",
+      "Campbell played soccer until he was 14 and then tennis, winning the 4A Florida State High School Championships for Miami Palmetto as a sophomore in 2023. His mother gave him a pickleball paddle for Christmas in 2022, and within seven months he won the 5.0 men's singles gold at the PPA Denver event in July 2023. He made his pro-qualifier debut at the PPA Kansas City Open a month later and turned professional in 2024.",
+      "His breakout came at the PPA Mesa Arizona Cup in February 2024, where the 17-year-old No. 43 seed came through qualifying and beat Marshall Brown, Blaine Hovenier, Collin Shick and Dylan Frazier to reach the men's singles quarterfinals. In January 2026 he beat world No. 3 Christian Alshon at the PPA Indoor National Championships, and in November 2026 he reached the men's singles quarterfinals at the Daytona Beach Open. His DUPR singles rating is 6.152."
+    ],
+    "vi": [
+      "Cason Campbell là vận động viên pickleball chuyên nghiệp đến từ Palmetto Bay, Florida. Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 70 trên bảng xếp hạng WPR nam với 995,625 điểm, thi đấu trên PPA Tour và tại Major League Pickleball trong màu áo Florida Smash.",
+      "Campbell chơi bóng đá đến năm 14 tuổi rồi chuyển sang quần vợt, vô địch giải 4A Florida State High School Championships cho trường Miami Palmetto khi đang học năm thứ hai vào năm 2023. Mẹ anh tặng anh một cây vợt pickleball vào dịp Giáng sinh năm 2022, và chỉ bảy tháng sau anh đã giành huy chương vàng đơn nam 5.0 tại giải PPA Denver vào tháng 7 năm 2023. Một tháng sau, anh ra mắt vòng loại chuyên nghiệp tại PPA Kansas City Open và chuyển sang thi đấu chuyên nghiệp vào năm 2024.",
+      "Bước đột phá của anh đến tại PPA Mesa Arizona Cup vào tháng 2 năm 2024, nơi hạt giống số 43 mới 17 tuổi vượt qua vòng loại rồi đánh bại Marshall Brown, Blaine Hovenier, Collin Shick và Dylan Frazier để vào tứ kết đơn nam. Vào tháng 1 năm 2026, anh đánh bại số 3 thế giới Christian Alshon tại PPA Indoor National Championships, và vào tháng 11 năm 2026 anh vào tứ kết đơn nam tại Daytona Beach Open. Điểm DUPR đơn của anh là 6,152."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2022,
+      "title": {
+        "en": "Started playing pickleball",
+        "vi": "Bắt đầu chơi pickleball"
+      },
+      "detail": {
+        "en": "His mother gave him a pickleball paddle for Christmas in 2022, and he started playing tournaments within a few months.",
+        "vi": "Mẹ anh tặng anh một cây vợt pickleball vào dịp Giáng sinh năm 2022, và anh bắt đầu thi đấu các giải chỉ trong vài tháng sau đó."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "Won 5.0 men's singles gold at the PPA Denver event",
+        "vi": "Vô địch đơn nam 5.0 tại giải PPA Denver"
+      },
+      "detail": {
+        "en": "Won five matches in a row to take the 5.0 men's singles gold at the PPA Denver event in July 2023, then made his pro-qualifier debut at the PPA Kansas City Open in August 2023.",
+        "vi": "Thắng năm trận liên tiếp để giành huy chương vàng đơn nam 5.0 tại giải PPA Denver vào tháng 7 năm 2023, rồi ra mắt vòng loại chuyên nghiệp tại PPA Kansas City Open vào tháng 8 năm 2023."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Breakout run at the PPA Mesa Arizona Cup",
+        "vi": "Bứt phá tại PPA Mesa Arizona Cup"
+      },
+      "detail": {
+        "en": "Came through qualifying as the No. 43 seed and beat Marshall Brown 11-6, 10-12, 12-10, Blaine Hovenier 5-11, 11-7, 11-6, Collin Shick 12-10, 5-11, 12-10 and Dylan Frazier 11-4, 3-11, 11-6 to reach the men's singles quarterfinals in February 2024, losing to Jack Sock 3-11, 11-6, 5-11.",
+        "vi": "Vượt qua vòng loại với tư cách hạt giống số 43 rồi đánh bại Marshall Brown 11-6, 10-12, 12-10, Blaine Hovenier 5-11, 11-7, 11-6, Collin Shick 12-10, 5-11, 12-10 và Dylan Frazier 11-4, 3-11, 11-6 để vào tứ kết đơn nam vào tháng 2 năm 2024, trước khi thua Jack Sock 3-11, 11-6, 5-11."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Beat world No. 3 Christian Alshon",
+        "vi": "Đánh bại số 3 thế giới Christian Alshon"
+      },
+      "detail": {
+        "en": "Beat Alshon 6-11, 11-9, 11-7 in the round of 16 at the PPA Indoor National Championships in Lakeville, Minnesota, on January 22, 2026, as the 14th seed.",
+        "vi": "Đánh bại Alshon với tỷ số 6-11, 11-9, 11-7 ở vòng 16 đội tại PPA Indoor National Championships ở Lakeville, Minnesota, ngày 22 tháng 1 năm 2026, với tư cách hạt giống số 14."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Daytona Beach Open men's singles quarterfinalist",
+        "vi": "Vào tứ kết đơn nam Daytona Beach Open"
+      },
+      "detail": {
+        "en": "Beat Mohaned Alhouni and Mota Alhouni to reach the men's singles quarterfinals at the Daytona Beach Open, where Zane Ford beat him 11-3, 2-11, 11-8 on November 20, 2026.",
+        "vi": "Đánh bại Mohaned Alhouni và Mota Alhouni để vào tứ kết đơn nam tại Daytona Beach Open, nơi Zane Ford đánh bại anh với tỷ số 11-3, 2-11, 11-8 vào ngày 20 tháng 11 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Cason Campbell?",
+        "a": "Cason Campbell is a 20-year-old American professional pickleball player from Palmetto Bay, Florida, on the PPA Tour and with the Florida Smash in Major League Pickleball."
+      },
+      {
+        "q": "What is Cason Campbell's world ranking?",
+        "a": "As of December 3, 2026, he is ranked No. 70 in the men's WPR with 995.625 points."
+      },
+      {
+        "q": "What is Cason Campbell's DUPR rating?",
+        "a": "His DUPR singles rating is 6.152, ranked 25th on the public Open men's singles table on dupr.com read on December 3, 2026. His doubles rating is not on the public top-50 table, so no doubles rating is listed for him."
+      },
+      {
+        "q": "When did Cason Campbell turn professional?",
+        "a": "He picked up pickleball in December 2022, won the 5.0 men's singles gold at the PPA Denver event in July 2023, and turned professional in 2024."
+      },
+      {
+        "q": "Which Major League Pickleball team does Cason Campbell play for?",
+        "a": "He plays for the Florida Smash, who kept him on the roster for the 2026 MLP season."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Cason Campbell là ai?",
+        "a": "Cason Campbell là vận động viên pickleball chuyên nghiệp người Mỹ, 20 tuổi, đến từ Palmetto Bay, Florida, thi đấu trên PPA Tour và trong màu áo Florida Smash tại Major League Pickleball."
+      },
+      {
+        "q": "Cason Campbell xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 3 tháng 12 năm 2026, anh xếp hạng 70 trên bảng WPR nam với 995,625 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Cason Campbell là bao nhiêu?",
+        "a": "Điểm DUPR đơn của anh là 6,152, xếp thứ 25 trên bảng công khai 'Open men's singles rankings' của dupr.com đọc ngày 3 tháng 12 năm 2026. Điểm đôi của anh không nằm trong top 50 công khai, nên hồ sơ không ghi điểm đôi."
+      },
+      {
+        "q": "Cason Campbell chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh bắt đầu chơi pickleball vào tháng 12 năm 2022, giành huy chương vàng đơn nam 5.0 tại giải PPA Denver vào tháng 7 năm 2023 và chuyển sang thi đấu chuyên nghiệp vào năm 2024."
+      },
+      {
+        "q": "Cason Campbell thi đấu cho đội Major League Pickleball nào?",
+        "a": "Anh thi đấu cho Florida Smash, đội đã giữ anh lại trong đội hình cho mùa giải MLP 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "campbell",
+  "newsTitleToken": "Campbell"
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -27257,6 +29050,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "brandon-french", name: "Brandon French", countryCode: "us", status: "live", hasVi: true },
   { slug: "tamaryn-emmrich", name: "Tamaryn Emmrich", countryCode: "za", status: "live", hasVi: true },
   { slug: "casey-diamond", name: "Casey Diamond", countryCode: "us", status: "live", hasVi: true },
+  { slug: "anderson-scarpa", name: "Anderson Scarpa", countryCode: "us", status: "live", hasVi: true },
+  { slug: "kara-wheatley", name: "Kara Wheatley", countryCode: "", status: "live", hasVi: true },
+  { slug: "ivan-jakovljevic", name: "Ivan Jakovljevic", countryCode: "hr", status: "live", hasVi: true },
+  { slug: "zane-ford", name: "Zane Ford", countryCode: "us", status: "live", hasVi: true },
+  { slug: "ella-yeh", name: "Ella Yeh", countryCode: "us", status: "live", hasVi: true },
+  { slug: "darrian-young", name: "Darrian Young", countryCode: "", status: "live", hasVi: true },
+  { slug: "paula-rives", name: "Paula Rives", countryCode: "es", status: "live", hasVi: true },
+  { slug: "zachary-grabovic", name: "Zachary Grabovic", countryCode: "au", status: "live", hasVi: true },
+  { slug: "nicole-conard", name: "Nicole Conard", countryCode: "us", status: "live", hasVi: true },
+  { slug: "cason-campbell", name: "Cason Campbell", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -27428,6 +29231,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [BRANDON_FRENCH.slug]: BRANDON_FRENCH,
   [TAMARYN_EMMRICH.slug]: TAMARYN_EMMRICH,
   [CASEY_DIAMOND.slug]: CASEY_DIAMOND,
+  [ANDERSON_SCARPA.slug]: ANDERSON_SCARPA,
+  [KARA_WHEATLEY.slug]: KARA_WHEATLEY,
+  [IVAN_JAKOVLJEVIC.slug]: IVAN_JAKOVLJEVIC,
+  [ZANE_FORD.slug]: ZANE_FORD,
+  [ELLA_YEH.slug]: ELLA_YEH,
+  [DARRIAN_YOUNG.slug]: DARRIAN_YOUNG,
+  [PAULA_RIVES.slug]: PAULA_RIVES,
+  [ZACHARY_GRABOVIC.slug]: ZACHARY_GRABOVIC,
+  [NICOLE_CONARD.slug]: NICOLE_CONARD,
+  [CASON_CAMPBELL.slug]: CASON_CAMPBELL,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
@@ -27660,6 +29473,7 @@ export const PLAYERS_HUB_COPY = {
     tw: { en: "Taiwan", vi: "Đài Loan" },
     au: { en: "Australia", vi: "Úc" },
     fr: { en: "France", vi: "Pháp" },
+    hr: { en: "Croatia", vi: "Croatia" },
     es: { en: "Spain", vi: "Tây Ban Nha" },
     in: { en: "India", vi: "Ấn Độ" },
     kr: { en: "South Korea", vi: "Hàn Quốc" },
