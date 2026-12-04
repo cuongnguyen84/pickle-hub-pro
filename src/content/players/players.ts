@@ -36941,12 +36941,6 @@ export const CHLOE_DISKIN: PlayerProfile = {
   "heroImage": "/images/players/chloe-diskin-hero.webp",
   "heroImage768": "/images/players/chloe-diskin-hero-768.webp",
   "heroAlt": {
-    "en": "A portrait of Chloe Diskin alone.",
-    "vi": "Ảnh chân dung Chloe Diskin một mình."
-  },
-  "heroImage": "/images/players/chloe-diskin-hero.webp",
-  "heroImage768": "/images/players/chloe-diskin-hero-768.webp",
-  "heroAlt": {
     "en": "Chloe Diskin poses alone, smiling, wearing a black shirt and shorts against a black background.",
     "vi": "Chloe Diskin tạo dáng một mình, mỉm cười, mặc áo và quần short đen, trên nền đen."
   },
@@ -37106,12 +37100,6 @@ export const INDIGO_DAGNALL: PlayerProfile = {
   "residence": {
     "en": "Temecula, CA",
     "vi": "Temecula, CA"
-  },
-  "heroImage": "/images/players/indigo-dagnall-hero.webp",
-  "heroImage768": "/images/players/indigo-dagnall-hero-768.webp",
-  "heroAlt": {
-    "en": "A headshot portrait of Indigo Dagnall alone.",
-    "vi": "Ảnh chân dung cận mặt Indigo Dagnall một mình."
   },
   "heroImage": "/images/players/indigo-dagnall-hero.webp",
   "heroImage768": "/images/players/indigo-dagnall-hero-768.webp",
@@ -37617,12 +37605,6 @@ export const MADALINA_GRIGORIU: PlayerProfile = {
   "heroImage": "/images/players/madalina-grigoriu-hero.webp",
   "heroImage768": "/images/players/madalina-grigoriu-hero-768.webp",
   "heroAlt": {
-    "en": "A headshot portrait of Madalina Grigoriu alone.",
-    "vi": "Ảnh chân dung cận mặt Madalina Grigoriu một mình."
-  },
-  "heroImage": "/images/players/madalina-grigoriu-hero.webp",
-  "heroImage768": "/images/players/madalina-grigoriu-hero-768.webp",
-  "heroAlt": {
     "en": "Madalina Grigoriu poses alone, smiling, wearing a maroon shirt against a white background.",
     "vi": "Madalina Grigoriu tạo dáng một mình, mỉm cười, mặc áo đỏ rượu, trên nền trắng."
   },
@@ -37795,12 +37777,6 @@ export const MAYU_ITO: PlayerProfile = {
     "vi": "Ngày 29 tháng 4 năm 2000 tại Kitahiroshima, Hokkaido, Nhật Bản"
   },
   "birthDateISO": "2000-04-29",
-  "heroImage": "/images/players/mayu-ito-hero.webp",
-  "heroImage768": "/images/players/mayu-ito-hero-768.webp",
-  "heroAlt": {
-    "en": "A portrait of Mayu Ito alone.",
-    "vi": "Ảnh chân dung Mayu Ito một mình."
-  },
   "heroImage": "/images/players/mayu-ito-hero.webp",
   "heroImage768": "/images/players/mayu-ito-hero-768.webp",
   "heroAlt": {
@@ -38112,12 +38088,6 @@ export const RILEY_INN: PlayerProfile = {
   "heroImage": "/images/players/riley-inn-hero.webp",
   "heroImage768": "/images/players/riley-inn-hero-768.webp",
   "heroAlt": {
-    "en": "A headshot portrait of Riley Inn alone.",
-    "vi": "Ảnh chân dung cận mặt Riley Inn một mình."
-  },
-  "heroImage": "/images/players/riley-inn-hero.webp",
-  "heroImage768": "/images/players/riley-inn-hero-768.webp",
-  "heroAlt": {
     "en": "Riley Inn smiles alone in a black-and-white portrait, wearing a cap and a black shirt.",
     "vi": "Riley Inn cười một mình trong ảnh chân dung đen trắng, đội mũ lưỡi trai và mặc áo đen."
   },
@@ -38304,12 +38274,6 @@ export const TALIA_SAUNDERS: PlayerProfile = {
     "vi": "Ngày 24 tháng 10 năm 1986 tại Adelaide, Úc"
   },
   "birthDateISO": "1986-10-24",
-  "heroImage": "/images/players/talia-saunders-hero.webp",
-  "heroImage768": "/images/players/talia-saunders-hero-768.webp",
-  "heroAlt": {
-    "en": "A headshot portrait of Talia Saunders alone.",
-    "vi": "Ảnh chân dung cận mặt Talia Saunders một mình."
-  },
   "heroImage": "/images/players/talia-saunders-hero.webp",
   "heroImage768": "/images/players/talia-saunders-hero-768.webp",
   "heroAlt": {
