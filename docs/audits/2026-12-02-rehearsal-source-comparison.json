@@ -1,0 +1,10 @@
+{
+  "source_checkout": "/tmp/tph-roadmap-dec1",
+  "source_sha": "ff4a5ff327ec29ebe7ea54e671f3ac1379b7144f",
+  "ledger_versions": 447,
+  "source_files": 447,
+  "ledger_only": [],
+  "source_only": [],
+  "statement_body_mismatch_versions": [],
+  "method": "Compare joined recorded statements with source SQL after trimming outer whitespace; read-only, not an executed test or backup restore"
+}

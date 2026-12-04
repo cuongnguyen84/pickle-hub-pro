@@ -1,0 +1,87 @@
+{
+  "scope": "Synthetic migration-rehearsal database backup/restore; NOT production backup or production RTO/RPO acceptance",
+  "previous_attempts": {
+    "scope": "Synthetic migration-rehearsal database backup/restore; NOT production backup or production RTO/RPO acceptance",
+    "prior_attempts": {
+      "scope": "Synthetic migration-rehearsal database backup/restore; NOT production backup or production RTO/RPO acceptance",
+      "attempts": [
+        {
+          "date": "2026-12-02T10:27:48.275065+00:00",
+          "scope": "Synthetic migration-rehearsal database backup/restore; NOT production backup or production RTO/RPO acceptance",
+          "container": "supabase_db_tph-replay-20261129",
+          "target_database": "roadmap_restore_20261202172747",
+          "network_disconnected": true,
+          "cron_launcher": "off",
+          "backup_bytes": 3263048,
+          "backup_seconds": 0.45,
+          "restore_seconds": 0.33,
+          "restore_exit_code": 1,
+          "before": {
+            "public_tables": 174,
+            "migrations": 447,
+            "profiles": 1,
+            "events": 0,
+            "registrations": 0
+          },
+          "passed": false,
+          "error": "pg_restore: error: could not execute query: ERROR:  must be able to SET ROLE \"supabase_admin\"\nCommand was: ALTER SCHEMA auth OWNER TO supabase_admin;\n\n"
+        }
+      ],
+      "target_database": "roadmap_restore_admin_20261202172819",
+      "restore_exit_code": 1,
+      "restore_seconds": 0.132,
+      "backup_seconds": 0.456,
+      "backup_bytes": 3263048,
+      "network_disconnected": true,
+      "cron_launcher": "off",
+      "passed": false,
+      "error": "pg_restore: error: could not execute query: ERROR:  can only create extension in database postgres\nDETAIL:  Jobs must be scheduled from the database configured in cron.database_name, since the pg_cron background worker reads job descriptions from this database.\nHINT:  Add cron.database_name = 'roadmap_restore_admin_20261202172819' in postgresql.conf to use the current database.\nCONTEXT:  PL/pgSQL function inline_code_block line 4 at RAISE\nCommand was: CREATE EXTENSION IF NOT EXISTS pg_cron WITH SCHEMA pg_catalog;\n\n\n"
+    },
+    "source_container": "supabase_db_tph-replay-20261129",
+    "restore_container": "tph-roadmap-restore-20261202",
+    "network": "none",
+    "cron_launcher": "off",
+    "role_restore_exit_code": 3,
+    "restore_exit_code": 3,
+    "restore_seconds": 0.0,
+    "backup_bytes": 3263048,
+    "passed": false,
+    "error": "ERROR:  role \"anon\" already exists\n"
+  },
+  "source_container": "supabase_db_tph-replay-20261129",
+  "restore_container": "tph-roadmap-restore-20261202",
+  "network": "none",
+  "cron_launcher": "off",
+  "role_restore_exit_code": 0,
+  "restore_exit_code": 0,
+  "restore_seconds": 2.2,
+  "backup_bytes": 3263048,
+  "before": {
+    "public_tables": 174,
+    "migrations": 447,
+    "profiles": 1,
+    "events": 0,
+    "registrations": 0
+  },
+  "after": {
+    "public_tables": 174,
+    "migrations": 447,
+    "profiles": 1,
+    "events": 0,
+    "registrations": 0
+  },
+  "aggregate_restore_passed_before_security_checks": true,
+  "security_validation_note": "First restored pgTAP run exposed destination bootstrap default ACL contamination. Revoked destination-only bootstrap defaults before restoring backup again; no source database grants changed.",
+  "corrected_restore_exit_code": 1,
+  "corrected_restore_seconds": 0.422,
+  "passed": true,
+  "corrected_error": "pg_restore: error: could not execute query: ERROR:  cannot drop inherited constraint \"messages_2026_12_02_pkey\" of relation \"messages_2026_12_02\"\nCommand was: ALTER TABLE IF EXISTS ONLY realtime.messages_2026_12_02 DROP CONSTRAINT IF EXISTS messages_2026_12_02_pkey;\n",
+  "empty_database_restore_exit_code": 0,
+  "empty_database_restore_seconds": 1.641,
+  "empty_database_method": "Drop only task-owned disconnected destination postgres database, recreate from template0, restore without --clean. Source unchanged.",
+  "restored_sql_suite_passed": true,
+  "final_restore_container": "tph-roadmap-restore-keyed-20261202",
+  "synthetic_key_recovered": true,
+  "preloads_match_source": true,
+  "scope_note": "Database recovery simulation only. Isolated synthetic local key copied without logging; no production key/backup or storage blobs restored. Local synthetic image retained for inspection."
+}

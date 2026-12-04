@@ -1,0 +1,10 @@
+{
+  "source_sha": "54c91c221c1453403c73858b14f0ec39d5f86f51",
+  "build_exit_code": 0,
+  "build_seconds": 14.91,
+  "dependency_cache": "Reused exact matching package.json and lockfile from dependency remediation checkout",
+  "log_path": "/tmp/tph-roadmap-dec2-build.log",
+  "field_performance_acceptance": false,
+  "budget_exit_code": 0,
+  "budget_output": "### Bundle size (gzipped JS)\n\n| Chunk | raw KB | gz KB |\n|---|---:|---:|\n| assets/vendor-video-CC7ILOQM.js | 1126.8 | 321.9 |\n| assets/xlsx.mini.min-D6DpS28Z.js | 252.5 | 81.3 |\n| assets/index-DgxwJd3q-mx5ztycc.js | 214.8 | 65.8 |\n| assets/vendor-react-DHXvBErh.js | 176.8 | 58.1 |\n| assets/vendor-supabase-DcX4BK60.js | 222.0 | 57.6 |\n| assets/QuickTableView-DqmM-ID1.js | 187.0 | 43.2 |\n| assets/players-pD6fwb2Y.js | 211.7 | 42.0 |\n| assets/QuickTableChat-DeTtf_Gr.js | 106.3 | 37.9 |\n| assets/vendor-ui-CQGqW4XJ.js | 111.1 | 36.1 |\n| assets/teasers-DVYHRTiD.js | 121.5 | 33.3 |\n| assets/locale-vi-Dw0rFj-I.js | 112.1 | 32.0 |\n| assets/TeamMatchView-BX0IXwaq.js | 134.9 | 30.1 |\n| assets/locale-en-BdQpoIyB.js | 94.3 | 29.8 |\n| assets/SocialEventDetail-DGEHgR6p.js | 87.3 | 24.2 |\n| assets/schemas-5VyOsQyb.js | 73.9 | 20.8 |\n| \u2026565 more | | |\n\n**INITIAL (first-paint) gz: 230.2 KB** / budget 280 KB \u2014 5 critical-path requests\n**CODE gz: 2006.2 KB** / budget 2015 KB\n**CONTENT (blog) gz: 925.2 KB** (aggregate reported, not enforced \u2014 DEBT-09) across 133 chunks (cap 20 KB each)\n**Total gz JS: 2931.4 KB** (reported, not enforced \u2014 see DEBT-01)\n\u26a0 CODE headroom low: 8.8 KB left of 2015 KB budget (<5%) \u2014 the next PR pays for this one\n"
+}

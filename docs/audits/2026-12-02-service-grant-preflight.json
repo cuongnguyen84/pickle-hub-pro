@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-12-02T10:35:48.425757+00:00",
+  "read_only": true,
+  "result": [
+    {
+      "preflight": {
+        "database": "postgres",
+        "ledgered": false,
+        "columns": [
+          {
+            "table_name": "schema_migrations",
+            "column_name": "version",
+            "data_type": "text"
+          },
+          {
+            "table_name": "schema_migrations",
+            "column_name": "statements",
+            "data_type": "ARRAY"
+          },
+          {
+            "table_name": "schema_migrations",
+            "column_name": "name",
+            "data_type": "text"
+          }
+        ],
+        "privileges": [
+          {
+            "tablename": "dupr_partner_tokens",
+            "service_select": true,
+            "anon_select": false,
+            "authenticated_select": false
+          },
+          {
+            "tablename": "dupr_user_tokens",
+            "service_select": true,
+            "anon_select": false,
+            "authenticated_select": false
+          }
+        ]
+      }
+    }
+  ]
+}
