@@ -43642,6 +43642,1291 @@ export const JHONNATAN_MEDINA_ALVAREZ: PlayerProfile = {
   "newsTitleToken": "Medina Alvarez"
 };
 
+export const JAKE_ANDERSON: PlayerProfile = {
+  "slug": "jake-anderson",
+  "name": "Jake Anderson",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 151,
+  "wprPoints": "268.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Baton Rouge PPA Challenger 2025",
+        "vi": "PPA Challenger Baton Rouge năm 2025"
+      },
+      "value": {
+        "en": "Men's doubles bronze",
+        "vi": "Huy chương đồng đôi nam"
+      },
+      "sub": {
+        "en": "With Casey Garretson",
+        "vi": "Cùng Casey Garretson"
+      }
+    }
+  ],
+  "residence": {
+    "en": "North Little Rock, Arkansas",
+    "vi": "North Little Rock, Arkansas"
+  },
+  "meta": {
+    "en": {
+      "title": "Jake Anderson - Profile, Ranking and Titles",
+      "description": "Jake Anderson profile: American pro ranked WPR world No. 151 with 268.1 points, Baton Rouge PPA Challenger men's doubles bronze medallist and 2026 Challenger Showdown qualifier, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Jake Anderson - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Jake Anderson: tay vợt Hoa Kỳ xếp hạng 151 thế giới WPR với 268,1 điểm, huy chương đồng đôi nam PPA Challenger Baton Rouge và suất dự Challenger Showdown 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jake Anderson is a professional pickleball player representing the United States on the PPA Tour. As of December 4, 2026, he is ranked No. 151 in the men's World Pickleball Rankings with 268.1 points, and he is based in North Little Rock, Arkansas.",
+      "Anderson describes himself as a full-time pickleball player who coaches pickleball in Little Rock, Arkansas when he is not traveling to PPA and APP tournaments. His athletic background is mainly basketball, with a good amount of tennis and baseball when he was younger.",
+      "In April 2025 he won the men's doubles bronze medal at the Baton Rouge PPA Challenger with Casey Garretson, and in 2026 he qualified for the PPA Challenger Showdown field in men's doubles with Vincent Rettke and in mixed doubles with Allie Reichert. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Jake Anderson là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 151 trên bảng xếp hạng WPR nam với 268,1 điểm và sinh sống tại North Little Rock, Arkansas.",
+      "Anderson tự mô tả là vận động viên pickleball toàn thời gian, huấn luyện pickleball tại Little Rock, Arkansas khi không di chuyển thi đấu các giải PPA và APP. Nền tảng thể thao của anh chủ yếu là bóng rổ, cùng khá nhiều quần vợt và bóng chày khi còn trẻ.",
+      "Tháng 4 năm 2025, anh giành huy chương đồng đôi nam tại PPA Challenger Baton Rouge cùng Casey Garretson, và năm 2026 anh giành suất vào nhóm thi đấu PPA Challenger Showdown ở nội dung đôi nam cùng Vincent Rettke và đôi nam nữ cùng Allie Reichert. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Baton Rouge PPA Challenger men's doubles bronze",
+        "vi": "Huy chương đồng đôi nam PPA Challenger Baton Rouge"
+      },
+      "detail": {
+        "en": "Won the bronze medal match with Casey Garretson on April 5, 2025, beating Divin Sarthak and Austin Mireles 11-5, 11-6.",
+        "vi": "Thắng trận tranh huy chương đồng cùng Casey Garretson vào ngày 5 tháng 4 năm 2025, đánh bại Divin Sarthak và Austin Mireles với tỉ số 11-5, 11-6."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown qualifier",
+        "vi": "Suất dự PPA Challenger Showdown"
+      },
+      "detail": {
+        "en": "Qualified for the 2026 Challenger Showdown field in men's doubles with Vincent Rettke and in mixed doubles with Allie Reichert.",
+        "vi": "Giành suất vào nhóm thi đấu Challenger Showdown 2026 ở nội dung đôi nam cùng Vincent Rettke và đôi nam nữ cùng Allie Reichert."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jake Anderson?",
+        "a": "Jake Anderson is an American professional pickleball player on the PPA Tour based in North Little Rock, Arkansas, who also coaches pickleball in Little Rock."
+      },
+      {
+        "q": "What is Jake Anderson's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 151 in the men's WPR with 268.1 points."
+      },
+      {
+        "q": "What are Jake Anderson's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Jake Anderson achieve at the Baton Rouge PPA Challenger?",
+        "a": "He won the men's doubles bronze medal with Casey Garretson in April 2025."
+      },
+      {
+        "q": "What is Jake Anderson's sporting background?",
+        "a": "His athletic background is mainly basketball, with a good amount of tennis and baseball when he was younger."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jake Anderson là ai?",
+        "a": "Jake Anderson là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour, sinh sống tại North Little Rock, Arkansas và đồng thời huấn luyện pickleball tại Little Rock."
+      },
+      {
+        "q": "Jake Anderson xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 151 trên bảng WPR nam với 268,1 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Jake Anderson là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Jake Anderson đã đạt được gì tại PPA Challenger Baton Rouge?",
+        "a": "Anh giành huy chương đồng đôi nam cùng Casey Garretson vào tháng 4 năm 2025."
+      },
+      {
+        "q": "Nền tảng thể thao của Jake Anderson là gì?",
+        "a": "Nền tảng thể thao của anh chủ yếu là bóng rổ, cùng khá nhiều quần vợt và bóng chày khi còn trẻ."
+      }
+    ]
+  },
+  "newsSlugToken": "anderson",
+  "newsTitleToken": "Anderson"
+};
+
+export const QING_CHEN: PlayerProfile = {
+  "slug": "qing-chen",
+  "name": "Qing Chen",
+  "hasVi": true,
+  "country": {
+    "en": "China",
+    "vi": "Trung Quốc"
+  },
+  "countryCode": "cn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 151,
+  "wprPoints": "205.7",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Asia Shenzhen Open 2026",
+        "vi": "PPA Asia Shenzhen Open năm 2026"
+      },
+      "value": {
+        "en": "Listed player",
+        "vi": "Có tên trong danh sách thi đấu"
+      },
+      "sub": {
+        "en": "PPA Tour Asia official tournament page",
+        "vi": "Trang giải chính thức của PPA Tour Asia"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Qing Chen - Profile, Ranking and Titles",
+      "description": "Qing Chen profile: Chinese pro ranked WPR world No. 151 with 205.7 points, listed at PPA Tour Asia events in Shenzhen and Shandong in 2026, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Qing Chen - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Qing Chen: tay vợt Trung Quốc xếp hạng 151 thế giới WPR với 205,7 điểm, có tên tại các giải PPA Tour Asia ở Shenzhen và Shandong năm 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Qing Chen is a professional pickleball player representing China on the PPA Tour Asia circuit. As of December 4, 2026, she is ranked No. 151 in the women's World Pickleball Rankings with 205.7 points.",
+      "Chen appears in PPA Tour Asia competition in 2026: the official Skechers Shenzhen Open 2026 tournament page lists her among the players, and a PPA Asia 125 Skechers Shandong Challenger 2026 match page lists her in women's doubles with Yutong Tang against Anni Xie and Miyu Hazawa.",
+      "No verified professional title for Chen was found on official pages read on December 4, 2026, so her titles timeline is left empty rather than filled with unverified results. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Qing Chen là vận động viên pickleball chuyên nghiệp đại diện Trung Quốc trên hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 151 trên bảng xếp hạng WPR nữ với 205,7 điểm.",
+      "Chen thi đấu tại hệ thống PPA Tour Asia năm 2026: trang giải chính thức Skechers Shenzhen Open 2026 liệt kê cô trong danh sách vận động viên, và một trang trận đấu PPA Asia 125 Skechers Shandong Challenger 2026 ghi cô thi đấu đôi nữ cùng Yutong Tang gặp Anni Xie và Miyu Hazawa.",
+      "Không tìm thấy danh hiệu chuyên nghiệp đã xác minh của Chen trên các trang chính thức đọc ngày 4 tháng 12 năm 2026, nên dòng thời gian danh hiệu được để trống thay vì điền kết quả chưa kiểm chứng. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Qing Chen?",
+        "a": "Qing Chen is a professional pickleball player from China who competes on the PPA Tour Asia circuit."
+      },
+      {
+        "q": "What is Qing Chen's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 151 in the women's WPR with 205.7 points."
+      },
+      {
+        "q": "What are Qing Chen's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "Which PPA Tour Asia events list Qing Chen in 2026?",
+        "a": "The official Skechers Shenzhen Open 2026 page lists her among the players, and a Shandong Challenger 2026 match page lists her in women's doubles with Yutong Tang."
+      },
+      {
+        "q": "Has Qing Chen won a professional title?",
+        "a": "No verified professional title was found on official pages read on December 4, 2026, so her titles timeline is left empty."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Qing Chen là ai?",
+        "a": "Qing Chen là vận động viên pickleball chuyên nghiệp người Trung Quốc thi đấu trên hệ thống PPA Tour Asia."
+      },
+      {
+        "q": "Qing Chen xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 151 trên bảng WPR nữ với 205,7 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Qing Chen là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Qing Chen có tên tại các giải PPA Tour Asia nào năm 2026?",
+        "a": "Trang chính thức Skechers Shenzhen Open 2026 liệt kê cô trong danh sách vận động viên, và một trang trận đấu Shandong Challenger 2026 ghi cô thi đấu đôi nữ cùng Yutong Tang."
+      },
+      {
+        "q": "Qing Chen đã giành danh hiệu chuyên nghiệp nào chưa?",
+        "a": "Không tìm thấy danh hiệu chuyên nghiệp đã xác minh trên các trang chính thức đọc ngày 4 tháng 12 năm 2026, nên dòng thời gian danh hiệu được để trống."
+      }
+    ]
+  },
+  "newsSlugToken": "qing-chen",
+  "newsTitleToken": "Qing Chen"
+};
+
+export const WESLEY_BURROWS: PlayerProfile = {
+  "slug": "wesley-burrows",
+  "name": "Wesley Burrows",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 152,
+  "wprPoints": "267.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Fairfield PPA Challenger 2025",
+        "vi": "PPA Challenger Fairfield năm 2025"
+      },
+      "value": {
+        "en": "Men's doubles silver",
+        "vi": "Huy chương bạc đôi nam"
+      },
+      "sub": {
+        "en": "With Naveen Beasley",
+        "vi": "Cùng Naveen Beasley"
+      }
+    }
+  ],
+  "heroImage": "/images/players/wesley-burrows-hero.webp",
+  "heroImage768": "/images/players/wesley-burrows-hero-768.webp",
+  "heroAlt": {
+    "en": "Wesley Burrows poses alone with arms crossed, wearing a black cap backwards and a black VOLAIR shirt against a white background.",
+    "vi": "Wesley Burrows tạo dáng một mình, khoanh tay, đội mũ lưỡi trai đen ngược và mặc áo đen VOLAIR, trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Wesley Burrows - Profile, Ranking and Titles",
+      "description": "Wesley Burrows profile: American pro ranked WPR world No. 152 with 267.3 points, former UNLV tennis player and Fairfield PPA Challenger men's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Wesley Burrows - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Wesley Burrows: tay vợt Hoa Kỳ xếp hạng 152 thế giới WPR với 267,3 điểm, cựu vận động viên quần vợt UNLV và huy chương bạc đôi nam PPA Challenger Fairfield, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Wesley Burrows is a professional pickleball player representing the United States on the PPA Tour, where he competes in men's singles, men's doubles and mixed doubles. As of December 4, 2026, he is ranked No. 152 in the men's World Pickleball Rankings with 267.3 points.",
+      "Burrows secured a college scholarship to play tennis at the University of Nevada, Las Vegas. After moving to Los Angeles to pursue a career in medical sales, he was introduced to pickleball through his childhood friend Sam Querrey, and he has maintained status with the PPA Tour and MLP.",
+      "In August 2025 he won the men's doubles silver medal at the Fairfield and Suisun Valley PPA Challenger with Naveen Beasley, losing the gold medal match to Wyatt Stone and Brandon French in three games. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Wesley Burrows là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour, thi đấu ở các nội dung đơn nam, đôi nam và đôi nam nữ. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 152 trên bảng xếp hạng WPR nam với 267,3 điểm.",
+      "Burrows nhận học bổng đại học để chơi quần vợt tại University of Nevada, Las Vegas. Sau khi chuyển đến Los Angeles để theo đuổi nghề kinh doanh thiết bị y tế, anh được người bạn thời thơ ấu Sam Querrey giới thiệu đến pickleball và đã duy trì vị thế tại PPA Tour cùng MLP.",
+      "Tháng 8 năm 2025, anh giành huy chương bạc đôi nam tại PPA Challenger Fairfield và Suisun Valley cùng Naveen Beasley, thua Wyatt Stone và Brandon French sau ba ván ở trận tranh huy chương vàng. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2022,
+      "title": {
+        "en": "PPA Tour Texas Open men's doubles fourth place",
+        "vi": "Hạng tư đôi nam PPA Tour Texas Open"
+      },
+      "detail": {
+        "en": "With Travis Rettenmaier, reached the men's doubles bronze match and lost 11-9, 8-11, 12-10 to James Ignatowich and Steve Deakin.",
+        "vi": "Cùng Travis Rettenmaier vào trận tranh huy chương đồng đôi nam và thua James Ignatowich cùng Steve Deakin với tỉ số 11-9, 8-11, 12-10."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Fairfield PPA Challenger men's doubles silver",
+        "vi": "Huy chương bạc đôi nam PPA Challenger Fairfield"
+      },
+      "detail": {
+        "en": "With Naveen Beasley, earned silver on August 23, 2025 after losing the gold medal match to Wyatt Stone and Brandon French in three games.",
+        "vi": "Cùng Naveen Beasley giành huy chương bạc vào ngày 23 tháng 8 năm 2025 sau khi thua Wyatt Stone và Brandon French sau ba ván ở trận tranh huy chương vàng."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Wesley Burrows?",
+        "a": "Wesley Burrows is an American professional pickleball player on the PPA Tour and a former college tennis player at the University of Nevada, Las Vegas."
+      },
+      {
+        "q": "What is Wesley Burrows' world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 152 in the men's WPR with 267.3 points."
+      },
+      {
+        "q": "What are Wesley Burrows' DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "How did Wesley Burrows discover pickleball?",
+        "a": "After moving to Los Angeles for a career in medical sales, he was introduced to pickleball through his childhood friend Sam Querrey."
+      },
+      {
+        "q": "What did Wesley Burrows achieve at the Fairfield PPA Challenger?",
+        "a": "He won the men's doubles silver medal with Naveen Beasley in August 2025."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Wesley Burrows là ai?",
+        "a": "Wesley Burrows là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour và là cựu vận động viên quần vợt đại học tại University of Nevada, Las Vegas."
+      },
+      {
+        "q": "Wesley Burrows xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 152 trên bảng WPR nam với 267,3 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Wesley Burrows là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Wesley Burrows biết đến pickleball như thế nào?",
+        "a": "Sau khi chuyển đến Los Angeles để theo đuổi nghề kinh doanh thiết bị y tế, anh được người bạn thời thơ ấu Sam Querrey giới thiệu đến pickleball."
+      },
+      {
+        "q": "Wesley Burrows đã đạt được gì tại PPA Challenger Fairfield?",
+        "a": "Anh giành huy chương bạc đôi nam cùng Naveen Beasley vào tháng 8 năm 2025."
+      }
+    ]
+  },
+  "newsSlugToken": "burrows",
+  "newsTitleToken": "Burrows"
+};
+
+export const MONIKA_WYNNE: PlayerProfile = {
+  "slug": "monika-wynne",
+  "name": "Monika Wynne",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 152,
+  "wprPoints": "200.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown năm 2026"
+      },
+      "value": {
+        "en": "Women's doubles and mixed doubles field",
+        "vi": "Nhóm thi đấu đôi nữ và đôi nam nữ"
+      },
+      "sub": {
+        "en": "With Ella Boydston and Zach Gonnering",
+        "vi": "Cùng Ella Boydston và Zach Gonnering"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Monika Wynne - Profile, Ranking and Titles",
+      "description": "Monika Wynne profile: American pro ranked WPR world No. 152 with 200.3 points, 2026 PPA Challenger Showdown qualifier in women's and mixed doubles, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Monika Wynne - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Monika Wynne: tay vợt Hoa Kỳ xếp hạng 152 thế giới WPR với 200,3 điểm, suất dự PPA Challenger Showdown 2026 ở nội dung đôi nữ và đôi nam nữ, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Monika Wynne is a professional pickleball player representing the United States on the PPA Tour. As of December 4, 2026, she is ranked No. 152 in the women's World Pickleball Rankings with 200.3 points.",
+      "Wynne built her ranking through the PPA Challenger circuit in 2026, earning a place in the Challenger Showdown field in both women's doubles, with Ella Boydston, and mixed doubles, with Zach Gonnering. The Showdown brought together the highest-ranked unsigned players from the 2026 Challenger season to compete for 2027 PPA Tour contracts.",
+      "At the Showdown she and Boydston faced top seeds Allie Reichert and Madalina Grigoriu in pool play. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Monika Wynne là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 152 trên bảng xếp hạng WPR nữ với 200,3 điểm.",
+      "Wynne xây dựng thứ hạng qua hệ thống PPA Challenger năm 2026, giành suất vào nhóm thi đấu Challenger Showdown ở cả nội dung đôi nữ cùng Ella Boydston và đôi nam nữ cùng Zach Gonnering. Showdown quy tụ các vận động viên chưa có hợp đồng có thứ hạng cao nhất của mùa Challenger 2026 để tranh các hợp đồng PPA Tour năm 2027.",
+      "Tại Showdown, cô cùng Boydston đã gặp cặp hạt giống hàng đầu Allie Reichert và Madalina Grigoriu ở vòng bảng. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown qualifier",
+        "vi": "Suất dự PPA Challenger Showdown"
+      },
+      "detail": {
+        "en": "Qualified for the 2026 Challenger Showdown field in women's doubles with Ella Boydston and in mixed doubles with Zach Gonnering.",
+        "vi": "Giành suất vào nhóm thi đấu Challenger Showdown 2026 ở nội dung đôi nữ cùng Ella Boydston và đôi nam nữ cùng Zach Gonnering."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Monika Wynne?",
+        "a": "Monika Wynne is an American professional pickleball player on the PPA Tour who qualified for the 2026 Challenger Showdown in women's and mixed doubles."
+      },
+      {
+        "q": "What is Monika Wynne's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 152 in the women's WPR with 200.3 points."
+      },
+      {
+        "q": "What are Monika Wynne's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "Who did Monika Wynne partner at the 2026 Challenger Showdown?",
+        "a": "She played women's doubles with Ella Boydston and mixed doubles with Zach Gonnering."
+      },
+      {
+        "q": "What was at stake at the 2026 Challenger Showdown?",
+        "a": "Eight 2027 PPA Tour contracts, awarded to the winners of the men's and women's singles and to both players of the winning men's, women's and mixed doubles teams."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Monika Wynne là ai?",
+        "a": "Monika Wynne là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour, giành suất dự Challenger Showdown 2026 ở nội dung đôi nữ và đôi nam nữ."
+      },
+      {
+        "q": "Monika Wynne xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 152 trên bảng WPR nữ với 200,3 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Monika Wynne là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Monika Wynne đánh cặp với ai tại Challenger Showdown 2026?",
+        "a": "Cô thi đấu đôi nữ cùng Ella Boydston và đôi nam nữ cùng Zach Gonnering."
+      },
+      {
+        "q": "Challenger Showdown 2026 tranh giải thưởng gì?",
+        "a": "Tám hợp đồng PPA Tour năm 2027, trao cho nhà vô địch đơn nam và đơn nữ cùng cả hai vận động viên của các cặp vô địch đôi nam, đôi nữ và đôi nam nữ."
+      }
+    ]
+  },
+  "newsSlugToken": "wynne",
+  "newsTitleToken": "Wynne"
+};
+
+export const EASTON_HORRICKS: PlayerProfile = {
+  "slug": "easton-horricks",
+  "name": "Easton Horricks",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 153,
+  "wprPoints": "267.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Asia Shenzhen Open 2026",
+        "vi": "PPA Asia Shenzhen Open năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles quarterfinal",
+        "vi": "Tứ kết đôi nam"
+      },
+      "sub": {
+        "en": "With Julian Chow",
+        "vi": "Cùng Julian Chow"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Easton Horricks - Profile, Ranking and Titles",
+      "description": "Easton Horricks profile: American pro ranked WPR world No. 153 with 267.1 points, PPA Asia men's doubles quarterfinalist in Shenzhen and Macao in 2026, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Easton Horricks - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Easton Horricks: tay vợt Hoa Kỳ xếp hạng 153 thế giới WPR với 267,1 điểm, tứ kết đôi nam PPA Asia tại Shenzhen và Macao năm 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Easton Horricks is a professional pickleball player representing the United States on the PPA Tour and PPA Tour Asia circuits. As of December 4, 2026, he is ranked No. 153 in the men's World Pickleball Rankings with 267.1 points.",
+      "Horricks came through junior tennis in Texas, where a 2022 USTA release described him as a rising high school junior from Spring, Texas and named him Boys 18 Player of the Day at the USTA Boys National Clay Court Championships.",
+      "In 2026 he reached the men's doubles quarterfinals at the PPA Asia Shenzhen Open with Julian Chow and at the Macao Open with Wil Shaffer, and he was listed as a USA men's singles qualifier at the Hong Kong Slam. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Easton Horricks là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên hệ thống PPA Tour và PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 153 trên bảng xếp hạng WPR nam với 267,1 điểm.",
+      "Horricks trưởng thành từ quần vợt trẻ tại Texas, nơi một thông cáo của USTA năm 2022 mô tả anh là học sinh trung học đầy triển vọng đến từ Spring, Texas và vinh danh anh là vận động viên nam 18 tuổi xuất sắc trong ngày tại giải USTA Boys National Clay Court Championships.",
+      "Năm 2026, anh vào tứ kết đôi nam tại PPA Asia Shenzhen Open cùng Julian Chow và tại Macao Open cùng Wil Shaffer, đồng thời có tên trong nhóm vòng loại đơn nam với quốc tịch thi đấu USA tại Hong Kong Slam. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Asia Shenzhen Open men's doubles quarterfinal",
+        "vi": "Tứ kết đôi nam PPA Asia Shenzhen Open"
+      },
+      "detail": {
+        "en": "Reached the men's doubles quarterfinals with Julian Chow at the 2026 Shenzhen Open.",
+        "vi": "Vào tứ kết đôi nam cùng Julian Chow tại Shenzhen Open năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Asia Macao Open men's doubles quarterfinal",
+        "vi": "Tứ kết đôi nam PPA Asia Macao Open"
+      },
+      "detail": {
+        "en": "With Wil Shaffer, lost the men's doubles quarterfinal to Eunggwon Kim and Hong Kit Wong 11-8, 11-3.",
+        "vi": "Cùng Wil Shaffer thua Eunggwon Kim và Hong Kit Wong với tỉ số 11-8, 11-3 ở tứ kết đôi nam."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Easton Horricks?",
+        "a": "Easton Horricks is an American professional pickleball player who competes on the PPA Tour and PPA Tour Asia circuits."
+      },
+      {
+        "q": "What is Easton Horricks' world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 153 in the men's WPR with 267.1 points."
+      },
+      {
+        "q": "What are Easton Horricks' DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What is Easton Horricks' tennis background?",
+        "a": "He played junior tennis in Texas and was named Boys 18 Player of the Day at the 2022 USTA Boys National Clay Court Championships."
+      },
+      {
+        "q": "What did Easton Horricks achieve on PPA Tour Asia in 2026?",
+        "a": "He reached the men's doubles quarterfinals in Shenzhen with Julian Chow and in Macao with Wil Shaffer, and he was listed as a USA men's singles qualifier at the Hong Kong Slam."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Easton Horricks là ai?",
+        "a": "Easton Horricks là vận động viên pickleball chuyên nghiệp người Hoa Kỳ thi đấu trên hệ thống PPA Tour và PPA Tour Asia."
+      },
+      {
+        "q": "Easton Horricks xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 153 trên bảng WPR nam với 267,1 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Easton Horricks là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Nền tảng quần vợt của Easton Horricks là gì?",
+        "a": "Anh chơi quần vợt trẻ tại Texas và được vinh danh là vận động viên nam 18 tuổi xuất sắc trong ngày tại USTA Boys National Clay Court Championships năm 2022."
+      },
+      {
+        "q": "Easton Horricks đã đạt được gì tại PPA Tour Asia năm 2026?",
+        "a": "Anh vào tứ kết đôi nam tại Shenzhen cùng Julian Chow và tại Macao cùng Wil Shaffer, đồng thời có tên trong nhóm vòng loại đơn nam với quốc tịch thi đấu USA tại Hong Kong Slam."
+      }
+    ]
+  },
+  "newsSlugToken": "horricks",
+  "newsTitleToken": "Horricks"
+};
+
+export const KATERINA_VALOS: PlayerProfile = {
+  "slug": "katerina-valos",
+  "name": "Katerina Valos",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 153,
+  "wprPoints": "198.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP Australia 2026",
+        "vi": "MLP Australia năm 2026"
+      },
+      "value": {
+        "en": "Premier title with Brisbane Breakers",
+        "vi": "Danh hiệu Premier cùng Brisbane Breakers"
+      },
+      "sub": {
+        "en": "Beat Pacific Flame 3-2 in the Sydney final",
+        "vi": "Thắng Pacific Flame 3-2 ở chung kết tại Sydney"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Melbourne, Victoria, Australia",
+    "vi": "Melbourne, Victoria, Úc"
+  },
+  "heroImage": "/images/players/katerina-valos-hero.webp",
+  "heroImage768": "/images/players/katerina-valos-hero-768.webp",
+  "heroAlt": {
+    "en": "Katerina Valos smiles alone wearing a white visor and a black tank top against a white background.",
+    "vi": "Katerina Valos mỉm cười một mình, đội mũ lưỡi trai trắng và mặc áo ba lỗ đen, trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Katerina Valos - Profile, Ranking and Titles",
+      "description": "Katerina Valos profile: Australian pro ranked WPR world No. 153 with 198.5 points, Melbourne coach and 2026 MLP Australia Premier champion with Brisbane Breakers, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Katerina Valos - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Katerina Valos: tay vợt Úc xếp hạng 153 thế giới WPR với 198,5 điểm, huấn luyện viên tại Melbourne và vô địch Premier MLP Australia 2026 cùng Brisbane Breakers, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Katerina Valos is a professional pickleball player representing Australia on the PPA Tour. As of December 4, 2026, she is ranked No. 153 in the women's World Pickleball Rankings with 198.5 points, and she is based in Melbourne, Victoria, where she also coaches pickleball.",
+      "Valos started playing tennis at eight years of age and was a member of the Tennis Australia National Academy in Melbourne in 2012, when she was ranked No. 5 in Australia and No. 1 in Victoria for her birth year and won the Optus 14s National Claycourt Championships doubles title with Chloe Hule.",
+      "In November 2026 she won the MLP Australia Premier title with the Brisbane Breakers, who beat Pacific Flame 3-2 in the Sydney final by taking the DreamBreaker 21-13. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Katerina Valos là vận động viên pickleball chuyên nghiệp đại diện Úc trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 153 trên bảng xếp hạng WPR nữ với 198,5 điểm và sinh sống tại Melbourne, Victoria, nơi cô đồng thời huấn luyện pickleball.",
+      "Valos bắt đầu chơi quần vợt từ năm tám tuổi và là thành viên của Tennis Australia National Academy tại Melbourne vào năm 2012, khi cô xếp hạng 5 tại Úc và hạng 1 tại Victoria theo năm sinh, đồng thời vô địch đôi tại Optus 14s National Claycourt Championships cùng Chloe Hule.",
+      "Tháng 11 năm 2026, cô vô địch Premier tại MLP Australia cùng Brisbane Breakers, đội thắng Pacific Flame 3-2 ở chung kết tại Sydney nhờ thắng DreamBreaker 21-13. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Australia Premier title with Brisbane Breakers",
+        "vi": "Danh hiệu Premier MLP Australia cùng Brisbane Breakers"
+      },
+      "detail": {
+        "en": "Brisbane Breakers beat Pacific Flame 3-2 in the Sydney final on November 29, 2026, winning the DreamBreaker 21-13.",
+        "vi": "Brisbane Breakers thắng Pacific Flame 3-2 ở chung kết tại Sydney vào ngày 29 tháng 11 năm 2026, thắng DreamBreaker 21-13."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Katerina Valos?",
+        "a": "Katerina Valos is an Australian professional pickleball player and Melbourne-based coach who won the 2026 MLP Australia Premier title with the Brisbane Breakers."
+      },
+      {
+        "q": "What is Katerina Valos' world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 153 in the women's WPR with 198.5 points."
+      },
+      {
+        "q": "What are Katerina Valos' DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What is Katerina Valos' tennis background?",
+        "a": "She started tennis at eight, joined the Tennis Australia National Academy in Melbourne, and in 2012 was ranked No. 5 in Australia for her birth year."
+      },
+      {
+        "q": "How did Brisbane Breakers win the 2026 MLP Australia final?",
+        "a": "The Breakers beat Pacific Flame 3-2 in Sydney, taking the deciding DreamBreaker 21-13."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Katerina Valos là ai?",
+        "a": "Katerina Valos là vận động viên pickleball chuyên nghiệp người Úc và huấn luyện viên tại Melbourne, vô địch Premier MLP Australia 2026 cùng Brisbane Breakers."
+      },
+      {
+        "q": "Katerina Valos xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 153 trên bảng WPR nữ với 198,5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Katerina Valos là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Nền tảng quần vợt của Katerina Valos là gì?",
+        "a": "Cô bắt đầu chơi quần vợt từ năm tám tuổi, gia nhập Tennis Australia National Academy tại Melbourne và vào năm 2012 xếp hạng 5 tại Úc theo năm sinh."
+      },
+      {
+        "q": "Brisbane Breakers đã thắng chung kết MLP Australia 2026 như thế nào?",
+        "a": "Breakers thắng Pacific Flame 3-2 tại Sydney, thắng DreamBreaker quyết định với tỉ số 21-13."
+      }
+    ]
+  },
+  "newsSlugToken": "valos",
+  "newsTitleToken": "Valos"
+};
+
+export const RYAN_LAM: PlayerProfile = {
+  "slug": "ryan-lam",
+  "name": "Ryan Lam",
+  "hasVi": true,
+  "country": {
+    "en": "Hong Kong",
+    "vi": "Hồng Kông"
+  },
+  "countryCode": "hk",
+  "tourLabel": "PPA Tour",
+  "wprRank": 154,
+  "wprPoints": "264.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Pickleball World Cup 2025",
+        "vi": "Pickleball World Cup năm 2025"
+      },
+      "value": {
+        "en": "Team silver with Hong Kong, China",
+        "vi": "Huy chương bạc đồng đội cùng Hong Kong, China"
+      },
+      "sub": {
+        "en": "Lost the final 0-4 to the United States",
+        "vi": "Thua Hoa Kỳ 0-4 ở chung kết"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Hong Kong",
+    "vi": "Hồng Kông"
+  },
+  "meta": {
+    "en": {
+      "title": "Ryan Lam - Profile, Ranking and Titles",
+      "description": "Ryan Lam profile: Hong Kong pro ranked WPR world No. 154 with 264.8 points, Pickleball World Cup 2025 team silver medallist and PPA Asia Tomaz Cup men's doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ryan Lam - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ryan Lam: tay vợt Hồng Kông xếp hạng 154 thế giới WPR với 264,8 điểm, huy chương bạc đồng đội Pickleball World Cup 2025 và vô địch đôi nam PPA Asia Tomaz Cup, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ryan Lam is a professional pickleball player representing Hong Kong on the PPA Tour Asia circuit. As of December 4, 2026, he is ranked No. 154 in the men's World Pickleball Rankings with 264.8 points.",
+      "Before turning to full-time pickleball, Lam worked in offices in the United States and Canada, including at Uber, then left his corporate job to pursue professional pickleball as part of Hong Kong's first cohort of signed professional players.",
+      "In 2025 he won a team silver medal with Hong Kong, China at the Pickleball World Cup, and in 2026 he won the men's doubles gold medal at the PPA Asia 125 Malaysia Tomaz Cup with Hong Kit Wong. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Ryan Lam là vận động viên pickleball chuyên nghiệp đại diện Hồng Kông trên hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 154 trên bảng xếp hạng WPR nam với 264,8 điểm.",
+      "Trước khi chuyển sang pickleball toàn thời gian, Lam làm việc tại các văn phòng ở Hoa Kỳ và Canada, trong đó có Uber, rồi rời công việc doanh nghiệp để theo đuổi pickleball chuyên nghiệp trong nhóm vận động viên chuyên nghiệp đầu tiên được ký hợp đồng của Hồng Kông.",
+      "Năm 2025, anh giành huy chương bạc đồng đội cùng Hong Kong, China tại Pickleball World Cup, và năm 2026 anh vô địch đôi nam tại PPA Asia 125 Malaysia Tomaz Cup cùng Hong Kit Wong. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Pickleball World Cup team silver",
+        "vi": "Huy chương bạc đồng đội Pickleball World Cup"
+      },
+      "detail": {
+        "en": "Silver medal with the Hong Kong, China team, which lost the championship final 0-4 to the United States.",
+        "vi": "Huy chương bạc cùng đội Hong Kong, China, đội thua Hoa Kỳ 0-4 ở chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Asia Tomaz Cup men's doubles gold",
+        "vi": "Huy chương vàng đôi nam PPA Asia Tomaz Cup"
+      },
+      "detail": {
+        "en": "With Hong Kit Wong, beat George Patrick Mendoza and Leander Lazaro 10-12, 11-4, 11-7 in the Malaysia Tomaz Cup final.",
+        "vi": "Cùng Hong Kit Wong thắng George Patrick Mendoza và Leander Lazaro với tỉ số 10-12, 11-4, 11-7 ở chung kết Malaysia Tomaz Cup."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ryan Lam?",
+        "a": "Ryan Lam is a professional pickleball player from Hong Kong who left a corporate career, including work at Uber, to play pickleball full time."
+      },
+      {
+        "q": "What is Ryan Lam's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 154 in the men's WPR with 264.8 points."
+      },
+      {
+        "q": "What are Ryan Lam's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Ryan Lam achieve at the Pickleball World Cup 2025?",
+        "a": "He won a team silver medal with Hong Kong, China, which lost the final 0-4 to the United States."
+      },
+      {
+        "q": "What did Ryan Lam win at the Malaysia Tomaz Cup?",
+        "a": "He won the men's doubles gold medal with Hong Kit Wong, beating Mendoza and Lazaro in three games in the final."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ryan Lam là ai?",
+        "a": "Ryan Lam là vận động viên pickleball chuyên nghiệp người Hồng Kông, rời sự nghiệp doanh nghiệp, trong đó có thời gian làm việc tại Uber, để thi đấu pickleball toàn thời gian."
+      },
+      {
+        "q": "Ryan Lam xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 154 trên bảng WPR nam với 264,8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Ryan Lam là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Ryan Lam đã đạt được gì tại Pickleball World Cup 2025?",
+        "a": "Anh giành huy chương bạc đồng đội cùng Hong Kong, China, đội thua Hoa Kỳ 0-4 ở chung kết."
+      },
+      {
+        "q": "Ryan Lam đã vô địch gì tại Malaysia Tomaz Cup?",
+        "a": "Anh vô địch đôi nam cùng Hong Kit Wong, thắng Mendoza và Lazaro sau ba ván ở chung kết."
+      }
+    ]
+  },
+  "newsSlugToken": "ryan-lam",
+  "newsTitleToken": "Ryan Lam"
+};
+
+export const KAIFEN_YI: PlayerProfile = {
+  "slug": "kaifen-yi",
+  "name": "Kaifen Yi",
+  "hasVi": true,
+  "country": {
+    "en": "Taiwan",
+    "vi": "Đài Loan"
+  },
+  "countryCode": "tw",
+  "tourLabel": "PPA Tour",
+  "wprRank": 154,
+  "wprPoints": "197.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PickleSlam Singapore 2026",
+        "vi": "PickleSlam Singapore năm 2026"
+      },
+      "value": {
+        "en": "Women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ"
+      },
+      "sub": {
+        "en": "With Ting Wen Wang",
+        "vi": "Cùng Ting Wen Wang"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Kaifen Yi - Profile, Ranking and Titles",
+      "description": "Kaifen Yi profile: Taiwan pro ranked WPR world No. 154 with 197.5 points, PickleSlam 2026 women's doubles champion with Ting Wen Wang, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Kaifen Yi - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Kaifen Yi: tay vợt Đài Loan xếp hạng 154 thế giới WPR với 197,5 điểm, vô địch đôi nữ PickleSlam 2026 cùng Ting Wen Wang, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Kaifen Yi is a professional pickleball player representing Taiwan on the PPA Tour Asia circuit. As of December 4, 2026, she is ranked No. 154 in the women's World Pickleball Rankings with 197.5 points.",
+      "Yi is best known for her women's doubles partnership with Ting Wen Wang. The pair won the women's doubles 19+ Open gold medal at the WPC Asia Pickleball Open in Pattaya in 2025 and took bronze at the Panas Malaysia Open the same year.",
+      "In April 2026 Yi and Wang won the women's doubles gold medal at PickleSlam in Singapore, the first PPA Asia 125 event, beating Sophia Tran and Pei-Yu Lai 15-7 in the final, and Yi added a mixed doubles bronze with Guang Sian Lin. Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Kaifen Yi là vận động viên pickleball chuyên nghiệp đại diện Đài Loan trên hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 154 trên bảng xếp hạng WPR nữ với 197,5 điểm.",
+      "Yi được biết đến nhiều nhất qua cặp đôi nữ cùng Ting Wen Wang. Cặp này vô địch đôi nữ 19+ Open tại WPC Asia Pickleball Open ở Pattaya năm 2025 và giành huy chương đồng tại Panas Malaysia Open cùng năm.",
+      "Tháng 4 năm 2026, Yi cùng Wang vô địch đôi nữ tại PickleSlam ở Singapore, giải PPA Asia 125 đầu tiên, thắng Sophia Tran và Pei-Yu Lai 15-7 ở chung kết, đồng thời Yi giành thêm huy chương đồng đôi nam nữ cùng Guang Sian Lin. Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "WPC Asia Pickleball Open women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ WPC Asia Pickleball Open"
+      },
+      "detail": {
+        "en": "With Ting Wen Wang, beat Anna Clarice Patrimonio and Karina Dwipayani 21-5 in the women's doubles 19+ Open final in Pattaya, Thailand.",
+        "vi": "Cùng Ting Wen Wang thắng Anna Clarice Patrimonio và Karina Dwipayani 21-5 ở chung kết đôi nữ 19+ Open tại Pattaya, Thái Lan."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Panas Malaysia Open women's doubles bronze",
+        "vi": "Huy chương đồng đôi nữ Panas Malaysia Open"
+      },
+      "detail": {
+        "en": "With Ting Wen Wang, beat Nicola Schoeman and Sarah Burr 12-10, 9-11, 11-7 in the bronze medal match in Setia Alam.",
+        "vi": "Cùng Ting Wen Wang thắng Nicola Schoeman và Sarah Burr với tỉ số 12-10, 9-11, 11-7 ở trận tranh huy chương đồng tại Setia Alam."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PickleSlam women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ PickleSlam"
+      },
+      "detail": {
+        "en": "With Ting Wen Wang, beat Sophia Tran and Pei-Yu Lai 15-7 in the final of the PPA Asia 125 event in Singapore in April 2026.",
+        "vi": "Cùng Ting Wen Wang thắng Sophia Tran và Pei-Yu Lai 15-7 ở chung kết giải PPA Asia 125 tại Singapore vào tháng 4 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PickleSlam mixed doubles bronze",
+        "vi": "Huy chương đồng đôi nam nữ PickleSlam"
+      },
+      "detail": {
+        "en": "With Guang Sian Lin, beat Seina Shima and Nicholas Maleganeas 15-7 in the bronze medal match in Singapore.",
+        "vi": "Cùng Guang Sian Lin thắng Seina Shima và Nicholas Maleganeas 15-7 ở trận tranh huy chương đồng tại Singapore."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Kaifen Yi?",
+        "a": "Kaifen Yi is a professional pickleball player from Taiwan who competes on PPA Tour Asia, best known for her women's doubles partnership with Ting Wen Wang."
+      },
+      {
+        "q": "What is Kaifen Yi's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 154 in the women's WPR with 197.5 points."
+      },
+      {
+        "q": "What are Kaifen Yi's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Kaifen Yi achieve at PickleSlam 2026?",
+        "a": "She won the women's doubles gold medal with Ting Wen Wang and the mixed doubles bronze medal with Guang Sian Lin in Singapore."
+      },
+      {
+        "q": "Who is Kaifen Yi's women's doubles partner?",
+        "a": "Her regular women's doubles partner is Ting Wen Wang, with whom she won titles in Pattaya in 2025 and Singapore in 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Kaifen Yi là ai?",
+        "a": "Kaifen Yi là vận động viên pickleball chuyên nghiệp người Đài Loan thi đấu tại PPA Tour Asia, được biết đến nhiều nhất qua cặp đôi nữ cùng Ting Wen Wang."
+      },
+      {
+        "q": "Kaifen Yi xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 154 trên bảng WPR nữ với 197,5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Kaifen Yi là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Kaifen Yi đã đạt được gì tại PickleSlam 2026?",
+        "a": "Cô vô địch đôi nữ cùng Ting Wen Wang và giành huy chương đồng đôi nam nữ cùng Guang Sian Lin tại Singapore."
+      },
+      {
+        "q": "Bạn đánh cặp đôi nữ của Kaifen Yi là ai?",
+        "a": "Bạn đánh cặp đôi nữ thường xuyên của cô là Ting Wen Wang, cùng người này cô vô địch tại Pattaya năm 2025 và Singapore năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "kaifen-yi",
+  "newsTitleToken": "Kaifen Yi"
+};
+
+export const WADE_HEERBOTH: PlayerProfile = {
+  "slug": "wade-heerboth",
+  "name": "Wade Heerboth",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 155,
+  "wprPoints": "263.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles silver",
+        "vi": "Huy chương bạc đôi nam"
+      },
+      "sub": {
+        "en": "With Connor McCartney",
+        "vi": "Cùng Connor McCartney"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Cleveland, Ohio",
+    "vi": "Cleveland, Ohio"
+  },
+  "meta": {
+    "en": {
+      "title": "Wade Heerboth - Profile, Ranking and Titles",
+      "description": "Wade Heerboth profile: American pro ranked WPR world No. 155 with 263.8 points, former Kenyon tennis captain and 2026 Challenger Showdown men's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Wade Heerboth - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Wade Heerboth: tay vợt Hoa Kỳ xếp hạng 155 thế giới WPR với 263,8 điểm, cựu đội trưởng quần vợt Kenyon và huy chương bạc đôi nam Challenger Showdown 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Wade Heerboth is a professional pickleball player representing the United States on the PPA Tour. As of December 4, 2026, he is ranked No. 155 in the men's World Pickleball Rankings with 263.8 points, and his home is listed as Cleveland, Ohio.",
+      "Heerboth played four years of men's tennis at Kenyon College, captaining the team in his junior and senior seasons and earning All-America honors in singles and doubles before graduating in 2015. He later joined the Case Western Reserve men's tennis staff in 2016 and earned ITA National Assistant Coach of the Year honors after the Spartans' 2023 National Championship.",
+      "In November 2026 he won the men's doubles silver medal at the PPA Challenger Showdown with Connor McCartney, losing the final to Riley Inn and Alex Emery in three games. His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Wade Heerboth là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 155 trên bảng xếp hạng WPR nam với 263,8 điểm và nơi ở được ghi là Cleveland, Ohio.",
+      "Heerboth chơi quần vợt nam bốn năm tại Kenyon College, làm đội trưởng ở mùa giải năm ba và năm tư, giành danh hiệu All-America ở nội dung đơn và đôi trước khi tốt nghiệp năm 2015. Sau đó anh gia nhập ban huấn luyện quần vợt nam của Case Western Reserve vào năm 2016 và nhận danh hiệu trợ lý huấn luyện viên quốc gia của năm do ITA trao sau chức vô địch quốc gia 2023 của Spartans.",
+      "Tháng 11 năm 2026, anh giành huy chương bạc đôi nam tại PPA Challenger Showdown cùng Connor McCartney, thua Riley Inn và Alex Emery sau ba ván ở chung kết. Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown men's doubles silver",
+        "vi": "Huy chương bạc đôi nam PPA Challenger Showdown"
+      },
+      "detail": {
+        "en": "With Connor McCartney, lost the final to Riley Inn and Alex Emery 6-11, 11-7, 11-6 in November 2026.",
+        "vi": "Cùng Connor McCartney thua Riley Inn và Alex Emery với tỉ số 6-11, 11-7, 11-6 ở chung kết vào tháng 11 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Wade Heerboth?",
+        "a": "Wade Heerboth is an American professional pickleball player on the PPA Tour and a former Kenyon College tennis captain and college coach."
+      },
+      {
+        "q": "What is Wade Heerboth's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 155 in the men's WPR with 263.8 points."
+      },
+      {
+        "q": "What are Wade Heerboth's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public top-50 tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What is Wade Heerboth's tennis background?",
+        "a": "He played four years at Kenyon College, captained the team for two seasons, and later earned ITA National Assistant Coach of the Year honors at Case Western Reserve."
+      },
+      {
+        "q": "What did Wade Heerboth achieve at the 2026 Challenger Showdown?",
+        "a": "He won the men's doubles silver medal with Connor McCartney, losing the final to Riley Inn and Alex Emery in three games."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Wade Heerboth là ai?",
+        "a": "Wade Heerboth là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour, cựu đội trưởng quần vợt Kenyon College và huấn luyện viên đại học."
+      },
+      {
+        "q": "Wade Heerboth xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 155 trên bảng WPR nam với 263,8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Wade Heerboth là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Nền tảng quần vợt của Wade Heerboth là gì?",
+        "a": "Anh chơi bốn năm tại Kenyon College, làm đội trưởng hai mùa giải và sau đó nhận danh hiệu trợ lý huấn luyện viên quốc gia của năm do ITA trao tại Case Western Reserve."
+      },
+      {
+        "q": "Wade Heerboth đã đạt được gì tại Challenger Showdown 2026?",
+        "a": "Anh giành huy chương bạc đôi nam cùng Connor McCartney, thua Riley Inn và Alex Emery sau ba ván ở chung kết."
+      }
+    ]
+  },
+  "newsSlugToken": "heerboth",
+  "newsTitleToken": "Heerboth"
+};
+
+export const KELSEY_LAURENTE: PlayerProfile = {
+  "slug": "kelsey-laurente",
+  "name": "Kelsey Laurente",
+  "hasVi": true,
+  "country": {
+    "en": "",
+    "vi": ""
+  },
+  "countryCode": "",
+  "tourLabel": "PPA Tour",
+  "wprRank": 155,
+  "wprPoints": "195.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.499",
+    "note": {
+      "en": "DUPR singles rating from the Open women's singles rankings on dupr.com, read Dec 4, 2026. Her doubles rating is not on the public top-50 table.",
+      "vi": "Điểm DUPR đơn lấy từ bảng đơn nữ mở trên dupr.com, đọc ngày 4 tháng 12 năm 2026. Điểm đôi của cô không nằm trong top 50 công khai."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown năm 2026"
+      },
+      "value": {
+        "en": "Women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ"
+      },
+      "sub": {
+        "en": "With Marisa Ruiz",
+        "vi": "Cùng Marisa Ruiz"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Miramar, Florida",
+    "vi": "Miramar, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Kelsey Laurente - Profile, Ranking and Titles",
+      "description": "Kelsey Laurente profile: pro ranked WPR world No. 155 with 195.1 points, former Division I tennis player, DUPR singles 5.499 and 2026 Challenger Showdown women's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Kelsey Laurente - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Kelsey Laurente: tay vợt xếp hạng 155 thế giới WPR với 195,1 điểm, cựu vận động viên quần vợt Division I, DUPR đơn 5,499 và huy chương bạc đôi nữ Challenger Showdown 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Kelsey Laurente is a professional pickleball player competing on the PPA Tour. As of December 4, 2026, she is ranked No. 155 in the women's World Pickleball Rankings with 195.1 points, and her home is listed as Miramar, Florida.",
+      "Laurente is a former Division I collegiate tennis player who transferred to Oklahoma State from the University of Miami, and she now also works as a registered nurse. In 2026 she was ranked sixth in the PPA Challenger Series women's singles rankings with 262 points as of October 6, 2026.",
+      "In November 2026 she won the women's doubles silver medal at the PPA Challenger Showdown with Marisa Ruiz, losing the final to Allie Reichert and Madalina Grigoriu in three games. Her DUPR singles rating is 5.499 from the Open women's singles rankings on dupr.com read on December 4, 2026, while her doubles rating is not on the public top-50 table."
+    ],
+    "vi": [
+      "Kelsey Laurente là vận động viên pickleball chuyên nghiệp thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 155 trên bảng xếp hạng WPR nữ với 195,1 điểm và nơi ở được ghi là Miramar, Florida.",
+      "Laurente là cựu vận động viên quần vợt đại học Division I, chuyển đến Oklahoma State từ University of Miami, và hiện đồng thời làm y tá đã đăng ký hành nghề. Năm 2026, cô xếp hạng sáu trên bảng xếp hạng đơn nữ PPA Challenger Series với 262 điểm tính đến ngày 6 tháng 10 năm 2026.",
+      "Tháng 11 năm 2026, cô giành huy chương bạc đôi nữ tại PPA Challenger Showdown cùng Marisa Ruiz, thua Allie Reichert và Madalina Grigoriu sau ba ván ở chung kết. Điểm DUPR đơn của cô là 5,499 lấy từ bảng đơn nữ mở trên dupr.com đọc ngày 4 tháng 12 năm 2026, trong khi điểm đôi của cô không nằm trong top 50 công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ PPA Challenger Showdown"
+      },
+      "detail": {
+        "en": "With Marisa Ruiz, lost the final to Allie Reichert and Madalina Grigoriu 9-11, 11-8, 11-0 in November 2026.",
+        "vi": "Cùng Marisa Ruiz thua Allie Reichert và Madalina Grigoriu với tỉ số 9-11, 11-8, 11-0 ở chung kết vào tháng 11 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Charlotte PPA Challenger singles and doubles silver",
+        "vi": "Huy chương bạc đơn và đôi PPA Challenger Charlotte"
+      },
+      "detail": {
+        "en": "Lost the women's singles final to Samantha Buyckx and the women's doubles final with Marisa Ruiz, both in deciding games.",
+        "vi": "Thua Samantha Buyckx ở chung kết đơn nữ và thua ở chung kết đôi nữ cùng Marisa Ruiz, cả hai trận đều kéo đến ván quyết định."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Kelsey Laurente?",
+        "a": "Kelsey Laurente is a professional pickleball player on the PPA Tour, a former Division I tennis player at Oklahoma State and a registered nurse."
+      },
+      {
+        "q": "What is Kelsey Laurente's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 155 in the women's WPR with 195.1 points."
+      },
+      {
+        "q": "What are Kelsey Laurente's DUPR ratings?",
+        "a": "Her DUPR singles rating is 5.499 from the Open women's singles rankings on dupr.com read on December 4, 2026. Her doubles rating is not on the public top-50 table."
+      },
+      {
+        "q": "What is Kelsey Laurente's tennis background?",
+        "a": "She played Division I college tennis, transferring to Oklahoma State from the University of Miami, and was named Big 12 Newcomer of the Year in 2015."
+      },
+      {
+        "q": "What did Kelsey Laurente achieve at the 2026 Challenger Showdown?",
+        "a": "She won the women's doubles silver medal with Marisa Ruiz, losing the final to Allie Reichert and Madalina Grigoriu in three games."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Kelsey Laurente là ai?",
+        "a": "Kelsey Laurente là vận động viên pickleball chuyên nghiệp trên PPA Tour, cựu vận động viên quần vợt Division I tại Oklahoma State và là y tá đã đăng ký hành nghề."
+      },
+      {
+        "q": "Kelsey Laurente xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 155 trên bảng WPR nữ với 195,1 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Kelsey Laurente là bao nhiêu?",
+        "a": "Điểm DUPR đơn của cô là 5,499 lấy từ bảng đơn nữ mở trên dupr.com đọc ngày 4 tháng 12 năm 2026. Điểm đôi của cô không nằm trong top 50 công khai."
+      },
+      {
+        "q": "Nền tảng quần vợt của Kelsey Laurente là gì?",
+        "a": "Cô chơi quần vợt đại học Division I, chuyển đến Oklahoma State từ University of Miami và được vinh danh là tân binh của năm tại Big 12 vào năm 2015."
+      },
+      {
+        "q": "Kelsey Laurente đã đạt được gì tại Challenger Showdown 2026?",
+        "a": "Cô giành huy chương bạc đôi nữ cùng Marisa Ruiz, thua Allie Reichert và Madalina Grigoriu sau ba ván ở chung kết."
+      }
+    ]
+  },
+  "newsSlugToken": "laurente",
+  "newsTitleToken": "Laurente"
+};
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -43890,6 +45175,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "garrison-eaby", name: "Garrison Eaby", countryCode: "us", status: "live", hasVi: true },
   { slug: "zhe-chen", name: "Zhe Chen", countryCode: "cn", status: "live", hasVi: true },
   { slug: "jhonnatan-medina-alvarez", name: "Jhonnatan Medina Alvarez", countryCode: "", status: "live", hasVi: true },
+  { slug: "jake-anderson", name: "Jake Anderson", countryCode: "us", status: "live", hasVi: true },
+  { slug: "qing-chen", name: "Qing Chen", countryCode: "cn", status: "live", hasVi: true },
+  { slug: "wesley-burrows", name: "Wesley Burrows", countryCode: "us", status: "live", hasVi: true },
+  { slug: "monika-wynne", name: "Monika Wynne", countryCode: "us", status: "live", hasVi: true },
+  { slug: "easton-horricks", name: "Easton Horricks", countryCode: "us", status: "live", hasVi: true },
+  { slug: "katerina-valos", name: "Katerina Valos", countryCode: "au", status: "live", hasVi: true },
+  { slug: "ryan-lam", name: "Ryan Lam", countryCode: "hk", status: "live", hasVi: true },
+  { slug: "kaifen-yi", name: "Kaifen Yi", countryCode: "tw", status: "live", hasVi: true },
+  { slug: "wade-heerboth", name: "Wade Heerboth", countryCode: "us", status: "live", hasVi: true },
+  { slug: "kelsey-laurente", name: "Kelsey Laurente", countryCode: "", status: "live", hasVi: true },
   { slug: "chloe-diskin", name: "Chloe Diskin", countryCode: "us", status: "live", hasVi: true },
   { slug: "indigo-dagnall", name: "Indigo Dagnall", countryCode: "us", status: "live", hasVi: true },
   { slug: "jason-taylor", name: "Jason Taylor", countryCode: "au", status: "live", hasVi: true },
@@ -44161,6 +45456,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [GARRISON_EABY.slug]: GARRISON_EABY,
   [ZHE_CHEN.slug]: ZHE_CHEN,
   [JHONNATAN_MEDINA_ALVAREZ.slug]: JHONNATAN_MEDINA_ALVAREZ,
+  [JAKE_ANDERSON.slug]: JAKE_ANDERSON,
+  [QING_CHEN.slug]: QING_CHEN,
+  [WESLEY_BURROWS.slug]: WESLEY_BURROWS,
+  [MONIKA_WYNNE.slug]: MONIKA_WYNNE,
+  [EASTON_HORRICKS.slug]: EASTON_HORRICKS,
+  [KATERINA_VALOS.slug]: KATERINA_VALOS,
+  [RYAN_LAM.slug]: RYAN_LAM,
+  [KAIFEN_YI.slug]: KAIFEN_YI,
+  [WADE_HEERBOTH.slug]: WADE_HEERBOTH,
+  [KELSEY_LAURENTE.slug]: KELSEY_LAURENTE,
   [CHLOE_DISKIN.slug]: CHLOE_DISKIN,
   [INDIGO_DAGNALL.slug]: INDIGO_DAGNALL,
   [JASON_TAYLOR.slug]: JASON_TAYLOR,
