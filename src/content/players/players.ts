@@ -46676,11 +46676,6 @@ export const WILLIAM_HSIEH: PlayerProfile = {
     "en": "St. Cloud, FL",
     "vi": "St. Cloud, FL"
   },
-  "born": {
-    "en": "August 28, 2005",
-    "vi": "Ngày 28 tháng 8 năm 2005"
-  },
-  "birthDateISO": "2005-08-28",
   "meta": {
     "en": {
       "title": "William Hsieh - Profile, Ranking and Titles",
@@ -46693,12 +46688,12 @@ export const WILLIAM_HSIEH: PlayerProfile = {
   },
   "bio": {
     "en": [
-      "William Hsieh is an American professional pickleball player from St. Cloud, Florida, on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 173 in the men's World Pickleball Rankings with 214.1 points. He is 21 years old, plays right-handed, and was born on August 28, 2005.",
+      "William Hsieh is an American professional pickleball player from St. Cloud, Florida, on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 173 in the men's World Pickleball Rankings with 214.1 points. He is 21 years old and plays right-handed.",
       "Hsieh came to pickleball from tennis, where he played UTR events in Florida in 2025, and he is represented by SMG Sports Management Group International. His breakthrough season came on the PPA Challenger circuit in 2026: he won men's singles gold at the Charlotte Challenger in late September, beating Braylon Ohrel 11-6, 11-7 in the final, and he was runner-up at the Atlanta Challenger in August, losing the final to Tristan Dussault.",
       "At the season-ending PPA Challenger Showdown in November 2026 he finished 2-1 in his singles pool, beating Wade Heerboth and Eli Steiner before losing to Martin Stanchev, then lost the semi-final to Matt Burkhardt 14-12, 11-4, so he did not win a 2027 PPA Tour contract. He also reached the men's singles quarterfinals at the PPA Tour Asia Leapmotor Kuala Lumpur Cup in 2026. He has no DUPR rating on the public Open top-50 tables, and his career prize money stands at $2,314."
     ],
     "vi": [
-      "William Hsieh là vận động viên pickleball chuyên nghiệp người Mỹ đến từ St. Cloud, Florida, thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 173 trên bảng xếp hạng WPR nam với 214,1 điểm. Anh 21 tuổi, thuận tay phải và sinh ngày 28 tháng 8 năm 2005.",
+      "William Hsieh là vận động viên pickleball chuyên nghiệp người Mỹ đến từ St. Cloud, Florida, thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 173 trên bảng xếp hạng WPR nam với 214,1 điểm. Anh 21 tuổi và thuận tay phải.",
       "Hsieh đến với pickleball từ quần vợt, nơi anh thi đấu các giải UTR ở Florida năm 2025, và anh được SMG Sports Management Group International đại diện. Mùa giải đột phá của anh đến trên hệ thống PPA Challenger năm 2026: anh vô địch đơn nam tại Charlotte Challenger cuối tháng 9, thắng Braylon Ohrel 11-6, 11-7 trong trận chung kết, và giành á quân tại Atlanta Challenger tháng 8, thua Tristan Dussault trong trận chung kết.",
       "Tại PPA Challenger Showdown cuối mùa tháng 11 năm 2026, anh thắng 2 thua 1 ở vòng bảng đơn nam, thắng Wade Heerboth và Eli Steiner rồi thua Martin Stanchev, sau đó thua Matt Burkhardt 14-12, 11-4 ở bán kết nên không giành được hợp đồng PPA Tour 2027. Anh cũng vào tứ kết đơn nam tại Leapmotor Kuala Lumpur Cup 2026 của PPA Tour Asia. Anh không có điểm DUPR trong top 50 Open công khai, và tổng tiền thưởng sự nghiệp của anh là 2.314 đô la Mỹ."
     ]
@@ -46742,7 +46737,7 @@ export const WILLIAM_HSIEH: PlayerProfile = {
     "en": [
       {
         "q": "Who is William Hsieh?",
-        "a": "William Hsieh is an American professional pickleball player from St. Cloud, Florida, born August 28, 2005, who plays right-handed and broke through on the PPA Challenger circuit in 2026."
+        "a": "William Hsieh is an American professional pickleball player from St. Cloud, Florida, who plays right-handed and broke through on the PPA Challenger circuit in 2026."
       },
       {
         "q": "What is William Hsieh's world ranking?",
@@ -46764,7 +46759,7 @@ export const WILLIAM_HSIEH: PlayerProfile = {
     "vi": [
       {
         "q": "William Hsieh là ai?",
-        "a": "William Hsieh là vận động viên pickleball chuyên nghiệp người Mỹ đến từ St. Cloud, Florida, sinh ngày 28 tháng 8 năm 2005, thuận tay phải và gây chú ý trên hệ thống PPA Challenger năm 2026."
+        "a": "William Hsieh là vận động viên pickleball chuyên nghiệp người Mỹ đến từ St. Cloud, Florida, thuận tay phải và gây chú ý trên hệ thống PPA Challenger năm 2026."
       },
       {
         "q": "William Hsieh xếp hạng bao nhiêu thế giới?",
