@@ -49765,6 +49765,1327 @@ export const AMBER_POLICARE: PlayerProfile = {
   "newsTitleToken": "Policare"
 };
 
+export const LE_XUAN_DUC: PlayerProfile = {
+  "slug": "le-xuan-duc",
+  "name": "Le Xuan Duc",
+  "hasVi": true,
+  "country": {
+    "en": "Vietnam",
+    "vi": "Việt Nam"
+  },
+  "countryCode": "vn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 191,
+  "wprPoints": "179.4",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "His DUPR ratings appear only on the public junior tables on dupr.com (5.292 singles, 5.343 doubles, read Dec 4, 2026), so no headline DUPR rating is shown on this profile.",
+      "vi": "Điểm DUPR của anh chỉ có trên các bảng trẻ công khai của dupr.com (5,292 đơn, 5,343 đôi, đọc ngày 4 tháng 12 năm 2026), nên hồ sơ không ghi điểm DUPR chính."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Asia Panas Malaysia Open 2025",
+        "vi": "PPA Tour Asia Panas Malaysia Open năm 2025"
+      },
+      "value": {
+        "en": "Men's U18 doubles gold",
+        "vi": "Huy chương vàng đôi nam U18"
+      },
+      "sub": {
+        "en": "With Tong Nhat Minh",
+        "vi": "Cùng Tong Nhat Minh"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Le Xuan Duc - Profile, Ranking and Titles",
+      "description": "Le Xuan Duc profile: Vietnamese pro ranked WPR world No. 191 with 179.4 points, PPA Tour Asia U18 doubles champion in Malaysia and Hong Kong in 2025, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Le Xuan Duc - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Le Xuan Duc: tay vợt Việt Nam xếp hạng 191 thế giới WPR với 179,4 điểm, vô địch đôi nam U18 PPA Tour Asia tại Malaysia và Hong Kong năm 2025, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Le Xuan Duc is a professional pickleball player representing Vietnam. As of December 4, 2026, he is ranked No. 191 in the men's World Pickleball Rankings with 179.4 points, and he was 18 years old in 2026.",
+      "He won the men's U18 doubles title at the PPA Tour Asia Panas Malaysia Open 2025 with Tong Nhat Minh, and the pair also won the men's U18 doubles title at the PPA Tour Asia Hong Kong Open 2025.",
+      "He reached the men's singles round of 16 at the MB Vietnam Open 2025, the Hong Kong Open 2025 and the Leapmotor Singapore Open 2026. His DUPR ratings appear only on the public junior tables on dupr.com, so no headline DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Le Xuan Duc là vận động viên pickleball chuyên nghiệp đại diện Việt Nam. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 191 trên bảng xếp hạng WPR nam với 179,4 điểm và 18 tuổi vào năm 2026.",
+      "Anh vô địch đôi nam U18 tại PPA Tour Asia Panas Malaysia Open 2025 cùng Tong Nhat Minh, và cặp đôi này cũng vô địch đôi nam U18 tại PPA Tour Asia Hong Kong Open 2025.",
+      "Anh vào vòng 16 đơn nam tại MB Vietnam Open 2025, Hong Kong Open 2025 và Leapmotor Singapore Open 2026. Điểm DUPR của anh chỉ có trên các bảng trẻ công khai của dupr.com, nên hồ sơ không ghi điểm DUPR chính."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Asia Panas Malaysia Open men's U18 doubles gold",
+        "vi": "Huy chương vàng đôi nam U18 PPA Tour Asia Panas Malaysia Open"
+      },
+      "detail": {
+        "en": "Won the men's U18 doubles title with Tong Nhat Minh at the Panas Malaysia Open 2025.",
+        "vi": "Vô địch đôi nam U18 cùng Tong Nhat Minh tại Panas Malaysia Open 2025."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Asia Hong Kong Open men's U18 doubles gold",
+        "vi": "Huy chương vàng đôi nam U18 PPA Tour Asia Hong Kong Open"
+      },
+      "detail": {
+        "en": "Won the men's U18 doubles title with Tong Nhat Minh at the Hong Kong Open 2025.",
+        "vi": "Vô địch đôi nam U18 cùng Tong Nhat Minh tại Hong Kong Open 2025."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Leapmotor Singapore Open men's singles round of 16",
+        "vi": "Vòng 16 đơn nam Leapmotor Singapore Open"
+      },
+      "detail": {
+        "en": "Reached the men's singles round of 16 at the Leapmotor Singapore Open 2026, after round of 16 runs at the MB Vietnam Open 2025 and the Hong Kong Open 2025.",
+        "vi": "Vào vòng 16 đơn nam tại Leapmotor Singapore Open 2026, sau các lần vào vòng 16 tại MB Vietnam Open 2025 và Hong Kong Open 2025."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Le Xuan Duc?",
+        "a": "Le Xuan Duc is a Vietnamese professional pickleball player who was 18 years old in 2026 and competes on the PPA Tour Asia circuit."
+      },
+      {
+        "q": "What is Le Xuan Duc's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 191 in the men's WPR with 179.4 points."
+      },
+      {
+        "q": "What are Le Xuan Duc's DUPR ratings?",
+        "a": "His DUPR ratings appear only on the public junior tables on dupr.com, so no headline DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What titles has Le Xuan Duc won?",
+        "a": "He won the men's U18 doubles titles at the PPA Tour Asia Panas Malaysia Open 2025 and the Hong Kong Open 2025, both with Tong Nhat Minh."
+      },
+      {
+        "q": "How far has Le Xuan Duc gone in men's singles?",
+        "a": "He reached the men's singles round of 16 at the MB Vietnam Open 2025, the Hong Kong Open 2025 and the Leapmotor Singapore Open 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Le Xuan Duc là ai?",
+        "a": "Le Xuan Duc là vận động viên pickleball chuyên nghiệp người Việt Nam, 18 tuổi vào năm 2026 và thi đấu trên hệ thống PPA Tour Asia."
+      },
+      {
+        "q": "Le Xuan Duc xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 191 trên bảng WPR nam với 179,4 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Le Xuan Duc là bao nhiêu?",
+        "a": "Điểm DUPR của anh chỉ có trên các bảng trẻ công khai của dupr.com, nên hồ sơ không ghi điểm DUPR chính."
+      },
+      {
+        "q": "Le Xuan Duc đã giành những danh hiệu nào?",
+        "a": "Anh vô địch đôi nam U18 tại PPA Tour Asia Panas Malaysia Open 2025 và Hong Kong Open 2025, cả hai cùng Tong Nhat Minh."
+      },
+      {
+        "q": "Le Xuan Duc đã đi xa nhất đến đâu ở nội dung đơn nam?",
+        "a": "Anh vào vòng 16 đơn nam tại MB Vietnam Open 2025, Hong Kong Open 2025 và Leapmotor Singapore Open 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "le-xuan-duc",
+  "newsTitleToken": "Le Xuan Duc"
+};
+
+export const RAQUEL_AMARO: PlayerProfile = {
+  "heroImage": "/images/players/raquel-amaro-hero.webp",
+  "heroImage768": "/images/players/raquel-amaro-hero-768.webp",
+  "heroAlt": {
+    "en": "Raquel Amaro in a red shirt against a white background.",
+    "vi": "Raquel Amaro mặc áo đỏ trên nền trắng."
+  },
+  "slug": "raquel-amaro",
+  "name": "Raquel Amaro",
+  "hasVi": true,
+  "country": {
+    "en": "",
+    "vi": ""
+  },
+  "countryCode": "",
+  "tourLabel": "PPA Tour",
+  "wprRank": 191,
+  "wprPoints": "121.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.161",
+    "doubles": "5.077",
+    "note": {
+      "en": "DUPR ratings from the South America continental rankings on dupr.com, read Dec 4, 2026.",
+      "vi": "Điểm DUPR lấy từ bảng xếp hạng lục địa Nam Mỹ trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Europe P125 Lille 2026",
+        "vi": "PPA Tour Europe P125 Lille năm 2026"
+      },
+      "value": {
+        "en": "Women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ"
+      },
+      "sub": {
+        "en": "With Myriam Enmer",
+        "vi": "Cùng Myriam Enmer"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Raquel Amaro - Profile, Ranking and Titles",
+      "description": "Raquel Amaro profile: pro ranked WPR world No. 191 with 121.3 points, former University of Tampa tennis player and 2026 PPA Tour Europe P125 Lille women's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Raquel Amaro - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Raquel Amaro: tay vợt xếp hạng 191 thế giới WPR với 121,3 điểm, cựu vận động viên quần vợt University of Tampa và huy chương bạc đôi nữ PPA Tour Europe P125 Lille 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Raquel Amaro is a professional pickleball player competing on the PPA Tour. As of December 4, 2026, she is ranked No. 191 in the women's World Pickleball Rankings with 121.3 points. This profile leaves her competition nationality blank because the sources conflict.",
+      "Amaro played college tennis at the University of Tampa, where she was named to the All-SSC singles team in 2023, and she previously represented Venezuela in the Billie Jean King Cup. She turned professional in pickleball in 2025 and plays right-handed.",
+      "In 2026 she won the women's doubles silver medal at the PPA Tour Europe P125 Lille event with Myriam Enmer. Her DUPR ratings on the South America continental tables on dupr.com read on December 4, 2026 are 5.161 in singles and 5.077 in doubles."
+    ],
+    "vi": [
+      "Raquel Amaro là vận động viên pickleball chuyên nghiệp thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 191 trên bảng xếp hạng WPR nữ với 121,3 điểm. Hồ sơ để trống quốc tịch thi đấu vì các nguồn mâu thuẫn nhau.",
+      "Amaro từng chơi quần vợt đại học tại University of Tampa, nơi cô vào đội hình All-SSC nội dung đơn năm 2023, và trước đó từng đại diện Venezuela tại Billie Jean King Cup. Cô chuyển sang pickleball chuyên nghiệp năm 2025 và thuận tay phải.",
+      "Năm 2026, cô giành huy chương bạc đôi nữ tại giải PPA Tour Europe P125 Lille cùng Myriam Enmer. Điểm DUPR của cô trên các bảng lục địa Nam Mỹ của dupr.com đọc ngày 4 tháng 12 năm 2026 là 5,161 ở nội dung đơn và 5,077 ở nội dung đôi."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Europe P125 Lille women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ PPA Tour Europe P125 Lille"
+      },
+      "detail": {
+        "en": "Finished runner-up in women's doubles with Myriam Enmer at the PPA Tour Europe P125 Lille event in 2026.",
+        "vi": "Về nhì nội dung đôi nữ cùng Myriam Enmer tại giải PPA Tour Europe P125 Lille năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Raquel Amaro?",
+        "a": "Raquel Amaro is a professional pickleball player on the PPA Tour and a former University of Tampa college tennis player who turned professional in pickleball in 2025."
+      },
+      {
+        "q": "What is Raquel Amaro's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 191 in the women's WPR with 121.3 points."
+      },
+      {
+        "q": "What are Raquel Amaro's DUPR ratings?",
+        "a": "Her DUPR ratings on the South America continental tables on dupr.com read on December 4, 2026 are 5.161 in singles and 5.077 in doubles."
+      },
+      {
+        "q": "Which country does Raquel Amaro represent?",
+        "a": "This profile leaves her competition nationality blank because the sources conflict: one listing shows Venezuela while other sources place her in the Spain team at the World Cup."
+      },
+      {
+        "q": "What did Raquel Amaro achieve in Lille in 2026?",
+        "a": "She won the women's doubles silver medal at the PPA Tour Europe P125 Lille event with Myriam Enmer."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Raquel Amaro là ai?",
+        "a": "Raquel Amaro là vận động viên pickleball chuyên nghiệp trên PPA Tour và là cựu vận động viên quần vợt đại học University of Tampa, chuyển sang pickleball chuyên nghiệp năm 2025."
+      },
+      {
+        "q": "Raquel Amaro xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 191 trên bảng WPR nữ với 121,3 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Raquel Amaro là bao nhiêu?",
+        "a": "Điểm DUPR của cô trên các bảng lục địa Nam Mỹ của dupr.com đọc ngày 4 tháng 12 năm 2026 là 5,161 ở nội dung đơn và 5,077 ở nội dung đôi."
+      },
+      {
+        "q": "Raquel Amaro đại diện quốc gia nào?",
+        "a": "Hồ sơ để trống quốc tịch thi đấu vì các nguồn mâu thuẫn nhau: một nguồn ghi Venezuela trong khi các nguồn khác ghi cô thuộc đội tuyển Tây Ban Nha tại World Cup."
+      },
+      {
+        "q": "Raquel Amaro đã đạt được gì tại Lille năm 2026?",
+        "a": "Cô giành huy chương bạc đôi nữ tại giải PPA Tour Europe P125 Lille cùng Myriam Enmer."
+      }
+    ]
+  },
+  "newsSlugToken": "amaro",
+  "newsTitleToken": "Amaro"
+};
+
+export const LIAM_JESPERSON: PlayerProfile = {
+  "heroImage": "/images/players/liam-jesperson-hero.webp",
+  "heroImage768": "/images/players/liam-jesperson-hero-768.webp",
+  "heroAlt": {
+    "en": "Liam Jesperson in a navy APEX Academy shirt following through on a shot on court.",
+    "vi": "Liam Jesperson mặc áo xanh đậm APEX Academy, vừa tung cú đánh trên sân."
+  },
+  "slug": "liam-jesperson",
+  "name": "Liam Jesperson",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 192,
+  "wprPoints": "178.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "National Pickleball League 2026",
+        "vi": "National Pickleball League năm 2026"
+      },
+      "value": {
+        "en": "Round 5 MVP",
+        "vi": "MVP vòng 5"
+      },
+      "sub": {
+        "en": "Australia",
+        "vi": "Úc"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Liam Jesperson - Profile, Ranking and Titles",
+      "description": "Liam Jesperson profile: Australian pro ranked WPR world No. 192 with 178.8 points, 2026 National Pickleball League Round 5 MVP and Gold Coast Glory roster member in MLP Australia, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Liam Jesperson - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Liam Jesperson: tay vợt Úc xếp hạng 192 thế giới WPR với 178,8 điểm, MVP vòng 5 National Pickleball League 2026 và thành viên đội Gold Coast Glory tại MLP Australia, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Liam Jesperson is a professional pickleball player representing Australia. As of December 4, 2026, he is ranked No. 192 in the men's World Pickleball Rankings with 178.8 points.",
+      "In Australia he played for the Adders in the National Pickleball League in 2026 after playing for Reef in Season 3 in 2025, and he was part of the 2025 NPL Academy. He received the Round MVP award for Round 5 of the 2026 NPL season.",
+      "He is on the Gold Coast Glory roster for MLP Australia 2026. At the Australia Pickleball Cup 2026 he beat Lachy Donnelly before losing to Christian Alshon. His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Liam Jesperson là vận động viên pickleball chuyên nghiệp đại diện Úc. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 192 trên bảng xếp hạng WPR nam với 178,8 điểm.",
+      "Tại Úc, anh thi đấu cho đội Adders ở National Pickleball League năm 2026 sau khi thi đấu cho Reef ở mùa 3 năm 2025, và anh thuộc NPL Academy năm 2025. Anh nhận giải MVP vòng 5 của mùa NPL 2026.",
+      "Anh có tên trong đội hình Gold Coast Glory tại MLP Australia 2026. Tại Australia Pickleball Cup 2026, anh thắng Lachy Donnelly rồi thua Christian Alshon. Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "National Pickleball League Round 5 MVP",
+        "vi": "MVP vòng 5 National Pickleball League"
+      },
+      "detail": {
+        "en": "Received the Round MVP award for Round 5 of the 2026 National Pickleball League season in Australia.",
+        "vi": "Nhận giải MVP vòng 5 của mùa National Pickleball League 2026 tại Úc."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Australia Gold Coast Glory roster",
+        "vi": "Đội hình Gold Coast Glory tại MLP Australia"
+      },
+      "detail": {
+        "en": "Named on the Gold Coast Glory roster for MLP Australia 2026.",
+        "vi": "Có tên trong đội hình Gold Coast Glory tại MLP Australia 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Liam Jesperson?",
+        "a": "Liam Jesperson is an Australian professional pickleball player who competes in the National Pickleball League and MLP Australia."
+      },
+      {
+        "q": "What is Liam Jesperson's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 192 in the men's WPR with 178.8 points."
+      },
+      {
+        "q": "What are Liam Jesperson's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What award did Liam Jesperson win in 2026?",
+        "a": "He received the Round MVP award for Round 5 of the 2026 National Pickleball League season."
+      },
+      {
+        "q": "Which MLP Australia team is Liam Jesperson on?",
+        "a": "He is on the Gold Coast Glory roster for MLP Australia 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Liam Jesperson là ai?",
+        "a": "Liam Jesperson là vận động viên pickleball chuyên nghiệp người Úc, thi đấu tại National Pickleball League và MLP Australia."
+      },
+      {
+        "q": "Liam Jesperson xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 192 trên bảng WPR nam với 178,8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Liam Jesperson là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Liam Jesperson đã giành giải thưởng nào năm 2026?",
+        "a": "Anh nhận giải MVP vòng 5 của mùa National Pickleball League 2026."
+      },
+      {
+        "q": "Liam Jesperson thuộc đội MLP Australia nào?",
+        "a": "Anh có tên trong đội hình Gold Coast Glory tại MLP Australia 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "jesperson",
+  "newsTitleToken": "Jesperson"
+};
+
+export const VRITTI_SETHI: PlayerProfile = {
+  "slug": "vritti-sethi",
+  "name": "Vritti Sethi",
+  "hasVi": true,
+  "country": {
+    "en": "",
+    "vi": ""
+  },
+  "countryCode": "",
+  "tourLabel": "PPA Tour",
+  "wprRank": 192,
+  "wprPoints": "118",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour events",
+        "vi": "Các giải PPA Tour"
+      },
+      "value": {
+        "en": "Main tour appearances",
+        "vi": "Góp mặt tại các giải chính"
+      },
+      "sub": {
+        "en": "Texas Open, Cape Coral Open and Indoor National Championships",
+        "vi": "Texas Open, Cape Coral Open và Indoor National Championships"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Vritti Sethi - Profile, Ranking and Titles",
+      "description": "Vritti Sethi profile: pro ranked WPR world No. 192 with 118 points, with PPA Tour appearances at the Texas Open, the Cape Coral Open and the Indoor National Championships, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Vritti Sethi - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Vritti Sethi: tay vợt xếp hạng 192 thế giới WPR với 118 điểm, góp mặt tại các giải PPA Tour Texas Open, Cape Coral Open và Indoor National Championships, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Vritti Sethi is a professional pickleball player competing on the PPA Tour. As of December 4, 2026, she is ranked No. 192 in the women's World Pickleball Rankings with 118 points.",
+      "Her recorded PPA Tour appearances include the Veolia Texas Open, the 2026 Zimmer Biomet Cape Coral Open and the Indoor National Championships, based on the match videos listed on her pickleball.com player page.",
+      "This profile leaves her competition nationality blank because no official source verifying it was found as of December 4, 2026. Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Vritti Sethi là vận động viên pickleball chuyên nghiệp thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 192 trên bảng xếp hạng WPR nữ với 118 điểm.",
+      "Các lần góp mặt đã ghi nhận của cô tại PPA Tour gồm Veolia Texas Open, Zimmer Biomet Cape Coral Open 2026 và Indoor National Championships, dựa trên các video trận đấu được liệt kê trên trang vận động viên pickleball.com của cô.",
+      "Hồ sơ để trống quốc tịch thi đấu vì không tìm thấy nguồn chính thức xác minh tính đến ngày 4 tháng 12 năm 2026. Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour event appearances",
+        "vi": "Góp mặt tại các giải PPA Tour"
+      },
+      "detail": {
+        "en": "Recorded appearances at the Veolia Texas Open, the 2026 Zimmer Biomet Cape Coral Open and the Indoor National Championships.",
+        "vi": "Góp mặt tại Veolia Texas Open, Zimmer Biomet Cape Coral Open 2026 và Indoor National Championships."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Vritti Sethi?",
+        "a": "Vritti Sethi is a professional pickleball player competing on the PPA Tour."
+      },
+      {
+        "q": "What is Vritti Sethi's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 192 in the women's WPR with 118 points."
+      },
+      {
+        "q": "What are Vritti Sethi's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "Which country does Vritti Sethi represent?",
+        "a": "This profile leaves her competition nationality blank because no official source verifying it was found as of December 4, 2026."
+      },
+      {
+        "q": "At which PPA Tour events has Vritti Sethi appeared?",
+        "a": "Her recorded appearances include the Veolia Texas Open, the 2026 Zimmer Biomet Cape Coral Open and the Indoor National Championships."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Vritti Sethi là ai?",
+        "a": "Vritti Sethi là vận động viên pickleball chuyên nghiệp thi đấu trên PPA Tour."
+      },
+      {
+        "q": "Vritti Sethi xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 192 trên bảng WPR nữ với 118 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Vritti Sethi là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Vritti Sethi đại diện quốc gia nào?",
+        "a": "Hồ sơ để trống quốc tịch thi đấu vì không tìm thấy nguồn chính thức xác minh tính đến ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Vritti Sethi đã góp mặt tại những giải PPA Tour nào?",
+        "a": "Các lần góp mặt đã ghi nhận gồm Veolia Texas Open, Zimmer Biomet Cape Coral Open 2026 và Indoor National Championships."
+      }
+    ]
+  },
+  "newsSlugToken": "sethi",
+  "newsTitleToken": "Sethi"
+};
+
+export const BENJAMIN_BRAMBLETT: PlayerProfile = {
+  "heroImage": "/images/players/benjamin-bramblett-hero.webp",
+  "heroImage768": "/images/players/benjamin-bramblett-hero-768.webp",
+  "heroAlt": {
+    "en": "Benjamin Bramblett in a close-up portrait.",
+    "vi": "Benjamin Bramblett trong ảnh chân dung cận mặt."
+  },
+  "slug": "benjamin-bramblett",
+  "name": "Benjamin Bramblett",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 193,
+  "wprPoints": "177.7",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Australia Pickleball Cup 2026",
+        "vi": "Australia Pickleball Cup năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles quarterfinal",
+        "vi": "Tứ kết đôi nam"
+      },
+      "sub": {
+        "en": "With Christian Alshon",
+        "vi": "Cùng Christian Alshon"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Benjamin Bramblett - Profile, Ranking and Titles",
+      "description": "Benjamin Bramblett profile: American pro ranked WPR world No. 193 with 177.7 points, Georgia native and 2026 Australia Pickleball Cup men's doubles quarterfinalist with Christian Alshon, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Benjamin Bramblett - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Benjamin Bramblett: tay vợt Hoa Kỳ xếp hạng 193 thế giới WPR với 177,7 điểm, người gốc Georgia và tứ kết đôi nam Australia Pickleball Cup 2026 cùng Christian Alshon, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Benjamin Bramblett is a professional pickleball player representing the United States. As of December 4, 2026, he is ranked No. 193 in the men's World Pickleball Rankings with 177.7 points. He is a Georgia native and a 2020 Dalton High School graduate.",
+      "Bramblett grew up playing baseball, switched to tennis in his senior year of high school and earned the No. 1 singles spot, then discovered pickleball through coaching tennis. He decided to start his professional pickleball journey in November 2022.",
+      "He works as a full-time social media coordinator and training partner for Christian Alshon, and in 2026 he reached the men's doubles quarterfinal at the Australia Pickleball Cup with Alshon. His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Benjamin Bramblett là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 193 trên bảng xếp hạng WPR nam với 177,7 điểm. Anh là người gốc Georgia và tốt nghiệp Dalton High School năm 2020.",
+      "Bramblett lớn lên với bóng chày, chuyển sang quần vợt vào năm cuối trung học và giành vị trí đơn số một, rồi biết đến pickleball qua việc huấn luyện quần vợt. Anh quyết định bắt đầu hành trình pickleball chuyên nghiệp vào tháng 11 năm 2022.",
+      "Anh làm điều phối viên truyền thông xã hội toàn thời gian và bạn tập cho Christian Alshon, và năm 2026 anh vào tứ kết đôi nam tại Australia Pickleball Cup cùng Alshon. Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Australia Pickleball Cup men's doubles quarterfinal",
+        "vi": "Tứ kết đôi nam Australia Pickleball Cup"
+      },
+      "detail": {
+        "en": "Reached the men's doubles quarterfinal with Christian Alshon at the Australia Pickleball Cup 2026.",
+        "vi": "Vào tứ kết đôi nam cùng Christian Alshon tại Australia Pickleball Cup 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Benjamin Bramblett?",
+        "a": "Benjamin Bramblett is an American professional pickleball player from Georgia who also works as a social media coordinator and training partner for Christian Alshon."
+      },
+      {
+        "q": "What is Benjamin Bramblett's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 193 in the men's WPR with 177.7 points."
+      },
+      {
+        "q": "What are Benjamin Bramblett's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What is Benjamin Bramblett's sporting background?",
+        "a": "He grew up playing baseball, switched to tennis in his senior year of high school and earned the No. 1 singles spot, then found pickleball through coaching tennis."
+      },
+      {
+        "q": "What did Benjamin Bramblett achieve in Australia in 2026?",
+        "a": "He reached the men's doubles quarterfinal at the Australia Pickleball Cup with Christian Alshon."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Benjamin Bramblett là ai?",
+        "a": "Benjamin Bramblett là vận động viên pickleball chuyên nghiệp người Hoa Kỳ gốc Georgia, đồng thời làm điều phối viên truyền thông xã hội và bạn tập cho Christian Alshon."
+      },
+      {
+        "q": "Benjamin Bramblett xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 193 trên bảng WPR nam với 177,7 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Benjamin Bramblett là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Nền tảng thể thao của Benjamin Bramblett là gì?",
+        "a": "Anh lớn lên với bóng chày, chuyển sang quần vợt vào năm cuối trung học và giành vị trí đơn số một, rồi biết đến pickleball qua việc huấn luyện quần vợt."
+      },
+      {
+        "q": "Benjamin Bramblett đã đạt được gì tại Úc năm 2026?",
+        "a": "Anh vào tứ kết đôi nam tại Australia Pickleball Cup cùng Christian Alshon."
+      }
+    ]
+  },
+  "newsSlugToken": "bramblett",
+  "newsTitleToken": "Bramblett"
+};
+
+export const MYRIAM_ENMER: PlayerProfile = {
+  "heroImage": "/images/players/myriam-enmer-hero.webp",
+  "heroImage768": "/images/players/myriam-enmer-hero-768.webp",
+  "heroAlt": {
+    "en": "Myriam Enmer in a dark blue shirt with arms crossed against a white background.",
+    "vi": "Myriam Enmer mặc áo xanh đậm, khoanh tay trên nền trắng."
+  },
+  "slug": "myriam-enmer",
+  "name": "Myriam Enmer",
+  "hasVi": true,
+  "country": {
+    "en": "France",
+    "vi": "Pháp"
+  },
+  "countryCode": "fr",
+  "tourLabel": "PPA Tour",
+  "wprRank": 193,
+  "wprPoints": "115.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Europe P125 Lille 2026",
+        "vi": "PPA Tour Europe P125 Lille năm 2026"
+      },
+      "value": {
+        "en": "Women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ"
+      },
+      "sub": {
+        "en": "With Raquel Amaro",
+        "vi": "Cùng Raquel Amaro"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Paris, France",
+    "vi": "Paris, Pháp"
+  },
+  "meta": {
+    "en": {
+      "title": "Myriam Enmer - Profile, Ranking and Titles",
+      "description": "Myriam Enmer profile: French pro ranked WPR world No. 193 with 115.5 points, based in Paris, 2026 French Open singles runner-up and PPA Tour Europe P125 Lille women's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Myriam Enmer - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Myriam Enmer: tay vợt Pháp xếp hạng 193 thế giới WPR với 115,5 điểm, sinh sống tại Paris, á quân đơn French Open 2026 và huy chương bạc đôi nữ PPA Tour Europe P125 Lille, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Myriam Enmer is a French professional pickleball player based in Paris. As of December 4, 2026, she is ranked No. 193 in the women's World Pickleball Rankings with 115.5 points. She turned professional in 2026 and plays right-handed.",
+      "Enmer also comes from elite racketlon, where she has competed for France. In pickleball she has been ranked as high as No. 2 in France in women's singles.",
+      "In 2026 she finished runner-up in women's singles at both the Winter French Open and the Summer French Open, placed third at the Skechers Paris Open, and won the women's doubles silver medal with Raquel Amaro plus the women's singles bronze at the PPA Tour Europe P125 Lille event. Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Myriam Enmer là vận động viên pickleball chuyên nghiệp người Pháp, sinh sống tại Paris. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 193 trên bảng xếp hạng WPR nữ với 115,5 điểm. Cô chuyển sang chuyên nghiệp năm 2026 và thuận tay phải.",
+      "Enmer đồng thời có nền tảng racketlon đỉnh cao, nơi cô từng thi đấu cho Pháp. Ở pickleball, cô từng xếp hạng cao nhất số hai tại Pháp ở nội dung đơn nữ.",
+      "Năm 2026, cô về nhì đơn nữ tại cả Winter French Open và Summer French Open, xếp hạng ba tại Skechers Paris Open, và giành huy chương bạc đôi nữ cùng Raquel Amaro cùng huy chương đồng đơn nữ tại giải PPA Tour Europe P125 Lille. Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Europe P125 Lille women's doubles silver and singles bronze",
+        "vi": "Huy chương bạc đôi nữ và đồng đơn nữ PPA Tour Europe P125 Lille"
+      },
+      "detail": {
+        "en": "Won the women's doubles silver medal with Raquel Amaro and the women's singles bronze at the PPA Tour Europe P125 Lille event in 2026.",
+        "vi": "Giành huy chương bạc đôi nữ cùng Raquel Amaro và huy chương đồng đơn nữ tại giải PPA Tour Europe P125 Lille năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "French Open women's singles runner-up",
+        "vi": "Á quân đơn nữ French Open"
+      },
+      "detail": {
+        "en": "Finished runner-up in women's singles at both the 2026 Winter French Open and the 2026 Summer French Open.",
+        "vi": "Về nhì đơn nữ tại cả Winter French Open 2026 và Summer French Open 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Skechers Paris Open third place",
+        "vi": "Hạng ba Skechers Paris Open"
+      },
+      "detail": {
+        "en": "Placed third at the 2026 Skechers Paris Open.",
+        "vi": "Xếp hạng ba tại Skechers Paris Open 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Myriam Enmer?",
+        "a": "Myriam Enmer is a French professional pickleball player based in Paris who turned professional in 2026 and plays right-handed."
+      },
+      {
+        "q": "What is Myriam Enmer's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 193 in the women's WPR with 115.5 points."
+      },
+      {
+        "q": "What are Myriam Enmer's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Myriam Enmer achieve in Lille in 2026?",
+        "a": "She won the women's doubles silver medal with Raquel Amaro and the women's singles bronze at the PPA Tour Europe P125 Lille event."
+      },
+      {
+        "q": "What is Myriam Enmer's sporting background?",
+        "a": "She comes from elite racketlon, where she has competed for France, and she has been ranked as high as No. 2 in France in women's singles pickleball."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Myriam Enmer là ai?",
+        "a": "Myriam Enmer là vận động viên pickleball chuyên nghiệp người Pháp, sinh sống tại Paris, chuyển sang chuyên nghiệp năm 2026 và thuận tay phải."
+      },
+      {
+        "q": "Myriam Enmer xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 193 trên bảng WPR nữ với 115,5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Myriam Enmer là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Myriam Enmer đã đạt được gì tại Lille năm 2026?",
+        "a": "Cô giành huy chương bạc đôi nữ cùng Raquel Amaro và huy chương đồng đơn nữ tại giải PPA Tour Europe P125 Lille."
+      },
+      {
+        "q": "Nền tảng thể thao của Myriam Enmer là gì?",
+        "a": "Cô có nền tảng racketlon đỉnh cao, nơi cô từng thi đấu cho Pháp, và từng xếp hạng cao nhất số hai tại Pháp ở nội dung đơn nữ pickleball."
+      }
+    ]
+  },
+  "newsSlugToken": "enmer",
+  "newsTitleToken": "Enmer"
+};
+
+export const AHMAD_EL_ZARIF: PlayerProfile = {
+  "heroImage": "/images/players/ahmad-el-zarif-hero.webp",
+  "heroImage768": "/images/players/ahmad-el-zarif-hero-768.webp",
+  "heroAlt": {
+    "en": "Ahmad El-Zarif wearing a light blue cap and blue shirt on court.",
+    "vi": "Ahmad El-Zarif đội mũ xanh nhạt, mặc áo xanh trên sân."
+  },
+  "slug": "ahmad-el-zarif",
+  "name": "Ahmad El-Zarif",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 194,
+  "wprPoints": "174.7",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "US Open Pickleball Championships 2024",
+        "vi": "US Open Pickleball Championships năm 2024"
+      },
+      "value": {
+        "en": "Junior boys doubles gold",
+        "vi": "Huy chương vàng đôi nam trẻ"
+      },
+      "sub": {
+        "en": "With Ian Simms",
+        "vi": "Cùng Ian Simms"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Ahmad El-Zarif - Profile, Ranking and Titles",
+      "description": "Ahmad El-Zarif profile: American pro ranked WPR world No. 194 with 174.7 points, 2024 US Open junior boys doubles champion and junior mixed doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ahmad El-Zarif - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ahmad El-Zarif: tay vợt Hoa Kỳ xếp hạng 194 thế giới WPR với 174,7 điểm, vô địch đôi nam trẻ US Open 2024 và huy chương bạc đôi nam nữ trẻ, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ahmad El-Zarif is a professional pickleball player representing the United States. As of December 4, 2026, he is ranked No. 194 in the men's World Pickleball Rankings with 174.7 points, and he plays right-handed.",
+      "El-Zarif came to pickleball from soccer, which he played from the age of six, and he left soccer for pickleball after his first tournament in Green Cove Springs, Florida.",
+      "In 2024 he won the junior boys doubles gold medal with Ian Simms and the junior mixed doubles silver medal with Tessa Wilson at the US Open Pickleball Championships. In 2026 he and Stephen Preissler beat the 20th seeds Carson Miles and Clement Hamel in the men's doubles round of 64 at the Proton Daytona Beach Open. His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Ahmad El-Zarif là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 194 trên bảng xếp hạng WPR nam với 174,7 điểm và thuận tay phải.",
+      "El-Zarif đến với pickleball từ bóng đá, môn anh chơi từ năm sáu tuổi, và anh rời bóng đá để chuyển sang pickleball sau giải đấu đầu tiên tại Green Cove Springs, Florida.",
+      "Năm 2024, anh giành huy chương vàng đôi nam trẻ cùng Ian Simms và huy chương bạc đôi nam nữ trẻ cùng Tessa Wilson tại US Open Pickleball Championships. Năm 2026, anh cùng Stephen Preissler thắng cặp hạt giống số 20 Carson Miles và Clement Hamel ở vòng 64 đôi nam tại Proton Daytona Beach Open. Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "US Open junior boys doubles gold and junior mixed doubles silver",
+        "vi": "Huy chương vàng đôi nam trẻ và bạc đôi nam nữ trẻ US Open"
+      },
+      "detail": {
+        "en": "Won the junior boys doubles 18 and under gold with Ian Simms and the junior mixed doubles 18 and under silver with Tessa Wilson at the 2024 US Open Pickleball Championships.",
+        "vi": "Giành huy chương vàng đôi nam trẻ 18 tuổi trở xuống cùng Ian Simms và huy chương bạc đôi nam nữ trẻ 18 tuổi trở xuống cùng Tessa Wilson tại US Open Pickleball Championships 2024."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Proton Daytona Beach Open men's doubles round of 64 upset win",
+        "vi": "Chiến thắng vòng 64 đôi nam Proton Daytona Beach Open"
+      },
+      "detail": {
+        "en": "With Stephen Preissler, beat 20th seeds Carson Miles and Clement Hamel 11-6, 11-2 in the men's doubles round of 64 at the Proton Daytona Beach Open 2026.",
+        "vi": "Cùng Stephen Preissler thắng cặp hạt giống số 20 Carson Miles và Clement Hamel với tỉ số 11-6, 11-2 ở vòng 64 đôi nam tại Proton Daytona Beach Open 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ahmad El-Zarif?",
+        "a": "Ahmad El-Zarif is an American professional pickleball player who plays right-handed and came to pickleball from soccer."
+      },
+      {
+        "q": "What is Ahmad El-Zarif's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 194 in the men's WPR with 174.7 points."
+      },
+      {
+        "q": "What are Ahmad El-Zarif's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Ahmad El-Zarif win at the 2024 US Open?",
+        "a": "He won the junior boys doubles gold with Ian Simms and the junior mixed doubles silver with Tessa Wilson."
+      },
+      {
+        "q": "What upset did Ahmad El-Zarif score in Daytona Beach in 2026?",
+        "a": "With Stephen Preissler, he beat 20th seeds Carson Miles and Clement Hamel in the men's doubles round of 64 at the Proton Daytona Beach Open."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ahmad El-Zarif là ai?",
+        "a": "Ahmad El-Zarif là vận động viên pickleball chuyên nghiệp người Hoa Kỳ, thuận tay phải và đến với pickleball từ bóng đá."
+      },
+      {
+        "q": "Ahmad El-Zarif xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 194 trên bảng WPR nam với 174,7 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Ahmad El-Zarif là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Ahmad El-Zarif đã giành gì tại US Open 2024?",
+        "a": "Anh giành huy chương vàng đôi nam trẻ cùng Ian Simms và huy chương bạc đôi nam nữ trẻ cùng Tessa Wilson."
+      },
+      {
+        "q": "Ahmad El-Zarif đã tạo bất ngờ nào tại Daytona Beach năm 2026?",
+        "a": "Cùng Stephen Preissler, anh thắng cặp hạt giống số 20 Carson Miles và Clement Hamel ở vòng 64 đôi nam tại Proton Daytona Beach Open."
+      }
+    ]
+  },
+  "newsSlugToken": "el-zarif",
+  "newsTitleToken": "El-Zarif"
+};
+
+export const BRYANNA_OJEDA: PlayerProfile = {
+  "slug": "bryanna-ojeda",
+  "name": "Bryanna Ojeda",
+  "hasVi": true,
+  "country": {
+    "en": "",
+    "vi": ""
+  },
+  "countryCode": "",
+  "tourLabel": "PPA Tour",
+  "wprRank": 194,
+  "wprPoints": "115",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Proton Tucson Open",
+        "vi": "Proton Tucson Open"
+      },
+      "value": {
+        "en": "Women's singles main draw qualifier",
+        "vi": "Vượt vòng loại vào vòng chính đơn nữ"
+      },
+      "sub": {
+        "en": "Drawn against No. 8 seed Dominique Schaefer",
+        "vi": "Gặp hạt giống số 8 Dominique Schaefer"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Bryanna Ojeda - Profile, Ranking and Titles",
+      "description": "Bryanna Ojeda profile: pro ranked WPR world No. 194 with 115 points, former UC Santa Barbara college tennis player and Proton Tucson Open women's singles main draw qualifier, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Bryanna Ojeda - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Bryanna Ojeda: tay vợt xếp hạng 194 thế giới WPR với 115 điểm, cựu vận động viên quần vợt đại học UC Santa Barbara và vượt vòng loại vào vòng chính đơn nữ Proton Tucson Open, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Bryanna Ojeda is a professional pickleball player competing on the PPA Tour. As of December 4, 2026, she is ranked No. 194 in the women's World Pickleball Rankings with 115 points.",
+      "Ojeda is from Carpinteria and played college tennis at UC Santa Barbara before pickleball. She has described a multi-sport background that includes beach volleyball leagues, soccer, professional aerial silks performance, a professional spikeball tournament and beach tennis.",
+      "She qualified for the women's singles main draw at the Proton Tucson Open, where she was drawn against No. 8 seed Dominique Schaefer, and in 2026 she came through women's doubles qualifying at the MB Hanoi Cup with Talia Saunders. This profile leaves her competition nationality blank because no official source for it was found as of December 4, 2026, and her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026."
+    ],
+    "vi": [
+      "Bryanna Ojeda là vận động viên pickleball chuyên nghiệp thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 194 trên bảng xếp hạng WPR nữ với 115 điểm.",
+      "Ojeda đến từ Carpinteria và từng chơi quần vợt đại học tại UC Santa Barbara trước khi đến với pickleball. Cô mô tả nền tảng đa môn thể thao gồm các giải bóng chuyền bãi biển, bóng đá, biểu diễn lụa trên không chuyên nghiệp, một giải spikeball chuyên nghiệp và quần vợt bãi biển.",
+      "Cô vượt vòng loại vào vòng chính đơn nữ tại Proton Tucson Open, nơi cô gặp hạt giống số 8 Dominique Schaefer, và năm 2026 cô vượt vòng loại đôi nữ tại MB Hanoi Cup cùng Talia Saunders. Hồ sơ để trống quốc tịch thi đấu vì không tìm thấy nguồn chính thức tính đến ngày 4 tháng 12 năm 2026, và điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "MB Hanoi Cup women's doubles qualifying",
+        "vi": "Vượt vòng loại đôi nữ MB Hanoi Cup"
+      },
+      "detail": {
+        "en": "Came through women's doubles qualifying at the MB Hanoi Cup 2026 with Talia Saunders.",
+        "vi": "Vượt vòng loại đôi nữ tại MB Hanoi Cup 2026 cùng Talia Saunders."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Proton Tucson Open women's singles main draw qualifier",
+        "vi": "Vượt vòng loại vào vòng chính đơn nữ Proton Tucson Open"
+      },
+      "detail": {
+        "en": "Qualified for the women's singles main draw at the Proton Tucson Open and was drawn against No. 8 seed Dominique Schaefer.",
+        "vi": "Vượt vòng loại vào vòng chính đơn nữ tại Proton Tucson Open và gặp hạt giống số 8 Dominique Schaefer."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Bryanna Ojeda?",
+        "a": "Bryanna Ojeda is a professional pickleball player on the PPA Tour from Carpinteria who played college tennis at UC Santa Barbara."
+      },
+      {
+        "q": "What is Bryanna Ojeda's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 194 in the women's WPR with 115 points."
+      },
+      {
+        "q": "What are Bryanna Ojeda's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "Which country does Bryanna Ojeda represent?",
+        "a": "This profile leaves her competition nationality blank because no official source for it was found as of December 4, 2026."
+      },
+      {
+        "q": "What is Bryanna Ojeda's sporting background?",
+        "a": "She played college tennis at UC Santa Barbara and has described a multi-sport background including beach volleyball, soccer, aerial silks performance, spikeball and beach tennis."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Bryanna Ojeda là ai?",
+        "a": "Bryanna Ojeda là vận động viên pickleball chuyên nghiệp trên PPA Tour đến từ Carpinteria, từng chơi quần vợt đại học tại UC Santa Barbara."
+      },
+      {
+        "q": "Bryanna Ojeda xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 194 trên bảng WPR nữ với 115 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Bryanna Ojeda là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Bryanna Ojeda đại diện quốc gia nào?",
+        "a": "Hồ sơ để trống quốc tịch thi đấu vì không tìm thấy nguồn chính thức tính đến ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Nền tảng thể thao của Bryanna Ojeda là gì?",
+        "a": "Cô từng chơi quần vợt đại học tại UC Santa Barbara và mô tả nền tảng đa môn thể thao gồm bóng chuyền bãi biển, bóng đá, biểu diễn lụa trên không, spikeball và quần vợt bãi biển."
+      }
+    ]
+  },
+  "newsSlugToken": "ojeda",
+  "newsTitleToken": "Ojeda"
+};
+
+export const OLIVER_GRAY: PlayerProfile = {
+  "slug": "oliver-gray",
+  "name": "Oliver Gray",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 195,
+  "wprPoints": "169.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Australia Perth Pickleball Open 2025",
+        "vi": "PPA Tour Australia Perth Pickleball Open năm 2025"
+      },
+      "value": {
+        "en": "Pro men's doubles finalist",
+        "vi": "Vào chung kết đôi nam Pro"
+      },
+      "sub": {
+        "en": "With Jai Grewal",
+        "vi": "Cùng Jai Grewal"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Brisbane, Queensland",
+    "vi": "Brisbane, Queensland"
+  },
+  "meta": {
+    "en": {
+      "title": "Oliver Gray - Profile, Ranking and Titles",
+      "description": "Oliver Gray profile: Australian pro ranked WPR world No. 195 with 169.3 points, based in Brisbane, 2025 Pickleball World Cup Team Australia Opens player and PPA Tour Australia Perth Open men's doubles finalist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Oliver Gray - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Oliver Gray: tay vợt Úc xếp hạng 195 thế giới WPR với 169,3 điểm, sinh sống tại Brisbane, thành viên đội Opens của Úc tại Pickleball World Cup 2025 và vào chung kết đôi nam PPA Tour Australia Perth Open, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Oliver Gray is a professional pickleball player representing Australia, based in Brisbane, Queensland. As of December 4, 2026, he is ranked No. 195 in the men's World Pickleball Rankings with 169.3 points.",
+      "Gray represented Australia in the Opens team at the 2025 Pickleball World Cup in Florida and played the inaugural AO Pickleball Slam at the Australian Open 2025 with Team Hardware. His father Adrian Gray moved from Yeppoon to Shailer Park to support Oliver's goal of becoming a professional pickleball player.",
+      "In 2025 he reached the Pro men's doubles final at the PPA Tour Australia Perth Pickleball Open with Jai Grewal after winning their semifinal. His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Oliver Gray là vận động viên pickleball chuyên nghiệp đại diện Úc, sinh sống tại Brisbane, Queensland. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 195 trên bảng xếp hạng WPR nam với 169,3 điểm.",
+      "Gray đại diện Úc trong đội Opens tại Pickleball World Cup 2025 ở Florida và thi đấu tại AO Pickleball Slam đầu tiên ở Australian Open 2025 cùng Team Hardware. Cha của anh, Adrian Gray, chuyển từ Yeppoon đến Shailer Park để hỗ trợ mục tiêu trở thành vận động viên pickleball chuyên nghiệp của Oliver.",
+      "Năm 2025, anh vào chung kết đôi nam Pro tại PPA Tour Australia Perth Pickleball Open cùng Jai Grewal sau khi thắng trận bán kết. Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "PPA Tour Australia Perth Pickleball Open Pro men's doubles finalist",
+        "vi": "Vào chung kết đôi nam Pro PPA Tour Australia Perth Pickleball Open"
+      },
+      "detail": {
+        "en": "Reached the Pro men's doubles final with Jai Grewal at the PPA Tour Australia 2025 Perth Pickleball Open, winning the semifinal 11-4, 11-6 on May 11, 2025.",
+        "vi": "Vào chung kết đôi nam Pro cùng Jai Grewal tại PPA Tour Australia Perth Pickleball Open 2025, thắng trận bán kết với tỉ số 11-4, 11-6 vào ngày 11 tháng 5 năm 2025."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Team Australia Opens team at the Pickleball World Cup",
+        "vi": "Đội Opens của Úc tại Pickleball World Cup"
+      },
+      "detail": {
+        "en": "Named in Team Australia's Opens team for the 2025 Pickleball World Cup in Florida.",
+        "vi": "Có tên trong đội Opens của Úc tại Pickleball World Cup 2025 ở Florida."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Oliver Gray?",
+        "a": "Oliver Gray is an Australian professional pickleball player based in Brisbane, Queensland."
+      },
+      {
+        "q": "What is Oliver Gray's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 195 in the men's WPR with 169.3 points."
+      },
+      {
+        "q": "What are Oliver Gray's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "Has Oliver Gray represented Australia?",
+        "a": "Yes. He was named in Team Australia's Opens team for the 2025 Pickleball World Cup in Florida."
+      },
+      {
+        "q": "What did Oliver Gray achieve in Perth in 2025?",
+        "a": "He reached the Pro men's doubles final at the PPA Tour Australia Perth Pickleball Open with Jai Grewal."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Oliver Gray là ai?",
+        "a": "Oliver Gray là vận động viên pickleball chuyên nghiệp người Úc, sinh sống tại Brisbane, Queensland."
+      },
+      {
+        "q": "Oliver Gray xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 195 trên bảng WPR nam với 169,3 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Oliver Gray là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Oliver Gray đã đại diện Úc chưa?",
+        "a": "Rồi. Anh có tên trong đội Opens của Úc tại Pickleball World Cup 2025 ở Florida."
+      },
+      {
+        "q": "Oliver Gray đã đạt được gì tại Perth năm 2025?",
+        "a": "Anh vào chung kết đôi nam Pro tại PPA Tour Australia Perth Pickleball Open cùng Jai Grewal."
+      }
+    ]
+  },
+  "newsSlugToken": "gray",
+  "newsTitleToken": "Gray"
+};
+
+export const MINGYANG_LIU: PlayerProfile = {
+  "slug": "mingyang-liu",
+  "name": "Mingyang Liu",
+  "hasVi": true,
+  "country": {
+    "en": "China",
+    "vi": "Trung Quốc"
+  },
+  "countryCode": "cn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 195,
+  "wprPoints": "112.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Capital Securities Beijing Open 2026",
+        "vi": "Capital Securities Beijing Open năm 2026"
+      },
+      "value": {
+        "en": "Women's singles round of 16",
+        "vi": "Vòng 16 đơn nữ"
+      },
+      "sub": {
+        "en": "Qualified for the main draw",
+        "vi": "Vượt vòng loại vào vòng chính"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Mingyang Liu - Profile, Ranking and Titles",
+      "description": "Mingyang Liu profile: Chinese pro ranked WPR world No. 195 with 112.5 points, Capital Securities Beijing Open 2026 women's singles round of 16 player on the PPA Tour Asia circuit, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Mingyang Liu - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Mingyang Liu: tay vợt Trung Quốc xếp hạng 195 thế giới WPR với 112,5 điểm, vào vòng 16 đơn nữ Capital Securities Beijing Open 2026 trên hệ thống PPA Tour Asia, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mingyang Liu is a professional pickleball player representing China. As of December 4, 2026, she is ranked No. 195 in the women's World Pickleball Rankings with 112.5 points.",
+      "Liu competes on the PPA Tour Asia circuit, including the Vibrant Linping Hangzhou Open 2025 and the Macao Open 2026.",
+      "At the Capital Securities Beijing Open 2026 she qualified for the women's singles main draw and reached the round of 16, where she lost to Yufei Long, and she also reached the mixed doubles round of 16 with Siqi Hao. Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Mingyang Liu là vận động viên pickleball chuyên nghiệp đại diện Trung Quốc. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 195 trên bảng xếp hạng WPR nữ với 112,5 điểm.",
+      "Liu thi đấu trên hệ thống PPA Tour Asia, gồm Vibrant Linping Hangzhou Open 2025 và Macao Open 2026.",
+      "Tại Capital Securities Beijing Open 2026, cô vượt vòng loại vào vòng chính đơn nữ và vào vòng 16, nơi cô thua Yufei Long, đồng thời vào vòng 16 đôi nam nữ cùng Siqi Hao. Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Capital Securities Beijing Open women's singles round of 16",
+        "vi": "Vòng 16 đơn nữ Capital Securities Beijing Open"
+      },
+      "detail": {
+        "en": "Qualified for the women's singles main draw at the Capital Securities Beijing Open 2026, then lost in the round of 16 to Yufei Long 11-4, 11-0.",
+        "vi": "Vượt vòng loại vào vòng chính đơn nữ tại Capital Securities Beijing Open 2026, rồi thua Yufei Long với tỉ số 11-4, 11-0 ở vòng 16."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Capital Securities Beijing Open mixed doubles round of 16",
+        "vi": "Vòng 16 đôi nam nữ Capital Securities Beijing Open"
+      },
+      "detail": {
+        "en": "Reached the mixed doubles round of 16 with Siqi Hao at the Capital Securities Beijing Open 2026.",
+        "vi": "Vào vòng 16 đôi nam nữ cùng Siqi Hao tại Capital Securities Beijing Open 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Mingyang Liu?",
+        "a": "Mingyang Liu is a Chinese professional pickleball player competing on the PPA Tour Asia circuit."
+      },
+      {
+        "q": "What is Mingyang Liu's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 195 in the women's WPR with 112.5 points."
+      },
+      {
+        "q": "What are Mingyang Liu's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "How did Mingyang Liu do at the Beijing Open 2026?",
+        "a": "She qualified for the women's singles main draw and reached the round of 16, and she also reached the mixed doubles round of 16 with Siqi Hao."
+      },
+      {
+        "q": "Which PPA Tour Asia events has Mingyang Liu played?",
+        "a": "Her recorded events include the Vibrant Linping Hangzhou Open 2025, the Capital Securities Beijing Open 2026 and the Macao Open 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mingyang Liu là ai?",
+        "a": "Mingyang Liu là vận động viên pickleball chuyên nghiệp người Trung Quốc, thi đấu trên hệ thống PPA Tour Asia."
+      },
+      {
+        "q": "Mingyang Liu xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 195 trên bảng WPR nữ với 112,5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Mingyang Liu là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Mingyang Liu thi đấu thế nào tại Beijing Open 2026?",
+        "a": "Cô vượt vòng loại vào vòng chính đơn nữ và vào vòng 16, đồng thời vào vòng 16 đôi nam nữ cùng Siqi Hao."
+      },
+      {
+        "q": "Mingyang Liu đã thi đấu những giải PPA Tour Asia nào?",
+        "a": "Các giải đã ghi nhận gồm Vibrant Linping Hangzhou Open 2025, Capital Securities Beijing Open 2026 và Macao Open 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "liu",
+  "newsTitleToken": "Liu"
+};
+
 
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
@@ -50075,6 +51396,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "rachael-james", name: "Rachael James", countryCode: "us" , status: "live", hasVi: true },
   { slug: "ayesha-dang", name: "Ayesha Dang", countryCode: "au" , status: "live", hasVi: true },
   { slug: "amber-policare", name: "Amber Policare", countryCode: "us" , status: "live", hasVi: true },
+  { slug: "le-xuan-duc", name: "Le Xuan Duc", countryCode: "vn", status: "live", hasVi: true },
+  { slug: "raquel-amaro", name: "Raquel Amaro", countryCode: "", status: "live", hasVi: true },
+  { slug: "liam-jesperson", name: "Liam Jesperson", countryCode: "au", status: "live", hasVi: true },
+  { slug: "vritti-sethi", name: "Vritti Sethi", countryCode: "", status: "live", hasVi: true },
+  { slug: "benjamin-bramblett", name: "Benjamin Bramblett", countryCode: "us", status: "live", hasVi: true },
+  { slug: "myriam-enmer", name: "Myriam Enmer", countryCode: "fr", status: "live", hasVi: true },
+  { slug: "ahmad-el-zarif", name: "Ahmad El-Zarif", countryCode: "us", status: "live", hasVi: true },
+  { slug: "bryanna-ojeda", name: "Bryanna Ojeda", countryCode: "", status: "live", hasVi: true },
+  { slug: "oliver-gray", name: "Oliver Gray", countryCode: "au", status: "live", hasVi: true },
+  { slug: "mingyang-liu", name: "Mingyang Liu", countryCode: "cn", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -50386,6 +51717,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [RACHAEL_JAMES.slug]: RACHAEL_JAMES,
   [AYESHA_DANG.slug]: AYESHA_DANG,
   [AMBER_POLICARE.slug]: AMBER_POLICARE,
+  [LE_XUAN_DUC.slug]: LE_XUAN_DUC,
+  [RAQUEL_AMARO.slug]: RAQUEL_AMARO,
+  [LIAM_JESPERSON.slug]: LIAM_JESPERSON,
+  [VRITTI_SETHI.slug]: VRITTI_SETHI,
+  [BENJAMIN_BRAMBLETT.slug]: BENJAMIN_BRAMBLETT,
+  [MYRIAM_ENMER.slug]: MYRIAM_ENMER,
+  [AHMAD_EL_ZARIF.slug]: AHMAD_EL_ZARIF,
+  [BRYANNA_OJEDA.slug]: BRYANNA_OJEDA,
+  [OLIVER_GRAY.slug]: OLIVER_GRAY,
+  [MINGYANG_LIU.slug]: MINGYANG_LIU,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
