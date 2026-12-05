@@ -20619,6 +20619,40 @@
           }
         }
       }
+    },
+    "players.filter.country.all": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Tất cả"
+          }
+        }
+      }
+    },
+    "players.filter.country.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter by country"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Lọc theo quốc gia"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

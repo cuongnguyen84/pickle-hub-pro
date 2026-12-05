@@ -221,42 +221,56 @@ struct AppTabView: View {
     /// Full-width Home header: prominent lime "cup" (tournaments) on the left,
     /// compact DUPR chip in the middle, smaller search / bell / avatar on the
     /// right. All in one HStack so the layout is deterministic — no overlap.
+    /// The bar lives in a single .principal toolbar item, whose allotted
+    /// width is narrower than the screen; with all seven elements at full
+    /// size the row overflowed and clipped the cup and the avatar on the
+    /// ends. ViewThatFits picks the full row when it fits and the compact
+    /// row (tighter widths/spacing, DUPR chip without the delta label) on
+    /// narrow iPhones, so no element is ever clipped.
     private var homeTopBar: some View {
-        HStack(spacing: 10) {
+        ViewThatFits(in: .horizontal) {
+            homeTopBarRow(compact: false)
+            homeTopBarRow(compact: true)
+        }
+        .frame(maxWidth: .infinity)
+    }
+
+    private func homeTopBarRow(compact: Bool) -> some View {
+        HStack(spacing: compact ? 4 : 6) {
             // Cup — the hero action. Solid lime capsule so it clearly outranks
             // the secondary icon actions around it.
             Button { homePath.append(HomeRoute.tournaments) } label: {
                 Image(systemName: "trophy.fill")
-                    .font(.system(size: 15, weight: .bold))
+                    .font(.system(size: compact ? 13 : 14, weight: .bold))
                     .foregroundStyle(TLColor.accentInk)
-                    .frame(width: 36, height: 32)
+                    .frame(width: compact ? 30 : 34, height: compact ? 28 : 30)
                     .background(TLColor.accent, in: Capsule())
             }
             .accessibilityLabel("Giải đấu")
 
-            secondaryIcon("chart.bar.fill", label: String(localized: "Bảng xếp hạng")) {
+            secondaryIcon("chart.bar.fill", label: String(localized: "Bảng xếp hạng"), compact: compact) {
                 homePath.append(HomeRoute.rankings)
             }
 
-            secondaryIcon("person.2.fill", label: String(localized: "players.title", defaultValue: "Vận động viên")) {
+            secondaryIcon("person.2.fill", label: String(localized: "players.title", defaultValue: "Vận động viên"), compact: compact) {
                 homePath.append(HomeRoute.players)
             }
 
-            Spacer(minLength: 6)
+            Spacer(minLength: 2)
 
             // N6: only the rated chip is tappable (DuprHeaderChip renders
             // unlinked as a static label) — the web /dupr hop was a dead end.
-            DuprHeaderChip(state: duprState) {
+            DuprHeaderChip(state: duprState, showsDelta: !compact) {
                 homePath.append(HomeRoute.profile)
             }
             .layoutPriority(-1)          // yields width first if the row gets tight
 
-            Spacer(minLength: 6)
+            Spacer(minLength: 2)
 
-            secondaryIcon("magnifyingglass", label: "Tìm kiếm") {
+            secondaryIcon("magnifyingglass", label: "Tìm kiếm", compact: compact) {
                 homePath.append(HomeRoute.search)
             }
-            secondaryIcon("bell.fill", label: "Thông báo") {
+            secondaryIcon("bell.fill", label: "Thông báo", compact: compact) {
                 homePath.append(HomeRoute.notifications)
             }
             .overlay(alignment: .topTrailing) {
@@ -269,16 +283,17 @@ struct AppTabView: View {
             NavigationLink { AuthenticationRequiredView { ProfileView() } } label: { toolbarAvatar }
                 .accessibilityLabel("Hồ sơ")
         }
-        .frame(maxWidth: .infinity)
     }
 
     /// Secondary toolbar action — smaller, lower-emphasis than the cup.
-    private func secondaryIcon(_ system: String, label: String, action: @escaping () -> Void) -> some View {
+    /// The height stays 44pt and the glyph stays 15pt; the width tightens
+    /// in the compact row so the full header fits narrow iPhones.
+    private func secondaryIcon(_ system: String, label: String, compact: Bool = false, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             Image(systemName: system)
                 .font(.system(size: 15, weight: .medium))
                 .foregroundStyle(TLColor.accentText)
-                .frame(width: 44, height: 44)   // ≥44pt hit target; glyph stays 15pt
+                .frame(width: compact ? 34 : 40, height: 44)
                 .contentShape(Rectangle())
         }
         .accessibilityLabel(label)

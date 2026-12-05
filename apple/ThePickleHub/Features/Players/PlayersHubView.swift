@@ -7,6 +7,7 @@ struct PlayersHubView: View {
         provider: SupabasePlayerNewsProvider()
     )
     @State private var query = ""
+    @State private var selectedCountryCode: String?
 
     private let language = PlayerLanguage.current
 
@@ -16,7 +17,10 @@ struct PlayersHubView: View {
     ]
 
     var body: some View {
-        let results = store.search(query).map { PlayerCard(profile: $0) }
+        let results = store.filtered(
+            query: query,
+            countryCode: selectedCountryCode
+        ).map { PlayerCard(profile: $0) }
 
         GeometryReader { geometry in
             ScrollView {
@@ -34,30 +38,37 @@ struct PlayersHubView: View {
                             maxWidth: .infinity,
                             minHeight: geometry.size.height
                         )
-                } else if results.isEmpty {
-                    emptyContent
-                        .frame(
-                            maxWidth: .infinity,
-                            minHeight: geometry.size.height
-                        )
                 } else {
-                    LazyVGrid(columns: columns, spacing: 12) {
-                        ForEach(results, id: \.slug) { card in
-                            NavigationLink(value: card.slug) {
-                                PlayerCardView(card: card, language: language)
-                            }
-                            .buttonStyle(.plain)
-                            .accessibilityHint(
-                                Text(
-                                    String(
-                                        localized: "players.card.accessibilityHint",
-                                        defaultValue: "Mở thông tin vận động viên"
-                                    )
+                    VStack(alignment: .leading, spacing: 0) {
+                        countryFilterBar
+                            .padding(.horizontal, 16)
+                            .padding(.top, 12)
+                        if results.isEmpty {
+                            emptyContent
+                                .frame(
+                                    maxWidth: .infinity,
+                                    minHeight: geometry.size.height
                                 )
-                            )
+                        } else {
+                            LazyVGrid(columns: columns, spacing: 12) {
+                                ForEach(results, id: \.slug) { card in
+                                    NavigationLink(value: card.slug) {
+                                        PlayerCardView(card: card, language: language)
+                                    }
+                                    .buttonStyle(.plain)
+                                    .accessibilityHint(
+                                        Text(
+                                            String(
+                                                localized: "players.card.accessibilityHint",
+                                                defaultValue: "Mở thông tin vận động viên"
+                                            )
+                                        )
+                                    )
+                                }
+                            }
+                            .padding(16)
                         }
                     }
-                    .padding(16)
                 }
             }
             .scrollBounceBehavior(.always, axes: .vertical)
@@ -111,6 +122,65 @@ struct PlayersHubView: View {
         }
     }
 
+    /// Country dropdown above the grid. "All" is the nil selection and is a
+    /// Menu row, not a store country; the list itself comes from the loaded
+    /// profiles via `store.countries(for:)`, so only countries with profiles
+    /// appear, each once, named in the app language.
+    private var countryFilterBar: some View {
+        let countries = store.countries(for: language)
+        let allLabel = String(
+            localized: "players.filter.country.all",
+            defaultValue: "Tất cả"
+        )
+        let selectedName = selectedCountryCode.flatMap { code in
+            countries.first {
+                $0.code.caseInsensitiveCompare(code) == .orderedSame
+            }?.name.value(for: language)
+        } ?? selectedCountryCode?.uppercased() ?? allLabel
+
+        return Menu {
+            Picker(
+                String(
+                    localized: "players.filter.country.label",
+                    defaultValue: "Lọc theo quốc gia"
+                ),
+                selection: $selectedCountryCode
+            ) {
+                Text(verbatim: allLabel)
+                    .tag(nil as String?)
+                ForEach(countries, id: \.code) { country in
+                    Text(verbatim: country.name.value(for: language))
+                        .tag(country.code as String?)
+                }
+            }
+        } label: {
+            HStack(spacing: 6) {
+                Text(verbatim: selectedName)
+                    .lineLimit(1)
+                Image(systemName: "chevron.up.chevron.down")
+                    .font(TLFont.sans(12, .semibold))
+            }
+            .font(TLFont.sans(15, .semibold))
+            .foregroundStyle(TLColor.fg)
+            .padding(.horizontal, 12)
+            .padding(.vertical, 8)
+            .background(TLColor.surface2)
+            .clipShape(RoundedRectangle(cornerRadius: 10))
+            .overlay(
+                RoundedRectangle(cornerRadius: 10)
+                    .stroke(TLColor.border, lineWidth: 1)
+            )
+        }
+        .accessibilityLabel(
+            Text(
+                String(
+                    localized: "players.filter.country.label",
+                    defaultValue: "Lọc theo quốc gia"
+                )
+            )
+        )
+    }
+
     private var loadingContent: some View {
         ProgressView(
             String(
@@ -156,7 +226,7 @@ struct PlayersHubView: View {
     private var emptyContent: some View {
         let hasQuery = !query.trimmingCharacters(
             in: .whitespacesAndNewlines
-        ).isEmpty
+        ).isEmpty || selectedCountryCode != nil
 
         return ContentUnavailableView {
             Label(
