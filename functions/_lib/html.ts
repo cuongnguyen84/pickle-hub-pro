@@ -156,6 +156,14 @@ export function buildHtml(opts: BuildHtmlOptions): string {
         `<link rel="alternate" hreflang="${escapeHtml(a.hreflang)}" href="${escapeHtml(a.href)}"/>`,
     )
     .join("\n");
+  // Google Discover: content pages need max-image-preview:large or
+  // Discover will only show a small thumbnail. Pages that pass their own
+  // robots meta via extraMeta (noindex tool pages, private shells, the EN
+  // news noindex rule, live-video) keep theirs untouched; every other
+  // page built here gets the Discover default.
+  const robotsMeta = /<meta[^>]*name=["']robots["']/i.test(extraMeta)
+    ? ""
+    : '<meta name="robots" content="max-image-preview:large"/>';
   const headerHtml = getHeaderHtml(lang, siteUrl);
   const footerHtml = getFooterHtml(lang, siteUrl);
 
@@ -186,7 +194,7 @@ ${ogLocaleAlternateTag}
 <meta name="twitter:description" content="${escapeHtml(description)}"/>
 <meta name="twitter:image" content="${escapeHtml(image)}"/>
 ${isPrivateAnalyticsUrl(url) ? '<meta name="referrer" content="no-referrer"/>' : '<script>if(window.__tphAnalyticsAllowed && window.__tphAnalyticsAllowed() && !document.getElementById("ahrefs-analytics-js")){var ah=document.createElement("script");ah.id="ahrefs-analytics-js";ah.src="https://analytics.ahrefs.com/analytics.js";ah.async=true;ah.setAttribute("data-key","6MywJYt95FkvqAAYCgzVCA");document.head.appendChild(ah);}</script>'}
-${extraMeta}
+${robotsMeta ? `${robotsMeta}\n` : ""}${extraMeta}
 ${jsonLdScript}
 </head>
 <body>
