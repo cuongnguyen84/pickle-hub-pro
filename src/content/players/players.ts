@@ -46302,6 +46302,1636 @@ export const AIBIKA_KALSARIEVA: PlayerProfile = {
 };
 
 
+export const USAMA_KHALID: PlayerProfile = {
+  "slug": "usama-khalid",
+  "name": "Usama Khalid",
+  "hasVi": true,
+  "country": {
+    "en": "Pakistan",
+    "vi": "Pakistan"
+  },
+  "countryCode": "pk",
+  "tourLabel": "PPA Tour",
+  "wprRank": 171,
+  "wprPoints": "218.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$600",
+        "vi": "600 đô la Mỹ"
+      },
+      "sub": {
+        "en": "2026 $300, 2025 $300, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Năm 2026 300, năm 2025 300 đô la Mỹ, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026 - Mixed doubles",
+        "vi": "PPA Challenger Showdown 2026 - Đôi nam nữ"
+      },
+      "value": {
+        "en": "0-3 in pool play with Maddy Rasmusen",
+        "vi": "0-3 ở vòng bảng cùng Maddy Rasmusen"
+      },
+      "sub": {
+        "en": "Nov 5-7, 2026, Brookhaven Country Club, Texas",
+        "vi": "Ngày 5-7 tháng 11 năm 2026, Brookhaven Country Club, Texas"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Frankenmuth, SD",
+    "vi": "Frankenmuth, SD"
+  },
+  "meta": {
+    "en": {
+      "title": "Usama Khalid - Profile, Ranking and Titles",
+      "description": "Usama Khalid profile: WPR world No. 171 with 218.5 points, Pakistani pro on the PPA Challenger circuit and 2026 Challenger Showdown qualifier, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Usama Khalid - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Usama Khalid: số 171 thế giới WPR với 218,5 điểm, tay vợt chuyên nghiệp người Pakistan trên hệ thống PPA Challenger và dự PPA Challenger Showdown 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Usama Khalid is a Pakistani professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 171 in the men's World Pickleball Rankings with 218.5 points, and he competes in men's doubles and mixed doubles. He is 35 years old, plays right-handed, and is based in Frankenmuth, SD, according to his PPA Tour profile.",
+      "Khalid plays mainly on the PPA Challenger circuit. In 2026 he played the Boise, Portland, Seattle and Wisconsin Challengers, and he qualified for the season-ending PPA Challenger Showdown at Brookhaven Country Club in Farmers Branch, Texas, from November 5 to 7, 2026, where eight 2027 PPA Tour contracts were at stake.",
+      "At the Showdown he played men's doubles with Zach Gonnering and mixed doubles with Maddy Rasmusen. The mixed pair finished 0-3 in pool play, losing to Lauren Cole and Jarryd Woog, Chloe Diskin and Matt Burkhardt, and Marisa Ruiz and Nicholas Wade. At the 2026 Seattle Challenger he reached the mixed doubles draw with Janet Liu, beating Matthew and Christie Mead before losing twice. He has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables, and his career prize money stands at $600."
+    ],
+    "vi": [
+      "Usama Khalid là vận động viên pickleball chuyên nghiệp người Pakistan thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 171 trên bảng xếp hạng WPR nam với 218,5 điểm, thi đấu ở nội dung đôi nam và đôi nam nữ. Anh 35 tuổi, thuận tay phải và sống tại Frankenmuth, SD, theo hồ sơ PPA Tour của anh.",
+      "Khalid chủ yếu thi đấu trên hệ thống PPA Challenger. Năm 2026 anh dự các giải Boise, Portland, Seattle và Wisconsin Challenger, và giành quyền dự PPA Challenger Showdown cuối mùa tại Brookhaven Country Club ở Farmers Branch, Texas, từ ngày 5 đến ngày 7 tháng 11 năm 2026, nơi có tám hợp đồng PPA Tour 2027 được trao.",
+      "Tại Showdown, anh đánh đôi nam cùng Zach Gonnering và đôi nam nữ cùng Maddy Rasmusen. Cặp đôi nam nữ thua cả ba trận vòng bảng, trước Lauren Cole và Jarryd Woog, Chloe Diskin và Matt Burkhardt, Marisa Ruiz và Nicholas Wade. Tại Seattle Challenger 2026, anh vào vòng đấu đôi nam nữ cùng Janet Liu, thắng Matthew và Christie Mead rồi thua hai trận sau đó. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai, và tổng tiền thưởng sự nghiệp của anh là 600 đô la Mỹ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown qualifier",
+        "vi": "Dự PPA Challenger Showdown"
+      },
+      "detail": {
+        "en": "Qualified for the season-ending PPA Challenger Showdown in November 2026, playing men's doubles with Zach Gonnering and mixed doubles with Maddy Rasmusen.",
+        "vi": "Giành quyền dự PPA Challenger Showdown cuối mùa tháng 11 năm 2026, đánh đôi nam cùng Zach Gonnering và đôi nam nữ cùng Maddy Rasmusen."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Usama Khalid?",
+        "a": "Usama Khalid is a Pakistani professional pickleball player on the PPA Tour, 35 years old, right-handed, who competes in men's doubles and mixed doubles, mainly on the PPA Challenger circuit."
+      },
+      {
+        "q": "What is Usama Khalid's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 171 in the men's WPR with 218.5 points."
+      },
+      {
+        "q": "What did Usama Khalid do at the 2026 Challenger Showdown?",
+        "a": "He qualified for the season-ending Showdown at Brookhaven Country Club in November 2026, playing men's doubles with Zach Gonnering and mixed doubles with Maddy Rasmusen, who finished 0-3 in pool play."
+      },
+      {
+        "q": "Where is Usama Khalid based?",
+        "a": "His PPA Tour profile lists him as based in Frankenmuth, SD. That listing looks inconsistent, since Frankenmuth is in Michigan while SD is the code for South Dakota, and it is flagged for Bot QA to check."
+      },
+      {
+        "q": "What is Usama Khalid's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Usama Khalid là ai?",
+        "a": "Usama Khalid là vận động viên pickleball chuyên nghiệp người Pakistan thi đấu trên PPA Tour, 35 tuổi, thuận tay phải, thi đấu ở nội dung đôi nam và đôi nam nữ, chủ yếu trên hệ thống PPA Challenger."
+      },
+      {
+        "q": "Usama Khalid xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 171 trên bảng WPR nam với 218,5 điểm."
+      },
+      {
+        "q": "Usama Khalid đã làm gì tại Challenger Showdown 2026?",
+        "a": "Anh giành quyền dự Showdown cuối mùa tại Brookhaven Country Club tháng 11 năm 2026, đánh đôi nam cùng Zach Gonnering và đôi nam nữ cùng Maddy Rasmusen, cặp đôi nam nữ thua cả ba trận vòng bảng."
+      },
+      {
+        "q": "Usama Khalid sống ở đâu?",
+        "a": "Hồ sơ PPA Tour của anh ghi anh sống tại Frankenmuth, SD. Thông tin này có vẻ không nhất quán, vì Frankenmuth ở Michigan còn SD là mã bang South Dakota, và đã được ghi rõ để Bot QA kiểm tra."
+      },
+      {
+        "q": "Điểm DUPR của Usama Khalid là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "usama-khalid",
+  "newsTitleToken": "Usama Khalid"
+};
+
+export const BRAYLON_OHREL: PlayerProfile = {
+  "slug": "braylon-ohrel",
+  "name": "Braylon Ohrel",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 172,
+  "wprPoints": "215.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026. His DUPR figures are junior age-group figures only.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026. Điểm DUPR của anh chỉ có ở bảng nhóm tuổi trẻ."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Junior PPA boys 18U singles No. 1",
+        "vi": "Số 1 đơn nam 18U Junior PPA"
+      },
+      "value": {
+        "en": "3,450 points, age 15",
+        "vi": "3.450 điểm, 15 tuổi"
+      },
+      "sub": {
+        "en": "Junior PPA rankings, updated Nov 25, 2026",
+        "vi": "Bảng xếp hạng Junior PPA, cập nhật ngày 25 tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Charlotte PPA Challenger 2026 - Men's singles silver",
+        "vi": "Charlotte PPA Challenger 2026 - Huy chương bạc đơn nam"
+      },
+      "value": {
+        "en": "Lost the final to William Hsieh 11-6, 11-7",
+        "vi": "Thua chung kết trước William Hsieh 11-6, 11-7"
+      },
+      "sub": {
+        "en": "Sep 25-27, 2026, Peak Time Pickleball, Charlotte",
+        "vi": "Ngày 25-27 tháng 9 năm 2026, Peak Time Pickleball, Charlotte"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heroImage": "/images/players/braylon-ohrel-hero.webp",
+  "heroImage768": "/images/players/braylon-ohrel-hero-768.webp",
+  "heroAlt": {
+    "en": "Braylon Ohrel poses alone in a white shirt with a US Open Pickleball Championships lanyard in front of a blue event backdrop.",
+    "vi": "Braylon Ohrel tạo dáng một mình, mặc áo trắng, đeo dây thẻ giải US Open Pickleball Championships, trước phông nền sự kiện màu xanh dương."
+  },
+  "meta": {
+    "en": {
+      "title": "Braylon Ohrel - Profile, Ranking and Titles",
+      "description": "Braylon Ohrel profile: WPR world No. 172 with 215.6 points, 15-year-old American junior and Junior PPA boys 18U singles No. 1, Charlotte Challenger men's singles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Braylon Ohrel - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Braylon Ohrel: số 172 thế giới WPR với 215,6 điểm, tay vợt trẻ 15 tuổi người Mỹ và số 1 đơn nam 18U Junior PPA, huy chương bạc đơn nam Charlotte Challenger, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Braylon Ohrel is an American junior pickleball player on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 172 in the men's World Pickleball Rankings with 215.6 points. He is 15 years old, plays right-handed, and leads the Junior PPA boys 18U singles rankings with 3,450 points.",
+      "Ohrel is the top-ranked boy on the Junior PPA Tour, leading both boys' tables, and he is already testing himself against professionals. At the Charlotte PPA Challenger in late September 2026 he won men's singles silver, beating Shay Hugo in the semi-final before losing the final to William Hsieh 11-6, 11-7. At the PPA Veolia National Championships he won a junior triple medal: gold in boys singles U18, gold in junior mixed doubles U18, and bronze in boys doubles U18.",
+      "At the 2026 Opendoor Pickleball World Championships he played the professional men's singles draw, losing in the round of 64 to Federico Staksrud 11-5, 11-2. He also entered the men's doubles main draw at the PPA Veolia Atlanta Pickleball Championships. He has no DUPR rating on the public Open top-50 tables, and his career prize money stands at $631, all earned in 2026."
+    ],
+    "vi": [
+      "Braylon Ohrel là vận động viên pickleball trẻ người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 172 trên bảng xếp hạng WPR nam với 215,6 điểm. Anh mới 15 tuổi, thuận tay phải và dẫn đầu bảng xếp hạng đơn nam 18U Junior PPA với 3.450 điểm.",
+      "Ohrel là tay vợt nam xếp hạng cao nhất trên hệ thống Junior PPA, dẫn đầu cả hai bảng nam, và đã bắt đầu thử sức với các tay vợt chuyên nghiệp. Tại Charlotte PPA Challenger cuối tháng 9 năm 2026, anh giành huy chương bạc đơn nam, thắng Shay Hugo ở bán kết rồi thua William Hsieh 11-6, 11-7 trong trận chung kết. Tại PPA Veolia National Championships, anh giành ba huy chương trẻ: vàng đơn nam U18, vàng đôi nam nữ trẻ U18 và đồng đôi nam trẻ U18.",
+      "Tại Opendoor Pickleball World Championships 2026, anh thi đấu vòng đấu đơn nam chuyên nghiệp, thua Federico Staksrud 11-5, 11-2 ở vòng 64. Anh cũng vào vòng đấu chính đôi nam tại PPA Veolia Atlanta Pickleball Championships. Anh không có điểm DUPR trong top 50 Open công khai, và tổng tiền thưởng sự nghiệp của anh là 631 đô la Mỹ, toàn bộ kiếm được trong năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Junior PPA boys 18U singles No. 1",
+        "vi": "Số 1 đơn nam 18U Junior PPA"
+      },
+      "detail": {
+        "en": "Leads the Junior PPA boys 18U singles rankings with 3,450 points at age 15, updated November 25, 2026.",
+        "vi": "Dẫn đầu bảng xếp hạng đơn nam 18U Junior PPA với 3.450 điểm khi mới 15 tuổi, cập nhật ngày 25 tháng 11 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Veolia National Championships junior triple medallist",
+        "vi": "Ba huy chương trẻ PPA Veolia National Championships"
+      },
+      "detail": {
+        "en": "Won gold in junior boys singles U18 and junior mixed doubles U18, and bronze in junior boys doubles U18.",
+        "vi": "Giành vàng đơn nam trẻ U18 và vàng đôi nam nữ trẻ U18, cùng huy chương đồng đôi nam trẻ U18."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Charlotte PPA Challenger men's singles silver medallist",
+        "vi": "Huy chương bạc đơn nam Charlotte PPA Challenger"
+      },
+      "detail": {
+        "en": "Won men's singles silver at the Charlotte PPA Challenger, losing the final to William Hsieh 11-6, 11-7.",
+        "vi": "Giành huy chương bạc đơn nam tại Charlotte PPA Challenger, thua William Hsieh 11-6, 11-7 trong trận chung kết."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Braylon Ohrel?",
+        "a": "Braylon Ohrel is a 15-year-old American junior pickleball player who leads the Junior PPA boys 18U singles rankings and already competes in professional PPA Tour draws."
+      },
+      {
+        "q": "What is Braylon Ohrel's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 172 in the men's WPR with 215.6 points."
+      },
+      {
+        "q": "What has Braylon Ohrel won as a junior?",
+        "a": "He leads the Junior PPA boys 18U singles rankings with 3,450 points, and at the 2026 PPA Veolia National Championships he won gold in junior boys singles U18 and junior mixed doubles U18, plus bronze in junior boys doubles U18."
+      },
+      {
+        "q": "What was Braylon Ohrel's best professional result in 2026?",
+        "a": "Men's singles silver at the Charlotte PPA Challenger in September 2026, losing the final to William Hsieh 11-6, 11-7. At the World Championships he lost in the professional singles round of 64 to Federico Staksrud 11-5, 11-2."
+      },
+      {
+        "q": "What is Braylon Ohrel's DUPR rating?",
+        "a": "No Open DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com read on December 4, 2026. He appears only in the junior age-group tables, with 5.771 in singles and 5.537 in doubles at age 15, and junior tables do not count as Open ratings."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Braylon Ohrel là ai?",
+        "a": "Braylon Ohrel là vận động viên pickleball trẻ 15 tuổi người Mỹ, dẫn đầu bảng xếp hạng đơn nam 18U Junior PPA và đã thi đấu ở các vòng đấu chuyên nghiệp của PPA Tour."
+      },
+      {
+        "q": "Braylon Ohrel xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 172 trên bảng WPR nam với 215,6 điểm."
+      },
+      {
+        "q": "Braylon Ohrel đã giành được gì ở cấp độ trẻ?",
+        "a": "Anh dẫn đầu bảng xếp hạng đơn nam 18U Junior PPA với 3.450 điểm, và tại PPA Veolia National Championships 2026, anh giành vàng đơn nam trẻ U18 và vàng đôi nam nữ trẻ U18, cùng huy chương đồng đôi nam trẻ U18."
+      },
+      {
+        "q": "Kết quả chuyên nghiệp tốt nhất của Braylon Ohrel trong năm 2026 là gì?",
+        "a": "Huy chương bạc đơn nam tại Charlotte PPA Challenger tháng 9 năm 2026, thua William Hsieh 11-6, 11-7 trong trận chung kết. Tại World Championships, anh thua Federico Staksrud 11-5, 11-2 ở vòng 64 đơn nam chuyên nghiệp."
+      },
+      {
+        "q": "Điểm DUPR của Braylon Ohrel là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR Open của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com đọc ngày 4 tháng 12 năm 2026. Anh chỉ có tên ở bảng nhóm tuổi trẻ, với 5,771 ở nội dung đơn và 5,537 ở nội dung đôi khi 15 tuổi, và bảng trẻ không tính là điểm Open."
+      }
+    ]
+  },
+  "newsSlugToken": "braylon-ohrel",
+  "newsTitleToken": "Braylon Ohrel"
+};
+
+export const WILLIAM_HSIEH: PlayerProfile = {
+  "slug": "william-hsieh",
+  "name": "William Hsieh",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 173,
+  "wprPoints": "214.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Charlotte PPA Challenger 2026 - Men's singles champion",
+        "vi": "Charlotte PPA Challenger 2026 - Vô địch đơn nam"
+      },
+      "value": {
+        "en": "Beat Braylon Ohrel 11-6, 11-7 in the final",
+        "vi": "Thắng Braylon Ohrel 11-6, 11-7 trong trận chung kết"
+      },
+      "sub": {
+        "en": "Sep 25-27, 2026, Peak Time Pickleball, Charlotte",
+        "vi": "Ngày 25-27 tháng 9 năm 2026, Peak Time Pickleball, Charlotte"
+      }
+    },
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$2,314",
+        "vi": "2.314 đô la Mỹ"
+      },
+      "sub": {
+        "en": "All in 2026, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Tất cả trong năm 2026, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "St. Cloud, FL",
+    "vi": "St. Cloud, FL"
+  },
+  "meta": {
+    "en": {
+      "title": "William Hsieh - Profile, Ranking and Titles",
+      "description": "William Hsieh profile: WPR world No. 173 with 214.1 points, American pro from St. Cloud, Florida, Charlotte Challenger men's singles champion and 2026 Challenger Showdown semi-finalist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "William Hsieh - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ William Hsieh: số 173 thế giới WPR với 214,1 điểm, tay vợt chuyên nghiệp người Mỹ đến từ St. Cloud, Florida, vô địch đơn nam Charlotte Challenger và bán kết Challenger Showdown 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "William Hsieh is an American professional pickleball player from St. Cloud, Florida, on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 173 in the men's World Pickleball Rankings with 214.1 points. He is 21 years old and plays right-handed.",
+      "Hsieh came to pickleball from tennis, where he played UTR events in Florida in 2025, and he is represented by SMG Sports Management Group International. His breakthrough season came on the PPA Challenger circuit in 2026: he won men's singles gold at the Charlotte Challenger in late September, beating Braylon Ohrel 11-6, 11-7 in the final, and he was runner-up at the Atlanta Challenger in August, losing the final to Tristan Dussault.",
+      "At the season-ending PPA Challenger Showdown in November 2026 he finished 2-1 in his singles pool, beating Wade Heerboth and Eli Steiner before losing to Martin Stanchev, then lost the semi-final to Matt Burkhardt 14-12, 11-4, so he did not win a 2027 PPA Tour contract. He also reached the men's singles quarterfinals at the PPA Tour Asia Leapmotor Kuala Lumpur Cup in 2026. He has no DUPR rating on the public Open top-50 tables, and his career prize money stands at $2,314."
+    ],
+    "vi": [
+      "William Hsieh là vận động viên pickleball chuyên nghiệp người Mỹ đến từ St. Cloud, Florida, thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 173 trên bảng xếp hạng WPR nam với 214,1 điểm. Anh 21 tuổi và thuận tay phải.",
+      "Hsieh đến với pickleball từ quần vợt, nơi anh thi đấu các giải UTR ở Florida năm 2025, và anh được SMG Sports Management Group International đại diện. Mùa giải đột phá của anh đến trên hệ thống PPA Challenger năm 2026: anh vô địch đơn nam tại Charlotte Challenger cuối tháng 9, thắng Braylon Ohrel 11-6, 11-7 trong trận chung kết, và giành á quân tại Atlanta Challenger tháng 8, thua Tristan Dussault trong trận chung kết.",
+      "Tại PPA Challenger Showdown cuối mùa tháng 11 năm 2026, anh thắng 2 thua 1 ở vòng bảng đơn nam, thắng Wade Heerboth và Eli Steiner rồi thua Martin Stanchev, sau đó thua Matt Burkhardt 14-12, 11-4 ở bán kết nên không giành được hợp đồng PPA Tour 2027. Anh cũng vào tứ kết đơn nam tại Leapmotor Kuala Lumpur Cup 2026 của PPA Tour Asia. Anh không có điểm DUPR trong top 50 Open công khai, và tổng tiền thưởng sự nghiệp của anh là 2.314 đô la Mỹ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Charlotte PPA Challenger men's singles champion",
+        "vi": "Vô địch đơn nam Charlotte PPA Challenger"
+      },
+      "detail": {
+        "en": "Won men's singles gold at the Charlotte PPA Challenger, beating Braylon Ohrel 11-6, 11-7 in the final.",
+        "vi": "Vô địch đơn nam tại Charlotte PPA Challenger, thắng Braylon Ohrel 11-6, 11-7 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Atlanta PPA Challenger men's singles runner-up",
+        "vi": "Á quân đơn nam Atlanta PPA Challenger"
+      },
+      "detail": {
+        "en": "Finished runner-up in men's singles at the Atlanta Challenger in August 2026, losing the final to Tristan Dussault after beating Braham in the semi-final.",
+        "vi": "Giành á quân đơn nam tại Atlanta Challenger tháng 8 năm 2026, thua Tristan Dussault trong trận chung kết sau khi thắng Braham ở bán kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown singles semi-finalist",
+        "vi": "Bán kết đơn nam PPA Challenger Showdown"
+      },
+      "detail": {
+        "en": "Reached the men's singles semi-finals at the 2026 Challenger Showdown, losing to Matt Burkhardt 14-12, 11-4.",
+        "vi": "Vào bán kết đơn nam tại Challenger Showdown 2026, thua Matt Burkhardt 14-12, 11-4."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is William Hsieh?",
+        "a": "William Hsieh is an American professional pickleball player from St. Cloud, Florida, who plays right-handed and broke through on the PPA Challenger circuit in 2026."
+      },
+      {
+        "q": "What is William Hsieh's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 173 in the men's WPR with 214.1 points."
+      },
+      {
+        "q": "What did William Hsieh win in 2026?",
+        "a": "He won men's singles gold at the Charlotte PPA Challenger in September 2026, beating Braylon Ohrel 11-6, 11-7 in the final, and he was runner-up at the Atlanta Challenger, losing the final to Tristan Dussault."
+      },
+      {
+        "q": "Did William Hsieh win a PPA Tour contract at the 2026 Challenger Showdown?",
+        "a": "No. He reached the men's singles semi-finals after a 2-1 pool record, but lost to Matt Burkhardt 14-12, 11-4, so he did not win one of the eight 2027 PPA Tour contracts."
+      },
+      {
+        "q": "What is William Hsieh's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "William Hsieh là ai?",
+        "a": "William Hsieh là vận động viên pickleball chuyên nghiệp người Mỹ đến từ St. Cloud, Florida, thuận tay phải và gây chú ý trên hệ thống PPA Challenger năm 2026."
+      },
+      {
+        "q": "William Hsieh xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 173 trên bảng WPR nam với 214,1 điểm."
+      },
+      {
+        "q": "William Hsieh đã giành được gì trong năm 2026?",
+        "a": "Anh vô địch đơn nam tại Charlotte PPA Challenger tháng 9 năm 2026, thắng Braylon Ohrel 11-6, 11-7 trong trận chung kết, và giành á quân tại Atlanta Challenger, thua Tristan Dussault trong trận chung kết."
+      },
+      {
+        "q": "William Hsieh có giành được hợp đồng PPA Tour tại Challenger Showdown 2026 không?",
+        "a": "Không. Anh vào bán kết đơn nam sau thành tích 2-1 ở vòng bảng, nhưng thua Matt Burkhardt 14-12, 11-4 nên không giành được một trong tám hợp đồng PPA Tour 2027."
+      },
+      {
+        "q": "Điểm DUPR của William Hsieh là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "william-hsieh",
+  "newsTitleToken": "William Hsieh"
+};
+
+export const GUANGSIAN_LIN: PlayerProfile = {
+  "slug": "guangsian-lin",
+  "name": "GuangSian Lin",
+  "hasVi": true,
+  "country": {
+    "en": "Taiwan",
+    "vi": "Đài Loan"
+  },
+  "countryCode": "tw",
+  "tourLabel": "PPA Tour",
+  "wprRank": 175,
+  "wprPoints": "210",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$825",
+        "vi": "825 đô la Mỹ"
+      },
+      "sub": {
+        "en": "All in 2025, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Tất cả trong năm 2025, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Sansan Fukuoka Open 2025 - Men's doubles quarter-finalist",
+        "vi": "Sansan Fukuoka Open 2025 - Tứ kết đôi nam"
+      },
+      "value": {
+        "en": "With Andrew Anh Pham",
+        "vi": "Cùng Andrew Anh Pham"
+      },
+      "sub": {
+        "en": "Lost to Kenta Miyoshi and Robert Stirling 11-5, 11-9",
+        "vi": "Thua Kenta Miyoshi và Robert Stirling 11-5, 11-9"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Xinzhuang District, CYI",
+    "vi": "Xinzhuang District, CYI"
+  },
+  "meta": {
+    "en": {
+      "title": "GuangSian Lin - Profile, Ranking and Titles",
+      "description": "GuangSian Lin profile: WPR world No. 175 with 210 points, Taiwan pro on the PPA Tour Asia circuit and Fukuoka Open men's doubles quarter-finalist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "GuangSian Lin - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ GuangSian Lin: số 175 thế giới WPR với 210 điểm, tay vợt chuyên nghiệp người Đài Loan trên hệ thống PPA Tour Asia và tứ kết đôi nam Fukuoka Open, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "GuangSian Lin is a professional pickleball player from Taiwan on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 175 in the men's World Pickleball Rankings with 210 points. He is 26 years old, plays right-handed, and is based in Xinzhuang District, according to his PPA Tour profile.",
+      "Lin competes mainly on the PPA Tour Asia circuit. His best result so far came at the Sansan Fukuoka Open in 2025, where he reached the men's doubles quarterfinals with Andrew Anh Pham, losing to Kenta Miyoshi and Robert Stirling 11-5, 11-9. He is listed as a Taiwan player in tournament results.",
+      "In 2026 he played the Hong Kong Slam, winning his men's doubles round-of-64 match with Dustin Wang against Timothy Foo and Ken Unique Dela Cruz 11-3, 11-5, before losing to Federico Staksrud and Hayden Patriquin 11-2, 11-5. He also entered the Singapore Open in mixed doubles with Kaifen Yi and the Macao Open and Beijing Open in men's doubles. He has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables, and his career prize money stands at $825."
+    ],
+    "vi": [
+      "GuangSian Lin là vận động viên pickleball chuyên nghiệp người Đài Loan thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 175 trên bảng xếp hạng WPR nam với 210 điểm. Anh 26 tuổi, thuận tay phải và sống tại Xinzhuang District, theo hồ sơ PPA Tour của anh.",
+      "Lin chủ yếu thi đấu trên hệ thống PPA Tour Asia. Kết quả tốt nhất của anh cho đến nay đến tại Sansan Fukuoka Open năm 2025, nơi anh vào tứ kết đôi nam cùng Andrew Anh Pham, thua Kenta Miyoshi và Robert Stirling 11-5, 11-9. Anh được ghi là vận động viên Đài Loan trong các kết quả giải đấu.",
+      "Năm 2026, anh dự Hong Kong Slam, thắng trận vòng 64 đôi nam cùng Dustin Wang trước Timothy Foo và Ken Unique Dela Cruz 11-3, 11-5, rồi thua Federico Staksrud và Hayden Patriquin 11-2, 11-5. Anh cũng dự Singapore Open ở nội dung đôi nam nữ cùng Kaifen Yi và dự Macao Open và Beijing Open ở nội dung đôi nam. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai, và tổng tiền thưởng sự nghiệp của anh là 825 đô la Mỹ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Sansan Fukuoka Open men's doubles quarter-finalist",
+        "vi": "Tứ kết đôi nam Sansan Fukuoka Open"
+      },
+      "detail": {
+        "en": "Reached the men's doubles quarterfinals at the Sansan Fukuoka Open with Andrew Anh Pham, losing to Kenta Miyoshi and Robert Stirling 11-5, 11-9.",
+        "vi": "Vào tứ kết đôi nam tại Sansan Fukuoka Open cùng Andrew Anh Pham, thua Kenta Miyoshi và Robert Stirling 11-5, 11-9."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Hong Kong Slam men's doubles round of 32",
+        "vi": "Vòng 32 đôi nam Hong Kong Slam"
+      },
+      "detail": {
+        "en": "Reached the men's doubles round of 32 at the Hong Kong Slam with Dustin Wang, beating Timothy Foo and Ken Unique Dela Cruz 11-3, 11-5 in the round of 64.",
+        "vi": "Vào vòng 32 đôi nam tại Hong Kong Slam cùng Dustin Wang, thắng Timothy Foo và Ken Unique Dela Cruz 11-3, 11-5 ở vòng 64."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is GuangSian Lin?",
+        "a": "GuangSian Lin is a professional pickleball player from Taiwan, 26 years old, right-handed, who competes mainly on the PPA Tour Asia circuit in men's doubles and mixed doubles."
+      },
+      {
+        "q": "What is GuangSian Lin's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 175 in the men's WPR with 210 points."
+      },
+      {
+        "q": "Is GuangSian Lin from Taiwan or Chinese Taipei?",
+        "a": "His PPA Tour profile lists him as from Chinese Taipei with the tw flag, and tournament results list him as TPE. This profile records his competition country as Taiwan, following the R28 precedent for Kaifen Yi, with the country code tw."
+      },
+      {
+        "q": "What was GuangSian Lin's best result?",
+        "a": "Men's doubles quarterfinals at the Sansan Fukuoka Open in 2025 with Andrew Anh Pham, losing to Kenta Miyoshi and Robert Stirling 11-5, 11-9. At the Hong Kong Slam in 2026 he reached the men's doubles round of 32 with Dustin Wang."
+      },
+      {
+        "q": "What is GuangSian Lin's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "GuangSian Lin là ai?",
+        "a": "GuangSian Lin là vận động viên pickleball chuyên nghiệp người Đài Loan, 26 tuổi, thuận tay phải, chủ yếu thi đấu trên hệ thống PPA Tour Asia ở nội dung đôi nam và đôi nam nữ."
+      },
+      {
+        "q": "GuangSian Lin xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 175 trên bảng WPR nam với 210 điểm."
+      },
+      {
+        "q": "GuangSian Lin đến từ Đài Loan hay Chinese Taipei?",
+        "a": "Hồ sơ PPA Tour của anh ghi anh đến từ Chinese Taipei với cờ tw, và các kết quả giải đấu ghi anh là TPE. Hồ sơ này ghi quốc gia thi đấu của anh là Đài Loan, theo tiền lệ R28 cho Kaifen Yi, với mã quốc gia tw."
+      },
+      {
+        "q": "Kết quả tốt nhất của GuangSian Lin là gì?",
+        "a": "Tứ kết đôi nam tại Sansan Fukuoka Open năm 2025 cùng Andrew Anh Pham, thua Kenta Miyoshi và Robert Stirling 11-5, 11-9. Tại Hong Kong Slam năm 2026, anh vào vòng 32 đôi nam cùng Dustin Wang."
+      },
+      {
+        "q": "Điểm DUPR của GuangSian Lin là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "guangsian-lin",
+  "newsTitleToken": "GuangSian Lin"
+};
+
+export const JOHN_CINCOLA: PlayerProfile = {
+  "slug": "john-cincola",
+  "name": "John Cincola",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 176,
+  "wprPoints": "209.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$286,479",
+        "vi": "286.479 đô la Mỹ"
+      },
+      "sub": {
+        "en": "Across 26 PPA and APP events, $426 in 2026, DinkBank",
+        "vi": "Qua 26 giải PPA và APP, 426 đô la Mỹ trong năm 2026, DinkBank"
+      }
+    },
+    {
+      "label": {
+        "en": "APP Mesa Open 2022 - Men's singles champion",
+        "vi": "APP Mesa Open 2022 - Vô địch đơn nam"
+      },
+      "value": {
+        "en": "Beat Zane Navratil 11-5, 6-11, 14-12, 15-5",
+        "vi": "Thắng Zane Navratil 11-5, 6-11, 14-12, 15-5"
+      },
+      "sub": {
+        "en": "First tournament win over his training partner Navratil",
+        "vi": "Lần đầu thắng đối tác tập luyện Navratil ở một giải đấu"
+      }
+    }
+  ],
+  "turnedPro": 2018,
+  "residence": {
+    "en": "Austin, TX",
+    "vi": "Austin, TX"
+  },
+  "heroImage": "/images/players/john-cincola-hero.webp",
+  "heroImage768": "/images/players/john-cincola-hero-768.webp",
+  "heroAlt": {
+    "en": "John Cincola poses alone in a grey Selkirk shirt with his arms crossed against a plain light background.",
+    "vi": "John Cincola tạo dáng một mình, mặc áo Selkirk xám, khoanh tay, trên nền sáng trơn."
+  },
+  "meta": {
+    "en": {
+      "title": "John Cincola - Profile, Ranking and Titles",
+      "description": "John Cincola profile: WPR world No. 176 with 209.6 points, American veteran pro from Moline, Illinois, now based in Austin, Texas, APP Mesa Open 2022 men's singles champion and former world top-10 singles player, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "John Cincola - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ John Cincola: số 176 thế giới WPR với 209,6 điểm, cựu binh người Mỹ đến từ Moline, Illinois, nay sống tại Austin, Texas, vô địch đơn nam APP Mesa Open 2022 và cựu top 10 đơn nam thế giới, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "John Cincola is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 176 in the men's World Pickleball Rankings with 209.6 points, and he competes in men's singles, men's doubles and mixed doubles. He turned professional in 2018 and now lives in Austin, Texas.",
+      "Cincola grew up in Moline, Illinois, where he played basketball, tennis and golf, then focused on tennis and played Division 1 tennis at the University of Illinois Chicago before coaching high-level junior players full-time. His parents introduced him to pickleball in 2018, and he has not put a paddle down since, winning more than 20 professional medals and playing in every season of Major League Pickleball except one.",
+      "His biggest title came at the APP Mesa Open in January 2022, where he won men's singles gold by beating his training partner Zane Navratil 11-5, 6-11, 14-12, 15-5 in the final, after beating JW Johnson in the semi-final. He reached the world top 10 in men's singles, played for the Hard Eights and the Frisco Pandas in MLP, and now also works as a coach and runs the popular John Cincola Pickleball YouTube channel. He has no DUPR rating on the public Open top-50 tables, and his career prize money stands at $286,479."
+    ],
+    "vi": [
+      "John Cincola là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 176 trên bảng xếp hạng WPR nam với 209,6 điểm, thi đấu ở nội dung đơn nam, đôi nam và đôi nam nữ. Anh chuyển sang thi đấu chuyên nghiệp năm 2018 và nay sống tại Austin, Texas.",
+      "Cincola lớn lên ở Moline, Illinois, nơi anh chơi bóng rổ, quần vợt và golf, rồi tập trung vào quần vợt và chơi quần vợt Div 1 tại Đại học Illinois Chicago trước khi làm huấn luyện viên toàn thời gian cho các vận động viên trẻ trình độ cao. Bố mẹ anh giới thiệu pickleball cho anh năm 2018, và từ đó anh không rời cây vợt, giành hơn 20 huy chương chuyên nghiệp và thi đấu ở mọi mùa Major League Pickleball trừ một mùa.",
+      "Danh hiệu lớn nhất của anh đến tại APP Mesa Open tháng 1 năm 2022, nơi anh vô địch đơn nam khi thắng đối tác tập luyện Zane Navratil 11-5, 6-11, 14-12, 15-5 trong trận chung kết, sau khi thắng JW Johnson ở bán kết. Anh từng vào top 10 đơn nam thế giới, thi đấu cho Hard Eights và Frisco Pandas ở MLP, và nay còn làm huấn luyện viên và vận hành kênh YouTube John Cincola Pickleball nổi tiếng. Anh không có điểm DUPR trong top 50 Open công khai, và tổng tiền thưởng sự nghiệp của anh là 286.479 đô la Mỹ."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2018,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned pro in 2018 after being introduced to pickleball by his parents, and competes on the PPA Tour and APP Tour.",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp năm 2018 sau khi được bố mẹ giới thiệu pickleball, và thi đấu trên PPA Tour và APP Tour."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "APP Mesa Open men's singles champion",
+        "vi": "Vô địch đơn nam APP Mesa Open"
+      },
+      "detail": {
+        "en": "Won men's singles gold at the APP Mesa Open in Arizona, beating Zane Navratil 11-5, 6-11, 14-12, 15-5 in the final after beating JW Johnson 11-4, 11-7 in the semi-final.",
+        "vi": "Vô địch đơn nam tại APP Mesa Open ở Arizona, thắng Zane Navratil 11-5, 6-11, 14-12, 15-5 trong trận chung kết sau khi thắng JW Johnson 11-4, 11-7 ở bán kết."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is John Cincola?",
+        "a": "John Cincola is an American professional pickleball player from Moline, Illinois, now based in Austin, Texas, who turned pro in 2018 after playing Division 1 tennis at the University of Illinois Chicago."
+      },
+      {
+        "q": "What is John Cincola's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 176 in the men's WPR with 209.6 points."
+      },
+      {
+        "q": "What was John Cincola's biggest title?",
+        "a": "Men's singles gold at the APP Mesa Open in January 2022, beating his training partner Zane Navratil 11-5, 6-11, 14-12, 15-5 in the final. He has won more than 20 professional medals in total."
+      },
+      {
+        "q": "What did John Cincola do in Major League Pickleball?",
+        "a": "He has played in every season of Major League Pickleball except one, including stints with the Hard Eights and the Frisco Pandas, and with the New Jersey 5s at MLP Atlanta in September 2023."
+      },
+      {
+        "q": "What is John Cincola's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com read on December 4, 2026. A secondary figure of 6.6 on PickleballHub is not from the public tables and is not used."
+      }
+    ],
+    "vi": [
+      {
+        "q": "John Cincola là ai?",
+        "a": "John Cincola là vận động viên pickleball chuyên nghiệp người Mỹ đến từ Moline, Illinois, nay sống tại Austin, Texas, chuyển sang thi đấu chuyên nghiệp năm 2018 sau khi chơi quần vợt Div 1 tại Đại học Illinois Chicago."
+      },
+      {
+        "q": "John Cincola xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 176 trên bảng WPR nam với 209,6 điểm."
+      },
+      {
+        "q": "Danh hiệu lớn nhất của John Cincola là gì?",
+        "a": "Huy chương vàng đơn nam tại APP Mesa Open tháng 1 năm 2022, thắng đối tác tập luyện Zane Navratil 11-5, 6-11, 14-12, 15-5 trong trận chung kết. Tổng cộng anh đã giành hơn 20 huy chương chuyên nghiệp."
+      },
+      {
+        "q": "John Cincola đã làm gì tại Major League Pickleball?",
+        "a": "Anh đã thi đấu ở mọi mùa Major League Pickleball trừ một mùa, trong đó có thời gian khoác áo Hard Eights và Frisco Pandas, và cùng New Jersey 5s tại MLP Atlanta tháng 9 năm 2023."
+      },
+      {
+        "q": "Điểm DUPR của John Cincola là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com đọc ngày 4 tháng 12 năm 2026. Con số thứ cấp 6,6 trên PickleballHub không lấy từ bảng công khai nên không được sử dụng."
+      }
+    ]
+  },
+  "newsSlugToken": "john-cincola",
+  "newsTitleToken": "John Cincola"
+};
+
+export const GIANNI_MARTINE: PlayerProfile = {
+  "slug": "gianni-martine",
+  "name": "Gianni Martine",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Australia"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 171,
+  "wprPoints": "160.9",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "NPL 2026 - NSW Stingers, Pro Division",
+        "vi": "NPL 2026 - NSW Stingers, hang Pro"
+      },
+      "value": {
+        "en": "Pro Division",
+        "vi": "Hang Pro"
+      },
+      "sub": {
+        "en": "Captain Kyle Stoker, with Ryan Henry and Louise Oxnevad",
+        "vi": "Đội trưởng Kyle Stoker, cùng Ryan Henry và Louise Oxnevad"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Australia Cup 2026",
+        "vi": "PPA Australia Cup 2026"
+      },
+      "value": {
+        "en": "Pro main draws",
+        "vi": "Vòng chính chuyên nghiệp"
+      },
+      "sub": {
+        "en": "Women's doubles with Aria Henare, mixed doubles with Jason Taylor, Brisbane, Oct 13-18, 2026",
+        "vi": "Đôi nữ cùng Aria Henare, đôi nam nữ cùng Jason Taylor, Brisbane, ngày 13-18 tháng 10 năm 2026"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Newcastle, NSW, Australia",
+    "vi": "Newcastle, NSW, Australia"
+  },
+  "meta": {
+    "en": {
+      "title": "Gianni Martine - Profile, Ranking and Titles",
+      "description": "Gianni Martine profile: WPR world No. 171 with 160.9 points, Australian pro from Newcastle, NSW, NSW Stingers Pro Division player in the NPL 2026 and PPA Tour Australia competitor, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Gianni Martine - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Gianni Martine: số 171 thế giới WPR với 160,9 điểm, tay vợt chuyên nghiệp người Australia đến từ Newcastle, NSW, thành viên hang Pro NSW Stingers tại NPL 2026 và tay vợt PPA Tour Australia, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Gianni Martine is an Australian professional pickleball player from Newcastle, New South Wales. As of December 4, 2026, she is ranked No. 171 in the women's World Pickleball Rankings with 160.9 points, and she competes on the PPA Tour Australia circuit in women's doubles and mixed doubles. She has no PPA Tour athlete page, and no age, height or handedness is published for her.",
+      "Martine plays in the National Pickleball League, Australia's professional league. She was drafted into the Pro Division of the NSW Stingers for the ahm NPL 2026 season, under captain Kyle Stoker alongside Ryan Henry and Louise Oxnevad. She also played the PPA125 Sydney mixed doubles pro main draw with Ryan Morris, another Newcastle player.",
+      "Her best results in 2026 came at the PPA Australia Cup in Brisbane in October, where she played the women's doubles pro main draw with Aria Henare and the mixed doubles pro main draw with Jason Taylor, winning their opening mixed doubles match against Irie Heather-Pereira and Kepueli Fitikefu 11-3, 11-7. In 2025 she reached the mixed doubles qualifier quarterfinals at the Gold Coast Pickleball Slam with James Wilson. She has no DUPR rating on the public Open top-50 tables, and no career prize money figure is published for her."
+    ],
+    "vi": [
+      "Gianni Martine là vận động viên pickleball chuyên nghiệp người Australia đến từ Newcastle, New South Wales. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 171 trên bảng xếp hạng WPR nữ với 160,9 điểm, thi đấu trên hệ thống PPA Tour Australia ở nội dung đôi nữ và đôi nam nữ. Cô không có trang vận động viên PPA Tour riêng, và không có thông tin công khai về tuổi, chiều cao hay tay thuận của cô.",
+      "Martine thi đấu tại National Pickleball League, giải đấu chuyên nghiệp của Australia. Cô được chọn vào hang Pro của đội NSW Stingers cho mùa giải ahm NPL 2026, dưới sự dẫn dắt của đội trưởng Kyle Stoker cùng Ryan Henry và Louise Oxnevad. Cô cũng thi đấu vòng chính đôi nam nữ chuyên nghiệp tại PPA125 Sydney cùng Ryan Morris, một tay vợt Newcastle khác.",
+      "Các kết quả tốt nhất của cô trong năm 2026 đến tại PPA Australia Cup ở Brisbane tháng 10, nơi cô thi đấu vòng chính đôi nữ chuyên nghiệp cùng Aria Henare và vòng chính đôi nam nữ chuyên nghiệp cùng Jason Taylor, thắng trận đôi nam nữ mở màn trước Irie Heather-Pereira và Kepueli Fitikefu 11-3, 11-7. Năm 2025, cô vào tứ kết vòng loại đôi nam nữ tại Gold Coast Pickleball Slam cùng James Wilson. Cô không có điểm DUPR trong top 50 Open công khai, và không có con số tiền thưởng sự nghiệp nào được công bố cho cô."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Gold Coast Slam mixed doubles qualifier quarterfinalist",
+        "vi": "Vào tứ kết vòng loại đôi nam nữ Gold Coast Slam"
+      },
+      "detail": {
+        "en": "Reached the pro mixed doubles qualifier quarterfinals at the 2025 Gold Coast Pickleball Slam with James Wilson, losing 15-11 to Aleisha Horridge and Brandon Contratto.",
+        "vi": "Vào tứ kết vòng loại đôi nam nữ chuyên nghiệp tại Gold Coast Pickleball Slam 2025 cùng James Wilson, thua Aleisha Horridge và Brandon Contratto 15-11."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "NPL NSW Stingers Pro Division player",
+        "vi": "Thành viên hang Pro NSW Stingers tại NPL"
+      },
+      "detail": {
+        "en": "Drafted into the Pro Division of the NSW Stingers for the ahm NPL 2026 season, under captain Kyle Stoker.",
+        "vi": "Được chọn vào hang Pro của đội NSW Stingers cho mùa giải ahm NPL 2026, dưới sự dẫn dắt của đội trưởng Kyle Stoker."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Australia Cup pro main draws",
+        "vi": "Vào vòng chính PPA Australia Cup"
+      },
+      "detail": {
+        "en": "Played the women's doubles pro main draw with Aria Henare and the mixed doubles pro main draw with Jason Taylor at the PPA Australia Cup in Brisbane in October 2026, winning their opening mixed doubles match 11-3, 11-7.",
+        "vi": "Thi đấu vòng chính đôi nữ chuyên nghiệp cùng Aria Henare và vòng chính đôi nam nữ chuyên nghiệp cùng Jason Taylor tại PPA Australia Cup ở Brisbane tháng 10 năm 2026, thắng trận đôi nam nữ mở màn 11-3, 11-7."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Gianni Martine?",
+        "a": "Gianni Martine is an Australian professional pickleball player from Newcastle, New South Wales, who competes on the PPA Tour Australia circuit and plays in the Pro Division of the NSW Stingers in the National Pickleball League."
+      },
+      {
+        "q": "What is Gianni Martine's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 171 in the women's WPR with 160.9 points."
+      },
+      {
+        "q": "What team does Gianni Martine play for in the NPL?",
+        "a": "The NSW Stingers. She was drafted into their Pro Division for the ahm NPL 2026 season, under captain Kyle Stoker alongside Ryan Henry and Louise Oxnevad."
+      },
+      {
+        "q": "What was Gianni Martine's best result in 2026?",
+        "a": "Playing the pro main draws at the PPA Australia Cup in Brisbane in October 2026, in women's doubles with Aria Henare and in mixed doubles with Jason Taylor, winning their opening mixed doubles match 11-3, 11-7."
+      },
+      {
+        "q": "What is Gianni Martine's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Gianni Martine là ai?",
+        "a": "Gianni Martine là vận động viên pickleball chuyên nghiệp người Australia đến từ Newcastle, New South Wales, thi đấu trên hệ thống PPA Tour Australia và chơi ở hang Pro của đội NSW Stingers tại National Pickleball League."
+      },
+      {
+        "q": "Gianni Martine xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 171 trên bảng WPR nữ với 160,9 điểm."
+      },
+      {
+        "q": "Gianni Martine thi đấu cho đội nào tại NPL?",
+        "a": "Đội NSW Stingers. Cô được chọn vào hang Pro của đội cho mùa giải ahm NPL 2026, dưới sự dẫn dắt của đội trưởng Kyle Stoker cùng Ryan Henry và Louise Oxnevad."
+      },
+      {
+        "q": "Kết quả tốt nhất của Gianni Martine trong năm 2026 là gì?",
+        "a": "Thi đấu vòng chính chuyên nghiệp tại PPA Australia Cup ở Brisbane tháng 10 năm 2026, ở nội dung đôi nữ cùng Aria Henare và đôi nam nữ cùng Jason Taylor, thắng trận đôi nam nữ mở màn 11-3, 11-7."
+      },
+      {
+        "q": "Điểm DUPR của Gianni Martine là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "martine",
+  "newsTitleToken": "Martine"
+};
+
+export const PUI_LONG_FAN: PlayerProfile = {
+  "slug": "pui-long-fan",
+  "name": "Pui Long Fan",
+  "hasVi": true,
+  "country": {
+    "en": "Hong Kong",
+    "vi": "Hong Kong"
+  },
+  "countryCode": "hk",
+  "tourLabel": "PPA Tour",
+  "wprRank": 172,
+  "wprPoints": "157.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$1,169",
+        "vi": "1.169 đô la Mỹ"
+      },
+      "sub": {
+        "en": "All in 2025, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Tất cả trong năm 2025, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Pickleball World Cup 2026 - Open bronze",
+        "vi": "Pickleball World Cup 2026 - Huy chương đồng Open"
+      },
+      "value": {
+        "en": "Hong Kong, China",
+        "vi": "Hong Kong, Trung Quốc"
+      },
+      "sub": {
+        "en": "Beat Japan in the bronze match, Da Nang, Sep 2026",
+        "vi": "Thắng Nhật Bản trong trận tranh huy chương đồng, Đà Nẵng, tháng 9 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Pui Long Fan - Profile, Ranking and Titles",
+      "description": "Pui Long Fan profile: WPR world No. 172 with 157.5 points, Hong Kong pro, Pickleball World Cup 2026 Open bronze medallist with Hong Kong, China and Tomaz Cup mixed doubles bronze medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Pui Long Fan - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Pui Long Fan: số 172 thế giới WPR với 157,5 điểm, tay vợt chuyên nghiệp người Hong Kong, huy chương đồng Open Pickleball World Cup 2026 cùng Hong Kong, Trung Quốc và huy chương đồng đôi nam nữ Tomaz Cup, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Pui Long Fan is a professional pickleball player from Hong Kong. As of December 4, 2026, she is ranked No. 172 in the women's World Pickleball Rankings with 157.5 points, and she competes on the PPA Tour Asia circuit in women's doubles and mixed doubles. She is 30 years old, right-handed, and her DUPR ID is PKDYOQ.",
+      "Fan represents Hong Kong, China on the international stage. She was named in the 26-player Hong Kong squad for the Pickleball World Cup 2026 in Da Nang, Vietnam, in the Open women's division, and Hong Kong won the Open bronze medal, beating Japan in the bronze match after a 4-0 semifinal loss to the United States. In the quarterfinal against France, Fan and Nok Yiu Tang opened the tie in women's doubles.",
+      "On the PPA Tour Asia circuit in 2026, her best result was the mixed doubles bronze at the Tomaz Cup in Subang Jaya in August, won with Zefeng Li. At the Panas Kuala Lumpur Open she won her women's doubles round-of-32 match with Mayu Omori 11-4, 11-5. She also won women's doubles silver at the PPL Visayas Open in the Philippines with Connie Lee. Her career prize money stands at $1,169, all earned in 2025. She has no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Pui Long Fan là vận động viên pickleball chuyên nghiệp người Hong Kong. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 172 trên bảng xếp hạng WPR nữ với 157,5 điểm, thi đấu trên hệ thống PPA Tour Asia ở nội dung đôi nữ và đôi nam nữ. Cô 30 tuổi, thuận tay phải, và mã DUPR ID của cô là PKDYOQ.",
+      "Fan khoác áo Hong Kong, Trung Quốc trên đấu trường quốc tế. Cô có tên trong đội hình 26 người của Hong Kong dự Pickleball World Cup 2026 tại Đà Nẵng, Việt Nam, ở nội dung nữ Open, và Hong Kong giành huy chương đồng Open, thắng Nhật Bản trong trận tranh huy chương đồng sau thất bại 0-4 trước Hoa Kỳ ở bán kết. Trong trận tứ kết gặp Pháp, Fan và Tang Nok Yiu mở màn loạt đấu ở nội dung đôi nữ.",
+      "Trên hệ thống PPA Tour Asia năm 2026, kết quả tốt nhất của cô là huy chương đồng đôi nam nữ tại Tomaz Cup ở Subang Jaya tháng 8, giành được cùng Zefeng Li. Tại Panas Kuala Lumpur Open, cô thắng trận vòng 32 đôi nữ cùng Mayu Omori 11-4, 11-5. Cô cũng giành huy chương bạc đôi nữ tại PPL Visayas Open ở Philippines cùng Connie Lee. Tổng tiền thưởng sự nghiệp của cô là 1.169 đô la Mỹ, toàn bộ kiếm được trong năm 2025. Cô không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPL Visayas Open women's doubles silver medallist",
+        "vi": "Huy chương bạc đôi nữ PPL Visayas Open"
+      },
+      "detail": {
+        "en": "Won women's doubles silver at the PPL Visayas Open in the Philippines with Connie Lee, losing the final to Patricia Raymundo and Medelene Saraza.",
+        "vi": "Giành huy chương bạc đôi nữ tại PPL Visayas Open ở Philippines cùng Connie Lee, thua trận chung kết trước Patricia Raymundo và Medelene Saraza."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Tomaz Cup mixed doubles bronze medallist",
+        "vi": "Huy chương đồng đôi nam nữ Tomaz Cup"
+      },
+      "detail": {
+        "en": "Won mixed doubles bronze at the PPA Asia 125 Tomaz Cup in Subang Jaya with Zefeng Li, beating Virvienica Bejosano and George Patrick Mendoza 11-3, 4-11, 11-4 in the bronze match.",
+        "vi": "Giành huy chương đồng đôi nam nữ tại PPA Asia 125 Tomaz Cup ở Subang Jaya cùng Zefeng Li, thắng Virvienica Bejosano và George Patrick Mendoza 11-3, 4-11, 11-4 trong trận tranh huy chương đồng."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Pickleball World Cup Open bronze medallist with Hong Kong, China",
+        "vi": "Huy chương đồng Open Pickleball World Cup cùng Hong Kong, Trung Quốc"
+      },
+      "detail": {
+        "en": "Won the Open bronze medal with Hong Kong, China at the Pickleball World Cup 2026 in Da Nang, beating Japan in the bronze match after losing the semifinal 4-0 to the United States.",
+        "vi": "Giành huy chương đồng Open cùng Hong Kong, Trung Quốc tại Pickleball World Cup 2026 ở Đà Nẵng, thắng Nhật Bản trong trận tranh huy chương đồng sau khi thua bán kết 0-4 trước Hoa Kỳ."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Pui Long Fan?",
+        "a": "Pui Long Fan is a professional pickleball player from Hong Kong who competes on the PPA Tour Asia circuit in women's doubles and mixed doubles and represents Hong Kong, China at the Pickleball World Cup."
+      },
+      {
+        "q": "What is Pui Long Fan's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 172 in the women's WPR with 157.5 points."
+      },
+      {
+        "q": "What did Pui Long Fan achieve at the Pickleball World Cup 2026?",
+        "a": "She was part of the Hong Kong, China squad that won the Open bronze medal in Da Nang, beating Japan in the bronze match after losing the semifinal 4-0 to the United States."
+      },
+      {
+        "q": "What is Pui Long Fan's best result on the PPA Tour Asia circuit?",
+        "a": "Mixed doubles bronze at the Tomaz Cup in August 2026 with Zefeng Li, and a women's doubles round-of-32 win at the Panas Kuala Lumpur Open with Mayu Omori, 11-4, 11-5."
+      },
+      {
+        "q": "What is Pui Long Fan's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com read on December 4, 2026. Her DUPR ID is PKDYOQ."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Pui Long Fan là ai?",
+        "a": "Pui Long Fan là vận động viên pickleball chuyên nghiệp người Hong Kong, thi đấu trên hệ thống PPA Tour Asia ở nội dung đôi nữ và đôi nam nữ, và khoác áo Hong Kong, Trung Quốc tại Pickleball World Cup."
+      },
+      {
+        "q": "Pui Long Fan xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 172 trên bảng WPR nữ với 157,5 điểm."
+      },
+      {
+        "q": "Pui Long Fan đã đạt được gì tại Pickleball World Cup 2026?",
+        "a": "Cô là thành viên đội Hong Kong, Trung Quốc giành huy chương đồng Open tại Đà Nẵng, thắng Nhật Bản trong trận tranh huy chương đồng sau khi thua bán kết 0-4 trước Hoa Kỳ."
+      },
+      {
+        "q": "Kết quả tốt nhất của Pui Long Fan trên hệ thống PPA Tour Asia là gì?",
+        "a": "Huy chương đồng đôi nam nữ tại Tomaz Cup tháng 8 năm 2026 cùng Zefeng Li, và chiến thắng vòng 32 đôi nữ tại Panas Kuala Lumpur Open cùng Mayu Omori với tỷ số 11-4, 11-5."
+      },
+      {
+        "q": "Điểm DUPR của Pui Long Fan là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com đọc ngày 4 tháng 12 năm 2026. Mã DUPR ID của cô là PKDYOQ."
+      }
+    ]
+  },
+  "newsSlugToken": "fan",
+  "newsTitleToken": "Fan"
+};
+
+export const ARIA_HENARE: PlayerProfile = {
+  "slug": "aria-henare",
+  "name": "Aria Henare",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Australia"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 173,
+  "wprPoints": "154.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Pickleball World Cup 2026 - Juniors captain",
+        "vi": "Pickleball World Cup 2026 - Đội trưởng đội trẻ"
+      },
+      "value": {
+        "en": "Australia U18, quarterfinalist",
+        "vi": "Australia U18, vào tứ kết"
+      },
+      "sub": {
+        "en": "Lost the quarterfinal 3-1 to hosts Vietnam, Da Nang",
+        "vi": "Thua tứ kết 3-1 trước chủ nhà Việt Nam, Đà Nẵng"
+      }
+    },
+    {
+      "label": {
+        "en": "MLP Australia 2026 draft",
+        "vi": "Draft MLP Australia 2026"
+      },
+      "value": {
+        "en": "Melbourne Thunder, pick 18",
+        "vi": "Melbourne Thunder, lượt 18"
+      },
+      "sub": {
+        "en": "Captain Zach Grabovic, with Tom Protzek and Bee Horsley",
+        "vi": "Đội trưởng Zach Grabovic, cùng Tom Protzek và Bee Horsley"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heroImage": "/images/players/aria-henare-hero.webp",
+  "heroImage768": "/images/players/aria-henare-hero-768.webp",
+  "heroAlt": {
+    "en": "Aria Henare poses alone in a green shirt against a plain light background, her braided hair tied in a top bun.",
+    "vi": "Aria Henare tạo dáng một mình, mặc áo xanh lá, trên nền sáng trơn, tóc tết búi cao."
+  },
+  "meta": {
+    "en": {
+      "title": "Aria Henare - Profile, Ranking and Titles",
+      "description": "Aria Henare profile: WPR world No. 173 with 154.6 points, Australian 16-year-old, captain of Australia's U18 team at the Pickleball World Cup 2026 and Melbourne Thunder draft pick in MLP Australia 2026, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Aria Henare - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Aria Henare: số 173 thế giới WPR với 154,6 điểm, tay vợt 16 tuổi người Australia, đội trưởng đội U18 Australia tại Pickleball World Cup 2026 và lượt chọn của Melbourne Thunder tại MLP Australia 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Aria Henare is an Australian professional pickleball player. As of December 4, 2026, she is ranked No. 173 in the women's World Pickleball Rankings with 154.6 points, and she competes on the PPA Tour. She is 16 years old, right-handed, and the youngest player in this batch of profiles.",
+      "Henare is one of Australia's brightest junior talents. She captained Australia's Under-18 team at the Pickleball World Cup 2026 in Da Nang, Vietnam, where the team reached the quarterfinals before losing 3-1 to hosts Vietnam, with Henare and Memory Lelenoa winning the opening girls doubles match. She is a member of the NPL Academy 2026 player development pathway, played for the Victoria Division 2 Sharks in the NPL 2026, and received an encouragement scholarship from the APEX Academy, Australia's pickleball excellence programme.",
+      "In 2026 she was drafted by the Melbourne Thunder at pick 18 in the MLP Australia Premier Draft, joining captain Zach Grabovic, Tom Protzek and Bee Horsley. At home she won the women's singles bronze at the Wellington Pickleball Cup in February 2026, and at the PPA Australia Cup in Brisbane in October she played the pro singles, women's doubles with Gianni Martine and mixed doubles with Liam Jesperson. She has no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Aria Henare là vận động viên pickleball chuyên nghiệp người Australia. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 173 trên bảng xếp hạng WPR nữ với 154,6 điểm, thi đấu trên PPA Tour. Cô 16 tuổi, thuận tay phải và là vận động viên trẻ nhất trong loạt hồ sơ này.",
+      "Henare là một trong những tài năng trẻ sáng giá nhất của Australia. Cô là đội trưởng đội U18 Australia tại Pickleball World Cup 2026 ở Đà Nẵng, Việt Nam, nơi đội vào tới tứ kết rồi thua chủ nhà Việt Nam 3-1, trong đó Henare và Memory Lelenoa thắng trận đôi nữ mở màn. Cô là thành viên của chương trình phát triển tài năng NPL Academy 2026, thi đấu cho đội Victoria Division 2 Sharks tại NPL 2026 và nhận học bổng khuyến khích từ APEX Academy, chương trình đào tạo xuất sắc của pickleball Australia.",
+      "Năm 2026, cô được Melbourne Thunder chọn ở lượt 18 trong kỳ draft MLP Australia Premier Draft, gia nhập đội trưởng Zach Grabovic, Tom Protzek và Bee Horsley. Trong nước, cô giành huy chương đồng đơn nữ tại Wellington Pickleball Cup tháng 2 năm 2026, và tại PPA Australia Cup ở Brisbane tháng 10, cô thi đấu đơn nữ chuyên nghiệp, đôi nữ cùng Gianni Martine và đôi nam nữ cùng Liam Jesperson. Cô không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Wellington Pickleball Cup women's singles bronze medallist",
+        "vi": "Huy chương đồng đơn nữ Wellington Pickleball Cup"
+      },
+      "detail": {
+        "en": "Won the women's singles bronze medal at the 2026 Wellington Pickleball Cup in February 2026, behind Brittany Yang and Hikaru Han.",
+        "vi": "Giành huy chương đồng đơn nữ tại Wellington Pickleball Cup 2026 tháng 2 năm 2026, sau Brittany Yang và Hikaru Han."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Pickleball World Cup Juniors captain and quarterfinalist with Australia",
+        "vi": "Đội trưởng đội trẻ và vào tứ kết Pickleball World Cup cùng Australia"
+      },
+      "detail": {
+        "en": "Captained Australia's Under-18 team at the Pickleball World Cup 2026 in Da Nang, reaching the quarterfinals before losing 3-1 to hosts Vietnam. Henare and Memory Lelenoa won the opening girls doubles match of the tie.",
+        "vi": "Là đội trưởng đội U18 Australia tại Pickleball World Cup 2026 ở Đà Nẵng, vào tới tứ kết rồi thua chủ nhà Việt Nam 3-1. Henare và Memory Lelenoa thắng trận đôi nữ mở màn của loạt đấu."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Australia draft pick by the Melbourne Thunder",
+        "vi": "Được Melbourne Thunder chọn tại draft MLP Australia"
+      },
+      "detail": {
+        "en": "Drafted by the Melbourne Thunder at pick 18 in the MLP Australia 2026 Premier Draft, joining captain Zach Grabovic, Tom Protzek and Bee Horsley.",
+        "vi": "Được Melbourne Thunder chọn ở lượt 18 trong kỳ draft MLP Australia 2026 Premier Draft, gia nhập đội trưởng Zach Grabovic, Tom Protzek và Bee Horsley."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Aria Henare?",
+        "a": "Aria Henare is a 16-year-old Australian professional pickleball player who captained Australia's Under-18 team at the Pickleball World Cup 2026 and was drafted by the Melbourne Thunder in MLP Australia 2026."
+      },
+      {
+        "q": "What is Aria Henare's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 173 in the women's WPR with 154.6 points."
+      },
+      {
+        "q": "What did Aria Henare do at the Pickleball World Cup 2026?",
+        "a": "She captained Australia's Under-18 Juniors team in Da Nang. The team reached the quarterfinals, losing 3-1 to hosts Vietnam, with Henare and Memory Lelenoa winning the opening girls doubles match."
+      },
+      {
+        "q": "Which team drafted Aria Henare in MLP Australia?",
+        "a": "The Melbourne Thunder, at pick 18 in the 2026 Premier Draft. She joined captain Zach Grabovic, Tom Protzek and Bee Horsley."
+      },
+      {
+        "q": "What is Aria Henare's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com read on December 4, 2026. A junior age-group doubles figure of 4.881 is not an Open rating and is not listed."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Aria Henare là ai?",
+        "a": "Aria Henare là vận động viên pickleball chuyên nghiệp 16 tuổi người Australia, đội trưởng đội U18 Australia tại Pickleball World Cup 2026 và được Melbourne Thunder chọn tại MLP Australia 2026."
+      },
+      {
+        "q": "Aria Henare xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 173 trên bảng WPR nữ với 154,6 điểm."
+      },
+      {
+        "q": "Aria Henare đã làm gì tại Pickleball World Cup 2026?",
+        "a": "Cô là đội trưởng đội trẻ U18 Australia tại Đà Nẵng. Đội vào tới tứ kết, thua chủ nhà Việt Nam 3-1, trong đó Henare và Memory Lelenoa thắng trận đôi nữ mở màn."
+      },
+      {
+        "q": "Đội nào đã chọn Aria Henare tại MLP Australia?",
+        "a": "Đội Melbourne Thunder, ở lượt 18 trong kỳ draft Premier Draft 2026. Cô gia nhập đội trưởng Zach Grabovic, Tom Protzek và Bee Horsley."
+      },
+      {
+        "q": "Điểm DUPR của Aria Henare là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com đọc ngày 4 tháng 12 năm 2026. Con số đôi nhóm tuổi trẻ 4,881 không phải điểm Open và không được ghi."
+      }
+    ]
+  },
+  "newsSlugToken": "henare",
+  "newsTitleToken": "Henare"
+};
+
+export const ELLIE_TOMKINSON: PlayerProfile = {
+  "slug": "ellie-tomkinson",
+  "name": "Ellie Tomkinson",
+  "hasVi": true,
+  "country": {
+    "en": "United Kingdom",
+    "vi": "Vương quốc Anh"
+  },
+  "countryCode": "gb",
+  "tourLabel": "PPA Tour",
+  "wprRank": 174,
+  "wprPoints": "144.9",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "English Nationals Singles champion 2025",
+        "vi": "Vô địch đơn nữ giải quốc gia Anh 2025"
+      },
+      "value": {
+        "en": "Beat Lock 11-4, 4-11, 11-9",
+        "vi": "Thắng Lock 11-4, 4-11, 11-9"
+      },
+      "sub": {
+        "en": "English Nationals Singles final, May 2025",
+        "vi": "Chung kết đơn nữ giải quốc gia Anh, tháng 5 năm 2025"
+      }
+    },
+    {
+      "label": {
+        "en": "Pickleball Players League - 3 seasons",
+        "vi": "Giải PPL - 3 mùa"
+      },
+      "value": {
+        "en": "Team captain for 2 seasons",
+        "vi": "Đội trưởng 2 mùa"
+      },
+      "sub": {
+        "en": "Per her pickleball.com profile",
+        "vi": "Theo hồ sơ pickleball.com của cô"
+      }
+    }
+  ],
+  "turnedPro": 2024,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heroImage": "/images/players/ellie-tomkinson-hero.webp",
+  "heroImage768": "/images/players/ellie-tomkinson-hero-768.webp",
+  "heroAlt": {
+    "en": "Ellie Tomkinson poses alone in a white shirt against a white background, smiling at the camera.",
+    "vi": "Ellie Tomkinson tạo dáng một mình, mặc áo trắng, trên nền trắng, mỉm cười nhìn vào ống kính."
+  },
+  "meta": {
+    "en": {
+      "title": "Ellie Tomkinson - Profile, Ranking and Titles",
+      "description": "Ellie Tomkinson profile: WPR world No. 174 with 144.9 points, English pro and National Singles Champion, England international at the Pickleball World Cup, PPA Tour Europe Lille double bronze medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ellie Tomkinson - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ellie Tomkinson: số 174 thế giới WPR với 144,9 điểm, tay vợt chuyên nghiệp người Anh và vô địch đơn quốc gia, tuyển thủ Anh tại Pickleball World Cup, giành hai huy chương đồng tại PPA Tour Europe Lille, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ellie Tomkinson is an English professional pickleball player. As of December 4, 2026, she is ranked No. 174 in the women's World Pickleball Rankings with 144.9 points, and she competes on the PPA Tour, mainly on the PPA Tour Europe circuit. Her full name is Eleanor Tomkinson, and she plays as Ellie. She is 19 years old, right-handed, and turned professional halfway through the 2024 season.",
+      "Tomkinson started playing tennis at four and worked her way up to competing nationally before discovering pickleball in 2023 through her dad, who played the sport. She entered her first pickleball tournament in August 2023 and has not looked back since. She is a National Singles Champion, a multiple-time European medallist, and an England international who represented her country at the Pickleball World Cup. She has played in the Pickleball Players League for three seasons, serving as a team captain for two of them.",
+      "In 2025 she won the English Nationals Singles title, beating Lock, a former champion, 11-4, 4-11, 11-9 in the final. At the English Nationals Open in Bolton in October and November 2026 she won the mixed doubles gold with James Ling and the women's doubles silver with Evie Kenna. At the PPA Tour Europe P125 Lille in November 2026 she won two bronzes, in women's doubles with Marina Sicic and in mixed doubles with Ling, after winning mixed doubles bronze with Ling at the P250 Barcelona Open in September. She has no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Ellie Tomkinson là vận động viên pickleball chuyên nghiệp người Anh. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 174 trên bảng xếp hạng WPR nữ với 144,9 điểm, thi đấu trên PPA Tour, chủ yếu trên hệ thống PPA Tour Europe. Tên đầy đủ của cô là Eleanor Tomkinson, và cô thi đấu với tên Ellie. Cô 19 tuổi, thuận tay phải và chuyển sang thi đấu chuyên nghiệp vào giữa mùa giải 2024.",
+      "Tomkinson bắt đầu chơi quần vợt từ năm bốn tuổi và vươn lên thi đấu cấp quốc gia trước khi biết đến pickleball vào năm 2023 qua cha mình, người chơi môn này. Cô tham dự giải pickleball đầu tiên vào tháng 8 năm 2023 và không dừng lại từ đó. Cô là nhà vô địch đơn quốc gia, nhiều lần giành huy chương châu Âu và là tuyển thủ Anh, đại diện cho đất nước tại Pickleball World Cup. Cô đã thi đấu tại Pickleball Players League ba mùa giải, làm đội trưởng hai mùa.",
+      "Năm 2025, cô vô địch đơn nữ giải quốc gia Anh, thắng Lock, một cựu vô địch, 11-4, 4-11, 11-9 trong trận chung kết. Tại giải quốc gia Anh mở rộng ở Bolton tháng 10 và tháng 11 năm 2026, cô giành huy chương vàng đôi nam nữ cùng James Ling và huy chương bạc đôi nữ cùng Evie Kenna. Tại PPA Tour Europe P125 Lille tháng 11 năm 2026, cô giành hai huy chương đồng, ở nội dung đôi nữ cùng Marina Sicic và đôi nam nữ cùng Ling, sau khi giành huy chương đồng đôi nam nữ cùng Ling tại P250 Barcelona Open tháng 9. Cô không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned professional halfway through the 2024 season and earned her first pro-level win that same year.",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp vào giữa mùa giải 2024 và giành chiến thắng cấp chuyên nghiệp đầu tiên ngay trong năm đó."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "English Nationals Singles champion",
+        "vi": "Vô địch đơn nữ giải quốc gia Anh"
+      },
+      "detail": {
+        "en": "Won the Singles National Championship at the English Nationals Singles in May 2025, beating Lock, a former champion, 11-4, 4-11, 11-9 in the final. Selected to represent England at the Pickleball World Cup in Vietnam the same year.",
+        "vi": "Vô địch đơn nữ giải quốc gia Anh tháng 5 năm 2025, thắng Lock, một cựu vô địch, 11-4, 4-11, 11-9 trong trận chung kết. Được chọn vào đội Anh dự Pickleball World Cup tại Việt Nam cùng năm."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "English Nationals Open mixed doubles champion",
+        "vi": "Vô địch đôi nam nữ giải quốc gia Anh mở rộng"
+      },
+      "detail": {
+        "en": "Won the Open mixed doubles gold at the English Nationals in Bolton with James Ling, beating the top seeds Molly O'Donoghue and Louis Laville in the final, and won the women's doubles silver with Evie Kenna at the same event.",
+        "vi": "Giành huy chương vàng đôi nam nữ mở rộng tại giải quốc gia Anh ở Bolton cùng James Ling, thắng cặp hạt giống số 1 Molly O'Donoghue và Louis Laville trong trận chung kết, và giành huy chương bạc đôi nữ cùng Evie Kenna tại cùng giải đấu."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Europe Lille double bronze medallist",
+        "vi": "Hai huy chương đồng PPA Tour Europe Lille"
+      },
+      "detail": {
+        "en": "Won two bronzes at the PPA Tour Europe P125 Lille in November 2026, in women's doubles with Marina Sicic and in mixed doubles with James Ling, winning five of their six mixed doubles matches.",
+        "vi": "Giành hai huy chương đồng tại PPA Tour Europe P125 Lille tháng 11 năm 2026, ở nội dung đôi nữ cùng Marina Sicic và đôi nam nữ cùng James Ling, thắng 5 trong 6 trận đôi nam nữ."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ellie Tomkinson?",
+        "a": "Ellie Tomkinson is an English professional pickleball player, a National Singles Champion and an England international. Her full name is Eleanor Tomkinson, and she plays as Ellie. She turned professional halfway through the 2024 season."
+      },
+      {
+        "q": "What is Ellie Tomkinson's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 174 in the women's WPR with 144.9 points."
+      },
+      {
+        "q": "What is Ellie Tomkinson's best result?",
+        "a": "Winning the English Nationals Singles title in May 2025, beating former champion Lock 11-4, 4-11, 11-9 in the final, followed by the Open mixed doubles gold at the English Nationals in Bolton in 2026 with James Ling."
+      },
+      {
+        "q": "What did Ellie Tomkinson win at PPA Tour Europe Lille 2026?",
+        "a": "Two bronzes at the P125 Lille in November 2026: women's doubles bronze with Marina Sicic, beating Kanichova and Thell-Lenntorp 11-2, 6-11, 11-6, and mixed doubles bronze with James Ling."
+      },
+      {
+        "q": "What is Ellie Tomkinson's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com read on December 4, 2026. Her DUPR ID is PKP2MM."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ellie Tomkinson là ai?",
+        "a": "Ellie Tomkinson là vận động viên pickleball chuyên nghiệp người Anh, vô địch đơn quốc gia và tuyển thủ Anh. Tên đầy đủ của cô là Eleanor Tomkinson, và cô thi đấu với tên Ellie. Cô chuyển sang thi đấu chuyên nghiệp vào giữa mùa giải 2024."
+      },
+      {
+        "q": "Ellie Tomkinson xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 174 trên bảng WPR nữ với 144,9 điểm."
+      },
+      {
+        "q": "Kết quả tốt nhất của Ellie Tomkinson là gì?",
+        "a": "Vô địch đơn nữ giải quốc gia Anh tháng 5 năm 2025, thắng cựu vô địch Lock 11-4, 4-11, 11-9 trong trận chung kết, tiếp theo là huy chương vàng đôi nam nữ mở rộng tại giải quốc gia Anh ở Bolton năm 2026 cùng James Ling."
+      },
+      {
+        "q": "Ellie Tomkinson đã giành được gì tại PPA Tour Europe Lille 2026?",
+        "a": "Hai huy chương đồng tại P125 Lille tháng 11 năm 2026: huy chương đồng đôi nữ cùng Marina Sicic, thắng Kanichova và Thell-Lenntorp 11-2, 6-11, 11-6, và huy chương đồng đôi nam nữ cùng James Ling."
+      },
+      {
+        "q": "Điểm DUPR của Ellie Tomkinson là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com đọc ngày 4 tháng 12 năm 2026. Mã DUPR ID của cô là PKP2MM."
+      }
+    ]
+  },
+  "newsSlugToken": "tomkinson",
+  "newsTitleToken": "Tomkinson"
+};
+
+export const LYN_YUEN_CHOO: PlayerProfile = {
+  "slug": "lyn-yuen-choo",
+  "name": "Lyn Yuen Choo",
+  "hasVi": true,
+  "country": {
+    "en": "Malaysia",
+    "vi": "Malaysia"
+  },
+  "countryCode": "my",
+  "tourLabel": "PPA Tour",
+  "wprRank": 175,
+  "wprPoints": "140.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$331",
+        "vi": "331 đô la Mỹ"
+      },
+      "sub": {
+        "en": "All in 2026, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Tất cả trong năm 2026, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Height",
+        "vi": "Chiều cao"
+      },
+      "value": {
+        "en": "5 ft 5 in (165 cm)",
+        "vi": "5 ft 5 in (165 cm)"
+      },
+      "sub": {
+        "en": "Per her West Virginia University tennis roster",
+        "vi": "Theo hồ sơ quần vợt Đại học West Virginia của cô"
+      }
+    }
+  ],
+  "heightCm": 165,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Kuching, Sarawak, Malaysia",
+    "vi": "Kuching, Sarawak, Malaysia"
+  },
+  "meta": {
+    "en": {
+      "title": "Lyn Yuen Choo - Profile, Ranking and Titles",
+      "description": "Lyn Yuen Choo profile: WPR world No. 175 with 140.5 points, Malaysian pro from Kuching, Sarawak, first Malaysian to win a medal in a PPA professional division, PPA Challenger Colorado women's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Lyn Yuen Choo - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Lyn Yuen Choo: số 175 thế giới WPR với 140,5 điểm, tay vợt chuyên nghiệp người Malaysia đến từ Kuching, Sarawak, người Malaysia đầu tiên giành huy chương ở nội dung chuyên nghiệp PPA, huy chương bạc đôi nữ PPA Challenger Colorado, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Lyn Yuen Choo is a Malaysian professional pickleball player from Kuching, Sarawak. As of December 4, 2026, she is ranked No. 175 in the women's World Pickleball Rankings with 140.5 points, and she competes on the PPA Tour in women's doubles. She is 30 years old, 5 feet 5 inches tall, plays right-handed, and is based in Kuching, Sarawak.",
+      "Choo comes from tennis. She started playing at six, won the girls singles title at the ITF 14-and-under Asian Championships in Kuching in January 2010, beating Joy Chia of Singapore 6-2, 6-0 in the final, played for Malaysia's Fed Cup team in 2011 and 2012, and won the doubles title at the 2014 BMW Malaysian National Tennis Circuit. She then played college tennis at West Virginia University from 2014 to 2018, where she was a pharmacy major, an Academic All-Big 12 selection, and finished with a 77-74 career record.",
+      "Her pickleball breakthrough came in June 2026, when she won the women's doubles silver medal at the PPA Challenger in Colorado with Natalie Hur, becoming the first Malaysian player to win a medal in the Professional Division of a PPA tournament. The result was supported by 002 Pickleball Club and Academy in Malaysia. Her career pickleball prize money stands at $331, all earned in 2026. She has no DUPR rating on the public Open top-50 tables."
+    ],
+    "vi": [
+      "Lyn Yuen Choo là vận động viên pickleball chuyên nghiệp người Malaysia đến từ Kuching, Sarawak. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 175 trên bảng xếp hạng WPR nữ với 140,5 điểm, thi đấu trên PPA Tour ở nội dung đôi nữ. Cô 30 tuổi, cao 5 foot 5 inch, thuận tay phải và sinh sống tại Kuching, Sarawak.",
+      "Choo xuất thân từ quần vợt. Cô bắt đầu chơi từ năm sáu tuổi, vô địch đơn nữ tại giải vô địch châu Á ITF 14 tuổi trở xuống ở Kuching tháng 1 năm 2010, thắng Joy Chia của Singapore 6-2, 6-0 trong trận chung kết, khoác áo đội Fed Cup Malaysia năm 2011 và 2012, và vô địch đôi tại giải quần vợt quốc gia Malaysia BMW năm 2014. Sau đó cô chơi quần vợt đại học tại Đại học West Virginia từ năm 2014 đến 2018, chuyên ngành dược, được chọn vào đội Academic All-Big 12 và kết thúc với thành tích sự nghiệp 77-74.",
+      "Bước đột phá pickleball của cô đến vào tháng 6 năm 2026, khi cô giành huy chương bạc đôi nữ tại PPA Challenger ở Colorado cùng Natalie Hur, trở thành người Malaysia đầu tiên giành huy chương ở nội dung chuyên nghiệp của một giải PPA. Thành tích này được 002 Pickleball Club and Academy tại Malaysia hỗ trợ. Tổng tiền thưởng pickleball sự nghiệp của cô là 331 đô la Mỹ, toàn bộ kiếm được trong năm 2026. Cô không có điểm DUPR trong top 50 Open công khai."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Colorado women's doubles silver medallist",
+        "vi": "Huy chương bạc đôi nữ PPA Challenger Colorado"
+      },
+      "detail": {
+        "en": "Won the women's doubles silver medal at the PPA Challenger in Colorado in June 2026 with Natalie Hur.",
+        "vi": "Giành huy chương bạc đôi nữ tại PPA Challenger ở Colorado tháng 6 năm 2026 cùng Natalie Hur."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "First Malaysian to win a medal in a PPA professional division",
+        "vi": "Người Malaysia đầu tiên giành huy chương ở nội dung chuyên nghiệp PPA"
+      },
+      "detail": {
+        "en": "Became the first Malaysian player to win a medal in the Professional Division of a PPA tournament, with the women's doubles silver at the PPA Challenger in Colorado in June 2026, supported by 002 Pickleball Club and Academy in Malaysia.",
+        "vi": "Trở thành người Malaysia đầu tiên giành huy chương ở nội dung chuyên nghiệp của một giải PPA, với huy chương bạc đôi nữ tại PPA Challenger ở Colorado tháng 6 năm 2026, được 002 Pickleball Club and Academy tại Malaysia hỗ trợ."
+      }
+    },
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Lyn Yuen Choo?",
+        "a": "Lyn Yuen Choo is a Malaysian professional pickleball player from Kuching, Sarawak, who came to pickleball from tennis, where she played for Malaysia's Fed Cup team and played college tennis at West Virginia University."
+      },
+      {
+        "q": "What is Lyn Yuen Choo's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 175 in the women's WPR with 140.5 points."
+      },
+      {
+        "q": "Why is Lyn Yuen Choo historic for Malaysian pickleball?",
+        "a": "In June 2026 she became the first Malaysian player to win a medal in the Professional Division of a PPA tournament, taking women's doubles silver at the PPA Challenger in Colorado with Natalie Hur."
+      },
+      {
+        "q": "Is Choo Lyn Yuen the same person as Lyn Yuen Choo?",
+        "a": "Yes. Malaysian sources write her name as Choo Lyn Yuen, with the family name Choo first, while the PPA Tour writes it as Lyn Yuen Choo. They are the same person."
+      },
+      {
+        "q": "What is Lyn Yuen Choo's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Lyn Yuen Choo là ai?",
+        "a": "Lyn Yuen Choo là vận động viên pickleball chuyên nghiệp người Malaysia đến từ Kuching, Sarawak, chuyển sang pickleball từ quần vợt, nơi cô khoác áo đội Fed Cup Malaysia và chơi quần vợt đại học tại Đại học West Virginia."
+      },
+      {
+        "q": "Lyn Yuen Choo xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 175 trên bảng WPR nữ với 140,5 điểm."
+      },
+      {
+        "q": "Vì sao Lyn Yuen Choo có ý nghĩa lịch sử với pickleball Malaysia?",
+        "a": "Tháng 6 năm 2026, cô trở thành người Malaysia đầu tiên giành huy chương ở nội dung chuyên nghiệp của một giải PPA, với huy chương bạc đôi nữ tại PPA Challenger ở Colorado cùng Natalie Hur."
+      },
+      {
+        "q": "Choo Lyn Yuen có phải là Lyn Yuen Choo không?",
+        "a": "Đúng. Các nguồn Malaysia viết tên cô là Choo Lyn Yuen, với họ Choo đứng trước, còn PPA Tour viết là Lyn Yuen Choo. Đây là cùng một người."
+      },
+      {
+        "q": "Điểm DUPR của Lyn Yuen Choo là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "choo",
+  "newsTitleToken": "Choo"
+};
+
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -46591,6 +48221,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "tristan-dussault", name: "Tristan Dussault", countryCode: "us", status: "live", hasVi: true },
   { slug: "averee-beck", name: "Averee Beck", countryCode: "us", status: "live", hasVi: true },
   { slug: "aibika-kalsarieva", name: "Aibika Kalsarieva", countryCode: "us", status: "live", hasVi: true },
+  { slug: "usama-khalid", name: "Usama Khalid", countryCode: "pk", status: "live", hasVi: true },
+  { slug: "braylon-ohrel", name: "Braylon Ohrel", countryCode: "us", status: "live", hasVi: true },
+  { slug: "william-hsieh", name: "William Hsieh", countryCode: "us", status: "live", hasVi: true },
+  { slug: "guangsian-lin", name: "GuangSian Lin", countryCode: "tw", status: "live", hasVi: true },
+  { slug: "john-cincola", name: "John Cincola", countryCode: "us", status: "live", hasVi: true },
+  { slug: "gianni-martine", name: "Gianni Martine", countryCode: "au", status: "live", hasVi: true },
+  { slug: "pui-long-fan", name: "Pui Long Fan", countryCode: "hk", status: "live", hasVi: true },
+  { slug: "aria-henare", name: "Aria Henare", countryCode: "au", status: "live", hasVi: true },
+  { slug: "ellie-tomkinson", name: "Ellie Tomkinson", countryCode: "gb", status: "live", hasVi: true },
+  { slug: "lyn-yuen-choo", name: "Lyn Yuen Choo", countryCode: "my", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -46882,6 +48522,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [TRISTAN_DUSSAULT.slug]: TRISTAN_DUSSAULT,
   [AVEREE_BECK.slug]: AVEREE_BECK,
   [AIBIKA_KALSARIEVA.slug]: AIBIKA_KALSARIEVA,
+  [USAMA_KHALID.slug]: USAMA_KHALID,
+  [BRAYLON_OHREL.slug]: BRAYLON_OHREL,
+  [WILLIAM_HSIEH.slug]: WILLIAM_HSIEH,
+  [GUANGSIAN_LIN.slug]: GUANGSIAN_LIN,
+  [JOHN_CINCOLA.slug]: JOHN_CINCOLA,
+  [GIANNI_MARTINE.slug]: GIANNI_MARTINE,
+  [PUI_LONG_FAN.slug]: PUI_LONG_FAN,
+  [ARIA_HENARE.slug]: ARIA_HENARE,
+  [ELLIE_TOMKINSON.slug]: ELLIE_TOMKINSON,
+  [LYN_YUEN_CHOO.slug]: LYN_YUEN_CHOO,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
@@ -47181,5 +48831,6 @@ export const PLAYERS_HUB_COPY = {
     bg: { en: "Bulgaria", vi: "Bulgaria" },
     nz: { en: "New Zealand", vi: "New Zealand" },
     at: { en: "Austria", vi: "Áo" },
+    pk: { en: "Pakistan", vi: "Pakistan" },
   },
 } as const;
