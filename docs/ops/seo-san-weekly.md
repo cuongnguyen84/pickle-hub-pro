@@ -20,3 +20,4 @@
 | 2026-11-08 | 163 | 8091 | 7.9 | -2.4% | Đọc 11/11 (SEO-SAN-W39), kỳ 02–08/11; tuần trước 167 clicks/9121 impr (impr -11.3%). Không cảnh báo (ngưỡng -20%). Top page: /vi/san/san-pickleball-ngo-161-nguyen-xien-ha-noi 7 click. |
 | 2026-11-15 | 134 | 8214 | 7.5 | -17.8% | Đọc 18/11 (SEO-SAN-W39), kỳ 09–15/11; tuần trước 163 clicks/8091 impr (impr +1.5%). Không cảnh báo (ngưỡng -20%), nhưng giảm 2 tuần liên tiếp, theo dõi kỳ sau. Top page: /san/tsa-newton 5 click. |
 | 2026-11-22 | 143 | 8506 | 7.7 | +6.7% | Đọc 25/11 (SEO-SAN-W39), kỳ 16–22/11; tuần trước 134 clicks/8214 impr (impr +3.6%). Không cảnh báo (ngưỡng -20%); hồi lại sau 2 tuần giảm. Top page: /vi/san/new-sport 6 click. |
+| 2026-12-02 | 117 | 8934 | 8.3 | -14.6% | Đọc 05/12 trên Mac mini (SEO-SAN-W39 trễ 3 ngày, cloud thiếu GOOGLE_SA_JSON), kỳ 26/11–02/12; tuần trước 137 clicks/8874 impr (impr +0.7%). Không cảnh báo (ngưỡng -20%). Top page: /vi/san/khu-vuc/ha-noi 4 click. Kỳ 23–29/11 không ghi riêng. |
