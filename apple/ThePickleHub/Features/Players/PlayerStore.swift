@@ -18,6 +18,13 @@ enum PlayerDataError: Error, Sendable, LocalizedError {
     }
 }
 
+/// One country present in the loaded profiles: its code plus the bilingual
+/// display name taken from the first profile carrying that code.
+struct PlayerCountry: Sendable, Equatable, Hashable {
+    let code: String
+    let name: LocalizedText
+}
+
 @MainActor
 @Observable
 final class PlayerStore {
@@ -31,6 +38,14 @@ final class PlayerStore {
     private(set) var profiles: [PlayerProfile] = []
     private(set) var loadState: LoadState = .notLoaded
     var language: PlayerLanguage = .en
+
+    init() {}
+
+    /// Builds an already-loaded store from decoded profiles (tests, previews).
+    init(profiles: [PlayerProfile]) {
+        self.profiles = profiles
+        loadState = .loaded
+    }
 
     nonisolated static func decode(_ data: Data) throws -> PlayersExport {
         guard !data.isEmpty else {
@@ -135,15 +150,31 @@ final class PlayerStore {
     }
 
     func search(_ query: String) -> [PlayerProfile] {
+        filtered(query: query, countryCode: nil)
+    }
+
+    /// Search combined with an optional country filter. A nil or blank code
+    /// means "all countries": profiles with an empty countryCode only surface
+    /// here, never under a specific country.
+    func filtered(query: String, countryCode: String?) -> [PlayerProfile] {
+        let code = (countryCode ?? "").trimmingCharacters(
+            in: .whitespacesAndNewlines
+        )
+        let scoped = code.isEmpty
+            ? profiles
+            : profiles.filter {
+                $0.countryCode.caseInsensitiveCompare(code) == .orderedSame
+            }
+
         let tokens = Self.fold(query)
             .split(separator: " ")
             .map(String.init)
 
         guard !tokens.isEmpty else {
-            return profiles
+            return scoped
         }
 
-        return profiles.filter { profile in
+        return scoped.filter { profile in
             let haystack = Self.fold(
                 [profile.name, profile.nameVi ?? "", profile.slug]
                     .joined(separator: " ")
@@ -157,6 +188,34 @@ final class PlayerStore {
         profiles.filter {
             $0.countryCode.caseInsensitiveCompare(code) == .orderedSame
         }
+    }
+
+    /// Countries that actually have profiles, each once, sorted by display
+    /// name in the given language (diacritic-insensitive, code breaks ties).
+    /// Profiles with an empty countryCode are skipped: they have no country
+    /// to list and only appear under "all". Codes are normalized
+    /// (trimmed + lowercased) before use as a key, so profiles carrying
+    /// "us" and "US" collapse into one country; the display name still
+    /// comes from the first profile carrying that code.
+    func countries(for language: PlayerLanguage) -> [PlayerCountry] {
+        var namesByCode: [String: LocalizedText] = [:]
+        for profile in profiles {
+            let code = profile.countryCode
+                .trimmingCharacters(in: .whitespacesAndNewlines)
+                .lowercased()
+            guard !code.isEmpty, namesByCode[code] == nil else {
+                continue
+            }
+            namesByCode[code] = profile.country
+        }
+
+        return namesByCode
+            .map { PlayerCountry(code: $0.key, name: $0.value) }
+            .sorted {
+                let left = Self.fold($0.name.value(for: language))
+                let right = Self.fold($1.name.value(for: language))
+                return left == right ? $0.code < $1.code : left < right
+            }
     }
 
     func byTour(_ label: String) -> [PlayerProfile] {

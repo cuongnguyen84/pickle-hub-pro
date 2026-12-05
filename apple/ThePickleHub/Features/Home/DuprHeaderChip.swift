@@ -9,6 +9,9 @@ import SwiftUI
 ///     (100% dead end). Becomes a link flow again when one exists natively.
 struct DuprHeaderChip: View {
     let state: State
+    /// The compact Home header row drops the delta label to save width;
+    /// the rating itself always stays.
+    var showsDelta: Bool = true
     let onTap: () -> Void
 
     enum State: Equatable {
@@ -43,7 +46,7 @@ struct DuprHeaderChip: View {
                 Text(String(format: "%.2f", rating))
                     .font(TLFont.mono(16, .bold))
                     .foregroundStyle(TLColor.accentText)
-                if let delta {
+                if let delta, showsDelta {
                     deltaLabel(delta)
                 }
             case .unlinked:
@@ -60,7 +63,7 @@ struct DuprHeaderChip: View {
         .lineLimit(1)
         .lineLimit(1)
         .fixedSize(horizontal: true, vertical: false)
-        .padding(.horizontal, 14)
+        .padding(.horizontal, 10)
         .frame(minHeight: 44)                       // ≥44pt tap target
         .background(TLColor.duprTint, in: shape)
         .overlay(shape.strokeBorder(TLColor.duprBorder, lineWidth: 1))
