@@ -44927,6 +44927,1381 @@ export const KELSEY_LAURENTE: PlayerProfile = {
   "newsTitleToken": "Laurente"
 };
 
+export const TROY_AKIN: PlayerProfile = {
+  "slug": "troy-akin",
+  "name": "Troy Akin",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 161,
+  "wprPoints": "232.95",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour finals",
+        "vi": "Chung kết PPA Tour"
+      },
+      "value": {
+        "en": "1 final, men's singles at the 2026 PPA Challenger Showdown",
+        "vi": "1 trận chung kết, đơn nam tại PPA Challenger Showdown 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Fort Collins PPA Challenger 2026",
+        "vi": "Fort Collins PPA Challenger 2026"
+      },
+      "value": {
+        "en": "Men's singles gold",
+        "vi": "Huy chương vàng đơn nam"
+      }
+    },
+    {
+      "label": {
+        "en": "Rock City Rally PPA Challenger 2025",
+        "vi": "Rock City Rally PPA Challenger 2025"
+      },
+      "value": {
+        "en": "Men's doubles gold",
+        "vi": "Huy chương vàng đôi nam"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Incline Village, Nevada",
+    "vi": "Incline Village, Nevada"
+  },
+  "heroImage": "/images/players/troy-akin-hero.webp",
+  "heroImage768": "/images/players/troy-akin-hero-768.webp",
+  "heroAlt": {
+    "en": "Troy Akin poses alone in a blue shirt against a white background.",
+    "vi": "Troy Akin tạo dáng một mình, mặc áo xanh dương, trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Troy Akin - Profile, Rankings, Titles and News",
+      "description": "Troy Akin is a 34-year-old United States pro ranked No. 161 in the WPR with 232.95 points, a PPA Challenger singles and doubles champion who reached the 2026 Challenger Showdown singles final."
+    },
+    "vi": {
+      "title": "Troy Akin - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Troy Akin là tay vợt chuyên nghiệp 34 tuổi của Hoa Kỳ, xếp hạng 161 WPR với 232,95 điểm, nhà vô địch đơn và đôi PPA Challenger từng vào chung kết đơn tại Challenger Showdown 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Troy Akin is a 34-year-old professional pickleball player representing the United States and based in Incline Village, Nevada. The right-handed player is ranked No. 161 in the Men's World Pickleball Rankings with 232.95 points. He has won no PPA Tour titles but has reached one PPA final, in men's singles, and no DUPR rating of his appears in the public top 50 open tables.",
+      "Akin played NCAA tennis at Chapman University before turning to pickleball. He is a PPA Challenger champion in both singles and doubles, winning men's singles gold at the Fort Collins PPA Challenger in 2026 and men's doubles gold at the Rock City Rally PPA Challenger in 2025. In November 2026 he signed with SMG Sports Management Group International. Away from competition he coaches through Troy Akin Pickleball and his Purposeful Pickleball Course, and he has been fully vegan since 2019.",
+      "His one PPA final came at the PPA Challenger Showdown on November 5-7, 2026 at Brookhaven Country Club in Farmers Branch, Texas, where he lost the men's singles final to Matt Burkhardt 11-0, 12-10 after beating Martin Stanchev in the semifinal. Earlier in 2026 he reached the men's singles round of 16 at the PPA Sacramento Open, and at PPA Las Vegas in 2025 he beat Jack Sock and Eric Roddy in men's doubles. He runs clinics and four-day pickleball retreats in Lake Tahoe, Kona and Healdsburg with Alex."
+    ],
+    "vi": [
+      "Troy Akin là tay vợt pickleball chuyên nghiệp 34 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Incline Village, Nevada. Anh thuận tay phải và đang xếp hạng 161 trên bảng xếp hạng WPR nam với 232,95 điểm. Anh chưa giành danh hiệu PPA Tour nào nhưng đã vào một trận chung kết PPA ở nội dung đơn nam, và không có điểm DUPR nào của anh trong top 50 của các bảng mở công khai.",
+      "Akin từng chơi quần vợt NCAA tại Đại học Chapman trước khi chuyển sang pickleball. Anh là nhà vô địch PPA Challenger ở cả đơn và đôi, giành huy chương vàng đơn nam tại Fort Collins PPA Challenger năm 2026 và huy chương vàng đôi nam tại Rock City Rally PPA Challenger năm 2025. Tháng 11 năm 2026, anh ký hợp đồng với SMG Sports Management Group International. Ngoài thi đấu, anh huấn luyện qua Troy Akin Pickleball và khóa học Purposeful Pickleball Course của mình, và anh ăn chay hoàn toàn từ năm 2019.",
+      "Trận chung kết PPA duy nhất của anh đến tại PPA Challenger Showdown ngày 5-7 tháng 11 năm 2026 tại Brookhaven Country Club ở Farmers Branch, Texas, nơi anh thua Matt Burkhardt 11-0, 12-10 trong trận chung kết đơn nam sau khi thắng Martin Stanchev ở bán kết. Trước đó trong năm 2026, anh vào vòng 16 đơn nam tại PPA Sacramento Open, và tại PPA Las Vegas năm 2025, anh thắng Jack Sock và Eric Roddy ở nội dung đôi nam. Anh tổ chức các buổi tập huấn và khóa retreat pickleball bốn ngày tại Lake Tahoe, Kona và Healdsburg cùng Alex."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Troy Akin represent?",
+        "a": "Troy Akin represents the United States."
+      },
+      {
+        "q": "What is Troy Akin's DUPR rating?",
+        "a": "No DUPR rating of his appears in the public top 50 open singles or doubles tables on dupr.com."
+      },
+      {
+        "q": "What was Troy Akin's best PPA result?",
+        "a": "He reached the men's singles final at the 2026 PPA Challenger Showdown, losing to Matt Burkhardt 11-0, 12-10."
+      },
+      {
+        "q": "Has Troy Akin won any PPA Challenger titles?",
+        "a": "Yes. He won men's singles gold at the 2026 Fort Collins PPA Challenger and men's doubles gold at the 2025 Rock City Rally PPA Challenger."
+      },
+      {
+        "q": "What did Troy Akin play before pickleball?",
+        "a": "He played NCAA tennis at Chapman University."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Troy Akin đại diện quốc gia nào?",
+        "a": "Troy Akin đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Troy Akin là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của anh trong top 50 của các bảng đơn và đôi mở công khai trên dupr.com."
+      },
+      {
+        "q": "Thành tích PPA tốt nhất của Troy Akin là gì?",
+        "a": "Anh vào chung kết đơn nam tại PPA Challenger Showdown 2026 và thua Matt Burkhardt với tỷ số 11-0, 12-10."
+      },
+      {
+        "q": "Troy Akin đã vô địch PPA Challenger nào chưa?",
+        "a": "Có. Anh giành huy chương vàng đơn nam tại Fort Collins PPA Challenger 2026 và huy chương vàng đôi nam tại Rock City Rally PPA Challenger 2025."
+      },
+      {
+        "q": "Trước pickleball, Troy Akin chơi môn gì?",
+        "a": "Anh chơi quần vợt NCAA tại Đại học Chapman."
+      }
+    ]
+  },
+  "newsSlugToken": "troy-akin",
+  "newsTitleToken": "Troy Akin"
+};
+
+export const NICHOLAS_WADE: PlayerProfile = {
+  "slug": "nicholas-wade",
+  "name": "Nicholas Wade",
+  "hasVi": true,
+  "country": {
+    "en": "United Kingdom",
+    "vi": "Vương quốc Anh"
+  },
+  "countryCode": "gb",
+  "tourLabel": "PPA Tour",
+  "wprRank": 162,
+  "wprPoints": "231.9",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Proton Daytona Beach Open 2026",
+        "vi": "Proton Daytona Beach Open 2026"
+      },
+      "value": {
+        "en": "Men's doubles round of 32 with Edgaras Zilys",
+        "vi": "Vòng 32 đôi nam cùng Edgaras Zilys"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown 2026"
+      },
+      "value": {
+        "en": "Qualified in men's doubles with Dale Kim and in mixed doubles with Marisa Ruiz",
+        "vi": "Giành quyền dự đôi nam cùng Dale Kim và đôi nam nữ cùng Marisa Ruiz"
+      }
+    }
+  ],
+  "heightCm": 185,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Upminster, England",
+    "vi": "Upminster, Anh"
+  },
+  "meta": {
+    "en": {
+      "title": "Nicholas Wade - Profile, Rankings, Titles and News",
+      "description": "Nicholas Wade is a 28-year-old United Kingdom pro ranked No. 162 in the WPR with 231.9 points, a Daytona Beach Open qualifier who reached the men's doubles round of 32 with Edgaras Zilys."
+    },
+    "vi": {
+      "title": "Nicholas Wade - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Nicholas Wade là tay vợt chuyên nghiệp 28 tuổi của Vương quốc Anh, xếp hạng 162 WPR với 231,9 điểm, từng vượt qua vòng loại đôi nam tại Daytona Beach Open và vào vòng 32 cùng Edgaras Zilys."
+    }
+  },
+  "bio": {
+    "en": [
+      "Nicholas Wade is a 28-year-old professional pickleball player representing the United Kingdom and based in Upminster, England. The right-handed player is 6 foot 1 inch tall and is ranked No. 162 in the Men's World Pickleball Rankings with 231.9 points. He has won no PPA Tour titles, and no DUPR rating of his appears in the public top 50 open tables.",
+      "Wade's best PPA Tour result came at the Proton Daytona Beach Open in November 2026, where he and Lithuania's Edgaras Zilys topped the men's doubles qualifier and then beat the 22nd seeds, Andre Mercado and Cason Campbell, 6-11, 11-9, 11-9 in the round of 64 before losing to the 13th seeds, Will Howells and AJ Koller, in the round of 32. In mixed doubles at the same event he partnered Mehvish Safdar and lost to Mariana Humberg and Elliott Schupp 11-2, 11-4.",
+      "Earlier in November 2026 Wade qualified for the season-ending PPA Challenger Showdown at Brookhaven Country Club in Farmers Branch, Texas, in men's doubles with Dale Kim and in mixed doubles with Marisa Ruiz. In the mixed pool he and Ruiz went 2-1, beating Lauren Cole and Jarryd Woog, but lost a three-way tie on points difference. He was one of two British players, with Freddie Powell, to come through qualifying at the Daytona Beach Open. His PPA profile lists 8 tournaments in its Highlights section."
+    ],
+    "vi": [
+      "Nicholas Wade là tay vợt pickleball chuyên nghiệp 28 tuổi đại diện Vương quốc Anh, hiện sinh sống tại Upminster, Anh. Anh thuận tay phải, cao 6 foot 1 inch và đang xếp hạng 162 trên bảng xếp hạng WPR nam với 231,9 điểm. Anh chưa giành danh hiệu PPA Tour nào, và không có điểm DUPR nào của anh trong top 50 của các bảng mở công khai.",
+      "Thành tích PPA Tour tốt nhất của Wade đến tại Proton Daytona Beach Open tháng 11 năm 2026, nơi anh cùng Edgaras Zilys của Litva đứng đầu vòng loại đôi nam rồi thắng cặp hạt giống số 22 Andre Mercado và Cason Campbell với tỷ số 6-11, 11-9, 11-9 ở vòng 64 trước khi thua cặp hạt giống số 13 Will Howells và AJ Koller ở vòng 32. Ở nội dung đôi nam nữ tại cùng giải, anh đánh cặp cùng Mehvish Safdar và thua Mariana Humberg và Elliott Schupp với tỷ số 11-2, 11-4.",
+      "Trước đó trong tháng 11 năm 2026, Wade giành quyền dự PPA Challenger Showdown cuối mùa tại Brookhaven Country Club ở Farmers Branch, Texas, ở nội dung đôi nam cùng Dale Kim và đôi nam nữ cùng Marisa Ruiz. Ở vòng bảng đôi nam nữ, anh và Ruiz thắng 2 thua 1, trong đó có trận thắng Lauren Cole và Jarryd Woog, nhưng thua trong thế ba đội bằng điểm do kém hiệu số điểm. Anh là một trong hai tay vợt Anh, cùng Freddie Powell, vượt qua vòng loại tại Daytona Beach Open. Hồ sơ PPA của anh liệt kê 8 giải đấu trong mục Highlights."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Nicholas Wade represent?",
+        "a": "Nicholas Wade represents the United Kingdom."
+      },
+      {
+        "q": "What is Nicholas Wade's DUPR rating?",
+        "a": "No DUPR rating of his appears in the public top 50 open singles or doubles tables on dupr.com."
+      },
+      {
+        "q": "What was Nicholas Wade's best result at the 2026 Daytona Beach Open?",
+        "a": "He and Edgaras Zilys topped the men's doubles qualifier, beat the 22nd seeds Andre Mercado and Cason Campbell in the round of 64, and lost to the 13th seeds Will Howells and AJ Koller in the round of 32."
+      },
+      {
+        "q": "How tall is Nicholas Wade and which hand does he play with?",
+        "a": "He is 6 foot 1 inch tall and plays right-handed."
+      },
+      {
+        "q": "Did Nicholas Wade qualify for the 2026 PPA Challenger Showdown?",
+        "a": "Yes. He qualified in men's doubles with Dale Kim and in mixed doubles with Marisa Ruiz."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Nicholas Wade đại diện quốc gia nào?",
+        "a": "Nicholas Wade đại diện Vương quốc Anh."
+      },
+      {
+        "q": "Điểm DUPR của Nicholas Wade là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của anh trong top 50 của các bảng đơn và đôi mở công khai trên dupr.com."
+      },
+      {
+        "q": "Thành tích tốt nhất của Nicholas Wade tại Daytona Beach Open 2026 là gì?",
+        "a": "Anh cùng Edgaras Zilys đứng đầu vòng loại đôi nam, thắng cặp hạt giống số 22 Andre Mercado và Cason Campbell ở vòng 64 rồi thua cặp hạt giống số 13 Will Howells và AJ Koller ở vòng 32."
+      },
+      {
+        "q": "Nicholas Wade cao bao nhiêu và thuận tay nào?",
+        "a": "Anh cao 6 foot 1 inch và thuận tay phải."
+      },
+      {
+        "q": "Nicholas Wade có giành quyền dự PPA Challenger Showdown 2026 không?",
+        "a": "Có. Anh giành quyền dự ở đôi nam cùng Dale Kim và đôi nam nữ cùng Marisa Ruiz."
+      }
+    ]
+  },
+  "newsSlugToken": "nicholas-wade",
+  "newsTitleToken": "Nicholas Wade"
+};
+
+export const RACHEL_SUMMERS: PlayerProfile = {
+  "slug": "rachel-summers",
+  "name": "Rachel Summers",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 161,
+  "wprPoints": "178.425",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP Challenger championships",
+        "vi": "Chức vô địch MLP Challenger"
+      },
+      "value": {
+        "en": "2, back-to-back with the Bay Area Breakers in 2023",
+        "vi": "2 lần liên tiếp cùng Bay Area Breakers năm 2023"
+      }
+    },
+    {
+      "label": {
+        "en": "Medical school and military service",
+        "vi": "Y khoa và nghĩa vụ quân sự"
+      },
+      "value": {
+        "en": "Fourth-year medical student at Florida International University and U.S. Army Reservist",
+        "vi": "Sinh viên y khoa năm thứ tư tại Đại học Quốc tế Florida và quân nhân dự bị Lục quân Hoa Kỳ"
+      }
+    },
+    {
+      "label": {
+        "en": "Sponsor",
+        "vi": "Nhà tài trợ"
+      },
+      "value": {
+        "en": "Paddletek",
+        "vi": "Paddletek"
+      }
+    }
+  ],
+  "turnedPro": 2022,
+  "heightCm": 168,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Naples, Florida",
+    "vi": "Naples, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Rachel Summers - Profile, Rankings, Titles and News",
+      "description": "Rachel Summers is a 28-year-old United States pro ranked No. 161 in the WPR with 178.425 points, a two-time MLP Challenger champion with the Bay Area Breakers who is also a fourth-year medical student and Army Reservist."
+    },
+    "vi": {
+      "title": "Rachel Summers - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Rachel Summers là tay vợt chuyên nghiệp 28 tuổi của Hoa Kỳ, xếp hạng 161 WPR với 178,425 điểm, hai lần vô địch MLP Challenger cùng Bay Area Breakers và đồng thời là sinh viên y khoa năm thứ tư kiêm quân nhân dự bị."
+    }
+  },
+  "bio": {
+    "en": [
+      "Rachel Summers is a 28-year-old professional pickleball player representing the United States and based in Naples, Florida. The right-handed player is 5 foot 6 inches tall, turned pro in 2022 and is ranked No. 161 in the Women's World Pickleball Rankings with 178.425 points. She is sponsored by Paddletek, has won no PPA Tour titles, and no DUPR rating of hers appears in the public top 50 open tables.",
+      "Summers was introduced to pickleball by her parents in 2020 during the COVID-19 pandemic, after playing Division III tennis at the University of Mary Washington in Virginia, where she was a two-time All-American in singles. She started in local tournaments at the 4.0 level, moved up through 5.0 medals and then tried the professional level. Late in the 2022 Major League Pickleball draft she was picked by the Bay Area Breakers, a Challenger-level team, and won back-to-back Challenger Level MLP Championships with them in 2023 at Daytona and Mesa. She played only two events with the team before leaving for six weeks of Army boot camp in Oklahoma.",
+      "Summers is in her fourth year of medical school at Florida International University and serves in the U.S. Army Reserves, planning a career as a forensic pathologist in the Army with four years of active duty after graduation. She says school always comes first and pickleball is her fun outlet outside it. Her favorite event is women's doubles, where she plays the right side and mixes in a powerful backhand volley. She married in 2026 and continues to compete under her maiden name, Summers."
+    ],
+    "vi": [
+      "Rachel Summers là tay vợt pickleball chuyên nghiệp 28 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Naples, Florida. Cô thuận tay phải, cao 5 foot 6 inch, chuyển sang thi đấu chuyên nghiệp vào năm 2022 và đang xếp hạng 161 trên bảng xếp hạng WPR nữ với 178,425 điểm. Cô được Paddletek tài trợ, chưa giành danh hiệu PPA Tour nào, và không có điểm DUPR nào của cô trong top 50 của các bảng mở công khai.",
+      "Summers được bố mẹ giới thiệu với pickleball vào năm 2020 trong đại dịch COVID-19, sau khi chơi quần vợt Division III tại Đại học Mary Washington ở Virginia, nơi cô hai lần được vinh danh All-American ở nội dung đơn. Cô bắt đầu từ các giải địa phương ở trình độ 4.0, tiến lên qua các huy chương 5.0 rồi thử sức ở đẳng cấp chuyên nghiệp. Cuối đợt draft Major League Pickleball năm 2022, cô được Bay Area Breakers, một đội cấp Challenger, chọn và cùng đội giành hai chức vô địch MLP cấp Challenger liên tiếp năm 2023 tại Daytona và Mesa. Cô chỉ chơi hai giải cùng đội trước khi rời đi tham gia sáu tuần huấn luyện tân binh của Lục quân tại Oklahoma.",
+      "Summers đang học năm thứ tư trường y tại Đại học Quốc tế Florida và phục vụ trong lực lượng Dự bị Lục quân Hoa Kỳ, với kế hoạch trở thành bác sĩ pháp y trong quân đội và phục vụ tại ngũ bốn năm sau khi tốt nghiệp. Cô nói việc học luôn được ưu tiên hàng đầu còn pickleball là niềm vui giải trí bên ngoài. Nội dung yêu thích của cô là đôi nữ, nơi cô đánh bên phải và thường tung ra những cú vô lê trái tay mạnh mẽ. Cô kết hôn vào năm 2026 và vẫn thi đấu dưới họ thời con gái là Summers."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Rachel Summers represent?",
+        "a": "Rachel Summers represents the United States."
+      },
+      {
+        "q": "What is Rachel Summers' DUPR rating?",
+        "a": "No DUPR rating of hers appears in the public top 50 open singles or doubles tables on dupr.com."
+      },
+      {
+        "q": "What did Rachel Summers win with the Bay Area Breakers?",
+        "a": "She won back-to-back Challenger Level MLP Championships with the Bay Area Breakers in 2023, at Daytona and Mesa."
+      },
+      {
+        "q": "What does Rachel Summers do outside pickleball?",
+        "a": "She is a fourth-year medical student at Florida International University and serves in the U.S. Army Reserves, planning a career as a forensic pathologist in the Army."
+      },
+      {
+        "q": "When did Rachel Summers turn pro and what did she play before?",
+        "a": "She turned pro in 2022. Before pickleball she played Division III tennis at the University of Mary Washington, where she was a two-time All-American in singles."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Rachel Summers đại diện quốc gia nào?",
+        "a": "Rachel Summers đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Rachel Summers là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của cô trong top 50 của các bảng đơn và đôi mở công khai trên dupr.com."
+      },
+      {
+        "q": "Rachel Summers đã giành gì cùng Bay Area Breakers?",
+        "a": "Cô giành hai chức vô địch MLP cấp Challenger liên tiếp cùng Bay Area Breakers năm 2023, tại Daytona và Mesa."
+      },
+      {
+        "q": "Ngoài pickleball, Rachel Summers làm gì?",
+        "a": "Cô là sinh viên y khoa năm thứ tư tại Đại học Quốc tế Florida và phục vụ trong lực lượng Dự bị Lục quân Hoa Kỳ, với kế hoạch trở thành bác sĩ pháp y trong quân đội."
+      },
+      {
+        "q": "Rachel Summers chuyển sang thi đấu chuyên nghiệp khi nào và trước đó cô chơi môn gì?",
+        "a": "Cô chuyển sang thi đấu chuyên nghiệp vào năm 2022. Trước pickleball, cô chơi quần vợt Division III tại Đại học Mary Washington, nơi cô hai lần được vinh danh All-American ở nội dung đơn."
+      }
+    ]
+  },
+  "newsSlugToken": "rachel-summers",
+  "newsTitleToken": "Rachel Summers"
+};
+
+export const ELLA_BOYDSTON: PlayerProfile = {
+  "slug": "ella-boydston",
+  "name": "Ella Boydston",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 162,
+  "wprPoints": "178.325",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2026 College World Championship",
+        "vi": "Giải vô địch đại học thế giới 2026"
+      },
+      "value": {
+        "en": "Women's doubles gold with Lauren Mercado and mixed doubles gold with Clayton Boydston",
+        "vi": "Huy chương vàng đôi nữ cùng Lauren Mercado và đôi nam nữ cùng Clayton Boydston"
+      }
+    },
+    {
+      "label": {
+        "en": "NCPA Global College Pickleball Cup 2026",
+        "vi": "NCPA Global College Pickleball Cup 2026"
+      },
+      "value": {
+        "en": "Champion with Utah Tech 1",
+        "vi": "Vô địch cùng Utah Tech 1"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown 2026"
+      },
+      "value": {
+        "en": "Qualified in women's doubles with Monika Wynne",
+        "vi": "Giành quyền dự đôi nữ cùng Monika Wynne"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Provo, Utah",
+    "vi": "Provo, Utah"
+  },
+  "meta": {
+    "en": {
+      "title": "Ella Boydston - Profile, Rankings, Titles and News",
+      "description": "Ella Boydston is a 21-year-old United States pro ranked No. 162 in the WPR with 178.325 points, a Utah Tech All-American and 2026 College World Championship gold medalist in women's and mixed doubles."
+    },
+    "vi": {
+      "title": "Ella Boydston - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Ella Boydston là tay vợt chuyên nghiệp 21 tuổi của Hoa Kỳ, xếp hạng 162 WPR với 178,325 điểm, từng được vinh danh All-American tại Utah Tech và giành huy chương vàng đôi nữ và đôi nam nữ tại giải vô địch đại học thế giới 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ella Boydston is a 21-year-old professional pickleball player representing the United States and based in Provo, Utah. The right-handed player is ranked No. 162 in the Women's World Pickleball Rankings with 178.325 points. She has won no PPA Tour titles, and no DUPR rating of hers appears in the public top 50 open tables.",
+      "Boydston picked up pickleball with her family after the Boydstons moved from Austin to Provo in 2021, a town where everyone played the sport. Her mother Liz, who played softball at BYU, founded the Boydston Pickleball Academy on the family's private court in Provo and coached all four Boydston children to 5.0 or better. Ella and her brother Clayton both played at Utah Tech, where both earned College All-American honors.",
+      "At the 2026 College World Championship during the PPA World Championships week, Boydston won women's doubles gold with Lauren Mercado and mixed doubles gold with her brother Clayton. Days later, Utah Tech 1, with Boydston on the roster, won the NCPA Global College Pickleball Cup on November 13-15, 2026 in Bridgeton, Missouri. She also qualified for the season-ending PPA Challenger Showdown in November 2026 in women's doubles with Monika Wynne, and she competes on both the PPA and APP pro tours."
+    ],
+    "vi": [
+      "Ella Boydston là tay vợt pickleball chuyên nghiệp 21 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Provo, Utah. Cô thuận tay phải và đang xếp hạng 162 trên bảng xếp hạng WPR nữ với 178,325 điểm. Cô chưa giành danh hiệu PPA Tour nào, và không có điểm DUPR nào của cô trong top 50 của các bảng mở công khai.",
+      "Boydston bắt đầu chơi pickleball cùng gia đình sau khi nhà Boydston chuyển từ Austin đến Provo vào năm 2021, một thị trấn nơi ai cũng chơi môn này. Mẹ cô là Liz, từng chơi bóng mềm tại BYU, đã sáng lập Học viện Pickleball Boydston trên sân riêng của gia đình tại Provo và huấn luyện cả bốn người con nhà Boydston đạt trình độ 5.0 trở lên. Ella và anh trai Clayton đều chơi cho Utah Tech, nơi cả hai đều được vinh danh College All-American.",
+      "Tại giải vô địch đại học thế giới 2026 trong tuần lễ PPA World Championships, Boydston giành huy chương vàng đôi nữ cùng Lauren Mercado và huy chương vàng đôi nam nữ cùng anh trai Clayton. Vài ngày sau, đội Utah Tech 1, với Boydston trong đội hình, vô địch NCPA Global College Pickleball Cup ngày 13-15 tháng 11 năm 2026 tại Bridgeton, Missouri. Cô cũng giành quyền dự PPA Challenger Showdown cuối mùa tháng 11 năm 2026 ở nội dung đôi nữ cùng Monika Wynne, và cô thi đấu ở cả hai hệ thống chuyên nghiệp PPA và APP."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Ella Boydston represent?",
+        "a": "Ella Boydston represents the United States."
+      },
+      {
+        "q": "What is Ella Boydston's DUPR rating?",
+        "a": "No DUPR rating of hers appears in the public top 50 open singles or doubles tables on dupr.com."
+      },
+      {
+        "q": "What did Ella Boydston win at the 2026 College World Championship?",
+        "a": "She won women's doubles gold with Lauren Mercado and mixed doubles gold with her brother Clayton Boydston."
+      },
+      {
+        "q": "Where did Ella Boydston learn pickleball?",
+        "a": "She learned it with her family in Provo, Utah, coached by her mother Liz at the Boydston Pickleball Academy after the family moved there from Austin in 2021."
+      },
+      {
+        "q": "Did Ella Boydston qualify for the 2026 PPA Challenger Showdown?",
+        "a": "Yes. She qualified in women's doubles with Monika Wynne."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ella Boydston đại diện quốc gia nào?",
+        "a": "Ella Boydston đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Ella Boydston là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của cô trong top 50 của các bảng đơn và đôi mở công khai trên dupr.com."
+      },
+      {
+        "q": "Ella Boydston đã giành gì tại giải vô địch đại học thế giới 2026?",
+        "a": "Cô giành huy chương vàng đôi nữ cùng Lauren Mercado và huy chương vàng đôi nam nữ cùng anh trai Clayton Boydston."
+      },
+      {
+        "q": "Ella Boydston học pickleball ở đâu?",
+        "a": "Cô học chơi cùng gia đình tại Provo, Utah, do mẹ cô là Liz huấn luyện tại Học viện Pickleball Boydston sau khi gia đình chuyển đến đó từ Austin vào năm 2021."
+      },
+      {
+        "q": "Ella Boydston có giành quyền dự PPA Challenger Showdown 2026 không?",
+        "a": "Có. Cô giành quyền dự ở nội dung đôi nữ cùng Monika Wynne."
+      }
+    ]
+  },
+  "newsSlugToken": "ella-boydston",
+  "newsTitleToken": "Ella Boydston"
+};
+
+export const BRET_BERRYMAN: PlayerProfile = {
+  "slug": "bret-berryman",
+  "name": "Bret Berryman",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 163,
+  "wprPoints": "231.225",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com open top 50 tables read Dec 4, 2026: his rating is not in the open men's doubles table (cutoff 6.135) or the open men's singles table (cutoff 5.953), so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng top 50 mở công khai của dupr.com đọc ngày 4 tháng 12 năm 2026: điểm của anh không nằm trong bảng đôi nam mở (mốc cuối 6,135) và bảng đơn nam mở (mốc cuối 5,953), nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown 2026"
+      },
+      "value": {
+        "en": "Men's singles pool two, 1-2 record, beat Vincent Rettke",
+        "vi": "Bảng hai đơn nam, thắng 1 thua 2, thắng Vincent Rettke"
+      }
+    },
+    {
+      "label": {
+        "en": "Veolia Pickleball National Championships 2026",
+        "vi": "Veolia Pickleball National Championships 2026"
+      },
+      "value": {
+        "en": "Took the opening game 11-6 off No. 3 seed Hunter Johnson in men's singles",
+        "vi": "Thắng ván đầu 11-6 trước hạt giống số 3 Hunter Johnson ở đơn nam"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour events listed",
+        "vi": "Số giải PPA Tour đã ghi nhận"
+      },
+      "value": {
+        "en": "19 tournaments on his PPA profile across the 2025 and 2026 seasons",
+        "vi": "19 giải đấu trên hồ sơ PPA của anh trong hai mùa 2025 và 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Blue Springs, Missouri",
+    "vi": "Blue Springs, Missouri"
+  },
+  "meta": {
+    "en": {
+      "title": "Bret Berryman - Profile, Rankings, Titles and News",
+      "description": "Bret Berryman is a 39-year-old United States pro ranked No. 163 in the WPR with 231.225 points, a PPA Challenger regular based in Blue Springs, Missouri."
+    },
+    "vi": {
+      "title": "Bret Berryman - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Bret Berryman là tay vợt chuyên nghiệp 39 tuổi của Hoa Kỳ, xếp hạng 163 WPR với 231,225 điểm, gương mặt quen thuộc của hệ thống PPA Challenger, hiện sống tại Blue Springs, Missouri."
+    }
+  },
+  "bio": {
+    "en": [
+      "Bret Berryman is a 39-year-old professional pickleball player representing the United States and based in Blue Springs, Missouri. The right-handed player is ranked No. 163 in the Men's World Pickleball Rankings with 231.225 points. He competes on the PPA Tour and in the PPA Challenger system, and his PPA profile lists 19 tournaments across the 2025 and 2026 seasons.",
+      "Berryman's best-known result of 2026 came at the PPA Challenger Showdown in November 2026 at Brookhaven Country Club in Farmers Branch, Texas, where eight 2027 PPA Tour contracts were at stake. Drawn in men's singles pool two with Matt Burkhardt, Troy Akin and Vincent Rettke, he finished 1-2 and third in the pool, beating Rettke 7-11, 11-8, 12-10 after losing to Burkhardt 11-6, 11-7 and to Akin 11-1, 11-5.",
+      "Earlier in the season, at the Veolia Pickleball National Championships in Cary, North Carolina, Berryman took the opening game 11-6 off No. 3 seed Hunter Johnson in the men's singles round of 64 before Johnson came back to win 6-11, 11-4, 11-0. He also played the Proton Daytona Beach Open in November 2026, meeting Braden Jacobson in the men's singles draw, and contested PPA Challenger events in Houston, Seattle, Portland and Macon during the year. No PPA Tour title has been verified for Berryman, and his DUPR ratings do not appear in the public open top 50 tables."
+    ],
+    "vi": [
+      "Bret Berryman là tay vợt pickleball chuyên nghiệp 39 tuổi đại diện Hoa Kỳ, hiện sống tại Blue Springs, Missouri. Anh thuận tay phải và đang xếp hạng 163 trên bảng xếp hạng WPR nam với 231,225 điểm. Anh thi đấu trên PPA Tour và trong hệ thống PPA Challenger, với 19 giải đấu được ghi trên hồ sơ PPA trong hai mùa 2025 và 2026.",
+      "Kết quả đáng chú ý nhất của Berryman trong năm 2026 đến tại PPA Challenger Showdown tháng 11 năm 2026 ở Brookhaven Country Club, Farmers Branch, Texas, nơi có tám hợp đồng PPA Tour 2027 được trao. Nằm ở bảng hai đơn nam cùng Matt Burkhardt, Troy Akin và Vincent Rettke, anh thắng 1 thua 2 và xếp thứ ba trong bảng, đánh bại Rettke với tỷ số 7-11, 11-8, 12-10 sau khi thua Burkhardt 11-6, 11-7 và thua Akin 11-1, 11-5.",
+      "Trước đó trong mùa giải, tại Veolia Pickleball National Championships ở Cary, Bắc Carolina, Berryman thắng ván đầu 11-6 trước hạt giống số 3 Hunter Johnson ở vòng 64 đơn nam, rồi Johnson lội ngược dòng thắng 6-11, 11-4, 11-0. Anh cũng thi đấu Proton Daytona Beach Open tháng 11 năm 2026, gặp Braden Jacobson ở vòng đấu chính đơn nam, và dự các giải PPA Challenger tại Houston, Seattle, Portland và Macon trong năm. Chưa xác minh được danh hiệu PPA Tour nào của Berryman, và điểm DUPR của anh không có trong các bảng top 50 mở công khai."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Bret Berryman represent?",
+        "a": "He represents the United States and is based in Blue Springs, Missouri."
+      },
+      {
+        "q": "What is Bret Berryman's DUPR rating?",
+        "a": "His DUPR ratings do not appear in the public dupr.com open top 50 doubles or singles tables, so no DUPR value is listed."
+      },
+      {
+        "q": "What was Bret Berryman's best result in 2026?",
+        "a": "At the PPA Challenger Showdown in November 2026 he finished third in his men's singles pool, beating Vincent Rettke 7-11, 11-8, 12-10. At the National Championships he took the opening game 11-6 off No. 3 seed Hunter Johnson."
+      },
+      {
+        "q": "Is Bret Berryman right-handed or left-handed?",
+        "a": "He plays right-handed."
+      },
+      {
+        "q": "Has Bret Berryman won a PPA Tour title?",
+        "a": "No PPA Tour title has been verified for him, so his titles list is empty."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Bret Berryman đại diện quốc gia nào?",
+        "a": "Anh đại diện Hoa Kỳ và hiện sống tại Blue Springs, Missouri."
+      },
+      {
+        "q": "Điểm DUPR của Bret Berryman là bao nhiêu?",
+        "a": "Điểm DUPR của anh không có trong các bảng top 50 mở đơn và đôi công khai của dupr.com, nên không ghi giá trị DUPR."
+      },
+      {
+        "q": "Thành tích tốt nhất của Bret Berryman trong năm 2026 là gì?",
+        "a": "Tại PPA Challenger Showdown tháng 11 năm 2026, anh xếp thứ ba trong bảng đơn nam sau khi đánh bại Vincent Rettke 7-11, 11-8, 12-10. Tại National Championships, anh thắng ván đầu 11-6 trước hạt giống số 3 Hunter Johnson."
+      },
+      {
+        "q": "Bret Berryman thuận tay phải hay tay trái?",
+        "a": "Anh thuận tay phải."
+      },
+      {
+        "q": "Bret Berryman đã giành danh hiệu PPA Tour nào chưa?",
+        "a": "Chưa xác minh được danh hiệu PPA Tour nào của anh, nên danh sách danh hiệu để trống."
+      }
+    ]
+  },
+  "newsSlugToken": "bret-berryman",
+  "newsTitleToken": "Bret Berryman"
+};
+
+export const PHOENIX_HE: PlayerProfile = {
+  "slug": "phoenix-he",
+  "name": "Phoenix He",
+  "hasVi": true,
+  "country": {
+    "en": "China",
+    "vi": "Trung Quốc"
+  },
+  "countryCode": "cn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 164,
+  "wprPoints": "230.75",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com open top 50 tables read Dec 4, 2026: his rating is not in the open men's doubles table (cutoff 6.135) or the open men's singles table (cutoff 5.953), so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng top 50 mở công khai của dupr.com đọc ngày 4 tháng 12 năm 2026: điểm của anh không nằm trong bảng đôi nam mở (mốc cuối 6,135) và bảng đơn nam mở (mốc cuối 5,953), nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Panas Malaysia Cup 2025 singles",
+        "vi": "Panas Malaysia Cup 2025 đơn"
+      },
+      "value": {
+        "en": "Under-18 men's singles champion, beat Dzarif Dzakwan 15-7",
+        "vi": "Vô địch đơn nam dưới 18 tuổi, thắng Dzarif Dzakwan 15-7"
+      }
+    },
+    {
+      "label": {
+        "en": "Panas Malaysia Cup 2025 doubles",
+        "vi": "Panas Malaysia Cup 2025 đôi"
+      },
+      "value": {
+        "en": "Under-18 men's doubles champion with Rex T",
+        "vi": "Vô địch đôi nam dưới 18 tuổi cùng Rex T"
+      }
+    },
+    {
+      "label": {
+        "en": "Capital Securities Beijing Open 2026",
+        "vi": "Capital Securities Beijing Open 2026"
+      },
+      "value": {
+        "en": "Entered the men's singles and doubles draws on home soil in Beijing",
+        "vi": "Dự vòng đấu đơn nam và đôi nam trên sân nhà tại Bắc Kinh"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "heroImage": "/images/players/phoenix-he-hero.webp",
+  "heroImage768": "/images/players/phoenix-he-hero-768.webp",
+  "heroAlt": {
+    "en": "Phoenix He poses alone in a dark grey t-shirt against a plain light background.",
+    "vi": "Phoenix He tạo dáng một mình, mặc áo thun xám đậm, trên nền sáng trơn."
+  },
+  "meta": {
+    "en": {
+      "title": "Phoenix He - Profile, Rankings, Titles and News",
+      "description": "Phoenix He is a 16-year-old China pro ranked No. 164 in the WPR with 230.75 points, a two-time under-18 champion at the 2025 Panas Malaysia Cup."
+    },
+    "vi": {
+      "title": "Phoenix He - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Phoenix He là tay vợt chuyên nghiệp 16 tuổi của Trung Quốc, xếp hạng 164 WPR với 230,75 điểm, hai lần vô địch lứa dưới 18 tuổi tại Panas Malaysia Cup 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Phoenix He is a 16-year-old professional pickleball player representing China. The right-handed player is ranked No. 164 in the Men's World Pickleball Rankings with 230.75 points. His PPA profile lists him under the name Phoenix He, while the profile address and the DUPR rankings use his full name, He Yonglin.",
+      "He broke through at the PPA Tour Asia Panas Malaysia Cup in September 2025 in Shah Alam, Selangor, winning two under-18 titles. He took the men's singles crown on September 25, beating Dzarif Dzakwan 15-7 in the final, then won the men's doubles title with Rex T on September 28, beating Bhannawitch B and Dzarif Dzakwan 15-11. Both titles were junior under-18 events on the PPA Tour Asia circuit, so they are recorded here and not in the PPA Tour titles list.",
+      "In 2026 He stepped onto the main PPA Tour, playing singles matches against Jackson Painter and Dawson Davis at the 2025 Pickleball World Championships, and he entered the men's singles and doubles draws at the Capital Securities Beijing Open in June 2026 on home soil at the National Tennis Center in Beijing. His DUPR ratings do not appear in the public open top 50 tables, and no PPA Tour title has been verified for him."
+    ],
+    "vi": [
+      "Phoenix He là tay vợt pickleball chuyên nghiệp 16 tuổi đại diện Trung Quốc. Anh thuận tay phải và đang xếp hạng 164 trên bảng xếp hạng WPR nam với 230,75 điểm. Hồ sơ PPA ghi tên anh là Phoenix He, trong khi địa chỉ hồ sơ và bảng xếp hạng DUPR dùng tên đầy đủ của anh là He Yonglin.",
+      "Anh tạo dấu ấn tại PPA Tour Asia Panas Malaysia Cup tháng 9 năm 2025 ở Shah Alam, Selangor, giành hai danh hiệu lứa dưới 18 tuổi. Anh vô địch đơn nam ngày 25 tháng 9 sau khi thắng Dzarif Dzakwan 15-7 ở chung kết, rồi vô địch đôi nam cùng Rex T ngày 28 tháng 9 sau khi thắng Bhannawitch B và Dzarif Dzakwan 15-11. Cả hai đều là giải trẻ dưới 18 tuổi thuộc hệ thống PPA Tour Asia nên chỉ ghi nhận tại đây, không đưa vào danh sách danh hiệu PPA Tour.",
+      "Năm 2026, He bước lên PPA Tour chính, thi đấu các trận đơn gặp Jackson Painter và Dawson Davis tại Giải vô địch pickleball thế giới 2025, đồng thời dự vòng đấu đơn nam và đôi nam tại Capital Securities Beijing Open tháng 6 năm 2026 trên sân nhà ở Trung tâm Quần vợt Quốc gia Bắc Kinh. Điểm DUPR của anh không có trong các bảng top 50 mở công khai và chưa xác minh được danh hiệu PPA Tour nào của anh."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Phoenix He represent?",
+        "a": "He represents China."
+      },
+      {
+        "q": "What is Phoenix He's DUPR rating?",
+        "a": "His DUPR ratings do not appear in the public dupr.com open top 50 doubles or singles tables, so no DUPR value is listed."
+      },
+      {
+        "q": "What did Phoenix He win at the Panas Malaysia Cup in 2025?",
+        "a": "He won two under-18 titles at the PPA Tour Asia Panas Malaysia Cup in Shah Alam: men's singles, beating Dzarif Dzakwan 15-7, and men's doubles with Rex T."
+      },
+      {
+        "q": "How old is Phoenix He?",
+        "a": "He is 16 years old as of December 4, 2026."
+      },
+      {
+        "q": "Why is he listed as He Yonglin in some places?",
+        "a": "He Yonglin is his full name. His PPA profile address and the DUPR rankings use He Yonglin, while his PPA profile displays the name Phoenix He."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Phoenix He đại diện quốc gia nào?",
+        "a": "Anh đại diện Trung Quốc."
+      },
+      {
+        "q": "Điểm DUPR của Phoenix He là bao nhiêu?",
+        "a": "Điểm DUPR của anh không có trong các bảng top 50 mở đơn và đôi công khai của dupr.com, nên không ghi giá trị DUPR."
+      },
+      {
+        "q": "Phoenix He đã giành gì tại Panas Malaysia Cup 2025?",
+        "a": "Anh giành hai danh hiệu dưới 18 tuổi tại PPA Tour Asia Panas Malaysia Cup ở Shah Alam: đơn nam sau khi thắng Dzarif Dzakwan 15-7, và đôi nam cùng Rex T."
+      },
+      {
+        "q": "Phoenix He bao nhiêu tuổi?",
+        "a": "Anh 16 tuổi tính đến ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Vì sao có nơi ghi tên anh là He Yonglin?",
+        "a": "He Yonglin là tên đầy đủ của anh. Địa chỉ hồ sơ PPA và bảng xếp hạng DUPR dùng tên He Yonglin, trong khi hồ sơ PPA hiển thị tên Phoenix He."
+      }
+    ]
+  },
+  "newsSlugToken": "phoenix-he",
+  "newsTitleToken": "Phoenix He"
+};
+
+export const CAROLINE_MAGUIRE: PlayerProfile = {
+  "slug": "caroline-maguire",
+  "name": "Caroline Maguire",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 163,
+  "wprPoints": "176.15",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com open top 50 tables read Dec 4, 2026: her rating is not in the open women's doubles table (cutoff 5.771) or the open women's singles table (cutoff 5.352), so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng top 50 mở công khai của dupr.com đọc ngày 4 tháng 12 năm 2026: điểm của cô không nằm trong bảng đôi nữ mở (mốc cuối 5,771) và bảng đơn nữ mở (mốc cuối 5,352), nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Proton Daytona Beach Open 2026",
+        "vi": "Proton Daytona Beach Open 2026"
+      },
+      "value": {
+        "en": "Won the women's singles qualifier, then took the first game off Genie Bouchard",
+        "vi": "Thắng vòng loại đơn nữ rồi thắng ván đầu trước Genie Bouchard"
+      }
+    },
+    {
+      "label": {
+        "en": "Junior PPA girls' singles",
+        "vi": "Đơn nữ trẻ Junior PPA"
+      },
+      "value": {
+        "en": "Leads the 16U and 18U singles rankings with 6,540 and 6,000 points",
+        "vi": "Dẫn đầu bảng đơn nữ 16U và 18U với 6.540 và 6.000 điểm"
+      }
+    },
+    {
+      "label": {
+        "en": "Veolia Pickleball National Championships 2026",
+        "vi": "Veolia Pickleball National Championships 2026"
+      },
+      "value": {
+        "en": "Entered Junior Girls Singles U18 and Doubles U18",
+        "vi": "Dự nội dung đơn nữ trẻ U18 và đôi nữ trẻ U18"
+      }
+    }
+  ],
+  "heightCm": 170,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Overland Park, Kansas",
+    "vi": "Overland Park, Kansas"
+  },
+  "meta": {
+    "en": {
+      "title": "Caroline Maguire - Profile, Rankings, Titles and News",
+      "description": "Caroline Maguire is a 15-year-old United States pro ranked No. 163 in the WPR with 176.15 points, the Junior PPA girls' singles leader who qualified for the Daytona Beach Open main draw."
+    },
+    "vi": {
+      "title": "Caroline Maguire - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Caroline Maguire là tay vợt chuyên nghiệp 15 tuổi của Hoa Kỳ, xếp hạng 163 WPR với 176,15 điểm, tay vợt dẫn đầu đơn nữ trẻ Junior PPA và đã vượt qua vòng loại để vào vòng đấu chính Daytona Beach Open."
+    }
+  },
+  "bio": {
+    "en": [
+      "Caroline Maguire is a 15-year-old professional pickleball player representing the United States and based in Overland Park, Kansas. The right-handed player stands 5 feet 7 inches tall and is ranked No. 163 in the Women's World Pickleball Rankings with 176.15 points. Her PPA profile lists 20 tournaments across the 2025 and 2026 seasons.",
+      "Maguire's breakthrough on the main tour came at the Proton Daytona Beach Open in November 2026 at Pictona at Holly Hill. She finished first in the eight-player women's singles qualifier, then took the opening game 11-9 off No. 9 seed Genie Bouchard in the main draw before Bouchard came back to win 9-11, 11-4, 11-4. She also played women's doubles with Andi Godwin, losing in the round of 32 to Angie Walker and Alex Walker 11-4, 11-4, and contested women's doubles with Eliana Ling and mixed doubles with Maverick Messinger at the same event.",
+      "Maguire is the leading junior girl in the United States. On the official Junior PPA rankings last updated November 25, 2026, she leads both the girls' 16U singles with 6,540 points and the girls' 18U singles with 6,000 points, double the total of second-placed Jing Robinson. She entered the Junior Girls Singles U18 and Doubles U18 draws at the Veolia Pickleball National Championships in September 2026. No PPA Tour title has been verified for her, and her DUPR ratings do not appear in the public open top 50 tables."
+    ],
+    "vi": [
+      "Caroline Maguire là tay vợt pickleball chuyên nghiệp 15 tuổi đại diện Hoa Kỳ, hiện sống tại Overland Park, Kansas. Cô thuận tay phải, cao 5 foot 7 inch và đang xếp hạng 163 trên bảng xếp hạng WPR nữ với 176,15 điểm. Hồ sơ PPA của cô ghi nhận 20 giải đấu trong hai mùa 2025 và 2026.",
+      "Bước đột phá của Maguire trên hệ thống chính đến tại Proton Daytona Beach Open tháng 11 năm 2026 ở Pictona tại Holly Hill. Cô xếp thứ nhất vòng loại đơn nữ gồm tám tay vợt, rồi thắng ván đầu 11-9 trước hạt giống số 9 Genie Bouchard ở vòng đấu chính trước khi Bouchard lội ngược dòng thắng 9-11, 11-4, 11-4. Cô cũng thi đấu đôi nữ cùng Andi Godwin và thua ở vòng 32 trước Angie Walker và Alex Walker 11-4, 11-4, đồng thời dự đôi nữ cùng Eliana Ling và đôi nam nữ cùng Maverick Messinger tại cùng giải đấu.",
+      "Maguire là tay vợt nữ trẻ hàng đầu tại Hoa Kỳ. Trên bảng xếp hạng Junior PPA chính thức cập nhật lần cuối ngày 25 tháng 11 năm 2026, cô dẫn đầu cả đơn nữ 16U với 6.540 điểm và đơn nữ 18U với 6.000 điểm, gấp đôi tổng điểm của người xếp thứ hai Jing Robinson. Cô đã dự nội dung đơn nữ trẻ U18 và đôi nữ trẻ U18 tại Veolia Pickleball National Championships tháng 9 năm 2026. Chưa xác minh được danh hiệu PPA Tour nào của cô, và điểm DUPR của cô không có trong các bảng top 50 mở công khai."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Caroline Maguire represent?",
+        "a": "She represents the United States and is based in Overland Park, Kansas."
+      },
+      {
+        "q": "What is Caroline Maguire's DUPR rating?",
+        "a": "Her DUPR ratings do not appear in the public dupr.com open top 50 doubles or singles tables, so no DUPR value is listed."
+      },
+      {
+        "q": "How did Caroline Maguire do at the Daytona Beach Open in 2026?",
+        "a": "She won the eight-player women's singles qualifier, then took the first game 11-9 off No. 9 seed Genie Bouchard before losing 9-11, 11-4, 11-4."
+      },
+      {
+        "q": "Is Caroline Maguire the top-ranked junior girl?",
+        "a": "Yes. She leads both the Junior PPA girls' 16U singles with 6,540 points and the 18U singles with 6,000 points, as of November 25, 2026."
+      },
+      {
+        "q": "How tall is Caroline Maguire and which hand does she play with?",
+        "a": "She is 5 feet 7 inches tall and plays right-handed."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Caroline Maguire đại diện quốc gia nào?",
+        "a": "Cô đại diện Hoa Kỳ và hiện sống tại Overland Park, Kansas."
+      },
+      {
+        "q": "Điểm DUPR của Caroline Maguire là bao nhiêu?",
+        "a": "Điểm DUPR của cô không có trong các bảng top 50 mở đơn và đôi công khai của dupr.com, nên không ghi giá trị DUPR."
+      },
+      {
+        "q": "Caroline Maguire thi đấu ra sao tại Daytona Beach Open 2026?",
+        "a": "Cô thắng vòng loại đơn nữ gồm tám tay vợt, rồi thắng ván đầu 11-9 trước hạt giống số 9 Genie Bouchard trước khi thua 9-11, 11-4, 11-4."
+      },
+      {
+        "q": "Caroline Maguire có phải tay vợt nữ trẻ số một không?",
+        "a": "Đúng. Cô dẫn đầu cả đơn nữ 16U với 6.540 điểm và đơn nữ 18U với 6.000 điểm của Junior PPA, tính đến ngày 25 tháng 11 năm 2026."
+      },
+      {
+        "q": "Caroline Maguire cao bao nhiêu và thuận tay nào?",
+        "a": "Cô cao 5 foot 7 inch và thuận tay phải."
+      }
+    ]
+  },
+  "newsSlugToken": "caroline-maguire",
+  "newsTitleToken": "Caroline Maguire"
+};
+
+export const TRISTAN_DUSSAULT: PlayerProfile = {
+  "slug": "tristan-dussault",
+  "name": "Tristan Dussault",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 165,
+  "wprPoints": "228.35",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "6.033",
+    "note": {
+      "en": "DUPR singles rating from the dupr.com open men's singles rankings (rank 38), read Dec 4, 2026. His doubles rating is not in the public top 50 open men's doubles table, so no doubles value is listed.",
+      "vi": "Điểm DUPR đơn theo bảng xếp hạng đơn nam mở của dupr.com (hạng 38), đọc ngày 4 tháng 12 năm 2026. Điểm đôi của anh không nằm trong top 50 của bảng đôi nam mở công khai nên không ghi giá trị đôi."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "APP Columbus Open 2026",
+        "vi": "APP Columbus Open 2026"
+      },
+      "value": {
+        "en": "Men's pro singles gold, beating Dusty Boyer 9-11, 11-7, 11-4",
+        "vi": "Huy chương vàng đơn nam chuyên nghiệp, thắng Dusty Boyer 9-11, 11-7, 11-4"
+      }
+    },
+    {
+      "label": {
+        "en": "APP Dillons Overland Park Open 2026",
+        "vi": "APP Dillons Overland Park Open 2026"
+      },
+      "value": {
+        "en": "Mixed pro doubles gold with Allison Harris; men's pro singles silver",
+        "vi": "Huy chương vàng đôi nam nữ chuyên nghiệp cùng Allison Harris; huy chương bạc đơn nam chuyên nghiệp"
+      }
+    },
+    {
+      "label": {
+        "en": "Atlanta PPA Challenger 2026",
+        "vi": "Atlanta PPA Challenger 2026"
+      },
+      "value": {
+        "en": "Men's singles pro title",
+        "vi": "Vô địch đơn nam chuyên nghiệp"
+      }
+    },
+    {
+      "label": {
+        "en": "APP U.S. National Team",
+        "vi": "Đội tuyển quốc gia Hoa Kỳ của APP"
+      },
+      "value": {
+        "en": "Member of the APP U.S. National Team",
+        "vi": "Thành viên đội tuyển quốc gia Hoa Kỳ của APP"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Kissimmee, Florida",
+    "vi": "Kissimmee, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Tristan Dussault - Profile, Rankings, Titles and News",
+      "description": "Tristan Dussault is an 18-year-old United States pro ranked No. 165 in the WPR with 228.35 points, a DUPR open singles rating of 6.033 and a two-time APP Tour gold medalist in 2026."
+    },
+    "vi": {
+      "title": "Tristan Dussault - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Tristan Dussault là tay vợt chuyên nghiệp 18 tuổi của Hoa Kỳ, xếp hạng 165 WPR với 228,35 điểm, điểm DUPR đơn mở 6,033 và hai lần giành huy chương vàng APP Tour năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Tristan Dussault is an 18-year-old professional pickleball player representing the United States and based in Kissimmee, Florida. The right-handed player is ranked No. 165 in the Men's World Pickleball Rankings with 228.35 points. His DUPR open singles rating is 6.033, and he is a member of the APP U.S. National Team.",
+      "Dussault turned 18 in August 2026 and spent the month playing his way through the APP and PPA Challenger circuits. He won the men's singles pro title at the Atlanta PPA Challenger in late August 2026, then played the APP Detroit Open, where he kept a player blog for the APP Tour. He is the second oldest of four siblings, and his parents travel to tournaments with him when they can.",
+      "His breakout came in September 2026 at the APP Dillons Overland Park Open, where he won his first career APP Tour gold medal in mixed pro doubles with Allison Harris. Seeded 21st, the pair came back from a game down and saved five match points to beat Emilia Schmidt and Jack Munro 11-3, 11-5, 12-10 in the final, hours after Dussault lost his first APP singles final to Ammar Wazir. Two weeks later at the APP Columbus Open he won his first men's pro singles title, beating Dusty Boyer 9-11, 11-7, 11-4. He also reached the men's Open doubles final at the APP-powered English Open with Ronan Camron. He has not yet won a PPA Tour title."
+    ],
+    "vi": [
+      "Tristan Dussault là tay vợt pickleball chuyên nghiệp 18 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Kissimmee, Florida. Anh thuận tay phải và đang xếp hạng 165 trên bảng xếp hạng WPR nam với 228,35 điểm. Điểm DUPR đơn mở của anh là 6,033, và anh là thành viên đội tuyển quốc gia Hoa Kỳ của APP.",
+      "Dussault bước sang tuổi 18 vào tháng 8 năm 2026 và dành cả tháng thi đấu trên hệ thống APP và PPA Challenger. Anh vô địch đơn nam chuyên nghiệp tại Atlanta PPA Challenger cuối tháng 8 năm 2026, sau đó thi đấu APP Detroit Open, nơi anh viết nhật ký cho APP Tour. Anh là con thứ hai trong gia đình có bốn anh chị em, và cha mẹ anh đến cổ vũ tại các giải đấu khi có thể.",
+      "Bước đột phá của anh đến vào tháng 9 năm 2026 tại APP Dillons Overland Park Open, nơi anh giành huy chương vàng APP Tour đầu tiên trong sự nghiệp ở nội dung đôi nam nữ chuyên nghiệp cùng Allison Harris. Với vị trí hạt giống số 21, cặp đôi lội ngược dòng sau khi thua ván đầu và cứu năm điểm quyết định để thắng Emilia Schmidt và Jack Munro 11-3, 11-5, 12-10 ở chung kết, chỉ vài giờ sau khi Dussault thua trận chung kết đơn APP đầu tiên trước Ammar Wazir. Hai tuần sau tại APP Columbus Open, anh giành danh hiệu đơn nam chuyên nghiệp đầu tiên khi thắng Dusty Boyer 9-11, 11-7, 11-4. Anh cũng vào chung kết đôi nam mở rộng tại English Open do APP tổ chức cùng Ronan Camron. Anh vẫn chưa giành danh hiệu PPA Tour nào."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Tristan Dussault represent?",
+        "a": "He represents the United States."
+      },
+      {
+        "q": "What is Tristan Dussault's DUPR rating?",
+        "a": "His DUPR open singles rating is 6.033, ranked 38th in the open men's singles table. His doubles rating is not in the public top 50 open table."
+      },
+      {
+        "q": "How old is Tristan Dussault?",
+        "a": "He is 18 years old and based in Kissimmee, Florida."
+      },
+      {
+        "q": "What were Tristan Dussault's biggest results in 2026?",
+        "a": "He won mixed pro doubles gold with Allison Harris at the APP Dillons Overland Park Open, men's pro singles gold at the APP Columbus Open by beating Dusty Boyer, and the men's singles pro title at the Atlanta PPA Challenger."
+      },
+      {
+        "q": "Has Tristan Dussault won a PPA Tour title?",
+        "a": "No. His titles so far have come on the APP Tour and the PPA Challenger Series, and no PPA Tour title has been verified."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Tristan Dussault đại diện quốc gia nào?",
+        "a": "Anh đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Tristan Dussault là bao nhiêu?",
+        "a": "Điểm DUPR đơn mở của anh là 6,033, xếp hạng 38 ở bảng đơn nam mở. Điểm đôi của anh không nằm trong top 50 của bảng mở công khai."
+      },
+      {
+        "q": "Tristan Dussault bao nhiêu tuổi?",
+        "a": "Anh 18 tuổi và sinh sống tại Kissimmee, Florida."
+      },
+      {
+        "q": "Những thành tích lớn nhất của Tristan Dussault năm 2026 là gì?",
+        "a": "Anh giành huy chương vàng đôi nam nữ chuyên nghiệp cùng Allison Harris tại APP Dillons Overland Park Open, huy chương vàng đơn nam chuyên nghiệp tại APP Columbus Open khi thắng Dusty Boyer, và vô địch đơn nam chuyên nghiệp tại Atlanta PPA Challenger."
+      },
+      {
+        "q": "Tristan Dussault đã giành danh hiệu PPA Tour nào chưa?",
+        "a": "Chưa. Các danh hiệu của anh đến nay thuộc về APP Tour và PPA Challenger Series, và chưa xác minh được danh hiệu PPA Tour nào."
+      }
+    ]
+  },
+  "newsSlugToken": "tristan-dussault",
+  "newsTitleToken": "Tristan Dussault"
+};
+
+export const AVEREE_BECK: PlayerProfile = {
+  "slug": "averee-beck",
+  "name": "Averee Beck",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 164,
+  "wprPoints": "176",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: neither her singles nor her doubles rating appears in the public top 50 open women's tables on dupr.com, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cả điểm đơn và điểm đôi của cô đều không nằm trong top 50 của các bảng nữ mở công khai trên dupr.com, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2026",
+        "vi": "PPA Challenger Showdown 2026"
+      },
+      "value": {
+        "en": "Women's doubles semifinal with Bella Nelson",
+        "vi": "Bán kết đôi nữ cùng Bella Nelson"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger Series women's singles",
+        "vi": "Đơn nữ PPA Challenger Series"
+      },
+      "value": {
+        "en": "Rank 17 with 134 points",
+        "vi": "Hạng 17 với 134 điểm"
+      }
+    },
+    {
+      "label": {
+        "en": "Dink Awards 2023",
+        "vi": "Dink Awards 2023"
+      },
+      "value": {
+        "en": "College Player of the Year nominee",
+        "vi": "Ứng viên giải Tay vợt sinh viên của năm"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "St. George, Utah",
+    "vi": "St. George, Utah"
+  },
+  "meta": {
+    "en": {
+      "title": "Averee Beck - Profile, Rankings, Titles and News",
+      "description": "Averee Beck is a 22-year-old United States pro ranked No. 164 in the WPR with 176 points, a PPA Challenger Series regular who reached the women's doubles semifinals at the 2026 Challenger Showdown."
+    },
+    "vi": {
+      "title": "Averee Beck - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Averee Beck là tay vợt chuyên nghiệp 22 tuổi của Hoa Kỳ, xếp hạng 164 WPR với 176 điểm, gương mặt quen thuộc của PPA Challenger Series từng vào bán kết đôi nữ tại Challenger Showdown 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Averee Beck is a 22-year-old professional pickleball player representing the United States and based in St. George, Utah. The right-handed player is ranked No. 164 in the Women's World Pickleball Rankings with 176 points. She competes mainly on the PPA Challenger Series, the PPA-run pathway tour for aspiring professionals.",
+      "On the 2026 Challenger Series she is ranked 17th in women's singles with 134 points. At the season-ending PPA Challenger Showdown in November 2026 at Brookhaven Country Club, she played women's doubles with Bella Nelson, won their pool, and reached the semifinals, where they lost to Marisa Ruiz and Kelsey Laurente 11-3, 11-5. The Showdown awarded 2027 PPA Tour contracts to its eight winners.",
+      "Beck came through the college game and was a nominee for College Player of the Year at the 2023 Dink Awards. She played amateur events including the Fall Brawl in 2023 before moving onto the pro Challenger circuit, and she was interviewed about her Challenger journey on the Unforced Errors podcast at the PPA Challenger in Charlotte in October 2026. She has not yet won a PPA Tour title."
+    ],
+    "vi": [
+      "Averee Beck là tay vợt pickleball chuyên nghiệp 22 tuổi đại diện Hoa Kỳ, hiện sinh sống tại St. George, Utah. Cô thuận tay phải và đang xếp hạng 164 trên bảng xếp hạng WPR nữ với 176 điểm. Cô thi đấu chủ yếu tại PPA Challenger Series, hệ thống giải đấu của PPA dành cho các tay vợt trẻ hướng tới chuyên nghiệp.",
+      "Tại Challenger Series mùa 2026, cô xếp hạng 17 đơn nữ với 134 điểm. Tại PPA Challenger Showdown cuối mùa tháng 11 năm 2026 ở Brookhaven Country Club, cô thi đấu đôi nữ cùng Bella Nelson, thắng vòng bảng và vào bán kết, nơi họ thua Marisa Ruiz và Kelsey Laurente 11-3, 11-5. Showdown trao hợp đồng PPA Tour 2027 cho tám nhà vô địch của giải.",
+      "Beck trưởng thành từ pickleball sinh viên và từng là ứng viên giải Tay vợt sinh viên của năm tại Dink Awards 2023. Cô từng thi đấu các giải phong trào như Fall Brawl năm 2023 trước khi lên hệ thống Challenger chuyên nghiệp, và cô đã trả lời phỏng vấn về hành trình Challenger của mình trên podcast Unforced Errors tại PPA Challenger ở Charlotte tháng 10 năm 2026. Cô vẫn chưa giành danh hiệu PPA Tour nào."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Averee Beck represent?",
+        "a": "She represents the United States."
+      },
+      {
+        "q": "What is Averee Beck's DUPR rating?",
+        "a": "No rating is listed. Neither her singles nor her doubles rating appears in the public top 50 open women's tables on dupr.com."
+      },
+      {
+        "q": "What was Averee Beck's best result in 2026?",
+        "a": "She reached the women's doubles semifinals at the PPA Challenger Showdown with Bella Nelson, losing to Marisa Ruiz and Kelsey Laurente."
+      },
+      {
+        "q": "Where is Averee Beck based, and which hand does she play with?",
+        "a": "She is based in St. George, Utah, and plays right-handed."
+      },
+      {
+        "q": "Did Averee Beck play college pickleball?",
+        "a": "Yes. She was a nominee for College Player of the Year at the 2023 Dink Awards."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Averee Beck đại diện quốc gia nào?",
+        "a": "Cô đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Averee Beck là bao nhiêu?",
+        "a": "Không ghi điểm nào. Cả điểm đơn và điểm đôi của cô đều không nằm trong top 50 của các bảng nữ mở công khai trên dupr.com."
+      },
+      {
+        "q": "Thành tích tốt nhất của Averee Beck năm 2026 là gì?",
+        "a": "Cô vào bán kết đôi nữ tại PPA Challenger Showdown cùng Bella Nelson và thua Marisa Ruiz và Kelsey Laurente."
+      },
+      {
+        "q": "Averee Beck sinh sống ở đâu và thuận tay nào?",
+        "a": "Cô sinh sống tại St. George, Utah, và thuận tay phải."
+      },
+      {
+        "q": "Averee Beck có chơi pickleball sinh viên không?",
+        "a": "Có. Cô từng là ứng viên giải Tay vợt sinh viên của năm tại Dink Awards 2023."
+      }
+    ]
+  },
+  "newsSlugToken": "averee-beck",
+  "newsTitleToken": "Averee Beck"
+};
+
+export const AIBIKA_KALSARIEVA: PlayerProfile = {
+  "slug": "aibika-kalsarieva",
+  "name": "Aibika Kalsarieva",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 165,
+  "wprPoints": "169.625",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "doubles": "5.894",
+    "note": {
+      "en": "DUPR doubles rating from the dupr.com open women's doubles rankings (rank 31), read Dec 4, 2026. Her singles rating is not in the public top 50 open women's singles table, so no singles value is listed.",
+      "vi": "Điểm DUPR đôi theo bảng xếp hạng đôi nữ mở của dupr.com (hạng 31), đọc ngày 4 tháng 12 năm 2026. Điểm đơn của cô không nằm trong top 50 của bảng đơn nữ mở công khai nên không ghi giá trị đơn."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "CNPL 2026 top women's player",
+        "vi": "Tay vợt nữ xuất sắc nhất CNPL 2026"
+      },
+      "value": {
+        "en": "48-16 record, 75.0% win rate, league-leading plus-251 differential",
+        "vi": "Thành tích 48-16, tỷ lệ thắng 75,0%, hiệu số cộng 251 cao nhất giải"
+      }
+    },
+    {
+      "label": {
+        "en": "CNPL C4 Championship 2026",
+        "vi": "Vô địch CNPL C4 2026"
+      },
+      "value": {
+        "en": "C4 champion with London Smash; 28-6 in women's doubles with Anne-Sophie Courteau",
+        "vi": "Vô địch C4 cùng London Smash; 28-6 ở đôi nữ cùng Anne-Sophie Courteau"
+      }
+    },
+    {
+      "label": {
+        "en": "DUPR regional ranking",
+        "vi": "Xếp hạng khu vực DUPR"
+      },
+      "value": {
+        "en": "No. 1 Women's Doubles, Asia",
+        "vi": "Số 1 đôi nữ châu Á"
+      }
+    },
+    {
+      "label": {
+        "en": "Paddle",
+        "vi": "Vợt thi đấu"
+      },
+      "value": {
+        "en": "MK47 Signature Pro, a paddle she helped design",
+        "vi": "MK47 Signature Pro, mẫu vợt cô tham gia thiết kế"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Havertown, Pennsylvania",
+    "vi": "Havertown, Pennsylvania"
+  },
+  "meta": {
+    "en": {
+      "title": "Aibika Kalsarieva - Profile, Rankings, Titles and News",
+      "description": "Aibika Kalsarieva is a 42-year-old United States pro ranked No. 165 in the WPR with 169.625 points, a DUPR open doubles rating of 5.894 and the top women's player of the 2026 CNPL season."
+    },
+    "vi": {
+      "title": "Aibika Kalsarieva - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Aibika Kalsarieva là tay vợt chuyên nghiệp 42 tuổi của Hoa Kỳ, xếp hạng 165 WPR với 169,625 điểm, điểm DUPR đôi mở 5,894 và là tay vợt nữ xuất sắc nhất mùa CNPL 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Aibika Kalsarieva is a 42-year-old professional pickleball player representing the United States and based in Havertown, Pennsylvania. The right-handed player is ranked No. 165 in the Women's World Pickleball Rankings with 169.625 points. Her DUPR open doubles rating is 5.894, and she was ranked No. 1 in Women's Doubles in Asia in the DUPR regional rankings.",
+      "Kalsarieva made her mark in the Canadian National Pickleball League in 2026, her first recorded CNPL season. Drafted seventh overall by London Smash, she finished as the top women's player of the season with a 48-16 record, a 75.0% win rate and a league-leading plus-251 point differential. She went 28-6 in women's doubles, playing every game alongside Anne-Sophie Courteau, and put together an 11-game winning streak. She helped London Smash capture the C4 Championship and led the 2026 draft class in wins and point differential.",
+      "She plays the MK47 Signature Pro, a paddle she helped design from the first prototype to the finished product. On the PPA Tour her profile lists two tournaments, and she has not yet won a PPA Tour title."
+    ],
+    "vi": [
+      "Aibika Kalsarieva là tay vợt pickleball chuyên nghiệp 42 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Havertown, Pennsylvania. Cô thuận tay phải và đang xếp hạng 165 trên bảng xếp hạng WPR nữ với 169,625 điểm. Điểm DUPR đôi mở của cô là 5,894, và cô từng xếp số 1 đôi nữ châu Á trong bảng xếp hạng khu vực của DUPR.",
+      "Kalsarieva tạo dấu ấn tại Giải pickleball quốc gia Canada (CNPL) mùa 2026, mùa giải CNPL đầu tiên được ghi nhận của cô. Được London Smash chọn ở lượt thứ bảy trong kỳ tuyển chọn, cô kết thúc mùa giải với tư cách tay vợt nữ xuất sắc nhất khi đạt thành tích 48-16, tỷ lệ thắng 75,0% và hiệu số cộng 251 cao nhất giải. Cô đạt 28-6 ở đôi nữ, thi đấu mọi trận cùng Anne-Sophie Courteau, và có chuỗi 11 trận thắng liên tiếp. Cô góp phần giúp London Smash vô địch C4 và dẫn đầu khóa tuyển chọn 2026 về số trận thắng và hiệu số điểm.",
+      "Cô sử dụng vợt MK47 Signature Pro, mẫu vợt cô tham gia thiết kế từ bản mẫu đầu tiên đến sản phẩm hoàn thiện. Tại PPA Tour, hồ sơ của cô ghi hai giải đấu, và cô vẫn chưa giành danh hiệu PPA Tour nào."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Aibika Kalsarieva represent?",
+        "a": "She represents the United States."
+      },
+      {
+        "q": "What is Aibika Kalsarieva's DUPR rating?",
+        "a": "Her DUPR open doubles rating is 5.894, ranked 31st in the open women's doubles table. Her singles rating is not in the public top 50 open table."
+      },
+      {
+        "q": "What did Aibika Kalsarieva achieve in the CNPL in 2026?",
+        "a": "She was the top women's player of the 2026 CNPL season with London Smash, going 48-16 with a 75.0% win rate and a league-leading plus-251 differential, and helped the team win the C4 Championship."
+      },
+      {
+        "q": "What paddle does Aibika Kalsarieva use?",
+        "a": "She plays the MK47 Signature Pro, a paddle she helped design."
+      },
+      {
+        "q": "Has Aibika Kalsarieva won a PPA Tour title?",
+        "a": "No. No PPA Tour title has been verified for her yet."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Aibika Kalsarieva đại diện quốc gia nào?",
+        "a": "Cô đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Aibika Kalsarieva là bao nhiêu?",
+        "a": "Điểm DUPR đôi mở của cô là 5,894, xếp hạng 31 ở bảng đôi nữ mở. Điểm đơn của cô không nằm trong top 50 của bảng mở công khai."
+      },
+      {
+        "q": "Aibika Kalsarieva đã đạt được gì tại CNPL năm 2026?",
+        "a": "Cô là tay vợt nữ xuất sắc nhất mùa CNPL 2026 cùng London Smash với thành tích 48-16, tỷ lệ thắng 75,0% và hiệu số cộng 251 cao nhất giải, đồng thời góp phần giúp đội vô địch C4."
+      },
+      {
+        "q": "Aibika Kalsarieva sử dụng vợt nào?",
+        "a": "Cô sử dụng vợt MK47 Signature Pro, mẫu vợt cô tham gia thiết kế."
+      },
+      {
+        "q": "Aibika Kalsarieva đã giành danh hiệu PPA Tour nào chưa?",
+        "a": "Chưa. Chưa xác minh được danh hiệu PPA Tour nào của cô."
+      }
+    ]
+  },
+  "newsSlugToken": "aibika-kalsarieva",
+  "newsTitleToken": "Aibika Kalsarieva"
+};
+
+
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
   { slug: "ben-johns", name: "Ben Johns", countryCode: "us", status: "live", hasVi: true },
@@ -45206,6 +46581,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "ross-whittaker", name: "Ross Whittaker", countryCode: "us", status: "live", hasVi: true },
   { slug: "audrey-adele-brown", name: "Audrey Adele Brown", countryCode: "us", status: "live", hasVi: true },
   { slug: "zoeya-khan", name: "Zoeya Khan", countryCode: "us", status: "live", hasVi: true },
+  { slug: "troy-akin", name: "Troy Akin", countryCode: "us", status: "live", hasVi: true },
+  { slug: "nicholas-wade", name: "Nicholas Wade", countryCode: "gb", status: "live", hasVi: true },
+  { slug: "rachel-summers", name: "Rachel Summers", countryCode: "us", status: "live", hasVi: true },
+  { slug: "ella-boydston", name: "Ella Boydston", countryCode: "us", status: "live", hasVi: true },
+  { slug: "bret-berryman", name: "Bret Berryman", countryCode: "us", status: "live", hasVi: true },
+  { slug: "phoenix-he", name: "Phoenix He", countryCode: "cn", status: "live", hasVi: true },
+  { slug: "caroline-maguire", name: "Caroline Maguire", countryCode: "us", status: "live", hasVi: true },
+  { slug: "tristan-dussault", name: "Tristan Dussault", countryCode: "us", status: "live", hasVi: true },
+  { slug: "averee-beck", name: "Averee Beck", countryCode: "us", status: "live", hasVi: true },
+  { slug: "aibika-kalsarieva", name: "Aibika Kalsarieva", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -45487,6 +46872,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [ROSS_WHITTAKER.slug]: ROSS_WHITTAKER,
   [AUDREY_ADELE_BROWN.slug]: AUDREY_ADELE_BROWN,
   [ZOEYA_KHAN.slug]: ZOEYA_KHAN,
+  [TROY_AKIN.slug]: TROY_AKIN,
+  [NICHOLAS_WADE.slug]: NICHOLAS_WADE,
+  [RACHEL_SUMMERS.slug]: RACHEL_SUMMERS,
+  [ELLA_BOYDSTON.slug]: ELLA_BOYDSTON,
+  [BRET_BERRYMAN.slug]: BRET_BERRYMAN,
+  [PHOENIX_HE.slug]: PHOENIX_HE,
+  [CAROLINE_MAGUIRE.slug]: CAROLINE_MAGUIRE,
+  [TRISTAN_DUSSAULT.slug]: TRISTAN_DUSSAULT,
+  [AVEREE_BECK.slug]: AVEREE_BECK,
+  [AIBIKA_KALSARIEVA.slug]: AIBIKA_KALSARIEVA,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
