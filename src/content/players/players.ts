@@ -60844,6 +60844,1217 @@ export const ASHLEE_CANDELARIA: PlayerProfile = {
   }
 };
 
+export const SYABIL_SHAHARUDIN: PlayerProfile = {
+  "slug": "syabil-shaharudin",
+  "name": "Syabil Shaharudin",
+  "hasVi": true,
+  "country": {
+    "en": "Malaysia",
+    "vi": "Malaysia"
+  },
+  "countryCode": "my",
+  "tourLabel": "PPA Tour",
+  "wprRank": 261,
+  "wprPoints": "94.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public tables or his DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên các bảng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "residence": {
+    "en": "Kuala Lumpur, Malaysia",
+    "vi": "Kuala Lumpur, Malaysia"
+  },
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "meta": {
+    "en": {
+      "title": "Syabil Shaharudin - Profile, Rankings, Titles and News",
+      "description": "Syabil Shaharudin is a Malaysian pickleball player on the PPA Tour Asia circuit and the men's world No. 261 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Syabil Shaharudin - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Syabil Shaharudin là tay vợt pickleball người Malaysia thi đấu tại hệ thống PPA Tour Asia, đứng số 261 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Syabil Shaharudin is a Malaysian professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, he is No. 261 in the Men's World Pickleball Rankings with 94.3 points. Match records list him as a Malaysia player based in Kuala Lumpur.",
+      "Syabil has contested the Malaysian stops of the PPA Tour Asia calendar, including the Panas Malaysia Cup in 2025, the Malaysia Tomaz Cup and the Leapmotor Kuala Lumpur Cup in 2026, building his ranking points on home soil against the region's leading pros.",
+      "No verified DUPR singles or doubles rating for Syabil was found on the dupr.com public tables or his pickleball.com record as read on December 4, 2026, so this profile lists no DUPR numbers. The WPR board shows only his initials, so the profile is published without a hero image."
+    ],
+    "vi": [
+      "Syabil Shaharudin là tay vợt pickleball chuyên nghiệp người Malaysia thi đấu tại hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 261 trên bảng xếp hạng pickleball nam thế giới với 94,3 điểm. Các bản ghi trận đấu ghi anh là tay vợt Malaysia sống tại Kuala Lumpur.",
+      "Syabil đã thi đấu các chặng tại Malaysia của hệ thống PPA Tour Asia, gồm Panas Malaysia Cup năm 2025, Malaysia Tomaz Cup và Leapmotor Kuala Lumpur Cup năm 2026, tích lũy điểm xếp hạng trên sân nhà trước các tay vợt hàng đầu khu vực.",
+      "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh của Syabil trên các bảng công khai dupr.com hay hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, nên hồ sơ này không ghi con số DUPR nào. Bảng WPR chỉ hiện chữ cái viết tắt của anh, nên hồ sơ được xuất bản không kèm ảnh hero."
+    ]
+  },
+  "newsSlugToken": "syabil-shaharudin",
+  "newsTitleToken": "Syabil Shaharudin",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Syabil Shaharudin?",
+        "a": "Syabil Shaharudin is a Malaysian professional pickleball player on the PPA Tour Asia circuit, based in Kuala Lumpur."
+      },
+      {
+        "q": "What is Syabil Shaharudin's world ranking?",
+        "a": "As of December 4, 2026, he is No. 261 in the Men's World Pickleball Rankings with 94.3 points."
+      },
+      {
+        "q": "What nationality does Syabil Shaharudin compete under?",
+        "a": "He competes for Malaysia, as shown by the Malaysia flag on the WPR board and his match records."
+      },
+      {
+        "q": "What are Syabil Shaharudin's DUPR ratings?",
+        "a": "No verified DUPR singles or doubles rating was found on the dupr.com public tables or his pickleball.com record as read on December 4, 2026."
+      },
+      {
+        "q": "Which events has Syabil Shaharudin played?",
+        "a": "He has played PPA Tour Asia stops in Malaysia, including the Panas Malaysia Cup 2025, the Malaysia Tomaz Cup and the Leapmotor Kuala Lumpur Cup 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Syabil Shaharudin là ai?",
+        "a": "Syabil Shaharudin là tay vợt pickleball chuyên nghiệp người Malaysia thi đấu tại hệ thống PPA Tour Asia, sống tại Kuala Lumpur."
+      },
+      {
+        "q": "Syabil Shaharudin xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 261 trên bảng xếp hạng pickleball nam thế giới với 94,3 điểm."
+      },
+      {
+        "q": "Syabil Shaharudin thi đấu cho quốc gia nào?",
+        "a": "Anh thi đấu cho Malaysia, theo cờ Malaysia trên bảng WPR và các bản ghi trận đấu của anh."
+      },
+      {
+        "q": "Điểm DUPR của Syabil Shaharudin là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh trên các bảng công khai dupr.com hay hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Syabil Shaharudin đã thi đấu những giải nào?",
+        "a": "Anh đã thi đấu các chặng PPA Tour Asia tại Malaysia, gồm Panas Malaysia Cup 2025, Malaysia Tomaz Cup và Leapmotor Kuala Lumpur Cup 2026."
+      }
+    ]
+  }
+};
+
+export const MUHAMMAD_AIMAN: PlayerProfile = {
+  "heroImage": "/images/players/muhammad-aiman-hero.webp",
+  "heroImage768": "/images/players/muhammad-aiman-hero-768.webp",
+  "heroAlt": {
+    "en": "Muhammad Aiman holding a JOOLA paddle at the net against a green wall.",
+    "vi": "Muhammad Aiman cầm vợt JOOLA bên lưới, phía trước bức tường xanh."
+  },
+  "slug": "muhammad-aiman",
+  "name": "Muhammad Aiman",
+  "hasVi": true,
+  "country": {
+    "en": "Malaysia",
+    "vi": "Malaysia"
+  },
+  "countryCode": "my",
+  "tourLabel": "PPA Tour",
+  "wprRank": 262,
+  "wprPoints": "92.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "His pickleball.com record lists DUPR ID ODVXEW, but no verified DUPR singles or doubles headline rating was displayed on the dupr.com public tables or his pickleball.com record, read on December 4, 2026.",
+      "vi": "Hồ sơ pickleball.com của anh ghi mã DUPR ODVXEW, nhưng không có điểm DUPR đơn hay đôi tiêu đề đã xác minh nào hiển thị trên các bảng công khai dupr.com hay hồ sơ pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Kuala Lumpur, Malaysia",
+    "vi": "Kuala Lumpur, Malaysia"
+  },
+  "meta": {
+    "en": {
+      "title": "Muhammad Aiman - Profile, Rankings, Titles and News",
+      "description": "Muhammad Aiman is a Malaysian pickleball player from Kuala Lumpur and the men's world No. 262 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Muhammad Aiman - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Muhammad Aiman là tay vợt pickleball người Malaysia đến từ Kuala Lumpur, đứng số 262 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Muhammad Aiman, whose full name is Muhammad Aiman Bin Hamdan, is a Malaysian professional pickleball player from Kuala Lumpur. As of December 4, 2026, he is No. 262 in the Men's World Pickleball Rankings with 92.3 points. His pickleball.com record lists him at age 25, playing left-handed and residing in Kuala Lumpur.",
+      "Aiman has been drafted into Major League Pickleball Asia by the Manila Helios, a sign of his standing among the region's emerging pros. On the PPA Tour Asia circuit he has contested the tour's Malaysian stops, and the WPR board carries his action photo from the Malaysia Tomaz Cup.",
+      "His pickleball.com record lists DUPR ID ODVXEW, but no verified DUPR singles or doubles headline rating was displayed on the dupr.com public tables or his pickleball.com record as read on December 4, 2026, so this profile lists no DUPR numbers."
+    ],
+    "vi": [
+      "Muhammad Aiman, tên đầy đủ là Muhammad Aiman Bin Hamdan, là tay vợt pickleball chuyên nghiệp người Malaysia đến từ Kuala Lumpur. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 262 trên bảng xếp hạng pickleball nam thế giới với 92,3 điểm. Hồ sơ pickleball.com của anh ghi anh 25 tuổi, thuận tay trái và sống tại Kuala Lumpur.",
+      "Aiman đã được đội Manila Helios chọn tại Major League Pickleball Asia, cho thấy vị thế của anh trong nhóm tay vợt trẻ đang lên của khu vực. Tại hệ thống PPA Tour Asia, anh đã thi đấu các chặng ở Malaysia, và bảng WPR đăng ảnh thi đấu của anh tại Malaysia Tomaz Cup.",
+      "Hồ sơ pickleball.com của anh ghi mã DUPR ODVXEW, nhưng không có điểm DUPR đơn hay đôi tiêu đề đã xác minh nào hiển thị trên các bảng công khai dupr.com hay hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, nên hồ sơ này không ghi con số DUPR nào."
+    ]
+  },
+  "newsSlugToken": "muhammad-aiman",
+  "newsTitleToken": "Muhammad Aiman",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Muhammad Aiman?",
+        "a": "Muhammad Aiman, full name Muhammad Aiman Bin Hamdan, is a Malaysian professional pickleball player from Kuala Lumpur who plays left-handed."
+      },
+      {
+        "q": "What is Muhammad Aiman's world ranking?",
+        "a": "As of December 4, 2026, he is No. 262 in the Men's World Pickleball Rankings with 92.3 points."
+      },
+      {
+        "q": "Which team drafted Muhammad Aiman?",
+        "a": "He was drafted by the Manila Helios in Major League Pickleball Asia."
+      },
+      {
+        "q": "What are Muhammad Aiman's DUPR ratings?",
+        "a": "His pickleball.com record lists DUPR ID ODVXEW, but no verified singles or doubles headline rating was displayed on the dupr.com public tables or his record as read on December 4, 2026."
+      },
+      {
+        "q": "Where does Muhammad Aiman live?",
+        "a": "His pickleball.com record lists his residence as Kuala Lumpur, Malaysia."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Muhammad Aiman là ai?",
+        "a": "Muhammad Aiman, tên đầy đủ Muhammad Aiman Bin Hamdan, là tay vợt pickleball chuyên nghiệp người Malaysia đến từ Kuala Lumpur, thuận tay trái."
+      },
+      {
+        "q": "Muhammad Aiman xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 262 trên bảng xếp hạng pickleball nam thế giới với 92,3 điểm."
+      },
+      {
+        "q": "Muhammad Aiman được đội nào chọn?",
+        "a": "Anh được đội Manila Helios chọn tại Major League Pickleball Asia."
+      },
+      {
+        "q": "Điểm DUPR của Muhammad Aiman là bao nhiêu?",
+        "a": "Hồ sơ pickleball.com của anh ghi mã DUPR ODVXEW, nhưng không có điểm đơn hay đôi tiêu đề đã xác minh nào hiển thị trên các bảng công khai dupr.com hay hồ sơ của anh theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Muhammad Aiman sống ở đâu?",
+        "a": "Hồ sơ pickleball.com của anh ghi nơi ở là Kuala Lumpur, Malaysia."
+      }
+    ]
+  }
+};
+
+export const YAAMUNAN_VENKATESAN: PlayerProfile = {
+  "slug": "yaamunan-venkatesan",
+  "name": "Yaamunan Venkatesan",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 263,
+  "wprPoints": "91.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public tables or his DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên các bảng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "residence": {
+    "en": "Tustin, California, USA",
+    "vi": "Tustin, California, Hoa Kỳ"
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heightCm": 180,
+  "meta": {
+    "en": {
+      "title": "Yaamunan Venkatesan - Profile, Rankings, Titles and News",
+      "description": "Yaamunan Venkatesan is an American pickleball player based in Tustin, California, and the men's world No. 263 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Yaamunan Venkatesan - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Yaamunan Venkatesan là tay vợt pickleball người Mỹ sống tại Tustin, California, đứng số 263 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Yaamunan Venkatesan is a professional pickleball player who competes for the United States and is based in Tustin, California. As of December 4, 2026, he is No. 263 in the Men's World Pickleball Rankings with 91.5 points.",
+      "Venkatesan appears in the men's doubles world ranking list published by Pickleball Navi under the United States, and tournament brackets list him from Tustin, California. His ranking points have been built through PPA circuit appearances in the United States.",
+      "No verified DUPR singles or doubles rating for Venkatesan was found on the dupr.com public tables or his pickleball.com record as read on December 4, 2026, so this profile lists no DUPR numbers. The WPR board shows only his initials, so the profile is published without a hero image."
+    ],
+    "vi": [
+      "Yaamunan Venkatesan là tay vợt pickleball chuyên nghiệp thi đấu cho Hoa Kỳ và sống tại Tustin, California. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 263 trên bảng xếp hạng pickleball nam thế giới với 91,5 điểm.",
+      "Venkatesan xuất hiện trong danh sách xếp hạng đôi nam thế giới của Pickleball Navi dưới tên Hoa Kỳ, và các bảng đấu ghi anh đến từ Tustin, California. Điểm xếp hạng của anh được tích lũy qua các lần thi đấu tại hệ thống PPA ở Hoa Kỳ.",
+      "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh của Venkatesan trên các bảng công khai dupr.com hay hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, nên hồ sơ này không ghi con số DUPR nào. Bảng WPR chỉ hiện chữ cái viết tắt của anh, nên hồ sơ được xuất bản không kèm ảnh hero."
+    ]
+  },
+  "newsSlugToken": "yaamunan-venkatesan",
+  "newsTitleToken": "Yaamunan Venkatesan",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Yaamunan Venkatesan?",
+        "a": "Yaamunan Venkatesan is a professional pickleball player who competes for the United States and is based in Tustin, California."
+      },
+      {
+        "q": "What is Yaamunan Venkatesan's world ranking?",
+        "a": "As of December 4, 2026, he is No. 263 in the Men's World Pickleball Rankings with 91.5 points."
+      },
+      {
+        "q": "What nationality does Yaamunan Venkatesan compete under?",
+        "a": "He competes for the United States, as listed in the Pickleball Navi men's doubles world ranking."
+      },
+      {
+        "q": "What are Yaamunan Venkatesan's DUPR ratings?",
+        "a": "No verified DUPR singles or doubles rating was found on the dupr.com public tables or his pickleball.com record as read on December 4, 2026."
+      },
+      {
+        "q": "Where is Yaamunan Venkatesan based?",
+        "a": "Tournament brackets and rating records list him from Tustin, California, USA."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Yaamunan Venkatesan là ai?",
+        "a": "Yaamunan Venkatesan là tay vợt pickleball chuyên nghiệp thi đấu cho Hoa Kỳ và sống tại Tustin, California."
+      },
+      {
+        "q": "Yaamunan Venkatesan xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 263 trên bảng xếp hạng pickleball nam thế giới với 91,5 điểm."
+      },
+      {
+        "q": "Yaamunan Venkatesan thi đấu cho quốc gia nào?",
+        "a": "Anh thi đấu cho Hoa Kỳ, theo danh sách xếp hạng đôi nam thế giới của Pickleball Navi."
+      },
+      {
+        "q": "Điểm DUPR của Yaamunan Venkatesan là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh trên các bảng công khai dupr.com hay hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Yaamunan Venkatesan sống ở đâu?",
+        "a": "Các bảng đấu và bản ghi điểm ghi anh đến từ Tustin, California, Hoa Kỳ."
+      }
+    ]
+  }
+};
+
+export const JOSE_MARIA_PAGUE: PlayerProfile = {
+  "heroImage": "/images/players/jose-maria-pague-hero.webp",
+  "heroImage768": "/images/players/jose-maria-pague-hero-768.webp",
+  "heroAlt": {
+    "en": "Jose Maria Pague holding his medal and paddle in front of a PPA Asia 125 backdrop.",
+    "vi": "Jose Maria Pague cầm huy chương và vợt trước phông nền PPA Asia 125."
+  },
+  "slug": "jose-maria-pague",
+  "name": "Jose Maria Pague",
+  "hasVi": true,
+  "country": {
+    "en": "Philippines",
+    "vi": "Philippines"
+  },
+  "countryCode": "ph",
+  "tourLabel": "PPA Tour",
+  "wprRank": 264,
+  "wprPoints": "91.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public tables or his DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên các bảng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Jose Maria Pague - Profile, Rankings, Titles and News",
+      "description": "Jose Maria Pague is a Filipino pickleball player, a Malaysia Tomaz Cup men's singles silver medallist and the men's world No. 264 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Jose Maria Pague - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Jose Maria Pague là tay vợt pickleball người Philippines, huy chương bạc đơn nam Malaysia Tomaz Cup, đứng số 264 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jose Maria Pague, nicknamed Joma, is a Filipino professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, he is No. 264 in the Men's World Pickleball Rankings with 91.5 points.",
+      "Pague's breakthrough came at the PPA Asia 125 Malaysia Tomaz Cup in Subang Jaya on August 27-29, 2026, where he reached the men's singles final and took silver, losing a three-game final to Zefeng Li of China 9-11, 11-9, 11-8. He also contested the PPA Asia 500 Skechers Shenzhen Open in 2026.",
+      "No verified DUPR singles or doubles rating for Pague was found on the dupr.com public tables or his pickleball.com record as read on December 4, 2026, so this profile lists no DUPR numbers. A secondary Philippine DUPR snapshot published by ThePickleBase listed a doubles figure, but it could not be verified on dupr.com and is not used here."
+    ],
+    "vi": [
+      "Jose Maria Pague, biệt danh Joma, là tay vợt pickleball chuyên nghiệp người Philippines thi đấu tại hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 264 trên bảng xếp hạng pickleball nam thế giới với 91,5 điểm.",
+      "Bước đột phá của Pague đến tại giải PPA Asia 125 Malaysia Tomaz Cup ở Subang Jaya từ ngày 27 đến ngày 29 tháng 8 năm 2026, nơi anh vào chung kết đơn nam và giành huy chương bạc, thua trận chung kết ba ván trước Zefeng Li của Trung Quốc với tỷ số 9-11, 11-9, 11-8. Anh cũng thi đấu giải PPA Asia 500 Skechers Shenzhen Open năm 2026.",
+      "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh của Pague trên các bảng công khai dupr.com hay hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, nên hồ sơ này không ghi con số DUPR nào. Một bản chụp DUPR Philippines của ThePickleBase liệt kê một con số đôi, nhưng không xác minh được trên dupr.com nên không được dùng tại đây."
+    ]
+  },
+  "newsSlugToken": "jose-maria-pague",
+  "newsTitleToken": "Jose Maria Pague",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Asia 125 Malaysia Tomaz Cup - Men's Singles Silver",
+        "vi": "PPA Asia 125 Malaysia Tomaz Cup - Bạc đơn nam"
+      },
+      "detail": {
+        "en": "Lost the final to Zefeng Li 9-11, 11-9, 11-8 in Subang Jaya, Malaysia.",
+        "vi": "Thua trận chung kết trước Zefeng Li 9-11, 11-9, 11-8 tại Subang Jaya, Malaysia."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jose Maria Pague?",
+        "a": "Jose Maria Pague, nicknamed Joma, is a Filipino professional pickleball player on the PPA Tour Asia circuit."
+      },
+      {
+        "q": "What is Jose Maria Pague's world ranking?",
+        "a": "As of December 4, 2026, he is No. 264 in the Men's World Pickleball Rankings with 91.5 points."
+      },
+      {
+        "q": "What was Jose Maria Pague's best result in 2026?",
+        "a": "He won the men's singles silver medal at the PPA Asia 125 Malaysia Tomaz Cup, losing the final to Zefeng Li 9-11, 11-9, 11-8."
+      },
+      {
+        "q": "What are Jose Maria Pague's DUPR ratings?",
+        "a": "No verified DUPR singles or doubles rating was found on the dupr.com public tables or his pickleball.com record as read on December 4, 2026."
+      },
+      {
+        "q": "What nationality does Jose Maria Pague compete under?",
+        "a": "He competes for the Philippines, as shown by the Philippines flag on the WPR board and Philippine results coverage."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jose Maria Pague là ai?",
+        "a": "Jose Maria Pague, biệt danh Joma, là tay vợt pickleball chuyên nghiệp người Philippines thi đấu tại hệ thống PPA Tour Asia."
+      },
+      {
+        "q": "Jose Maria Pague xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 264 trên bảng xếp hạng pickleball nam thế giới với 91,5 điểm."
+      },
+      {
+        "q": "Kết quả tốt nhất của Jose Maria Pague năm 2026 là gì?",
+        "a": "Anh giành huy chương bạc đơn nam tại PPA Asia 125 Malaysia Tomaz Cup, thua trận chung kết trước Zefeng Li 9-11, 11-9, 11-8."
+      },
+      {
+        "q": "Điểm DUPR của Jose Maria Pague là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh trên các bảng công khai dupr.com hay hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Jose Maria Pague thi đấu cho quốc gia nào?",
+        "a": "Anh thi đấu cho Philippines, theo cờ Philippines trên bảng WPR và các bản tin kết quả của Philippines."
+      }
+    ]
+  }
+};
+
+export const MACKONNER_DY: PlayerProfile = {
+  "heroImage": "/images/players/mackonner-dy-hero.webp",
+  "heroImage768": "/images/players/mackonner-dy-hero-768.webp",
+  "heroAlt": {
+    "en": "Mackonner Dy in a headshot portrait against a black background.",
+    "vi": "Mackonner Dy trong ảnh chân dung cận mặt trên nền đen."
+  },
+  "slug": "mackonner-dy",
+  "name": "Mackonner Dy",
+  "hasVi": true,
+  "country": {
+    "en": "Canada",
+    "vi": "Canada"
+  },
+  "countryCode": "ca",
+  "tourLabel": "PPA Tour",
+  "wprRank": 265,
+  "wprPoints": "90.9",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Mackonner Dy is not in the dupr.com Open top-50 tables read December 4, 2026, so no DUPR headline rating is listed for him. He appears in the Junior tables (men's doubles 5.699, men's singles 5.531), which are not used as a headline rating.",
+      "vi": "Mackonner Dy không có trong các bảng Open top-50 của dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR headline cho anh. Anh xuất hiện trong các bảng Junior (đôi nam 5.699, đơn nam 5.531), vốn không được dùng làm điểm headline."
+    }
+  },
+  "residence": {
+    "en": "Vancouver, British Columbia, Canada",
+    "vi": "Vancouver, British Columbia, Canada"
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Mackonner Dy - Profile, Rankings, Titles and News",
+      "description": "Mackonner Dy is a Canadian pickleball player, the 2025 Canadian men's singles national champion and the men's world No. 265 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Mackonner Dy - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Mackonner Dy là tay vợt pickleball người Canada, nhà vô địch đơn nam quốc gia Canada 2025, đứng số 265 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mackonner Dy is a Canadian professional pickleball player from British Columbia, based in the Vancouver and Richmond area, with Filipino-Canadian heritage. As of December 4, 2026, he is No. 265 in the Men's World Pickleball Rankings with 90.9 points.",
+      "Dy won the Canadian men's singles national title at the 2025 Myoflex National Championship, where he also took men's doubles bronze with Team BC. In 2026 he won the BC Provincial Championships men's doubles Open gold with Armaan Jiwa Mawji and lost the men's singles Open final to Mawji, and he played men's doubles with Phuc Huynh at the Vietnam Masters.",
+      "In the Canadian National Pickleball League, Dy was drafted by the Vancouver Owls in the 2026 draft (round 5, pick 3, 35th overall) and signed with Toronto United Pickleball Club on November 14, 2026. No DUPR headline rating is listed for Dy: he is not in the dupr.com Open top-50 tables read December 4, 2026, and his Junior-table values (men's doubles 5.699, men's singles 5.531) are not used as a headline rating."
+    ],
+    "vi": [
+      "Mackonner Dy là tay vợt pickleball chuyên nghiệp người Canada đến từ British Columbia, sống tại khu vực Vancouver và Richmond, mang dòng máu Philippines - Canada. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 265 trên bảng xếp hạng pickleball nam thế giới với 90,9 điểm.",
+      "Dy vô địch đơn nam quốc gia Canada tại Giải vô địch quốc gia Myoflex 2025, nơi anh cũng giành huy chương đồng đôi nam cùng đội BC. Năm 2026, anh vô địch đôi nam Open tại Giải vô địch tỉnh bang BC cùng Armaan Jiwa Mawji và thua trận chung kết đơn nam Open trước Mawji, đồng thời thi đấu đôi nam cùng Phúc Huỳnh tại Vietnam Masters.",
+      "Tại Canadian National Pickleball League, Dy được Vancouver Owls chọn tại kỳ tuyển chọn 2026 (vòng 5, lượt 3, thứ 35 toàn kỳ) và ký hợp đồng với Toronto United Pickleball Club vào ngày 14 tháng 11 năm 2026. Không ghi điểm DUPR headline cho Dy: anh không có trong các bảng Open top-50 của dupr.com đọc ngày 4 tháng 12 năm 2026, và các giá trị trong bảng Junior của anh (đôi nam 5.699, đơn nam 5.531) không được dùng làm điểm headline."
+    ]
+  },
+  "newsSlugToken": "mackonner-dy",
+  "newsTitleToken": "Mackonner Dy",
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Canadian National Championships - Men's Singles Gold",
+        "vi": "Giải vô địch quốc gia Canada - Vàng đơn nam"
+      },
+      "detail": {
+        "en": "Won the men's singles title at the 2025 Myoflex National Championship and took men's doubles bronze with Team BC.",
+        "vi": "Vô địch đơn nam tại Giải vô địch quốc gia Myoflex 2025 và giành huy chương đồng đôi nam cùng đội BC."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "BC Provincial Championships - Men's Doubles Open Gold",
+        "vi": "Giải vô địch tỉnh bang BC - Vàng đôi nam Open"
+      },
+      "detail": {
+        "en": "Won the men's doubles Open gold with Armaan Jiwa Mawji in Tsawwassen, July 22-26, 2026, and lost the men's singles Open final to Mawji.",
+        "vi": "Vô địch đôi nam Open cùng Armaan Jiwa Mawji tại Tsawwassen, ngày 22-26 tháng 7 năm 2026, và thua trận chung kết đơn nam Open trước Mawji."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Mackonner Dy?",
+        "a": "Mackonner Dy is a Canadian professional pickleball player from British Columbia and the 2025 Canadian men's singles national champion."
+      },
+      {
+        "q": "What is Mackonner Dy's world ranking?",
+        "a": "As of December 4, 2026, he is No. 265 in the Men's World Pickleball Rankings with 90.9 points."
+      },
+      {
+        "q": "Which CNPL teams has Mackonner Dy played for?",
+        "a": "He was drafted by the Vancouver Owls in the 2026 CNPL draft and signed with Toronto United Pickleball Club on November 14, 2026."
+      },
+      {
+        "q": "What are Mackonner Dy's biggest titles?",
+        "a": "He won the Canadian men's singles national title in 2025 and the BC Provincial Championships men's doubles Open gold in 2026 with Armaan Jiwa Mawji."
+      },
+      {
+        "q": "What are Mackonner Dy's DUPR ratings?",
+        "a": "No DUPR headline rating is listed for Mackonner Dy. He is not in the dupr.com Open top-50 tables read December 4, 2026; he appears in the Junior tables (men's doubles 5.699, men's singles 5.531), which are not used as a headline rating."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mackonner Dy là ai?",
+        "a": "Mackonner Dy là tay vợt pickleball chuyên nghiệp người Canada đến từ British Columbia và là nhà vô địch đơn nam quốc gia Canada năm 2025."
+      },
+      {
+        "q": "Mackonner Dy xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 265 trên bảng xếp hạng pickleball nam thế giới với 90,9 điểm."
+      },
+      {
+        "q": "Mackonner Dy đã thi đấu cho những đội CNPL nào?",
+        "a": "Anh được Vancouver Owls chọn tại kỳ tuyển chọn CNPL 2026 và ký hợp đồng với Toronto United Pickleball Club vào ngày 14 tháng 11 năm 2026."
+      },
+      {
+        "q": "Các danh hiệu lớn nhất của Mackonner Dy là gì?",
+        "a": "Anh vô địch đơn nam quốc gia Canada năm 2025 và vô địch đôi nam Open tại Giải vô địch tỉnh bang BC 2026 cùng Armaan Jiwa Mawji."
+      },
+      {
+        "q": "Điểm DUPR của Mackonner Dy là bao nhiêu?",
+        "a": "Không ghi điểm DUPR headline cho Mackonner Dy. Anh không có trong các bảng Open top-50 của dupr.com đọc ngày 4 tháng 12 năm 2026; anh xuất hiện trong các bảng Junior (đôi nam 5.699, đơn nam 5.531), vốn không được dùng làm điểm headline."
+      }
+    ]
+  }
+};
+
+export const MORGAN_DOWNING: PlayerProfile = {
+  "slug": "morgan-downing",
+  "name": "Morgan Downing",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 261,
+  "wprPoints": "53.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public tables or her DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên các bảng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heightCm": 170,
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Series 2026 - women's singles ranking",
+        "vi": "PPA Challenger Series 2026 - thứ hạng đơn nữ"
+      },
+      "value": {
+        "en": "No. 18 with 118 points",
+        "vi": "Số 18 với 118 điểm"
+      },
+      "sub": {
+        "en": "Challenger Series rankings page, last updated October 6, 2026.",
+        "vi": "Trang xếp hạng Challenger Series, cập nhật lần cuối ngày 6 tháng 10 năm 2026."
+      }
+    }
+  ],
+  "residence": {
+    "en": "Hilton Head Island, South Carolina, USA",
+    "vi": "Hilton Head Island, South Carolina, Hoa Kỳ"
+  },
+  "meta": {
+    "en": {
+      "title": "Morgan Downing - Profile, Rankings, Titles and News",
+      "description": "Morgan Downing is an American pickleball player from Hilton Head Island, South Carolina, and the women's world No. 261 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Morgan Downing - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Morgan Downing là tay vợt pickleball người Mỹ đến từ Hilton Head Island, South Carolina, đứng số 261 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Morgan Downing is an American professional pickleball player from Hilton Head Island, South Carolina. As of December 4, 2026, she is No. 261 in the Women's World Pickleball Rankings with 53.6 points. Tournament records list her at age 26.",
+      "Downing has built her ranking largely on the PPA Challenger Series, where she stands No. 18 in the 2026 women's singles Challenger rankings with 118 points. In 2026 she reached the women's singles pro main draw at the Punta Gorda and Macon PPA Challengers, played the Cape Coral Open mixed doubles qualifier with Benjamin Bramblett, and contested qualifying at the Atlanta Slam.",
+      "No verified DUPR singles or doubles rating for Downing was found on the dupr.com public tables or her pickleball.com record as read on December 4, 2026, so this profile lists no DUPR numbers. The WPR board shows only her initials, so the profile is published without a hero image."
+    ],
+    "vi": [
+      "Morgan Downing là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Hilton Head Island, South Carolina. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 261 trên bảng xếp hạng pickleball nữ thế giới với 53,6 điểm. Các bản ghi giải đấu ghi cô 26 tuổi.",
+      "Downing xây dựng thứ hạng chủ yếu tại hệ thống PPA Challenger Series, nơi cô đứng số 18 trên bảng xếp hạng đơn nữ Challenger năm 2026 với 118 điểm. Năm 2026, cô vào vòng đấu chính đơn nữ pro tại các giải PPA Challenger ở Punta Gorda và Macon, thi đấu vòng loại đôi nam nữ tại Cape Coral Open cùng Benjamin Bramblett, và dự vòng loại tại Atlanta Slam.",
+      "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh của Downing trên các bảng công khai dupr.com hay hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, nên hồ sơ này không ghi con số DUPR nào. Bảng WPR chỉ hiện chữ cái viết tắt của cô, nên hồ sơ được xuất bản không kèm ảnh hero."
+    ]
+  },
+  "newsSlugToken": "morgan-downing",
+  "newsTitleToken": "Morgan Downing",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Morgan Downing?",
+        "a": "Morgan Downing is an American professional pickleball player from Hilton Head Island, South Carolina, who competes on the PPA Tour and the PPA Challenger Series."
+      },
+      {
+        "q": "What is Morgan Downing's world ranking?",
+        "a": "As of December 4, 2026, she is No. 261 in the Women's World Pickleball Rankings with 53.6 points."
+      },
+      {
+        "q": "What is Morgan Downing's Challenger Series ranking?",
+        "a": "She is No. 18 in the 2026 PPA Challenger Series women's singles rankings with 118 points, per the rankings page last updated October 6, 2026."
+      },
+      {
+        "q": "What are Morgan Downing's DUPR ratings?",
+        "a": "No verified DUPR singles or doubles rating was found on the dupr.com public tables or her pickleball.com record as read on December 4, 2026."
+      },
+      {
+        "q": "Where is Morgan Downing from?",
+        "a": "She is listed from Hilton Head Island, South Carolina, USA in PPA tournament brackets."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Morgan Downing là ai?",
+        "a": "Morgan Downing là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Hilton Head Island, South Carolina, thi đấu tại PPA Tour và hệ thống PPA Challenger Series."
+      },
+      {
+        "q": "Morgan Downing xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 261 trên bảng xếp hạng pickleball nữ thế giới với 53,6 điểm."
+      },
+      {
+        "q": "Thứ hạng Challenger Series của Morgan Downing là bao nhiêu?",
+        "a": "Cô đứng số 18 trên bảng xếp hạng đơn nữ PPA Challenger Series năm 2026 với 118 điểm, theo trang xếp hạng cập nhật lần cuối ngày 6 tháng 10 năm 2026."
+      },
+      {
+        "q": "Điểm DUPR của Morgan Downing là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh trên các bảng công khai dupr.com hay hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Morgan Downing đến từ đâu?",
+        "a": "Cô được ghi đến từ Hilton Head Island, South Carolina, Hoa Kỳ trong các bảng đấu PPA."
+      }
+    ]
+  }
+};
+
+export const RACHAEL_FITZGERALD: PlayerProfile = {
+  "slug": "rachael-fitzgerald",
+  "name": "Rachael Fitzgerald",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 262,
+  "wprPoints": "52.2",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Her pickleball.com record lists DUPR ID 0ZQVE2, but no verified DUPR singles or doubles headline rating was displayed on the dupr.com public tables or her pickleball.com record, read on December 4, 2026.",
+      "vi": "Hồ sơ pickleball.com của cô ghi mã DUPR 0ZQVE2, nhưng không có điểm DUPR đơn hay đôi tiêu đề đã xác minh nào hiển thị trên các bảng công khai dupr.com hay hồ sơ pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Virginia, USA",
+    "vi": "Virginia, Hoa Kỳ"
+  },
+  "meta": {
+    "en": {
+      "title": "Rachael Fitzgerald - Profile, Rankings, Titles and News",
+      "description": "Rachael Fitzgerald is an American pickleball player from Virginia and the women's world No. 262 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Rachael Fitzgerald - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Rachael Fitzgerald là tay vợt pickleball người Mỹ đến từ Virginia, đứng số 262 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Rachael Fitzgerald is an American professional pickleball player listed from Virginia. As of December 4, 2026, she is No. 262 in the Women's World Pickleball Rankings with 52.2 points. Her pickleball.com record lists her as right-handed with DUPR ID 0ZQVE2.",
+      "Fitzgerald won a bronze medal at the 2026 US Open Pickleball Championships alongside Andrew Makovsky, according to the championship's official medal export. On the PPA circuit she beat Jessica Jones in a women's singles pro qualifier at the Virginia Beach Cup in October 2025, and in 2026 she contested the Macon, Portland, Houston and Grand Rapids PPA Challengers across singles, doubles and mixed doubles.",
+      "No verified DUPR singles or doubles headline rating for Fitzgerald was displayed on the dupr.com public tables or her pickleball.com record as read on December 4, 2026, so this profile lists no DUPR numbers. The WPR board shows only her initials, so the profile is published without a hero image."
+    ],
+    "vi": [
+      "Rachael Fitzgerald là tay vợt pickleball chuyên nghiệp người Mỹ được ghi đến từ Virginia. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 262 trên bảng xếp hạng pickleball nữ thế giới với 52,2 điểm. Hồ sơ pickleball.com của cô ghi cô thuận tay phải và có mã DUPR 0ZQVE2.",
+      "Fitzgerald giành huy chương đồng tại Giải vô địch pickleball US Open 2026 cùng Andrew Makovsky, theo bản xuất huy chương chính thức của giải. Tại hệ thống PPA, cô thắng Jessica Jones ở vòng loại đơn nữ pro tại Virginia Beach Cup vào tháng 10 năm 2025, và trong năm 2026 cô thi đấu các giải PPA Challenger ở Macon, Portland, Houston và Grand Rapids ở các nội dung đơn, đôi và đôi nam nữ.",
+      "Không có điểm DUPR đơn hay đôi tiêu đề đã xác minh nào của Fitzgerald hiển thị trên các bảng công khai dupr.com hay hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, nên hồ sơ này không ghi con số DUPR nào. Bảng WPR chỉ hiện chữ cái viết tắt của cô, nên hồ sơ được xuất bản không kèm ảnh hero."
+    ]
+  },
+  "newsSlugToken": "rachael-fitzgerald",
+  "newsTitleToken": "Rachael Fitzgerald",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "US Open Pickleball Championships - Mixed Doubles Bronze",
+        "vi": "US Open Pickleball Championships - Đồng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won bronze with Andrew Makovsky in a split age pro division, per the championship's official medal export.",
+        "vi": "Giành huy chương đồng cùng Andrew Makovsky ở nội dung pro chia độ tuổi, theo bản xuất huy chương chính thức của giải."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Rachael Fitzgerald?",
+        "a": "Rachael Fitzgerald is an American professional pickleball player from Virginia who plays right-handed and competes on the PPA Tour and PPA Challenger Series."
+      },
+      {
+        "q": "What is Rachael Fitzgerald's world ranking?",
+        "a": "As of December 4, 2026, she is No. 262 in the Women's World Pickleball Rankings with 52.2 points."
+      },
+      {
+        "q": "What medal has Rachael Fitzgerald won?",
+        "a": "She won a mixed doubles bronze medal at the 2026 US Open Pickleball Championships with Andrew Makovsky, per the championship's official medal export."
+      },
+      {
+        "q": "What are Rachael Fitzgerald's DUPR ratings?",
+        "a": "Her pickleball.com record lists DUPR ID 0ZQVE2, but no verified singles or doubles headline rating was displayed on the dupr.com public tables or her record as read on December 4, 2026."
+      },
+      {
+        "q": "Where is Rachael Fitzgerald from?",
+        "a": "PPA tournament brackets list her from Virginia, USA."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Rachael Fitzgerald là ai?",
+        "a": "Rachael Fitzgerald là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Virginia, thuận tay phải, thi đấu tại PPA Tour và hệ thống PPA Challenger Series."
+      },
+      {
+        "q": "Rachael Fitzgerald xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 262 trên bảng xếp hạng pickleball nữ thế giới với 52,2 điểm."
+      },
+      {
+        "q": "Rachael Fitzgerald đã giành huy chương nào?",
+        "a": "Cô giành huy chương đồng đôi nam nữ tại Giải vô địch pickleball US Open 2026 cùng Andrew Makovsky, theo bản xuất huy chương chính thức của giải."
+      },
+      {
+        "q": "Điểm DUPR của Rachael Fitzgerald là bao nhiêu?",
+        "a": "Hồ sơ pickleball.com của cô ghi mã DUPR 0ZQVE2, nhưng không có điểm đơn hay đôi tiêu đề đã xác minh nào hiển thị trên các bảng công khai dupr.com hay hồ sơ của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Rachael Fitzgerald đến từ đâu?",
+        "a": "Các bảng đấu PPA ghi cô đến từ Virginia, Hoa Kỳ."
+      }
+    ]
+  }
+};
+
+export const JAMIE_VOELKER: PlayerProfile = {
+  "slug": "jamie-voelker",
+  "name": "Jamie Voelker",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 263,
+  "wprPoints": "50.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public tables or her DUPR-powered pickleball.com record, read on December 4, 2026. A third-party stats site lists unverified figures, which are not used here.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên các bảng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026. Một trang thống kê bên thứ ba liệt kê các con số chưa xác minh, không được dùng tại đây."
+    }
+  },
+  "residence": {
+    "en": "Minnesota, USA",
+    "vi": "Minnesota, Hoa Kỳ"
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heightCm": 183,
+  "meta": {
+    "en": {
+      "title": "Jamie Voelker - Profile, Rankings, Titles and News",
+      "description": "Jamie Voelker is an American pickleball player from Minnesota and the women's world No. 263 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Jamie Voelker - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Jamie Voelker là tay vợt pickleball người Mỹ đến từ Minnesota, đứng số 263 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jamie Voelker is an American professional pickleball player from Minnesota, listed from Stewart and Minneapolis in tournament records. As of December 4, 2026, she is No. 263 in the Women's World Pickleball Rankings with 50.3 points. She has competed on the PPA circuit since 2024.",
+      "Voelker's best pro run came at the 2025 PPA Challenger Wisconsin, where she reached the mixed doubles quarterfinals with Tommy La Bat and the women's doubles round of 16. At the 2024 US Open Pickleball Championships she won the women's doubles 5.0 gold with Xinman Williams and took bronze in the women's singles 5.0 division, per the published championship results.",
+      "No verified DUPR singles or doubles rating for Voelker was found on the dupr.com public tables or her pickleball.com record as read on December 4, 2026, so this profile lists no DUPR numbers. The WPR board shows only her initials, so the profile is published without a hero image."
+    ],
+    "vi": [
+      "Jamie Voelker là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Minnesota, được ghi đến từ Stewart và Minneapolis trong các bản ghi giải đấu. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 263 trên bảng xếp hạng pickleball nữ thế giới với 50,3 điểm. Cô thi đấu tại hệ thống PPA từ năm 2024.",
+      "Thành tích pro tốt nhất của Voelker đến tại giải PPA Challenger Wisconsin 2025, nơi cô vào tứ kết đôi nam nữ cùng Tommy La Bat và vòng 16 đôi nữ. Tại Giải vô địch pickleball US Open 2024, cô vô địch đôi nữ 5.0 cùng Xinman Williams và giành huy chương đồng đơn nữ 5.0, theo kết quả chính thức đã công bố của giải.",
+      "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh của Voelker trên các bảng công khai dupr.com hay hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, nên hồ sơ này không ghi con số DUPR nào. Bảng WPR chỉ hiện chữ cái viết tắt của cô, nên hồ sơ được xuất bản không kèm ảnh hero."
+    ]
+  },
+  "newsSlugToken": "jamie-voelker",
+  "newsTitleToken": "Jamie Voelker",
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "US Open Pickleball Championships - Women's Doubles 5.0 Gold",
+        "vi": "US Open Pickleball Championships - Vàng đôi nữ 5.0"
+      },
+      "detail": {
+        "en": "Won the women's doubles 5.0 (ages 12-39) gold with Xinman Williams, per the published 2024 championship results.",
+        "vi": "Vô địch đôi nữ 5.0 (nhóm tuổi 12-39) cùng Xinman Williams, theo kết quả chính thức năm 2024 đã công bố của giải."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "US Open Pickleball Championships - Women's Singles 5.0 Bronze",
+        "vi": "US Open Pickleball Championships - Đồng đơn nữ 5.0"
+      },
+      "detail": {
+        "en": "Took bronze in the women's singles 5.0 (ages 12-49) division at the 2024 championships.",
+        "vi": "Giành huy chương đồng đơn nữ 5.0 (nhóm tuổi 12-49) tại giải năm 2024."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jamie Voelker?",
+        "a": "Jamie Voelker is an American professional pickleball player from Minnesota who has competed on the PPA circuit since 2024."
+      },
+      {
+        "q": "What is Jamie Voelker's world ranking?",
+        "a": "As of December 4, 2026, she is No. 263 in the Women's World Pickleball Rankings with 50.3 points."
+      },
+      {
+        "q": "What was Jamie Voelker's best pro result?",
+        "a": "She reached the mixed doubles quarterfinals at the 2025 PPA Challenger Wisconsin with Tommy La Bat and the women's doubles round of 16 at the same event."
+      },
+      {
+        "q": "What are Jamie Voelker's DUPR ratings?",
+        "a": "No verified DUPR singles or doubles rating was found on the dupr.com public tables or her pickleball.com record as read on December 4, 2026."
+      },
+      {
+        "q": "Where is Jamie Voelker from?",
+        "a": "Tournament records list her from Minnesota, USA, including Stewart and Minneapolis."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jamie Voelker là ai?",
+        "a": "Jamie Voelker là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Minnesota, thi đấu tại hệ thống PPA từ năm 2024."
+      },
+      {
+        "q": "Jamie Voelker xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 263 trên bảng xếp hạng pickleball nữ thế giới với 50,3 điểm."
+      },
+      {
+        "q": "Kết quả pro tốt nhất của Jamie Voelker là gì?",
+        "a": "Cô vào tứ kết đôi nam nữ tại PPA Challenger Wisconsin 2025 cùng Tommy La Bat và vòng 16 đôi nữ tại cùng giải đấu."
+      },
+      {
+        "q": "Điểm DUPR của Jamie Voelker là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh trên các bảng công khai dupr.com hay hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Jamie Voelker đến từ đâu?",
+        "a": "Các bản ghi giải đấu ghi cô đến từ Minnesota, Hoa Kỳ, gồm Stewart và Minneapolis."
+      }
+    ]
+  }
+};
+
+export const CHRISTINA_CHIN: PlayerProfile = {
+  "heroImage": "/images/players/christina-chin-hero.webp",
+  "heroImage768": "/images/players/christina-chin-hero-768.webp",
+  "heroAlt": {
+    "en": "Christina Chin on an ice rink wearing a PPA hockey jersey, holding a pickleball paddle.",
+    "vi": "Christina Chin trên sân băng, mặc áo đấu khúc côn cầu PPA, cầm vợt pickleball."
+  },
+  "slug": "christina-chin",
+  "name": "Christina Chin",
+  "hasVi": true,
+  "country": {
+    "en": "Canada",
+    "vi": "Canada"
+  },
+  "countryCode": "ca",
+  "tourLabel": "PPA Tour",
+  "wprRank": 264,
+  "wprPoints": "50",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public tables or her DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên các bảng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Canadian National Championships titles",
+        "vi": "Số danh hiệu vô địch quốc gia Canada"
+      },
+      "value": {
+        "en": "7x Canadian National Champion",
+        "vi": "7 lần vô địch quốc gia Canada"
+      },
+      "sub": {
+        "en": "Per her official player site, read on December 4, 2026.",
+        "vi": "Theo trang chính thức của cô, đọc ngày 4 tháng 12 năm 2026."
+      }
+    },
+    {
+      "label": {
+        "en": "CNPL draft",
+        "vi": "Kỳ tuyển chọn CNPL"
+      },
+      "value": {
+        "en": "No. 1 overall pick, 2025 CNPL",
+        "vi": "Lựa chọn số 1 toàn kỳ, CNPL 2025"
+      },
+      "sub": {
+        "en": "Selected first overall in the 2025 Canadian National Pickleball League draft.",
+        "vi": "Được chọn đầu tiên tại kỳ tuyển chọn Canadian National Pickleball League 2025."
+      }
+    }
+  ],
+  "residence": {
+    "en": "Toronto, Ontario, Canada",
+    "vi": "Toronto, Ontario, Canada"
+  },
+  "meta": {
+    "en": {
+      "title": "Christina Chin - Profile, Rankings, Titles and News",
+      "description": "Christina Chin is a Canadian pickleball player, a 7-time national champion and the women's world No. 264 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Christina Chin - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Christina Chin là tay vợt pickleball người Canada, 7 lần vô địch quốc gia, đứng số 264 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Christina Chin is a Canadian professional pickleball player based in Toronto, Ontario. As of December 4, 2026, she is No. 264 in the Women's World Pickleball Rankings with 50 points. She is a 7-time Canadian National Champion with more than 30 pro-level gold medals, per her official player site.",
+      "Chin was the No. 1 overall pick in the 2025 Canadian National Pickleball League draft, and the defending champion Montreal Lions later signed her for the C4 season. On the pro circuit she won the ESPN Honolulu Open women's doubles title in 2025 with Jamie Haas, reached the women's pro doubles quarterfinals at the 2026 US Open, and won back-to-back triple crowns at the Jamaica International Pickleball Open in 2025 and 2026.",
+      "Away from competition, Chin is a former EY consultant and CPA who left consulting in 2025 to pursue pickleball full time. She founded the Courted partner-matching app and the Christina Chin Creator Academy, and coaches as Head Pro at The Backyard Club in Toronto. No verified DUPR rating for Chin was found on the dupr.com public tables or her pickleball.com record as read on December 4, 2026."
+    ],
+    "vi": [
+      "Christina Chin là tay vợt pickleball chuyên nghiệp người Canada sống tại Toronto, Ontario. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 264 trên bảng xếp hạng pickleball nữ thế giới với 50 điểm. Cô là nhà vô địch quốc gia Canada 7 lần với hơn 30 huy chương vàng cấp độ pro, theo trang chính thức của cô.",
+      "Chin là lựa chọn số 1 toàn kỳ tại kỳ tuyển chọn Canadian National Pickleball League 2025, và đội đương kim vô địch Montreal Lions sau đó đã ký hợp đồng với cô cho mùa giải C4. Tại hệ thống pro, cô vô địch đôi nữ tại ESPN Honolulu Open 2025 cùng Jamie Haas, vào tứ kết đôi nữ pro tại US Open 2026, và giành cú ăn ba liên tiếp tại Jamaica International Pickleball Open năm 2025 và 2026.",
+      "Ngoài thi đấu, Chin từng là tư vấn viên tại EY và là kế toán viên công chứng, rời ngành tư vấn năm 2025 để theo đuổi pickleball toàn thời gian. Cô sáng lập ứng dụng ghép cặp Courted và Christina Chin Creator Academy, đồng thời huấn luyện với vai trò Head Pro tại The Backyard Club ở Toronto. Không tìm thấy điểm DUPR đã xác minh của Chin trên các bảng công khai dupr.com hay hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+    ]
+  },
+  "newsSlugToken": "christina-chin",
+  "newsTitleToken": "Christina Chin",
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "ESPN Honolulu Open - Women's Pro Doubles Champion",
+        "vi": "ESPN Honolulu Open - Vô địch đôi nữ pro"
+      },
+      "detail": {
+        "en": "Won the title with Jamie Haas, beating Dana Raugust and Xiao Yi Wang-Beckvall in the final.",
+        "vi": "Vô địch cùng Jamie Haas, thắng Dana Raugust và Xiao Yi Wang-Beckvall ở trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Jamaica International Pickleball Open - Triple Crown (Pro Division)",
+        "vi": "Jamaica International Pickleball Open - Cú ăn ba (hạng Pro)"
+      },
+      "detail": {
+        "en": "Won the triple crown in the pro division for the second straight year, after also doing so in 2025.",
+        "vi": "Giành cú ăn ba ở hạng Pro năm thứ hai liên tiếp, sau khi cũng làm được điều này năm 2025."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "US Open - Women's Pro Doubles Quarterfinalist",
+        "vi": "US Open - Tứ kết đôi nữ pro"
+      },
+      "detail": {
+        "en": "Reached the women's pro doubles quarterfinals at the 2026 US Open.",
+        "vi": "Vào tứ kết đôi nữ pro tại US Open 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Christina Chin?",
+        "a": "Christina Chin is a Canadian professional pickleball player from Toronto, Ontario, a 7-time Canadian National Champion and a coach and entrepreneur in the sport."
+      },
+      {
+        "q": "What is Christina Chin's world ranking?",
+        "a": "As of December 4, 2026, she is No. 264 in the Women's World Pickleball Rankings with 50 points."
+      },
+      {
+        "q": "What is Christina Chin's CNPL history?",
+        "a": "She was the No. 1 overall pick in the 2025 CNPL draft and was later signed by the defending champion Montreal Lions for the C4 season."
+      },
+      {
+        "q": "What are Christina Chin's biggest titles?",
+        "a": "She won the 2025 ESPN Honolulu Open women's doubles title with Jamie Haas and back-to-back triple crowns at the Jamaica International Pickleball Open in 2025 and 2026."
+      },
+      {
+        "q": "What are Christina Chin's DUPR ratings?",
+        "a": "No verified DUPR singles or doubles rating was found on the dupr.com public tables or her pickleball.com record as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Christina Chin là ai?",
+        "a": "Christina Chin là tay vợt pickleball chuyên nghiệp người Canada đến từ Toronto, Ontario, nhà vô địch quốc gia Canada 7 lần, đồng thời là huấn luyện viên và doanh nhân trong môn thể thao này."
+      },
+      {
+        "q": "Christina Chin xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 264 trên bảng xếp hạng pickleball nữ thế giới với 50 điểm."
+      },
+      {
+        "q": "Lịch sử CNPL của Christina Chin là gì?",
+        "a": "Cô là lựa chọn số 1 toàn kỳ tại kỳ tuyển chọn CNPL 2025 và sau đó được đội đương kim vô địch Montreal Lions ký hợp đồng cho mùa giải C4."
+      },
+      {
+        "q": "Các danh hiệu lớn nhất của Christina Chin là gì?",
+        "a": "Cô vô địch đôi nữ ESPN Honolulu Open 2025 cùng Jamie Haas và giành cú ăn ba liên tiếp tại Jamaica International Pickleball Open năm 2025 và 2026."
+      },
+      {
+        "q": "Điểm DUPR của Christina Chin là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh trên các bảng công khai dupr.com hay hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const TRAN_TUE_NGOC: PlayerProfile = {
+  "slug": "tran-tue-ngoc",
+  "name": "Tran Tue Ngoc",
+  "hasVi": true,
+  "country": {
+    "en": "Vietnam",
+    "vi": "Việt Nam"
+  },
+  "countryCode": "vn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 265,
+  "wprPoints": "50",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR singles or doubles rating was found for Tran Tue Ngoc on the dupr.com public rankings page read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Tran Tue Ngoc trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Vietnam team roster 2026",
+        "vi": "Danh sách đội Việt Nam 2026"
+      },
+      "value": {
+        "en": "China-ASEAN Open Pickleball Tournament",
+        "vi": "Giải pickleball mở rộng Trung Quốc - ASEAN"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Tran Tue Ngoc: Pickleball Profile, Rankings and Results",
+      "description": "Tran Tue Ngoc pickleball profile with WPR rank 265, 50 points, results and DUPR notes read on December 4, 2026."
+    },
+    "vi": {
+      "title": "Tran Tue Ngoc: Hồ sơ, thứ hạng và kết quả pickleball",
+      "description": "Hồ sơ pickleball của Tran Tue Ngoc với hạng WPR 265, 50 điểm, kết quả và ghi chú DUPR đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "tran-tue-ngoc",
+  "newsTitleToken": "Tran Tue Ngoc",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Tran Tue Ngoc?",
+        "a": "Tran Tue Ngoc is a professional pickleball player listed at No. 265 in the women's World Pickleball Rankings read on December 4, 2026."
+      },
+      {
+        "q": "What is Tran Tue Ngoc's WPR ranking?",
+        "a": "Tran Tue Ngoc is ranked No. 265 with 50 WPR points in the PPA Tour table read on December 4, 2026."
+      },
+      {
+        "q": "Which country does Tran Tue Ngoc compete for?",
+        "a": "The PPA WPR leaderboard flag is Vietnam, and tournament reporting lists Tran Tue Ngoc as VIE."
+      },
+      {
+        "q": "What is Tran Tue Ngoc's DUPR rating?",
+        "a": "No verified DUPR singles or doubles rating was found for Tran Tue Ngoc on the dupr.com public rankings page read on December 4, 2026."
+      },
+      {
+        "q": "What is a notable result or profile point for Tran Tue Ngoc?",
+        "a": "Tran Tue Ngoc is listed among Vietnam's athletes for the 2026 China-ASEAN Open Pickleball Tournament and reached the women's doubles quarterfinals at the MB Ho Chi Minh City Open 2026 with Ho Tam."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Tran Tue Ngoc là ai?",
+        "a": "Tran Tue Ngoc là vận động viên pickleball chuyên nghiệp đứng hạng 265 trên bảng xếp hạng thế giới nữ đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của Tran Tue Ngoc là gì?",
+        "a": "Tran Tue Ngoc đứng hạng 265 với 50 điểm WPR trên bảng PPA Tour đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Tran Tue Ngoc thi đấu cho quốc gia nào?",
+        "a": "Cờ trên bảng WPR của PPA là Việt Nam, và báo cáo giải đấu ghi Tran Tue Ngoc là VIE."
+      },
+      {
+        "q": "Điểm DUPR của Tran Tue Ngoc là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Tran Tue Ngoc trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Kết quả hoặc điểm hồ sơ đáng chú ý của Tran Tue Ngoc là gì?",
+        "a": "Tran Tue Ngoc có tên trong danh sách vận động viên Việt Nam dự Giải pickleball mở rộng Trung Quốc - ASEAN 2026 và vào tứ kết đôi nữ MB Ho Chi Minh City Open 2026 cùng Ho Tam."
+      }
+    ]
+  },
+  "bio": {
+    "en": [
+      "Tran Tue Ngoc is listed at No. 265 in the women's World Pickleball Rankings with 50 points in the PPA Tour table read on December 4, 2026.",
+      "Tran Tue Ngoc is listed among Vietnam's athletes for the 2026 China-ASEAN Open Pickleball Tournament and reached the women's doubles quarterfinals at the MB Ho Chi Minh City Open 2026 with Ho Tam.",
+      "The PPA WPR leaderboard flag is Vietnam, and tournament reporting lists Tran Tue Ngoc as VIE. No verified DUPR singles or doubles rating was found for Tran Tue Ngoc on the dupr.com public rankings page read on December 4, 2026."
+    ],
+    "vi": [
+      "Tran Tue Ngoc đứng hạng 265 trên bảng xếp hạng thế giới nữ với 50 điểm trong bảng PPA Tour đọc ngày 4 tháng 12 năm 2026.",
+      "Tran Tue Ngoc có tên trong danh sách vận động viên Việt Nam dự Giải pickleball mở rộng Trung Quốc - ASEAN 2026 và vào tứ kết đôi nữ MB Ho Chi Minh City Open 2026 cùng Ho Tam.",
+      "Cờ trên bảng WPR của PPA là Việt Nam, và báo cáo giải đấu ghi Tran Tue Ngoc là VIE. Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Tran Tue Ngoc trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    ]
+  }
+};
+
 
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
@@ -61232,6 +62443,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "melissa-bere", name: "Melissa Beré", countryCode: "us", status: "live", hasVi: true },
   { slug: "indiana-heather-pereira", name: "Indiana Heather-Pereira", countryCode: "au", status: "live", hasVi: true },
   { slug: "ashlee-candelaria", name: "Ashlee Candelaria", countryCode: "us", status: "live", hasVi: true },
+  { slug: "syabil-shaharudin", name: "Syabil Shaharudin", countryCode: "my", status: "live", hasVi: true },
+  { slug: "muhammad-aiman", name: "Muhammad Aiman", countryCode: "my", status: "live", hasVi: true },
+  { slug: "yaamunan-venkatesan", name: "Yaamunan Venkatesan", countryCode: "us", status: "live", hasVi: true },
+  { slug: "jose-maria-pague", name: "Jose Maria Pague", countryCode: "ph", status: "live", hasVi: true },
+  { slug: "mackonner-dy", name: "Mackonner Dy", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "morgan-downing", name: "Morgan Downing", countryCode: "us", status: "live", hasVi: true },
+  { slug: "rachael-fitzgerald", name: "Rachael Fitzgerald", countryCode: "us", status: "live", hasVi: true },
+  { slug: "jamie-voelker", name: "Jamie Voelker", countryCode: "us", status: "live", hasVi: true },
+  { slug: "christina-chin", name: "Christina Chin", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "tran-tue-ngoc", name: "Tran Tue Ngoc", countryCode: "vn", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -61621,6 +62842,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [MELISSA_BERE.slug]: MELISSA_BERE,
   [INDIANA_HEATHER_PEREIRA.slug]: INDIANA_HEATHER_PEREIRA,
   [ASHLEE_CANDELARIA.slug]: ASHLEE_CANDELARIA,
+  [SYABIL_SHAHARUDIN.slug]: SYABIL_SHAHARUDIN,
+  [MUHAMMAD_AIMAN.slug]: MUHAMMAD_AIMAN,
+  [YAAMUNAN_VENKATESAN.slug]: YAAMUNAN_VENKATESAN,
+  [JOSE_MARIA_PAGUE.slug]: JOSE_MARIA_PAGUE,
+  [MACKONNER_DY.slug]: MACKONNER_DY,
+  [MORGAN_DOWNING.slug]: MORGAN_DOWNING,
+  [RACHAEL_FITZGERALD.slug]: RACHAEL_FITZGERALD,
+  [JAMIE_VOELKER.slug]: JAMIE_VOELKER,
+  [CHRISTINA_CHIN.slug]: CHRISTINA_CHIN,
+  [TRAN_TUE_NGOC.slug]: TRAN_TUE_NGOC,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
