@@ -59997,7 +59997,16 @@ export const NGUYEN_HUY: PlayerProfile = {
       "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
     }
   },
-  "extraStats": [
+  "extraStats": [],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Nguyen Huy - Profile, Rankings, Titles and News",
+      "description": "Nguyen Huy is a Vietnamese pickleball player on the PPA Tour Asia circuit and the men's world No. 255 as of December 4, 2026."
+    },
     "vi": {
       "title": "Nguyễn Huy - Hồ sơ, thứ hạng, danh hiệu và tin tức",
       "description": "Nguyễn Huy là tay vợt pickleball người Việt Nam thi đấu tại hệ thống PPA Tour Asia và đứng số 255 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
@@ -60018,7 +60027,7 @@ export const NGUYEN_HUY: PlayerProfile = {
   "newsSlugToken": "nguyen-huy",
   "newsTitleToken": "Nguyen Huy",
   "titles": [
-        {
+    {
       "year": 2026,
       "title": {
         "en": "Hong Kong Slam - Men's Doubles",
