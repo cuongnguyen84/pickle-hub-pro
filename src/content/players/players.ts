@@ -52629,6 +52629,1489 @@ export const ALIA_BROWN: PlayerProfile = {
   }
 };
 
+export const BARTOSZ_KARBOWNIK: PlayerProfile = {
+  "slug": "bartosz-karbownik",
+  "name": "Bartosz Karbownik",
+  "hasVi": true,
+  "country": {
+    "en": "Poland",
+    "vi": "Ba Lan"
+  },
+  "countryCode": "pl",
+  "tourLabel": "PPA Tour",
+  "wprRank": 211,
+  "wprPoints": "148",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "European men's singles champion",
+        "vi": "Vô địch châu Âu đơn nam"
+      },
+      "value": {
+        "en": "European men's singles champion and No. 1 in Poland in singles, men's doubles and mixed doubles",
+        "vi": "Vô địch châu Âu đơn nam và số 1 Ba Lan ở đơn, đôi nam và đôi nam nữ"
+      }
+    },
+    {
+      "label": {
+        "en": "Polish Championships",
+        "vi": "Giải vô địch Ba Lan"
+      },
+      "value": {
+        "en": "4-time Polish champion; silver in singles and bronze in men's doubles at the European Championships",
+        "vi": "4 lần Vô địch quốc gia Ba Lan; huy chương bạc đơn và đồng đôi nam tại Giải vô địch châu Âu"
+      }
+    },
+    {
+      "label": {
+        "en": "World Pickleball League Draft",
+        "vi": "World Pickleball League Draft"
+      },
+      "value": {
+        "en": "The only Polish player selected in both the 2025 and 2026 drafts",
+        "vi": "VĐV Ba Lan duy nhất được chọn ở cả hai kỳ draft 2025 và 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "WPC Series 2024",
+        "vi": "WPC Series 2024"
+      },
+      "value": {
+        "en": "Men's singles runner-up, losing to Vanshik Kapadia",
+        "vi": "Á quân đơn nam, thua Vanshik Kapadia"
+      }
+    },
+    {
+      "label": {
+        "en": "P125 Lille 2026",
+        "vi": "P125 Lille 2026"
+      },
+      "value": {
+        "en": "Bronze in men's doubles with Mikołaj Biedermann",
+        "vi": "Huy chương đồng đôi nam cùng Mikołaj Biedermann"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "heroImage": "/images/players/bartosz-karbownik-hero.webp",
+  "heroImage768": "/images/players/bartosz-karbownik-hero-768.webp",
+  "heroAlt": {
+    "en": "Bartosz Karbownik poses alone in a light blue JOOLA shirt against a white background, arms crossed.",
+    "vi": "Bartosz Karbownik tạo dáng một mình, mặc áo xanh nhạt JOOLA, khoanh tay, trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Bartosz Karbownik - Profile, Rankings, Titles and News",
+      "description": "Bartosz Karbownik is a 24-year-old Polish pro ranked No. 211 in the WPR with 148 points, a two-time PPA Tour Europe P125 Lille 2026 champion in men's singles and mixed doubles."
+    },
+    "vi": {
+      "title": "Bartosz Karbownik - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Bartosz Karbownik là tay vợt chuyên nghiệp 24 tuổi của Ba Lan, xếp hạng 211 WPR với 148 điểm, nhà vô địch hai nội dung tại PPA Tour Europe P125 Lille 2026 ở đơn nam và đôi nam nữ."
+    }
+  },
+  "bio": {
+    "en": [
+      "Bartosz Karbownik is a 24-year-old professional pickleball player representing Poland. The right-handed player turned pro in 2024 and is ranked No. 211 in the Men's World Pickleball Rankings with 148 points. No DUPR rating of his appears in the public dupr.com rankings, and his PPA profile lists no residence.",
+      "Karbownik switched from tennis to pickleball. He is the European men's singles champion and the No. 1 player in Poland in singles, men's doubles and mixed doubles. He is a four-time Polish champion and won silver in singles and bronze in men's doubles at the European Championships. He is the only Polish player selected in the World Pickleball League Draft in both 2025 and 2026, and he was the men's singles runner-up at the WPC Series in 2024, losing to Vanshik Kapadia.",
+      "His two PPA Tour Europe titles came at the P125 Lille in November 2026. He won the men's singles title on November 13, 2026, beating Théo Platel 11-8, 11-5 in the final, and the mixed doubles title with Karolina Owczarek on November 15, 2026, beating Klara Thell-Lenntorp and Héctor Sánchez Vidal 10-12, 11-2, 11-6. He also took bronze in men's doubles at Lille with Mikołaj Biedermann."
+    ],
+    "vi": [
+      "Bartosz Karbownik là tay vợt pickleball chuyên nghiệp 24 tuổi đại diện Ba Lan. Anh thuận tay phải, chuyển sang thi đấu chuyên nghiệp năm 2024 và đang xếp hạng 211 trên bảng xếp hạng WPR nam với 148 điểm. Không có điểm DUPR nào của anh trong các bảng xếp hạng công khai của dupr.com, và hồ sơ PPA của anh không ghi nơi ở.",
+      "Karbownik chuyển từ quần vợt sang pickleball. Anh là nhà vô địch châu Âu đơn nam và là tay vợt số 1 Ba Lan ở đơn, đôi nam và đôi nam nữ. Anh đã 4 lần vô địch quốc gia Ba Lan và giành huy chương bạc đơn cùng huy chương đồng đôi nam tại Giải vô địch châu Âu. Anh là VĐV Ba Lan duy nhất được chọn ở World Pickleball League Draft cả năm 2025 và 2026, và là á quân đơn nam WPC Series năm 2024, thua Vanshik Kapadia.",
+      "Hai danh hiệu PPA Tour Europe của anh đến tại P125 Lille vào tháng 11 năm 2026. Anh vô địch đơn nam ngày 13 tháng 11 năm 2026, thắng Théo Platel 11-8, 11-5 trong trận chung kết, và vô địch đôi nam nữ cùng Karolina Owczarek ngày 15 tháng 11 năm 2026, thắng Klara Thell-Lenntorp và Héctor Sánchez Vidal 10-12, 11-2, 11-6. Anh cũng giành huy chương đồng đôi nam tại Lille cùng Mikołaj Biedermann."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "P125 Lille - men's singles gold",
+        "vi": "P125 Lille - huy chương vàng đơn nam"
+      },
+      "detail": {
+        "en": "Won the men's singles title at the PPA Tour Europe P125 Lille on November 13, 2026, beating Théo Platel 11-8, 11-5 in the final.",
+        "vi": "Vô địch đơn nam tại PPA Tour Europe P125 Lille ngày 13 tháng 11 năm 2026, thắng Théo Platel 11-8, 11-5 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "P125 Lille - mixed doubles gold",
+        "vi": "P125 Lille - huy chương vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won the mixed doubles title at the PPA Tour Europe P125 Lille on November 15, 2026 with Karolina Owczarek, beating Klara Thell-Lenntorp and Héctor Sánchez Vidal 10-12, 11-2, 11-6 in the final.",
+        "vi": "Vô địch đôi nam nữ tại PPA Tour Europe P125 Lille ngày 15 tháng 11 năm 2026 cùng Karolina Owczarek, thắng Klara Thell-Lenntorp và Héctor Sánchez Vidal 10-12, 11-2, 11-6 trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Bartosz Karbownik represent?",
+        "a": "Bartosz Karbownik represents Poland."
+      },
+      {
+        "q": "What is Bartosz Karbownik's DUPR rating?",
+        "a": "No DUPR rating of his appears in the public dupr.com rankings read Dec 4, 2026."
+      },
+      {
+        "q": "What titles did Bartosz Karbownik win at P125 Lille 2026?",
+        "a": "He won men's singles gold and mixed doubles gold with Karolina Owczarek at the PPA Tour Europe P125 Lille in November 2026."
+      },
+      {
+        "q": "Who did Bartosz Karbownik beat in the Lille singles final?",
+        "a": "He beat Théo Platel 11-8, 11-5 on November 13, 2026."
+      },
+      {
+        "q": "What did Bartosz Karbownik play before pickleball?",
+        "a": "He played tennis before switching to pickleball, and he is the European men's singles champion and a four-time Polish champion."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Bartosz Karbownik đại diện quốc gia nào?",
+        "a": "Bartosz Karbownik đại diện Ba Lan."
+      },
+      {
+        "q": "Điểm DUPR của Bartosz Karbownik là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của anh trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Bartosz Karbownik đã giành những danh hiệu nào tại P125 Lille 2026?",
+        "a": "Anh giành huy chương vàng đơn nam và huy chương vàng đôi nam nữ cùng Karolina Owczarek tại PPA Tour Europe P125 Lille vào tháng 11 năm 2026."
+      },
+      {
+        "q": "Bartosz Karbownik đã thắng ai trong trận chung kết đơn tại Lille?",
+        "a": "Anh thắng Théo Platel 11-8, 11-5 ngày 13 tháng 11 năm 2026."
+      },
+      {
+        "q": "Trước pickleball, Bartosz Karbownik chơi môn gì?",
+        "a": "Anh chơi quần vợt trước khi chuyển sang pickleball, và anh là nhà vô địch châu Âu đơn nam cùng 4 lần vô địch quốc gia Ba Lan."
+      }
+    ]
+  },
+  "newsSlugToken": "bartosz-karbownik",
+  "newsTitleToken": "Bartosz Karbownik"
+};
+
+export const ANNA_LENHART: PlayerProfile = {
+  "slug": "anna-lenhart",
+  "name": "Anna Lenhart",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 211,
+  "wprPoints": "87.85",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "APP U.S. Collegiate Championships 2024",
+        "vi": "Giải Vô địch Đại học APP Hoa Kỳ 2024"
+      },
+      "value": {
+        "en": "Women's singles silver for Ohio State University",
+        "vi": "Huy chương bạc đơn nữ cho Đại học Ohio State"
+      }
+    },
+    {
+      "label": {
+        "en": "Opendoor Pickleball World Championships 2026",
+        "vi": "Giải Vô địch Pickleball Thế giới Opendoor 2026"
+      },
+      "value": {
+        "en": "Silver in under-50 5.0 women's doubles with Tatiana Ruhl",
+        "vi": "Huy chương bạc đôi nữ 5.0 dưới 50 tuổi cùng Tatiana Ruhl"
+      }
+    },
+    {
+      "label": {
+        "en": "College",
+        "vi": "Trường đại học"
+      },
+      "value": {
+        "en": "Ohio State University",
+        "vi": "Đại học Ohio State"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Powell, Ohio",
+    "vi": "Powell, Ohio"
+  },
+  "meta": {
+    "en": {
+      "title": "Anna Lenhart - Profile, Rankings, Titles and News",
+      "description": "Anna Lenhart is a 21-year-old United States pro ranked No. 211 in the WPR with 87.85 points, an Ohio State player who took silver in women's singles at the inaugural APP U.S. Collegiate Championships."
+    },
+    "vi": {
+      "title": "Anna Lenhart - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Anna Lenhart là tay vợt chuyên nghiệp 21 tuổi của Hoa Kỳ, xếp hạng 211 WPR với 87,85 điểm, tay vợt của Đại học Ohio State từng giành huy chương bạc đơn nữ tại Giải Vô địch Đại học APP Hoa Kỳ lần đầu tiên."
+    }
+  },
+  "bio": {
+    "en": [
+      "Anna Lenhart is a 21-year-old professional pickleball player representing the United States and based in Powell, Ohio. The right-handed player is ranked No. 211 in the Women's World Pickleball Rankings with 87.85 points. No DUPR rating of hers appears in the public dupr.com rankings, and she has won no PPA Tour titles.",
+      "Lenhart plays for Ohio State University, where she is part of the school's pickleball club. Her breakout result came at the inaugural APP U.S. Collegiate Championships at Grand Park in Westfield, Indiana, in January 2024, where she took silver in women's singles, losing the final to Utah Tech's Averee Beck.",
+      "On the PPA Challenger circuit in 2026 she played events in Seattle, Wisconsin, Houston and Atlanta. At the 2026 Opendoor Pickleball World Championships in Farmers Branch, Texas, she took silver in the under-50 5.0 women's doubles with Tatiana Ruhl, losing the final to Abla Mannarino and Patricia Martins."
+    ],
+    "vi": [
+      "Anna Lenhart là tay vợt pickleball chuyên nghiệp 21 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Powell, Ohio. Cô thuận tay phải, đang xếp hạng 211 trên bảng xếp hạng WPR nữ với 87,85 điểm. Không có điểm DUPR nào của cô trong các bảng xếp hạng công khai của dupr.com, và cô chưa giành danh hiệu PPA Tour nào.",
+      "Lenhart thi đấu cho Đại học Ohio State, nơi cô là thành viên câu lạc bộ pickleball của trường. Kết quả đột phá của cô đến tại Giải Vô địch Đại học APP Hoa Kỳ lần đầu tiên, tổ chức tại Grand Park ở Westfield, Indiana, vào tháng 1 năm 2024, nơi cô giành huy chương bạc đơn nữ sau khi thua Averee Beck của Utah Tech trong trận chung kết.",
+      "Trên hệ thống PPA Challenger năm 2026, cô đã thi đấu các giải ở Seattle, Wisconsin, Houston và Atlanta. Tại Giải Vô địch Pickleball Thế giới Opendoor 2026 ở Farmers Branch, Texas, cô giành huy chương bạc nội dung đôi nữ 5.0 dưới 50 tuổi cùng Tatiana Ruhl, thua Abla Mannarino và Patricia Martins trong trận chung kết."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Anna Lenhart represent?",
+        "a": "Anna Lenhart represents the United States."
+      },
+      {
+        "q": "What is Anna Lenhart's DUPR rating?",
+        "a": "No DUPR rating of hers appears in the public dupr.com rankings read Dec 4, 2026."
+      },
+      {
+        "q": "What did Anna Lenhart win at the APP Collegiate Championships?",
+        "a": "She took silver in women's singles at the inaugural APP U.S. Collegiate Championships in January 2024, playing for Ohio State University."
+      },
+      {
+        "q": "Which school does Anna Lenhart play for?",
+        "a": "She plays for Ohio State University."
+      },
+      {
+        "q": "What was Anna Lenhart's result at the 2026 Opendoor World Championships?",
+        "a": "She took silver in the under-50 5.0 women's doubles with Tatiana Ruhl, losing the final to Abla Mannarino and Patricia Martins."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Anna Lenhart đại diện quốc gia nào?",
+        "a": "Anna Lenhart đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Anna Lenhart là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của cô trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Anna Lenhart đã giành gì tại Giải Vô địch Đại học APP?",
+        "a": "Cô giành huy chương bạc đơn nữ tại Giải Vô địch Đại học APP Hoa Kỳ lần đầu tiên vào tháng 1 năm 2024, thi đấu cho Đại học Ohio State."
+      },
+      {
+        "q": "Anna Lenhart thi đấu cho trường nào?",
+        "a": "Cô thi đấu cho Đại học Ohio State."
+      },
+      {
+        "q": "Kết quả của Anna Lenhart tại Giải Vô địch Thế giới Opendoor 2026 là gì?",
+        "a": "Cô giành huy chương bạc nội dung đôi nữ 5.0 dưới 50 tuổi cùng Tatiana Ruhl, thua Abla Mannarino và Patricia Martins trong trận chung kết."
+      }
+    ]
+  },
+  "newsSlugToken": "anna-lenhart",
+  "newsTitleToken": "Anna Lenhart"
+};
+
+export const VIKTORIA_KANICHOVA: PlayerProfile = {
+  "slug": "viktoria-kanichova",
+  "name": "Viktoria Kanichova",
+  "hasVi": true,
+  "country": {
+    "en": "Slovakia",
+    "vi": "Slovakia"
+  },
+  "countryCode": "sk",
+  "tourLabel": "PPA Tour",
+  "wprRank": 212,
+  "wprPoints": "87.55",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "European Tour 2025",
+        "vi": "European Tour 2025"
+      },
+      "value": {
+        "en": "22 medals",
+        "vi": "22 huy chương"
+      }
+    },
+    {
+      "label": {
+        "en": "European Finals 2025",
+        "vi": "European Finals 2025"
+      },
+      "value": {
+        "en": "Women's singles runner-up",
+        "vi": "Á quân đơn nữ"
+      }
+    },
+    {
+      "label": {
+        "en": "WPC Slovak Open 2025",
+        "vi": "WPC Slovak Open 2025"
+      },
+      "value": {
+        "en": "Tournament director",
+        "vi": "Giám đốc giải đấu"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Bratislava, Slovakia",
+    "vi": "Bratislava, Slovakia"
+  },
+  "heroImage": "/images/players/viktoria-kanichova-hero.webp",
+  "heroImage768": "/images/players/viktoria-kanichova-hero-768.webp",
+  "heroAlt": {
+    "en": "Viktoria Kanichova poses alone in a Slovak Pickleball Association shirt against a white background.",
+    "vi": "Viktoria Kanichova tạo dáng một mình, mặc áo của Hiệp hội Pickleball Slovakia, trên nền trắng."
+  },
+  "meta": {
+    "en": {
+      "title": "Viktoria Kanichova - Profile, Rankings, Titles and News",
+      "description": "Viktoria Kanichova is a 28-year-old Slovakia pro ranked No. 212 in the WPR with 87.55 points, a top-five European women's singles player who won 22 medals on the 2025 European Tour."
+    },
+    "vi": {
+      "title": "Viktoria Kanichova - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Viktoria Kanichova là tay vợt chuyên nghiệp 28 tuổi của Slovakia, xếp hạng 212 WPR với 87,55 điểm, tay vợt top 5 đơn nữ châu Âu đã giành 22 huy chương tại European Tour 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Viktoria Kanichova is a 28-year-old professional pickleball player representing Slovakia and based in Bratislava. The right-handed player, 5'9\" tall, is ranked No. 212 in the Women's World Pickleball Rankings with 87.55 points. She turned professional in 2025, has won no PPA Tour titles, and no DUPR rating of hers appears in the public top 50 open tables.",
+      "Kanichova played competitive tennis for 18 years before switching to pickleball. She is a top-five women's singles player in Europe and one of the continent's leading doubles players. Her breakthrough year was 2025, when she won 22 medals on the European Tour and finished runner-up in women's singles at the European Finals in St. Anton, losing the final to Caroline Nothnagel at RTA Arlberg on December 19-21, 2025.",
+      "She is also the tournament director of the WPC Slovak Open in Pezinok, held October 10-12, 2025, where she won mixed doubles gold with Josh Bright. On the PPA Tour Europe she has played the P125 in Lille and the P250 Barcelona Open, held September 23-27, 2026."
+    ],
+    "vi": [
+      "Viktoria Kanichova là tay vợt pickleball chuyên nghiệp 28 tuổi đại diện Slovakia, hiện sinh sống tại Bratislava. Cô thuận tay phải, cao 5'9\", đang xếp hạng 212 trên bảng xếp hạng WPR nữ với 87,55 điểm. Cô chuyển sang thi đấu chuyên nghiệp năm 2025, chưa giành danh hiệu PPA Tour nào, và không có điểm DUPR nào của cô trong top 50 của các bảng mở công khai.",
+      "Kanichova đã chơi quần vợt thi đấu trong 18 năm trước khi chuyển sang pickleball. Cô là tay vợt top 5 đơn nữ châu Âu và một trong những tay đôi hàng đầu của châu lục. Năm đột phá của cô là 2025, khi cô giành 22 huy chương tại European Tour và về nhì ở nội dung đơn nữ tại European Finals ở St. Anton, thua Caroline Nothnagel trong trận chung kết tại RTA Arlberg ngày 19-21 tháng 12 năm 2025.",
+      "Cô còn là giám đốc giải WPC Slovak Open tại Pezinok, diễn ra ngày 10-12 tháng 10 năm 2025, nơi cô giành huy chương vàng đôi nam nữ cùng Josh Bright. Tại PPA Tour Europe, cô đã thi đấu giải P125 ở Lille và P250 Barcelona Open, diễn ra ngày 23-27 tháng 9 năm 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Viktoria Kanichova represent?",
+        "a": "Viktoria Kanichova represents Slovakia."
+      },
+      {
+        "q": "What is Viktoria Kanichova's DUPR rating?",
+        "a": "No DUPR rating of hers appears in the public top 50 open singles or doubles tables on dupr.com."
+      },
+      {
+        "q": "What was Viktoria Kanichova's best result in 2025?",
+        "a": "She won 22 medals on the European Tour and finished runner-up in women's singles at the European Finals, losing to Caroline Nothnagel."
+      },
+      {
+        "q": "What did Viktoria Kanichova play before pickleball?",
+        "a": "She played competitive tennis for 18 years."
+      },
+      {
+        "q": "What is Viktoria Kanichova's role at the Slovak Open?",
+        "a": "She is the tournament director of the WPC Slovak Open in Pezinok."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Viktoria Kanichova đại diện quốc gia nào?",
+        "a": "Viktoria Kanichova đại diện Slovakia."
+      },
+      {
+        "q": "Điểm DUPR của Viktoria Kanichova là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của cô trong top 50 của các bảng đơn và đôi mở công khai trên dupr.com."
+      },
+      {
+        "q": "Thành tích tốt nhất của Viktoria Kanichova năm 2025 là gì?",
+        "a": "Cô giành 22 huy chương tại European Tour và về nhì ở nội dung đơn nữ tại European Finals, thua Caroline Nothnagel."
+      },
+      {
+        "q": "Trước pickleball, Viktoria Kanichova chơi môn gì?",
+        "a": "Cô chơi quần vợt thi đấu trong 18 năm."
+      },
+      {
+        "q": "Viktoria Kanichova giữ vai trò gì tại Slovak Open?",
+        "a": "Cô là giám đốc giải WPC Slovak Open tại Pezinok."
+      }
+    ]
+  },
+  "newsSlugToken": "viktoria-kanichova",
+  "newsTitleToken": "Viktoria Kanichova"
+};
+
+export const JORGE_RODRIGUEZ: PlayerProfile = {
+  "slug": "jorge-rodriguez",
+  "name": "Jorge Rodriguez",
+  "hasVi": true,
+  "country": {
+    "en": "Spain",
+    "vi": "Tây Ban Nha"
+  },
+  "countryCode": "es",
+  "tourLabel": "PPA Tour",
+  "wprRank": 213,
+  "wprPoints": "143.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Europe P250 Barcelona Open 2026",
+        "vi": "PPA Tour Europe P250 Barcelona Open 2026"
+      },
+      "value": {
+        "en": "Men's doubles champion with Alexander Serrano Ruano",
+        "vi": "Vô địch đôi nam cùng Alexander Serrano Ruano"
+      }
+    },
+    {
+      "label": {
+        "en": "Top Pickleball Tour Somontes Madrid 2026",
+        "vi": "Top Pickleball Tour Somontes Madrid 2026"
+      },
+      "value": {
+        "en": "4.5 singles champion and men's doubles champion with Jesús García (non-PPA circuit)",
+        "vi": "Vô địch đơn 4.5 và đôi nam cùng Jesús García (giải ngoài PPA)"
+      }
+    },
+    {
+      "label": {
+        "en": "Barcelona Open mixed doubles",
+        "vi": "Đôi nam nữ Barcelona Open"
+      },
+      "value": {
+        "en": "Entered the mixed doubles draw with María Fernández Costantino",
+        "vi": "Dự nội dung đôi nam nữ cùng María Fernández Costantino"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Jorge Rodriguez - Profile, Rankings, Titles and News",
+      "description": "Jorge Rodriguez is a Spanish pro ranked No. 213 in the WPR with 143.8 points, a PPA Tour Europe P250 Barcelona Open men's doubles champion with Alexander Serrano Ruano."
+    },
+    "vi": {
+      "title": "Jorge Rodriguez - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Jorge Rodriguez là tay vợt chuyên nghiệp Tây Ban Nha, xếp hạng 213 WPR với 143,8 điểm, nhà vô địch đôi nam PPA Tour Europe P250 Barcelona Open cùng Alexander Serrano Ruano."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jorge Rodriguez is a professional pickleball player representing Spain. He is ranked No. 213 in the Men's World Pickleball Rankings with 143.8 points. He has no PPA Tour profile page, so the points figure is the rounded number shown on the PPA leaderboard, and no age, handedness, height or residence is published for him. No DUPR rating of his appears in the public top 50 open tables.",
+      "His biggest result came at the PPA Tour Europe P250 Barcelona Open in September 2026, the first event of PPA Tour Europe. Partnering Alexander Serrano Ruano, he won the men's doubles title on September 26, 2026, beating Tom Protzek and Lennard Tebbing 11-7, 5-11, 11-5 in the final. The pair reached the final with a comeback win over Zane Navratil and Matteo Cugliari in the semifinals, losing the first game 5-11 and then winning 11-0, 11-1.",
+      "At the same Barcelona event he was also entered in the mixed doubles draw with María Fernández Costantino, but that title went to Judit Castillo and Zane Navratil. Outside the PPA Tour, he won two titles at the Top Pickleball Tour stop at Somontes in Madrid in November 2026, taking the 4.5 singles title by beating Carlos Alcalde 21-16, 21-17 in the final and the men's doubles title with Jesús García, beating David Álvarez and Carlos Alberto 21-10, 21-9."
+    ],
+    "vi": [
+      "Jorge Rodriguez là tay vợt pickleball chuyên nghiệp đại diện Tây Ban Nha. Anh đang xếp hạng 213 trên bảng xếp hạng WPR nam với 143,8 điểm. Anh không có trang hồ sơ PPA Tour nên con số điểm là số làm tròn trên bảng leaderboard của PPA, và không có thông tin công khai nào về tuổi, tay thuận, chiều cao hay nơi ở của anh. Không có điểm DUPR nào của anh trong top 50 của các bảng mở công khai.",
+      "Thành tích lớn nhất của anh đến tại PPA Tour Europe P250 Barcelona Open vào tháng 9 năm 2026, giải đầu tiên của PPA Tour Europe. Bắt cặp cùng Alexander Serrano Ruano, anh vô địch đôi nam ngày 26 tháng 9 năm 2026, thắng Tom Protzek và Lennard Tebbing 11-7, 5-11, 11-5 trong trận chung kết. Cặp đôi vào chung kết sau chiến thắng ngược dòng trước Zane Navratil và Matteo Cugliari ở bán kết, thua ván đầu 5-11 rồi thắng 11-0, 11-1.",
+      "Tại cùng giải Barcelona, anh còn dự nội dung đôi nam nữ cùng María Fernández Costantino, nhưng danh hiệu đó thuộc về Judit Castillo và Zane Navratil. Ngoài PPA Tour, anh giành hai danh hiệu tại chặng Top Pickleball Tour ở Somontes, Madrid vào tháng 11 năm 2026: vô địch đơn 4.5 sau khi thắng Carlos Alcalde 21-16, 21-17 trong trận chung kết và vô địch đôi nam cùng Jesús García, thắng David Álvarez và Carlos Alberto 21-10, 21-9."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "P250 Barcelona Open - men's doubles gold",
+        "vi": "P250 Barcelona Open - huy chương vàng đôi nam"
+      },
+      "detail": {
+        "en": "Won the men's doubles title at the PPA Tour Europe P250 Barcelona Open on September 26, 2026 with Alexander Serrano Ruano, beating Tom Protzek and Lennard Tebbing 11-7, 5-11, 11-5 in the final.",
+        "vi": "Vô địch đôi nam tại PPA Tour Europe P250 Barcelona Open ngày 26 tháng 9 năm 2026 cùng Alexander Serrano Ruano, thắng Tom Protzek và Lennard Tebbing 11-7, 5-11, 11-5 trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Jorge Rodriguez represent?",
+        "a": "Jorge Rodriguez represents Spain."
+      },
+      {
+        "q": "What is Jorge Rodriguez's DUPR rating?",
+        "a": "No DUPR rating of his appears in the public dupr.com rankings read Dec 4, 2026."
+      },
+      {
+        "q": "What title did Jorge Rodriguez win at the Barcelona Open?",
+        "a": "He won the men's doubles title at the PPA Tour Europe P250 Barcelona Open in September 2026 with Alexander Serrano Ruano."
+      },
+      {
+        "q": "Who did Rodriguez and Serrano Ruano beat in the Barcelona final?",
+        "a": "They beat Tom Protzek and Lennard Tebbing 11-7, 5-11, 11-5."
+      },
+      {
+        "q": "What did Jorge Rodriguez win in Madrid in November 2026?",
+        "a": "He won the 4.5 singles title and the men's doubles title with Jesús García at the Top Pickleball Tour stop in Somontes, Madrid, a non-PPA circuit."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jorge Rodriguez đại diện quốc gia nào?",
+        "a": "Jorge Rodriguez đại diện Tây Ban Nha."
+      },
+      {
+        "q": "Điểm DUPR của Jorge Rodriguez là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của anh trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Jorge Rodriguez đã giành danh hiệu nào tại Barcelona Open?",
+        "a": "Anh vô địch đôi nam tại PPA Tour Europe P250 Barcelona Open vào tháng 9 năm 2026 cùng Alexander Serrano Ruano."
+      },
+      {
+        "q": "Rodriguez và Serrano Ruano đã thắng ai trong trận chung kết Barcelona?",
+        "a": "Họ thắng Tom Protzek và Lennard Tebbing 11-7, 5-11, 11-5."
+      },
+      {
+        "q": "Jorge Rodriguez đã giành gì tại Madrid vào tháng 11 năm 2026?",
+        "a": "Anh vô địch đơn 4.5 và đôi nam cùng Jesús García tại chặng Top Pickleball Tour ở Somontes, Madrid, một giải ngoài PPA."
+      }
+    ]
+  },
+  "newsSlugToken": "jorge-rodriguez",
+  "newsTitleToken": "Jorge Rodriguez"
+};
+
+export const MIHIKA_YADAV: PlayerProfile = {
+  "slug": "mihika-yadav",
+  "name": "Mihika Yadav",
+  "hasVi": true,
+  "country": {
+    "en": "India",
+    "vi": "Ấn Độ"
+  },
+  "countryCode": "in",
+  "tourLabel": "PPA Tour",
+  "wprRank": 213,
+  "wprPoints": "87.05",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "India women's DUPR No. 1",
+        "vi": "Nữ số 1 Ấn Độ trên DUPR"
+      },
+      "value": {
+        "en": "India's top-rated woman on DUPR, confirmed January 2026",
+        "vi": "Nữ VĐV Ấn Độ có điểm DUPR cao nhất, xác nhận tháng 1 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "Pickleball World Cup 2025",
+        "vi": "Pickleball World Cup 2025"
+      },
+      "value": {
+        "en": "Women's singles bronze in Florida; India finished 7th on debut",
+        "vi": "Huy chương đồng đơn nữ tại Florida; Ấn Độ hạng 7 ngay lần đầu dự giải"
+      }
+    },
+    {
+      "label": {
+        "en": "DJOY Vietnam Masters 2026",
+        "vi": "DJOY Vietnam Masters 2026"
+      },
+      "value": {
+        "en": "Pro women's singles bronze and advanced women's doubles silver",
+        "vi": "Huy chương đồng đơn nữ chuyên nghiệp và huy chương bạc đôi nữ nâng cao"
+      }
+    },
+    {
+      "label": {
+        "en": "2025 domestic season",
+        "vi": "Mùa giải trong nước 2025"
+      },
+      "value": {
+        "en": "Rise Up Championship and IPA Nationals winner; Pickleball Now Women's Player of the Year",
+        "vi": "Vô địch Rise Up Championship và IPA Nationals; Nữ VĐV xuất sắc nhất năm của Pickleball Now"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Mumbai, India",
+    "vi": "Mumbai, India"
+  },
+  "heroImage": "/images/players/mihika-yadav-hero.webp",
+  "heroImage768": "/images/players/mihika-yadav-hero-768.webp",
+  "heroAlt": {
+    "en": "Mihika Yadav poses alone in a white dress and visor, holding her silver medal in front of a DJOY Vietnam Masters 2026 backdrop.",
+    "vi": "Mihika Yadav tạo dáng một mình, mặc váy trắng và đội mũ lưỡi trai, cầm huy chương bạc trước phông nền DJOY Vietnam Masters 2026."
+  },
+  "meta": {
+    "en": {
+      "title": "Mihika Yadav - Profile, Rankings, Titles and News",
+      "description": "Mihika Yadav is a 27-year-old Indian pro ranked No. 213 in the WPR with 87.05 points, India's top-rated woman on DUPR and a bronze medallist at the 2025 Pickleball World Cup."
+    },
+    "vi": {
+      "title": "Mihika Yadav - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Mihika Yadav là tay vợt chuyên nghiệp 27 tuổi của Ấn Độ, xếp hạng 213 WPR với 87,05 điểm, nữ số 1 Ấn Độ trên DUPR và huy chương đồng tại Pickleball World Cup 2025."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mihika Yadav is a 27-year-old professional pickleball player representing India and based in Mumbai. The right-handed player is ranked No. 213 in the Women's World Pickleball Rankings with 87.05 points. She has won no PPA Tour titles, and no DUPR rating of hers appears in the public top 50 open tables.",
+      "Yadav previously played professional tennis for India before switching to pickleball, and by late 2025 she had been playing the sport for about two and a half years. Her breakthrough season was 2025, when she won the Rise Up Championship and the IPA Nationals, took bronze in women's singles at the Pickleball World Cup in Florida, and was named Women's Player of the Year by Pickleball Now. In January 2026 she was confirmed as India's top-rated woman on DUPR. She also starred for the Lucknow Leopards in the inaugural Indian Pickleball League, beating Allison Harris 15-10 in the Eliminator.",
+      "In 2026 she won two medals at the DJOY Vietnam Masters, bronze in pro women's singles and silver in advanced women's doubles. She beat Nicola Schoeman 11-0, 9-11, 11-2 in the singles quarterfinals and Trang Huynh 12-10, 11-3 in the bronze medal match, and she entered the event ranked World No. 6 in the DJOY Pro Women's Singles Rankings. She also won the pro women's doubles title at the Maharashtra Pickleball Open 2026 with Snehal Patil, and in March 2026 the Indian Pickleball Association named her to India's squad for the US Open in Naples, Florida."
+    ],
+    "vi": [
+      "Mihika Yadav là tay vợt pickleball chuyên nghiệp 27 tuổi đại diện Ấn Độ, hiện sinh sống tại Mumbai. Cô thuận tay phải, đang xếp hạng 213 trên bảng xếp hạng WPR nữ với 87,05 điểm. Cô chưa giành danh hiệu PPA Tour nào, và không có điểm DUPR nào của cô trong top 50 của các bảng mở công khai.",
+      "Yadav từng là tay vợt quần vợt chuyên nghiệp của Ấn Độ trước khi chuyển sang pickleball, và đến cuối năm 2025 cô đã chơi môn này được khoảng hai năm rưỡi. Mùa giải đột phá của cô là năm 2025, khi cô vô địch Rise Up Championship và IPA Nationals, giành huy chương đồng đơn nữ tại Pickleball World Cup ở Florida và được Pickleball Now vinh danh Nữ VĐV xuất sắc nhất năm. Tháng 1 năm 2026, cô được xác nhận là nữ VĐV Ấn Độ có điểm DUPR cao nhất. Cô cũng thi đấu nổi bật cho Lucknow Leopards tại Indian Pickleball League mùa đầu tiên, thắng Allison Harris 15-10 ở trận Eliminator.",
+      "Năm 2026, cô giành hai huy chương tại DJOY Vietnam Masters, huy chương đồng đơn nữ chuyên nghiệp và huy chương bạc đôi nữ nâng cao. Cô thắng Nicola Schoeman 11-0, 9-11, 11-2 ở tứ kết đơn và thắng Trang Huynh 12-10, 11-3 trong trận tranh huy chương đồng, đồng thời bước vào giải với vị trí số 6 thế giới trên bảng xếp hạng đơn nữ chuyên nghiệp DJOY. Cô cũng vô địch đôi nữ chuyên nghiệp tại Maharashtra Pickleball Open 2026 cùng Snehal Patil, và tháng 3 năm 2026 Hiệp hội Pickleball Ấn Độ đã gọi cô vào đội tuyển Ấn Độ dự US Open tại Naples, Florida."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Mihika Yadav represent?",
+        "a": "Mihika Yadav represents India."
+      },
+      {
+        "q": "What is Mihika Yadav's DUPR rating?",
+        "a": "No DUPR rating of hers appears in the public top 50 open singles or doubles tables on dupr.com."
+      },
+      {
+        "q": "What did Mihika Yadav win in 2025?",
+        "a": "She won the Rise Up Championship and the IPA Nationals, took bronze in women's singles at the Pickleball World Cup in Florida, and was named Women's Player of the Year by Pickleball Now."
+      },
+      {
+        "q": "What did Mihika Yadav win at the 2026 DJOY Vietnam Masters?",
+        "a": "She won bronze in pro women's singles and silver in advanced women's doubles."
+      },
+      {
+        "q": "What did Mihika Yadav play before pickleball?",
+        "a": "She played professional tennis for India before switching to pickleball."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mihika Yadav đại diện quốc gia nào?",
+        "a": "Mihika Yadav đại diện Ấn Độ."
+      },
+      {
+        "q": "Điểm DUPR của Mihika Yadav là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của cô trong top 50 của các bảng đơn và đôi mở công khai trên dupr.com."
+      },
+      {
+        "q": "Mihika Yadav đã giành những gì trong năm 2025?",
+        "a": "Cô vô địch Rise Up Championship và IPA Nationals, giành huy chương đồng đơn nữ tại Pickleball World Cup ở Florida và được Pickleball Now vinh danh Nữ VĐV xuất sắc nhất năm."
+      },
+      {
+        "q": "Mihika Yadav đã giành những gì tại DJOY Vietnam Masters 2026?",
+        "a": "Cô giành huy chương đồng đơn nữ chuyên nghiệp và huy chương bạc đôi nữ nâng cao."
+      },
+      {
+        "q": "Trước pickleball, Mihika Yadav chơi môn gì?",
+        "a": "Cô chơi quần vợt chuyên nghiệp cho Ấn Độ trước khi chuyển sang pickleball."
+      }
+    ]
+  },
+  "newsSlugToken": "mihika-yadav",
+  "newsTitleToken": "Mihika Yadav"
+};
+
+export const ALEXANDER_SERRANO_RUANO: PlayerProfile = {
+  "slug": "alexander-serrano-ruano",
+  "name": "Alexander Serrano Ruano",
+  "hasVi": true,
+  "country": {
+    "en": "Spain",
+    "vi": "Tây Ban Nha"
+  },
+  "countryCode": "es",
+  "tourLabel": "PPA Tour",
+  "wprRank": 214,
+  "wprPoints": "142.05",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Europe P250 Barcelona Open 2026",
+        "vi": "PPA Tour Europe P250 Barcelona Open 2026"
+      },
+      "value": {
+        "en": "Men's doubles champion with Jorge Rodriguez",
+        "vi": "Vô địch đôi nam cùng Jorge Rodriguez"
+      }
+    },
+    {
+      "label": {
+        "en": "Barcelona semifinal comeback",
+        "vi": "Màn ngược dòng bán kết Barcelona"
+      },
+      "value": {
+        "en": "Beat Zane Navratil and Matteo Cugliari 5-11, 11-0, 11-1",
+        "vi": "Thắng Zane Navratil và Matteo Cugliari 5-11, 11-0, 11-1"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour Europe debut event",
+        "vi": "Giải mở màn PPA Tour Europe"
+      },
+      "value": {
+        "en": "The Barcelona Open was the first event of PPA Tour Europe",
+        "vi": "Barcelona Open là giải đầu tiên của PPA Tour Europe"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "heroImage": "/images/players/alexander-serrano-ruano-hero.webp",
+  "heroImage768": "/images/players/alexander-serrano-ruano-hero-768.webp",
+  "heroAlt": {
+    "en": "Alexander Serrano Ruano poses alone outdoors in a blue and white shirt, arms crossed.",
+    "vi": "Alexander Serrano Ruano tạo dáng một mình ngoài trời, mặc áo xanh dương và trắng, khoanh tay."
+  },
+  "meta": {
+    "en": {
+      "title": "Alexander Serrano Ruano - Profile, Rankings, Titles and News",
+      "description": "Alexander Serrano Ruano is a 35-year-old Spanish pro ranked No. 214 in the WPR with 142.05 points, a PPA Tour Europe P250 Barcelona Open men's doubles champion with Jorge Rodriguez."
+    },
+    "vi": {
+      "title": "Alexander Serrano Ruano - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Alexander Serrano Ruano là tay vợt chuyên nghiệp 35 tuổi của Tây Ban Nha, xếp hạng 214 WPR với 142,05 điểm, nhà vô địch đôi nam PPA Tour Europe P250 Barcelona Open cùng Jorge Rodriguez."
+    }
+  },
+  "bio": {
+    "en": [
+      "Alexander Serrano Ruano is a 35-year-old professional pickleball player representing Spain. The right-handed player is ranked No. 214 in the Men's World Pickleball Rankings with 142.05 points. His PPA profile lists no residence, height or turned-pro year, and no DUPR rating of his appears in the public top 50 open tables.",
+      "His first PPA title came at the PPA Tour Europe P250 Barcelona Open in September 2026, the first event of PPA Tour Europe. Partnering Jorge Rodriguez, he won the men's doubles title on September 26, 2026, beating Tom Protzek and Lennard Tebbing 11-7, 5-11, 11-5 in the final. The pair reached the final with a comeback win over Zane Navratil and Matteo Cugliari in the semifinals, losing the first game 5-11 and then winning 11-0, 11-1.",
+      "The Barcelona title came through the two strongest pairs in the draw. Serrano Ruano and Rodriguez beat Zane Navratil and Matteo Cugliari in the semifinals, then beat Tom Protzek and Lennard Tebbing in the final; Protzek and Tebbing had knocked out Grayson Goldin and Jhonnatan Medina Alvarez in the other semifinal. The event, held September 23-27, 2026 at Despí Esport in Sant Joan Despí, drew 290 players from 36 countries. His PPA profile carries no season results table, so no PPA titles, finals or semifinals count is published for him beyond the Barcelona gold."
+    ],
+    "vi": [
+      "Alexander Serrano Ruano là tay vợt pickleball chuyên nghiệp 35 tuổi đại diện Tây Ban Nha. Anh thuận tay phải, đang xếp hạng 214 trên bảng xếp hạng WPR nam với 142,05 điểm. Hồ sơ PPA của anh không ghi nơi ở, chiều cao hay năm chuyển sang thi đấu chuyên nghiệp, và không có điểm DUPR nào của anh trong top 50 của các bảng mở công khai.",
+      "Danh hiệu PPA đầu tiên của anh đến tại PPA Tour Europe P250 Barcelona Open vào tháng 9 năm 2026, giải đầu tiên của PPA Tour Europe. Bắt cặp cùng Jorge Rodriguez, anh vô địch đôi nam ngày 26 tháng 9 năm 2026, thắng Tom Protzek và Lennard Tebbing 11-7, 5-11, 11-5 trong trận chung kết. Cặp đôi vào chung kết sau chiến thắng ngược dòng trước Zane Navratil và Matteo Cugliari ở bán kết, thua ván đầu 5-11 rồi thắng 11-0, 11-1.",
+      "Danh hiệu Barcelona đến sau hai chiến thắng trước những cặp đôi mạnh nhất giải. Serrano Ruano và Rodriguez thắng Zane Navratil và Matteo Cugliari ở bán kết, rồi thắng Tom Protzek và Lennard Tebbing trong trận chung kết; Protzek và Tebbing đã loại Grayson Goldin và Jhonnatan Medina Alvarez ở bán kết còn lại. Giải đấu diễn ra ngày 23-27 tháng 9 năm 2026 tại Despí Esport ở Sant Joan Despí, thu hút 290 VDV từ 36 quốc gia. Hồ sơ PPA của anh không có bảng kết quả theo mùa nên không có số liệu danh hiệu, chung kết hay bán kết PPA nào được công bố ngoài tấm huy chương vàng Barcelona."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "P250 Barcelona Open - men's doubles gold",
+        "vi": "P250 Barcelona Open - huy chương vàng đôi nam"
+      },
+      "detail": {
+        "en": "Won the men's doubles title at the PPA Tour Europe P250 Barcelona Open on September 26, 2026 with Jorge Rodriguez, beating Tom Protzek and Lennard Tebbing 11-7, 5-11, 11-5 in the final.",
+        "vi": "Vô địch đôi nam tại PPA Tour Europe P250 Barcelona Open ngày 26 tháng 9 năm 2026 cùng Jorge Rodriguez, thắng Tom Protzek và Lennard Tebbing 11-7, 5-11, 11-5 trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Alexander Serrano Ruano represent?",
+        "a": "Alexander Serrano Ruano represents Spain."
+      },
+      {
+        "q": "What is Alexander Serrano Ruano's DUPR rating?",
+        "a": "No DUPR rating of his appears in the public dupr.com rankings read Dec 4, 2026."
+      },
+      {
+        "q": "What title did Alexander Serrano Ruano win at the Barcelona Open?",
+        "a": "He won the men's doubles title at the PPA Tour Europe P250 Barcelona Open in September 2026 with Jorge Rodriguez."
+      },
+      {
+        "q": "How did Serrano Ruano and Rodriguez reach the Barcelona final?",
+        "a": "They came back to beat Zane Navratil and Matteo Cugliari 5-11, 11-0, 11-1 in the semifinals."
+      },
+      {
+        "q": "How old is Alexander Serrano Ruano and which hand does he play with?",
+        "a": "He is 35 and plays right-handed, according to his PPA profile."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Alexander Serrano Ruano đại diện quốc gia nào?",
+        "a": "Alexander Serrano Ruano đại diện Tây Ban Nha."
+      },
+      {
+        "q": "Điểm DUPR của Alexander Serrano Ruano là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của anh trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Alexander Serrano Ruano đã giành danh hiệu nào tại Barcelona Open?",
+        "a": "Anh vô địch đôi nam tại PPA Tour Europe P250 Barcelona Open vào tháng 9 năm 2026 cùng Jorge Rodriguez."
+      },
+      {
+        "q": "Serrano Ruano và Rodriguez vào chung kết Barcelona bằng cách nào?",
+        "a": "Họ ngược dòng thắng Zane Navratil và Matteo Cugliari 5-11, 11-0, 11-1 ở bán kết."
+      },
+      {
+        "q": "Alexander Serrano Ruano bao nhiêu tuổi và thuận tay nào?",
+        "a": "Anh 35 tuổi và thuận tay phải, theo hồ sơ PPA của anh."
+      }
+    ]
+  },
+  "newsSlugToken": "alexander-serrano-ruano",
+  "newsTitleToken": "Alexander Serrano Ruano"
+};
+
+export const CAITLIN_KLAASSEN: PlayerProfile = {
+  "slug": "caitlin-klaassen",
+  "name": "Caitlin Klaassen",
+  "hasVi": true,
+  "country": {
+    "en": "South Africa",
+    "vi": "Nam Phi"
+  },
+  "countryCode": "za",
+  "tourLabel": "PPA Tour",
+  "wprRank": 214,
+  "wprPoints": "86.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Showdown 2025",
+        "vi": "PPA Challenger Showdown 2025"
+      },
+      "value": {
+        "en": "Women's doubles bronze with Anne-Sophie Courteau in Dallas",
+        "vi": "Huy chương đồng đôi nữ cùng Anne-Sophie Courteau tại Dallas"
+      }
+    },
+    {
+      "label": {
+        "en": "Wisconsin PPA Challenger 2025",
+        "vi": "Wisconsin PPA Challenger 2025"
+      },
+      "value": {
+        "en": "Women's doubles bronze with Polina Libo",
+        "vi": "Huy chương đồng đôi nữ cùng Polina Libo"
+      }
+    },
+    {
+      "label": {
+        "en": "New England PPA Challenger 2025",
+        "vi": "New England PPA Challenger 2025"
+      },
+      "value": {
+        "en": "Women's doubles finalist with Liz Truluck",
+        "vi": "Á quân đôi nữ cùng Liz Truluck"
+      }
+    },
+    {
+      "label": {
+        "en": "Career PPA prize money",
+        "vi": "Tiền thưởng PPA trong sự nghiệp"
+      },
+      "value": {
+        "en": "$929 in PPA prize money across 2023-2025",
+        "vi": "929 đô la tiền thưởng PPA trong giai đoạn 2023-2025"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Johannesburg, South Africa",
+    "vi": "Johannesburg, South Africa"
+  },
+  "heroImage": "/images/players/caitlin-klaassen-hero.webp",
+  "heroImage768": "/images/players/caitlin-klaassen-hero-768.webp",
+  "heroAlt": {
+    "en": "Caitlin Klaassen smiles alone at night, wearing a black Nike jacket with a JOOLA backpack strap.",
+    "vi": "Caitlin Klaassen mỉm cười một mình vào ban đêm, mặc áo khoác đen Nike và đeo quai ba lô JOOLA."
+  },
+  "meta": {
+    "en": {
+      "title": "Caitlin Klaassen - Profile, Rankings, Titles and News",
+      "description": "Caitlin Klaassen is a 27-year-old South African pro ranked No. 214 in the WPR with 86.1 points, a PPA Challenger doubles bronze medallist."
+    },
+    "vi": {
+      "title": "Caitlin Klaassen - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Caitlin Klaassen là tay vợt chuyên nghiệp 27 tuổi của Nam Phi, xếp hạng 214 WPR với 86,1 điểm, huy chương đồng đôi tại PPA Challenger."
+    }
+  },
+  "bio": {
+    "en": [
+      "Caitlin Klaassen is a 27-year-old professional pickleball player representing South Africa and based in Johannesburg. The right-handed player is ranked No. 214 in the Women's World Pickleball Rankings with 86.1 points. She has won no PPA Tour titles, and no DUPR rating of hers appears in the public top 50 open tables.",
+      "Klaassen plays mainly on the PPA Challenger circuit. Her best results came in 2025: she won bronze in women's doubles at the Challenger Showdown in Dallas with Anne-Sophie Courteau, and bronze in women's doubles at the Wisconsin PPA Challenger with Polina Libo. At the same Wisconsin event she finished fourth in women's singles, losing the bronze medal match to Libo 15-13. Earlier in 2025 she reached the women's doubles final at the New England PPA Challenger with Liz Truluck, losing to Alex Walker and Angie Walker 11-4, 11-1.",
+      "She stayed active on the Challenger circuit in 2026, playing singles at the Columbia and Raleigh PPA Challengers and mixed doubles with Juan Varon at the Macon PPA Challenger. Her career PPA prize money stands at $929 across the 2023-2025 seasons. Her PPA profile lists no height, no turned-pro year and no PPA Tour titles, so those fields are left out."
+    ],
+    "vi": [
+      "Caitlin Klaassen là tay vợt pickleball chuyên nghiệp 27 tuổi đại diện Nam Phi, hiện sinh sống tại Johannesburg. Cô thuận tay phải, đang xếp hạng 214 trên bảng xếp hạng WPR nữ với 86,1 điểm. Cô chưa giành danh hiệu PPA Tour nào, và không có điểm DUPR nào của cô trong top 50 của các bảng mở công khai.",
+      "Klaassen thi đấu chủ yếu tại hệ thống PPA Challenger. Những kết quả tốt nhất của cô đến trong năm 2025: cô giành huy chương đồng đôi nữ tại Challenger Showdown ở Dallas cùng Anne-Sophie Courteau và huy chương đồng đôi nữ tại Wisconsin PPA Challenger cùng Polina Libo. Cũng tại giải Wisconsin, cô xếp thứ tư ở nội dung đơn nữ sau khi thua trận tranh huy chương đồng trước Libo 15-13. Trước đó trong năm 2025, cô vào chung kết đôi nữ tại New England PPA Challenger cùng Liz Truluck, thua Alex Walker và Angie Walker 11-4, 11-1.",
+      "Cô tiếp tục thi đấu tại hệ thống Challenger trong năm 2026, đánh đơn tại Columbia và Raleigh PPA Challenger và đánh đôi nam nữ cùng Juan Varon tại Macon PPA Challenger. Tổng tiền thưởng PPA trong sự nghiệp của cô là 929 đô la trong các mùa giải 2023-2025. Hồ sơ PPA của cô không ghi chiều cao, năm chuyển sang thi đấu chuyên nghiệp hay danh hiệu PPA Tour nào, nên các mục đó được bỏ trống."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Caitlin Klaassen represent?",
+        "a": "Caitlin Klaassen represents South Africa."
+      },
+      {
+        "q": "What is Caitlin Klaassen's DUPR rating?",
+        "a": "No DUPR rating of hers appears in the public top 50 open singles or doubles tables on dupr.com."
+      },
+      {
+        "q": "What is Caitlin Klaassen's best PPA Challenger result?",
+        "a": "She won bronze in women's doubles at the 2025 Challenger Showdown in Dallas with Anne-Sophie Courteau, and bronze in women's doubles at the 2025 Wisconsin PPA Challenger with Polina Libo."
+      },
+      {
+        "q": "Who did Caitlin Klaassen reach the New England Challenger doubles final with?",
+        "a": "She reached the final with Liz Truluck in May 2025, losing to Alex Walker and Angie Walker 11-4, 11-1."
+      },
+      {
+        "q": "Where is Caitlin Klaassen based?",
+        "a": "She is based in Johannesburg, South Africa."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Caitlin Klaassen đại diện quốc gia nào?",
+        "a": "Caitlin Klaassen đại diện Nam Phi."
+      },
+      {
+        "q": "Điểm DUPR của Caitlin Klaassen là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của cô trong top 50 của các bảng đơn và đôi mở công khai trên dupr.com."
+      },
+      {
+        "q": "Kết quả PPA Challenger tốt nhất của Caitlin Klaassen là gì?",
+        "a": "Cô giành huy chương đồng đôi nữ tại Challenger Showdown 2025 ở Dallas cùng Anne-Sophie Courteau và huy chương đồng đôi nữ tại Wisconsin PPA Challenger 2025 cùng Polina Libo."
+      },
+      {
+        "q": "Caitlin Klaassen vào chung kết đôi tại New England Challenger cùng ai?",
+        "a": "Cô vào chung kết cùng Liz Truluck vào tháng 5 năm 2025, thua Alex Walker và Angie Walker 11-4, 11-1."
+      },
+      {
+        "q": "Caitlin Klaassen sinh sống ở đâu?",
+        "a": "Cô sinh sống tại Johannesburg, Nam Phi."
+      }
+    ]
+  },
+  "newsSlugToken": "caitlin-klaassen",
+  "newsTitleToken": "Caitlin Klaassen"
+};
+
+export const DAVID_LITVINOV: PlayerProfile = {
+  "slug": "david-litvinov",
+  "name": "David Litvinov",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 215,
+  "wprPoints": "141.55",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Spare Time teaching pro",
+        "vi": "Huấn luyện viên Spare Time"
+      },
+      "value": {
+        "en": "Certified teaching pro at Laguna Creek and Johnson Ranch in the Sacramento area",
+        "vi": "Huấn luyện viên được chứng nhận tại Laguna Creek và Johnson Ranch ở khu vực Sacramento"
+      }
+    },
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$631, all earned in 2026 (PPA $31, APP $600)",
+        "vi": "631 đô la, toàn bộ kiếm được năm 2026 (PPA 31 đô la, APP 600 đô la)"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour tournaments",
+        "vi": "Giải PPA Tour đã đấu"
+      },
+      "value": {
+        "en": "6 tournaments with highlights on his PPA profile",
+        "vi": "6 giải đấu có điểm nhấn trên hồ sơ PPA của anh"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Elk Grove, California",
+    "vi": "Elk Grove, California"
+  },
+  "heroImage": "/images/players/david-litvinov-hero.webp",
+  "heroImage768": "/images/players/david-litvinov-hero-768.webp",
+  "heroAlt": {
+    "en": "David Litvinov plays alone on court in a black shirt and bright green shoes, holding a Paddletek paddle, against a dark background.",
+    "vi": "David Litvinov thi đấu một mình trên sân, mặc áo đen và giày xanh lá sáng, cầm vợt Paddletek, trên nền tối."
+  },
+  "meta": {
+    "en": {
+      "title": "David Litvinov - Profile, Rankings, Titles and News",
+      "description": "David Litvinov is a 28-year-old United States pro ranked No. 215 in the WPR with 141.55 points, a Spare Time teaching pro based in Elk Grove, California."
+    },
+    "vi": {
+      "title": "David Litvinov - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "David Litvinov là tay vợt chuyên nghiệp 28 tuổi của Hoa Kỳ, xếp hạng 215 WPR với 141,55 điểm, huấn luyện viên tại Spare Time ở Elk Grove, California."
+    }
+  },
+  "bio": {
+    "en": [
+      "David Litvinov is a 28-year-old professional pickleball player representing the United States and based in Elk Grove, California. The right-handed player is ranked No. 215 in the Men's World Pickleball Rankings with 141.55 points. No DUPR rating of his appears in the public dupr.com rankings, and he has won no PPA Tour titles.",
+      "Litvinov works as a Spare Time certified teaching pro at Laguna Creek and Johnson Ranch in the Sacramento area. His career prize money stands at $631, all earned in 2026, with $31 from PPA events and $600 from APP events. He played mixed doubles with Jessica Wilcox at the PPA Tour event in Phoenix and men's doubles with Troy Akin at the 2026 Boise PPA Challenger and with Miles Hoover at the 2026 Seattle PPA Challenger.",
+      "Litvinov's PPA profile carries highlights from six tournaments, and his results so far have come in doubles. He also played the GGP Battle of the Bay mixed moneyball event in July 2025. His height and the year he turned professional are not listed on any official source."
+    ],
+    "vi": [
+      "David Litvinov là tay vợt pickleball chuyên nghiệp 28 tuổi đại diện Hoa Kỳ, hiện sinh sống tại Elk Grove, California. Anh thuận tay phải, đang xếp hạng 215 trên bảng xếp hạng WPR nam với 141,55 điểm. Không có điểm DUPR nào của anh trong các bảng xếp hạng công khai của dupr.com, và anh chưa giành danh hiệu PPA Tour nào.",
+      "Litvinov làm huấn luyện viên được chứng nhận của Spare Time tại Laguna Creek và Johnson Ranch ở khu vực Sacramento. Tổng tiền thưởng sự nghiệp của anh là 631 đô la, toàn bộ kiếm được năm 2026, trong đó 31 đô la từ các giải PPA và 600 đô la từ các giải APP. Anh đánh đôi nam nữ cùng Jessica Wilcox tại giải PPA Tour ở Phoenix, đánh đôi nam cùng Troy Akin tại Boise PPA Challenger 2026 và cùng Miles Hoover tại Seattle PPA Challenger 2026.",
+      "Hồ sơ PPA của Litvinov có điểm nhấn từ 6 giải đấu, và các kết quả của anh đến nay đều ở nội dung đôi. Anh cũng đã thi đấu nội dung đôi nam nữ moneyball tại GGP Battle of the Bay vào tháng 7 năm 2025. Chiều cao và năm chuyển sang thi đấu chuyên nghiệp của anh không được ghi trên bất kỳ nguồn chính thức nào."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does David Litvinov represent?",
+        "a": "David Litvinov represents the United States."
+      },
+      {
+        "q": "What is David Litvinov's DUPR rating?",
+        "a": "No DUPR rating of his appears in the public dupr.com rankings read Dec 4, 2026."
+      },
+      {
+        "q": "Where is David Litvinov based?",
+        "a": "He is based in Elk Grove, California, and works as a Spare Time teaching pro at Laguna Creek and Johnson Ranch."
+      },
+      {
+        "q": "Has David Litvinov won a PPA title?",
+        "a": "No, he has won no PPA Tour titles. His career prize money is $631, all earned in 2026."
+      },
+      {
+        "q": "How tall is David Litvinov?",
+        "a": "His height is not listed on any official source, so no height is given in this profile."
+      }
+    ],
+    "vi": [
+      {
+        "q": "David Litvinov đại diện quốc gia nào?",
+        "a": "David Litvinov đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của David Litvinov là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của anh trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "David Litvinov sinh sống ở đâu?",
+        "a": "Anh sinh sống tại Elk Grove, California, và làm huấn luyện viên Spare Time tại Laguna Creek và Johnson Ranch."
+      },
+      {
+        "q": "David Litvinov đã vô địch PPA chưa?",
+        "a": "Chưa, anh chưa giành danh hiệu PPA Tour nào. Tổng tiền thưởng sự nghiệp của anh là 631 đô la, toàn bộ kiếm được năm 2026."
+      },
+      {
+        "q": "David Litvinov cao bao nhiêu?",
+        "a": "Chiều cao của anh không được ghi trên bất kỳ nguồn chính thức nào nên hồ sơ này không ghi chiều cao."
+      }
+    ]
+  },
+  "newsSlugToken": "david-litvinov",
+  "newsTitleToken": "David Litvinov"
+};
+
+export const NAOMI_DE_HART: PlayerProfile = {
+  "slug": "naomi-de-hart",
+  "name": "Naomi de Hart",
+  "hasVi": true,
+  "country": {
+    "en": "Netherlands",
+    "vi": "Hà Lan"
+  },
+  "countryCode": "nl",
+  "tourLabel": "PPA Tour",
+  "wprRank": 215,
+  "wprPoints": "82.575",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger 2026",
+        "vi": "PPA Challenger 2026"
+      },
+      "value": {
+        "en": "Women's singles No. 13 with 218 points; reached the Challenger Showdown",
+        "vi": "Đơn nữ hạng 13 với 218 điểm; dự Challenger Showdown"
+      }
+    },
+    {
+      "label": {
+        "en": "Boise State tennis",
+        "vi": "Quần vợt Boise State"
+      },
+      "value": {
+        "en": "All-Mountain West doubles honours in 2016 with Megan LaLone",
+        "vi": "Được vinh danh All-Mountain West nội dung đôi năm 2016 cùng Megan LaLone"
+      }
+    },
+    {
+      "label": {
+        "en": "Pickleball World Cup 2026",
+        "vi": "Pickleball World Cup 2026"
+      },
+      "value": {
+        "en": "Played for the Netherlands in Da Nang",
+        "vi": "Thi đấu cho Hà Lan tại Đà Nẵng"
+      }
+    },
+    {
+      "label": {
+        "en": "Opendoor World Championships 2026",
+        "vi": "Opendoor World Championships 2026"
+      },
+      "value": {
+        "en": "Under 50 women's doubles 5.0 bronze with Leah J",
+        "vi": "Huy chương đồng đôi nữ 5.0 dưới 50 tuổi cùng Leah J"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Meppel, Netherlands",
+    "vi": "Meppel, Netherlands"
+  },
+  "heroImage": "/images/players/naomi-de-hart-hero.webp",
+  "heroImage768": "/images/players/naomi-de-hart-hero-768.webp",
+  "heroAlt": {
+    "en": "Naomi de Hart smiles alone, wearing glasses and a white and blue striped shirt indoors.",
+    "vi": "Naomi de Hart mỉm cười một mình, đeo kính và mặc áo sơ mi sọc trắng xanh trong nhà."
+  },
+  "meta": {
+    "en": {
+      "title": "Naomi de Hart - Profile, Rankings, Titles and News",
+      "description": "Naomi de Hart is a 30-year-old Dutch pro ranked No. 215 in the WPR with 82.575 points, a former Boise State tennis player who reached the 2026 PPA Challenger Showdown."
+    },
+    "vi": {
+      "title": "Naomi de Hart - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Naomi de Hart là tay vợt chuyên nghiệp 30 tuổi của Hà Lan, xếp hạng 215 WPR với 82,575 điểm, cựu tay vợt quần vợt Boise State từng dự Challenger Showdown 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Naomi de Hart is a 30-year-old professional pickleball player representing the Netherlands and based in Meppel. The right-handed player is ranked No. 215 in the Women's World Pickleball Rankings with 82.575 points. She has won no PPA Tour titles, and no DUPR rating of hers appears in the public top 50 open tables.",
+      "De Hart came to pickleball from tennis. She is from Wanneperveen in the Netherlands and played college tennis at Boise State University, where she and Megan LaLone earned All-Mountain West honours in doubles in 2016. She played two seasons for the Broncos before being forced to retire from college tennis due to medical issues.",
+      "In 2026 she finished the PPA Challenger season ranked No. 13 in women's singles with 218 points and reached the Challenger Showdown in Farmers Branch, Texas, where she went 1-2 in women's singles pool one. She also played for the Netherlands at the 2026 Pickleball World Cup in Da Nang, took bronze in under 50 women's doubles 5.0 with Leah J at the Opendoor Pickleball World Championships in November 2026, and beat Sophia Nhi Huynh 11-5, 11-7 at the Rate Las Vegas Open."
+    ],
+    "vi": [
+      "Naomi de Hart là tay vợt pickleball chuyên nghiệp 30 tuổi đại diện Hà Lan, hiện sinh sống tại Meppel. Cô thuận tay phải, đang xếp hạng 215 trên bảng xếp hạng WPR nữ với 82,575 điểm. Cô chưa giành danh hiệu PPA Tour nào, và không có điểm DUPR nào của cô trong top 50 của các bảng mở công khai.",
+      "De Hart đến với pickleball từ quần vợt. Cô quê ở Wanneperveen, Hà Lan, và từng chơi quần vợt đại học tại Đại học Boise State, nơi cô cùng Megan LaLone được vinh danh All-Mountain West ở nội dung đôi năm 2016. Cô thi đấu hai mùa cho Broncos rồi buộc phải giải nghệ quần vợt đại học vì lý do sức khỏe.",
+      "Năm 2026, cô kết thúc mùa giải PPA Challenger ở hạng 13 đơn nữ với 218 điểm và dự Challenger Showdown tại Farmers Branch, Texas, nơi cô thắng 1 thua 2 ở bảng một đơn nữ. Cô cũng thi đấu cho Hà Lan tại Pickleball World Cup 2026 ở Đà Nẵng, giành huy chương đồng đôi nữ 5.0 dưới 50 tuổi cùng Leah J tại Opendoor Pickleball World Championships tháng 11 năm 2026 và thắng Sophia Nhi Huynh 11-5, 11-7 tại Rate Las Vegas Open."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Naomi de Hart represent?",
+        "a": "Naomi de Hart represents the Netherlands."
+      },
+      {
+        "q": "What is Naomi de Hart's DUPR rating?",
+        "a": "No DUPR rating of hers appears in the public top 50 open singles or doubles tables on dupr.com."
+      },
+      {
+        "q": "What did Naomi de Hart do in college tennis?",
+        "a": "She played at Boise State University, where she and Megan LaLone earned All-Mountain West honours in doubles in 2016."
+      },
+      {
+        "q": "How did Naomi de Hart do at the 2026 Challenger Showdown?",
+        "a": "She went 1-2 in women's singles pool one, losing to Jessica Ho and Kelsey Laurente; her one win came by walkover against Anne-Sophie Courteau."
+      },
+      {
+        "q": "Which team event did Naomi de Hart play in 2026?",
+        "a": "She played for the Netherlands at the 2026 Pickleball World Cup in Da Nang, Vietnam."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Naomi de Hart đại diện quốc gia nào?",
+        "a": "Naomi de Hart đại diện Hà Lan."
+      },
+      {
+        "q": "Điểm DUPR của Naomi de Hart là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của cô trong top 50 của các bảng đơn và đôi mở công khai trên dupr.com."
+      },
+      {
+        "q": "Naomi de Hart đã làm gì ở quần vợt đại học?",
+        "a": "Cô thi đấu tại Đại học Boise State, nơi cô cùng Megan LaLone được vinh danh All-Mountain West ở nội dung đôi năm 2016."
+      },
+      {
+        "q": "Naomi de Hart thi đấu ra sao tại Challenger Showdown 2026?",
+        "a": "Cô thắng 1 thua 2 ở bảng một đơn nữ, thua Jessica Ho và Kelsey Laurente; trận thắng duy nhất của cô đến từ việc đối thủ Anne-Sophie Courteau bỏ cuộc."
+      },
+      {
+        "q": "Naomi de Hart đã dự giải đồng đội nào trong năm 2026?",
+        "a": "Cô thi đấu cho Hà Lan tại Pickleball World Cup 2026 ở Đà Nẵng, Việt Nam."
+      }
+    ]
+  },
+  "newsSlugToken": "naomi-de-hart",
+  "newsTitleToken": "Naomi de Hart"
+};
+
+export const EDDY_KIM: PlayerProfile = {
+  "slug": "eddy-kim",
+  "name": "Eddy Kim",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 216,
+  "wprPoints": "138.45",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating appears in the public dupr.com rankings read Dec 4, 2026, neither in the open top 50 singles or doubles tables, so no DUPR value is listed.",
+      "vi": "Không có điểm DUPR trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026, cả ở top 50 mở đơn và đôi, nên không ghi giá trị DUPR."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Macon PPA Challenger 2026",
+        "vi": "Macon PPA Challenger 2026"
+      },
+      "value": {
+        "en": "Men's singles bronze medal",
+        "vi": "Huy chương đồng đơn nam"
+      }
+    },
+    {
+      "label": {
+        "en": "CIBC Texas Open 2025",
+        "vi": "CIBC Texas Open 2025"
+      },
+      "value": {
+        "en": "Beat George Congdon 11-7, 13-11 in the men's singles pro qualifier",
+        "vi": "Thắng George Congdon 11-7, 13-11 ở vòng loại đơn nam chuyên nghiệp"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour tournaments",
+        "vi": "Giải PPA Tour đã đấu"
+      },
+      "value": {
+        "en": "15 tournaments with highlights on his PPA profile",
+        "vi": "15 giải đấu có điểm nhấn trên hồ sơ PPA của anh"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "La Habra, California",
+    "vi": "La Habra, California"
+  },
+  "heroImage": "/images/players/eddy-kim-hero.webp",
+  "heroImage768": "/images/players/eddy-kim-hero-768.webp",
+  "heroAlt": {
+    "en": "Eddy Kim poses alone in a black shirt against a grey background, smiling at the camera.",
+    "vi": "Eddy Kim tạo dáng một mình, mặc áo đen trên nền xám, mỉm cười nhìn vào ống kính."
+  },
+  "meta": {
+    "en": {
+      "title": "Eddy Kim - Profile, Rankings, Titles and News",
+      "description": "Eddy Kim is a 32-year-old United States pro ranked No. 216 in the WPR with 138.45 points, a 2026 Macon PPA Challenger men's singles bronze medalist."
+    },
+    "vi": {
+      "title": "Eddy Kim - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Eddy Kim là tay vợt chuyên nghiệp 32 tuổi của Hoa Kỳ, xếp hạng 216 WPR với 138,45 điểm, huy chương đồng đơn nam tại Macon PPA Challenger 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Eddy Kim is a 32-year-old professional pickleball player representing the United States and based in La Habra, California. The right-handed player is ranked No. 216 in the Men's World Pickleball Rankings with 138.45 points. No DUPR rating of his appears in the public dupr.com rankings, and he has won no PPA Tour titles.",
+      "Kim has played 15 PPA Tour tournaments. His standout result came at the 2026 Macon PPA Challenger, where he emerged from the backdraw to claim the men's singles bronze medal, finishing ahead of William Hsieh. At the CIBC Texas Open in March 2025 he upset George Congdon in the men's singles pro qualifier, winning 11-7, 13-11, after beating James Kwan in the round of 32.",
+      "In 2026 Kim played PPA main draws at Greater Zion, Arizona and Sacramento. He lost to top seed Hunter Johnson 11-7, 11-6 at Greater Zion, to Jaume Martinez Vich 11-3, 11-2 at the Arizona Open, and to Connor Garnett 11-7, 11-3 at the Sacramento Open. He is not to be confused with Edward Kim, a different American pro ranked No. 300."
+    ],
+    "vi": [
+      "Eddy Kim là tay vợt pickleball chuyên nghiệp 32 tuổi đại diện Hoa Kỳ, hiện sinh sống tại La Habra, California. Anh thuận tay phải, đang xếp hạng 216 trên bảng xếp hạng WPR nam với 138,45 điểm. Không có điểm DUPR nào của anh trong các bảng xếp hạng công khai của dupr.com, và anh chưa giành danh hiệu PPA Tour nào.",
+      "Kim đã thi đấu 15 giải PPA Tour. Kết quả nổi bật nhất của anh đến tại Macon PPA Challenger 2026, nơi anh đi tiếp từ nhánh thua để giành huy chương đồng đơn nam, xếp trên William Hsieh. Tại CIBC Texas Open tháng 3 năm 2025, anh gây bất ngờ khi đánh bại George Congdon ở vòng loại đơn nam chuyên nghiệp với tỷ số 11-7, 13-11, sau khi thắng James Kwan ở vòng 32.",
+      "Năm 2026, Kim đã thi đấu các vòng chính PPA tại Greater Zion, Arizona và Sacramento. Anh thua hạt giống số 1 Hunter Johnson 11-7, 11-6 tại Greater Zion, thua Jaume Martinez Vich 11-3, 11-2 tại Arizona Open, và thua Connor Garnett 11-7, 11-3 tại Sacramento Open. Không nên nhầm anh với Edward Kim, một tay vợt chuyên nghiệp khác của Hoa Kỳ đang xếp hạng 300."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Which country does Eddy Kim represent?",
+        "a": "Eddy Kim represents the United States."
+      },
+      {
+        "q": "What is Eddy Kim's DUPR rating?",
+        "a": "No DUPR rating of his appears in the public dupr.com rankings read Dec 4, 2026."
+      },
+      {
+        "q": "What is Eddy Kim's best result?",
+        "a": "He won the men's singles bronze medal at the 2026 Macon PPA Challenger, emerging from the backdraw and finishing ahead of William Hsieh."
+      },
+      {
+        "q": "Who did Eddy Kim upset at the Texas Open 2025?",
+        "a": "He beat George Congdon 11-7, 13-11 in the men's singles pro qualifier at the CIBC Texas Open in March 2025."
+      },
+      {
+        "q": "Is Eddy Kim the same player as Edward Kim?",
+        "a": "No. Edward Kim is a different American pro, ranked No. 300 and based in Morton Grove, Illinois."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Eddy Kim đại diện quốc gia nào?",
+        "a": "Eddy Kim đại diện Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Eddy Kim là bao nhiêu?",
+        "a": "Không có điểm DUPR nào của anh trong các bảng xếp hạng công khai của dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thành tích tốt nhất của Eddy Kim là gì?",
+        "a": "Anh giành huy chương đồng đơn nam tại Macon PPA Challenger 2026, đi tiếp từ nhánh thua và xếp trên William Hsieh."
+      },
+      {
+        "q": "Eddy Kim đã đánh bại ai gây bất ngờ tại Texas Open 2025?",
+        "a": "Anh thắng George Congdon 11-7, 13-11 ở vòng loại đơn nam chuyên nghiệp tại CIBC Texas Open tháng 3 năm 2025."
+      },
+      {
+        "q": "Eddy Kim có phải là Edward Kim không?",
+        "a": "Không. Edward Kim là một tay vợt chuyên nghiệp khác của Hoa Kỳ, xếp hạng 300 và sinh sống tại Morton Grove, Illinois."
+      }
+    ]
+  },
+  "newsSlugToken": "eddy-kim",
+  "newsTitleToken": "Eddy Kim"
+};
+
 
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
@@ -52959,6 +54442,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "claudia-caymel-romero", name: "Claudia Caymel Romero", countryCode: "es", status: "live", hasVi: true },
   { slug: "daniel-traxler", name: "Daniel Traxler", countryCode: "us", status: "live", hasVi: true },
   { slug: "alia-brown", name: "Alia Brown", countryCode: "us", status: "live", hasVi: true },
+  { slug: "bartosz-karbownik", name: "Bartosz Karbownik", countryCode: "pl", status: "live", hasVi: true },
+  { slug: "anna-lenhart", name: "Anna Lenhart", countryCode: "us", status: "live", hasVi: true },
+  { slug: "viktoria-kanichova", name: "Viktoria Kanichova", countryCode: "sk", status: "live", hasVi: true },
+  { slug: "jorge-rodriguez", name: "Jorge Rodriguez", countryCode: "es", status: "live", hasVi: true },
+  { slug: "mihika-yadav", name: "Mihika Yadav", countryCode: "in", status: "live", hasVi: true },
+  { slug: "alexander-serrano-ruano", name: "Alexander Serrano Ruano", countryCode: "es", status: "live", hasVi: true },
+  { slug: "caitlin-klaassen", name: "Caitlin Klaassen", countryCode: "za", status: "live", hasVi: true },
+  { slug: "david-litvinov", name: "David Litvinov", countryCode: "us", status: "live", hasVi: true },
+  { slug: "naomi-de-hart", name: "Naomi de Hart", countryCode: "nl", status: "live", hasVi: true },
+  { slug: "eddy-kim", name: "Eddy Kim", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -53290,6 +54783,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [CLAUDIA_CAYMEL_ROMERO.slug]: CLAUDIA_CAYMEL_ROMERO,
   [DANIEL_TRAXLER.slug]: DANIEL_TRAXLER,
   [ALIA_BROWN.slug]: ALIA_BROWN,
+  [BARTOSZ_KARBOWNIK.slug]: BARTOSZ_KARBOWNIK,
+  [ANNA_LENHART.slug]: ANNA_LENHART,
+  [VIKTORIA_KANICHOVA.slug]: VIKTORIA_KANICHOVA,
+  [JORGE_RODRIGUEZ.slug]: JORGE_RODRIGUEZ,
+  [MIHIKA_YADAV.slug]: MIHIKA_YADAV,
+  [ALEXANDER_SERRANO_RUANO.slug]: ALEXANDER_SERRANO_RUANO,
+  [CAITLIN_KLAASSEN.slug]: CAITLIN_KLAASSEN,
+  [DAVID_LITVINOV.slug]: DAVID_LITVINOV,
+  [NAOMI_DE_HART.slug]: NAOMI_DE_HART,
+  [EDDY_KIM.slug]: EDDY_KIM,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
