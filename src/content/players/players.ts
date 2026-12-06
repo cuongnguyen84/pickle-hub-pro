@@ -62055,6 +62055,1150 @@ export const TRAN_TUE_NGOC: PlayerProfile = {
   }
 };
 
+export const LOUIS_LAVILLE: PlayerProfile = {
+  "slug": "louis-laville",
+  "name": "Louis Laville",
+  "hasVi": true,
+  "country": {
+    "en": "United Kingdom",
+    "vi": "Vương quốc Anh"
+  },
+  "countryCode": "gb",
+  "tourLabel": "PPA Tour",
+  "wprRank": 267,
+  "wprPoints": "90.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR singles or doubles rating was found for Louis Laville on the dupr.com public rankings page read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Louis Laville trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "English Nationals 2026",
+        "vi": "English Nationals 2026"
+      },
+      "value": {
+        "en": "Men's doubles silver and mixed doubles silver",
+        "vi": "Bạc đôi nam và bạc đôi nam nữ"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Louis Laville: Pickleball Profile, Rankings and Results",
+      "description": "Louis Laville pickleball profile with WPR rank 267, 90.6 points, results and DUPR notes read on December 4, 2026."
+    },
+    "vi": {
+      "title": "Louis Laville: Hồ sơ, thứ hạng và kết quả pickleball",
+      "description": "Hồ sơ pickleball của Louis Laville với hạng WPR 266, 90.6 điểm, kết quả và ghi chú DUPR đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "louis-laville",
+  "newsTitleToken": "Louis Laville",
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "English Nationals men's doubles champion",
+        "vi": "Vô địch đôi nam English Nationals"
+      },
+      "detail": {
+        "en": "With Josh Bright",
+        "vi": "Cùng Josh Bright"
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "English Nationals mixed doubles champion",
+        "vi": "Vô địch đôi nam nữ English Nationals"
+      },
+      "detail": {
+        "en": "With Molly O'Donoghue",
+        "vi": "Cùng Molly O'Donoghue"
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Italy P125 Portoroz men's doubles champion",
+        "vi": "Vô địch đôi nam PPA Italy P125 Portoroz"
+      },
+      "detail": {
+        "en": "With Tom Protzek",
+        "vi": "Cùng Tom Protzek"
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Louis Laville?",
+        "a": "Louis Laville is a professional pickleball player listed at No. 267 in the men's World Pickleball Rankings read on December 4, 2026."
+      },
+      {
+        "q": "What is Louis Laville's WPR ranking?",
+        "a": "Louis Laville is ranked No. 267 with 90.6 WPR points in the PPA Tour table read on December 4, 2026."
+      },
+      {
+        "q": "Which country does Louis Laville compete for?",
+        "a": "The PPA WPR leaderboard flag and linked profile identify the United Kingdom/GBR."
+      },
+      {
+        "q": "What is Louis Laville's DUPR rating?",
+        "a": "No verified DUPR singles or doubles rating was found for Louis Laville on the dupr.com public rankings page read on December 4, 2026."
+      },
+      {
+        "q": "What is a notable result or profile point for Louis Laville?",
+        "a": "Laville reached the men's doubles and mixed doubles finals at the 2026 English Nationals, after winning both Open doubles titles there in 2025 according to results reporting based on Pickleball England data. He also won the PPA Italy P125 Portoroz men's doubles title with Tom Protzek."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Louis Laville là ai?",
+        "a": "Louis Laville là vận động viên pickleball chuyên nghiệp đứng hạng 267 trên bảng xếp hạng thế giới nam đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của Louis Laville là gì?",
+        "a": "Louis Laville đứng hạng 267 với 90.6 điểm WPR trên bảng PPA Tour đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Louis Laville thi đấu cho quốc gia nào?",
+        "a": "Cờ trên bảng WPR của PPA và hồ sơ liên kết xác định Vương quốc Anh/GBR."
+      },
+      {
+        "q": "Điểm DUPR của Louis Laville là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Louis Laville trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Kết quả hoặc điểm hồ sơ đáng chú ý của Louis Laville là gì?",
+        "a": "Laville vào chung kết đôi nam và đôi nam nữ tại English Nationals 2026, sau khi vô địch cả hai nội dung đôi Open tại giải này năm 2025 theo báo cáo kết quả dựa trên dữ liệu Pickleball England. Anh cũng vô địch đôi nam PPA Italy P125 Portoroz cùng Tom Protzek."
+      }
+    ]
+  },
+  "bio": {
+    "en": [
+      "Louis Laville is listed at No. 267 in the men's World Pickleball Rankings with 90.6 points in the PPA Tour table read on December 4, 2026.",
+      "Laville reached the men's doubles and mixed doubles finals at the 2026 English Nationals, after winning both Open doubles titles there in 2025 according to results reporting based on Pickleball England data. He also won the PPA Italy P125 Portoroz men's doubles title with Tom Protzek.",
+      "The PPA WPR leaderboard flag and linked profile identify the United Kingdom/GBR. No verified DUPR singles or doubles rating was found for Louis Laville on the dupr.com public rankings page read on December 4, 2026."
+    ],
+    "vi": [
+      "Louis Laville đứng hạng 267 trên bảng xếp hạng thế giới nam với 90.6 điểm trong bảng PPA Tour đọc ngày 4 tháng 12 năm 2026.",
+      "Laville vào chung kết đôi nam và đôi nam nữ tại English Nationals 2026, sau khi vô địch cả hai nội dung đôi Open tại giải này năm 2025 theo báo cáo kết quả dựa trên dữ liệu Pickleball England. Anh cũng vô địch đôi nam PPA Italy P125 Portoroz cùng Tom Protzek.",
+      "Cờ trên bảng WPR của PPA và hồ sơ liên kết xác định Vương quốc Anh/GBR. Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Louis Laville trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    ]
+  }
+};
+
+export const NINH_NGUYEN: PlayerProfile = {
+  "slug": "ninh-nguyen",
+  "name": "Ninh Nguyen",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 266,
+  "wprPoints": "90.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR singles or doubles rating was found for Ninh Nguyen on the dupr.com public rankings page read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Ninh Nguyen trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Ninh Nguyen: Pickleball Profile, Rankings and Results",
+      "description": "Ninh Nguyen pickleball profile with WPR rank 266, 90.6 points, results and DUPR notes read on December 4, 2026."
+    },
+    "vi": {
+      "title": "Ninh Nguyen: Hồ sơ, thứ hạng và kết quả pickleball",
+      "description": "Hồ sơ pickleball của Ninh Nguyen với hạng WPR 267, 90.6 điểm, kết quả và ghi chú DUPR đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "ninh-nguyen",
+  "newsTitleToken": "Ninh Nguyen",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ninh Nguyen?",
+        "a": "Ninh Nguyen is a professional pickleball player listed at No. 266 in the men's World Pickleball Rankings read on December 4, 2026."
+      },
+      {
+        "q": "What is Ninh Nguyen's WPR ranking?",
+        "a": "Ninh Nguyen is ranked No. 266 with 90.6 WPR points in the PPA Tour table read on December 4, 2026."
+      },
+      {
+        "q": "Which country does Ninh Nguyen compete for?",
+        "a": "The PPA WPR leaderboard flag is the United States, and Singapore Open results list Ninh Nguyen as USA."
+      },
+      {
+        "q": "What is Ninh Nguyen's DUPR rating?",
+        "a": "No verified DUPR singles or doubles rating was found for Ninh Nguyen on the dupr.com public rankings page read on December 4, 2026."
+      },
+      {
+        "q": "What is a notable result or profile point for Ninh Nguyen?",
+        "a": "Ninh Nguyen appears in PPA and PPA Tour Asia draws, including a men's doubles match at the Leapmotor Singapore Open 2026 listed under USA."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ninh Nguyen là ai?",
+        "a": "Ninh Nguyen là vận động viên pickleball chuyên nghiệp đứng hạng 266 trên bảng xếp hạng thế giới nam đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của Ninh Nguyen là gì?",
+        "a": "Ninh Nguyen đứng hạng 266 với 90.6 điểm WPR trên bảng PPA Tour đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Ninh Nguyen thi đấu cho quốc gia nào?",
+        "a": "Cờ trên bảng WPR của PPA là Hoa Kỳ, và kết quả Singapore Open ghi Ninh Nguyen là USA."
+      },
+      {
+        "q": "Điểm DUPR của Ninh Nguyen là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Ninh Nguyen trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Kết quả hoặc điểm hồ sơ đáng chú ý của Ninh Nguyen là gì?",
+        "a": "Ninh Nguyen xuất hiện trong các nhánh đấu PPA và PPA Tour Asia, gồm một trận đôi nam tại Leapmotor Singapore Open 2026 được ghi thuộc USA."
+      }
+    ]
+  },
+  "bio": {
+    "en": [
+      "Ninh Nguyen is listed at No. 266 in the men's World Pickleball Rankings with 90.6 points in the PPA Tour table read on December 4, 2026.",
+      "Ninh Nguyen appears in PPA and PPA Tour Asia draws, including a men's doubles match at the Leapmotor Singapore Open 2026 listed under USA.",
+      "The PPA WPR leaderboard flag is the United States, and Singapore Open results list Ninh Nguyen as USA. No verified DUPR singles or doubles rating was found for Ninh Nguyen on the dupr.com public rankings page read on December 4, 2026."
+    ],
+    "vi": [
+      "Ninh Nguyen đứng hạng 266 trên bảng xếp hạng thế giới nam với 90.6 điểm trong bảng PPA Tour đọc ngày 4 tháng 12 năm 2026.",
+      "Ninh Nguyen xuất hiện trong các nhánh đấu PPA và PPA Tour Asia, gồm một trận đôi nam tại Leapmotor Singapore Open 2026 được ghi thuộc USA.",
+      "Cờ trên bảng WPR của PPA là Hoa Kỳ, và kết quả Singapore Open ghi Ninh Nguyen là USA. Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Ninh Nguyen trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    ]
+  }
+};
+
+export const XAVIER_RICHARD: PlayerProfile = {
+  "slug": "xavier-richard",
+  "name": "Xavier Richard",
+  "hasVi": true,
+  "country": {
+    "en": "Canada",
+    "vi": "Canada"
+  },
+  "countryCode": "ca",
+  "tourLabel": "PPA Tour",
+  "wprRank": 268,
+  "wprPoints": "90.4",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR singles or doubles rating was found for Xavier Richard on the dupr.com public rankings page read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Xavier Richard trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Canada Toronto 125",
+        "vi": "PPA Canada Toronto 125"
+      },
+      "value": {
+        "en": "Men's doubles bronze",
+        "vi": "Huy chương đồng đôi nam"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Canada Ottawa 125",
+        "vi": "PPA Canada Ottawa 125"
+      },
+      "value": {
+        "en": "Mixed doubles bronze",
+        "vi": "Huy chương đồng đôi nam nữ"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Xavier Richard: Pickleball Profile, Rankings and Results",
+      "description": "Xavier Richard pickleball profile with WPR rank 268, 90.4 points, results and DUPR notes read on December 4, 2026."
+    },
+    "vi": {
+      "title": "Xavier Richard: Hồ sơ, thứ hạng và kết quả pickleball",
+      "description": "Hồ sơ pickleball của Xavier Richard với hạng WPR 268, 90.4 điểm, kết quả và ghi chú DUPR đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "xavier-richard",
+  "newsTitleToken": "Xavier Richard",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Xavier Richard?",
+        "a": "Xavier Richard is a professional pickleball player listed at No. 268 in the men's World Pickleball Rankings read on December 4, 2026."
+      },
+      {
+        "q": "What is Xavier Richard's WPR ranking?",
+        "a": "Xavier Richard is ranked No. 268 with 90.4 WPR points in the PPA Tour table read on December 4, 2026."
+      },
+      {
+        "q": "Which country does Xavier Richard compete for?",
+        "a": "The PPA WPR leaderboard flag is Canada, and PPA Tour Canada reporting lists Xavier Richard as Canadian-listed from Quebec."
+      },
+      {
+        "q": "What is Xavier Richard's DUPR rating?",
+        "a": "No verified DUPR singles or doubles rating was found for Xavier Richard on the dupr.com public rankings page read on December 4, 2026."
+      },
+      {
+        "q": "What is a notable result or profile point for Xavier Richard?",
+        "a": "Richard took men's doubles bronze with Garrison Eaby at the PPA Canada Toronto 125 and mixed doubles bronze with Marie-Christine Salvas at the PPA Canada Ottawa 125."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Xavier Richard là ai?",
+        "a": "Xavier Richard là vận động viên pickleball chuyên nghiệp đứng hạng 268 trên bảng xếp hạng thế giới nam đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của Xavier Richard là gì?",
+        "a": "Xavier Richard đứng hạng 268 với 90.4 điểm WPR trên bảng PPA Tour đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Xavier Richard thi đấu cho quốc gia nào?",
+        "a": "Cờ trên bảng WPR của PPA là Canada, và báo cáo PPA Tour Canada ghi Xavier Richard thuộc nhóm Canada từ Quebec."
+      },
+      {
+        "q": "Điểm DUPR của Xavier Richard là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Xavier Richard trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Kết quả hoặc điểm hồ sơ đáng chú ý của Xavier Richard là gì?",
+        "a": "Richard giành huy chương đồng đôi nam cùng Garrison Eaby tại PPA Canada Toronto 125 và huy chương đồng đôi nam nữ cùng Marie-Christine Salvas tại PPA Canada Ottawa 125."
+      }
+    ]
+  },
+  "bio": {
+    "en": [
+      "Xavier Richard is listed at No. 268 in the men's World Pickleball Rankings with 90.4 points in the PPA Tour table read on December 4, 2026.",
+      "Richard took men's doubles bronze with Garrison Eaby at the PPA Canada Toronto 125 and mixed doubles bronze with Marie-Christine Salvas at the PPA Canada Ottawa 125.",
+      "The PPA WPR leaderboard flag is Canada, and PPA Tour Canada reporting lists Xavier Richard as Canadian-listed from Quebec. No verified DUPR singles or doubles rating was found for Xavier Richard on the dupr.com public rankings page read on December 4, 2026."
+    ],
+    "vi": [
+      "Xavier Richard đứng hạng 268 trên bảng xếp hạng thế giới nam với 90.4 điểm trong bảng PPA Tour đọc ngày 4 tháng 12 năm 2026.",
+      "Richard giành huy chương đồng đôi nam cùng Garrison Eaby tại PPA Canada Toronto 125 và huy chương đồng đôi nam nữ cùng Marie-Christine Salvas tại PPA Canada Ottawa 125.",
+      "Cờ trên bảng WPR của PPA là Canada, và báo cáo PPA Tour Canada ghi Xavier Richard thuộc nhóm Canada từ Quebec. Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Xavier Richard trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    ]
+  }
+};
+
+export const BORIS_PAQUE: PlayerProfile = {
+  "heroImage": "/images/players/boris-paque-hero.webp",
+  "heroImage768": "/images/players/boris-paque-hero-768.webp",
+  "heroAlt": {
+    "en": "Boris Paque in a studio portrait.",
+    "vi": "Boris Paque trong ảnh chân dung studio."
+  },
+  "slug": "boris-paque",
+  "name": "Boris Paque",
+  "hasVi": true,
+  "country": {
+    "en": "Belgium",
+    "vi": "Bỉ"
+  },
+  "countryCode": "be",
+  "tourLabel": "PPA Tour",
+  "wprRank": 269,
+  "wprPoints": "88.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "4.903",
+    "doubles": "5.325",
+    "note": {
+      "en": "Boris Paque's DUPR ratings are read from his pickleball.com profile (singles 4.903, doubles 5.325), read December 4, 2026; he is not in the dupr.com Open top-50 tables.",
+      "vi": "Điểm DUPR của Boris Paque được đọc từ hồ sơ pickleball.com của anh (đơn 4.903, đôi 5.325), đọc ngày 4 tháng 12 năm 2026; anh không có trong các bảng Open top-50 của dupr.com."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "National titles",
+        "vi": "Danh hiệu quốc gia"
+      },
+      "value": {
+        "en": "Three-time Belgian national champion",
+        "vi": "Vô địch quốc gia Bỉ ba lần"
+      }
+    },
+    {
+      "label": {
+        "en": "European circuit medals",
+        "vi": "Huy chương hệ thống châu Âu"
+      },
+      "value": {
+        "en": "More than 20",
+        "vi": "Hơn 20"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Thuận tay trái"
+  },
+  "heightCm": 185,
+  "meta": {
+    "en": {
+      "title": "Boris Paque: Pickleball Profile, Rankings and Results",
+      "description": "Boris Paque pickleball profile with WPR rank 269, 88.3 points, results and DUPR notes read on December 4, 2026."
+    },
+    "vi": {
+      "title": "Boris Paque: Hồ sơ, thứ hạng và kết quả pickleball",
+      "description": "Hồ sơ pickleball của Boris Paque với hạng WPR 269, 88.3 điểm, kết quả và ghi chú DUPR đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "boris-paque",
+  "newsTitleToken": "Boris Paque",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Boris Paque?",
+        "a": "Boris Paque is a professional pickleball player listed at No. 269 in the men's World Pickleball Rankings read on December 4, 2026."
+      },
+      {
+        "q": "What is Boris Paque's WPR ranking?",
+        "a": "Boris Paque is ranked No. 269 with 88.3 WPR points in the PPA Tour table read on December 4, 2026."
+      },
+      {
+        "q": "Which country does Boris Paque compete for?",
+        "a": "The PPA athlete page lists Boris Paque under Belgium and calls him Belgium's No. 1 pickleball player."
+      },
+      {
+        "q": "What is Boris Paque's DUPR rating?",
+        "a": "His DUPR ratings on pickleball.com are 4.903 in singles and 5.325 in doubles, read December 4, 2026."
+      },
+      {
+        "q": "What is a notable result or profile point for Boris Paque?",
+        "a": "Paque is a three-time Belgian national champion and a left-hander with more than 20 medals across the European circuit. The PPA athlete page lists him as 27, turned pro in 2025, and based in Herstal, Belgium."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Boris Paque là ai?",
+        "a": "Boris Paque là vận động viên pickleball chuyên nghiệp đứng hạng 269 trên bảng xếp hạng thế giới nam đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của Boris Paque là gì?",
+        "a": "Boris Paque đứng hạng 269 với 88.3 điểm WPR trên bảng PPA Tour đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Boris Paque thi đấu cho quốc gia nào?",
+        "a": "Trang vận động viên PPA ghi Boris Paque thuộc Bỉ và gọi anh là tay vợt pickleball số 1 của Bỉ."
+      },
+      {
+        "q": "Điểm DUPR của Boris Paque là bao nhiêu?",
+        "a": "Điểm DUPR của anh trên pickleball.com là 4.903 ở nội dung đơn và 5.325 ở nội dung đôi, đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Kết quả hoặc điểm hồ sơ đáng chú ý của Boris Paque là gì?",
+        "a": "Paque là nhà vô địch quốc gia Bỉ ba lần và là tay vợt thuận tay trái với hơn 20 huy chương trên hệ thống châu Âu. Trang vận động viên PPA ghi anh 27 tuổi, lên chuyên nghiệp năm 2025 và đóng tại Herstal, Bỉ."
+      }
+    ]
+  },
+  "turnedPro": 2025,
+  "residence": {
+    "en": "Herstal, Belgium",
+    "vi": "Herstal, Bỉ"
+  },
+  "bio": {
+    "en": [
+      "Boris Paque is listed at No. 269 in the men's World Pickleball Rankings with 88.3 points in the PPA Tour table read on December 4, 2026.",
+      "Paque is a three-time Belgian national champion and a left-hander with more than 20 medals across the European circuit. The PPA athlete page lists him as 27, turned pro in 2025, and based in Herstal, Belgium.",
+      "The PPA athlete page lists Boris Paque under Belgium and calls him Belgium's No. 1 pickleball player. His DUPR ratings on pickleball.com are 4.903 in singles and 5.325 in doubles, read December 4, 2026."
+    ],
+    "vi": [
+      "Boris Paque đứng hạng 269 trên bảng xếp hạng thế giới nam với 88.3 điểm trong bảng PPA Tour đọc ngày 4 tháng 12 năm 2026.",
+      "Paque là nhà vô địch quốc gia Bỉ ba lần và là tay vợt thuận tay trái với hơn 20 huy chương trên hệ thống châu Âu. Trang vận động viên PPA ghi anh 27 tuổi, lên chuyên nghiệp năm 2025 và đóng tại Herstal, Bỉ.",
+      "Trang vận động viên PPA ghi Boris Paque thuộc Bỉ và gọi anh là tay vợt pickleball số 1 của Bỉ. Điểm DUPR của anh trên pickleball.com là 4.903 ở nội dung đơn và 5.325 ở nội dung đôi, đọc ngày 4 tháng 12 năm 2026."
+    ]
+  }
+};
+
+export const ERIK_PAILET: PlayerProfile = {
+  "slug": "erik-pailet",
+  "name": "Erik Pailet",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 270,
+  "wprPoints": "87.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR singles or doubles rating was found for Erik Pailet on the dupr.com public rankings page read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Erik Pailet trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "APP New York City Open 2024",
+        "vi": "APP New York City Open 2024"
+      },
+      "value": {
+        "en": "Men's doubles finalist",
+        "vi": "Vào chung kết đôi nam"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Erik Pailet: Pickleball Profile, Rankings and Results",
+      "description": "Erik Pailet pickleball profile with WPR rank 270, 87.5 points, results and DUPR notes read on December 4, 2026."
+    },
+    "vi": {
+      "title": "Erik Pailet: Hồ sơ, thứ hạng và kết quả pickleball",
+      "description": "Hồ sơ pickleball của Erik Pailet với hạng WPR 270, 87.5 điểm, kết quả và ghi chú DUPR đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "erik-pailet",
+  "newsTitleToken": "Erik Pailet",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Erik Pailet?",
+        "a": "Erik Pailet is a professional pickleball player listed at No. 270 in the men's World Pickleball Rankings read on December 4, 2026."
+      },
+      {
+        "q": "What is Erik Pailet's WPR ranking?",
+        "a": "Erik Pailet is ranked No. 270 with 87.5 WPR points in the PPA Tour table read on December 4, 2026."
+      },
+      {
+        "q": "Which country does Erik Pailet compete for?",
+        "a": "The PPA WPR leaderboard flag for Erik Pailet is the United States."
+      },
+      {
+        "q": "What is Erik Pailet's DUPR rating?",
+        "a": "No verified DUPR singles or doubles rating was found for Erik Pailet on the dupr.com public rankings page read on December 4, 2026."
+      },
+      {
+        "q": "What is a notable result or profile point for Erik Pailet?",
+        "a": "Pailet reached the men's doubles gold-medal match at the 2024 APP New York City Open with Ben Newell and is reported to have taken up pickleball in 2019."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Erik Pailet là ai?",
+        "a": "Erik Pailet là vận động viên pickleball chuyên nghiệp đứng hạng 270 trên bảng xếp hạng thế giới nam đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của Erik Pailet là gì?",
+        "a": "Erik Pailet đứng hạng 270 với 87.5 điểm WPR trên bảng PPA Tour đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Erik Pailet thi đấu cho quốc gia nào?",
+        "a": "Cờ trên bảng WPR của PPA cho Erik Pailet là Hoa Kỳ."
+      },
+      {
+        "q": "Điểm DUPR của Erik Pailet là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Erik Pailet trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Kết quả hoặc điểm hồ sơ đáng chú ý của Erik Pailet là gì?",
+        "a": "Pailet vào trận tranh huy chương vàng đôi nam tại APP New York City Open 2024 cùng Ben Newell và được ghi nhận bắt đầu chơi pickleball năm 2019."
+      }
+    ]
+  },
+  "bio": {
+    "en": [
+      "Erik Pailet is listed at No. 270 in the men's World Pickleball Rankings with 87.5 points in the PPA Tour table read on December 4, 2026.",
+      "Pailet reached the men's doubles gold-medal match at the 2024 APP New York City Open with Ben Newell and is reported to have taken up pickleball in 2019.",
+      "The PPA WPR leaderboard flag for Erik Pailet is the United States. No verified DUPR singles or doubles rating was found for Erik Pailet on the dupr.com public rankings page read on December 4, 2026."
+    ],
+    "vi": [
+      "Erik Pailet đứng hạng 270 trên bảng xếp hạng thế giới nam với 87.5 điểm trong bảng PPA Tour đọc ngày 4 tháng 12 năm 2026.",
+      "Pailet vào trận tranh huy chương vàng đôi nam tại APP New York City Open 2024 cùng Ben Newell và được ghi nhận bắt đầu chơi pickleball năm 2019.",
+      "Cờ trên bảng WPR của PPA cho Erik Pailet là Hoa Kỳ. Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Erik Pailet trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    ]
+  }
+};
+
+export const ZEREN_NAMU: PlayerProfile = {
+  "slug": "zeren-namu",
+  "name": "Zeren Namu",
+  "hasVi": true,
+  "country": {
+    "en": "China",
+    "vi": "Trung Quốc"
+  },
+  "countryCode": "cn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 266,
+  "wprPoints": "50",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public tables or her DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên các bảng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Zeren Namu - Profile, Rankings, Titles and News",
+      "description": "Zeren Namu is a Chinese pickleball player, a former ITF tennis player and the women's world No. 266 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Zeren Namu - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Zeren Namu là tay vợt pickleball người Trung Quốc, cựu tay vợt quần vợt ITF, đứng số 266 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "zeren-namu",
+  "newsTitleToken": "Zeren Namu",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Zeren Namu?",
+        "a": "Zeren Namu is a Chinese professional pickleball player on the PPA Tour Asia circuit and a former ITF tennis player."
+      },
+      {
+        "q": "What is Zeren Namu's world ranking?",
+        "a": "As of December 4, 2026, she is No. 266 in the Women's World Pickleball Rankings with 50 points."
+      },
+      {
+        "q": "What was Zeren Namu's best result in 2026?",
+        "a": "She reached the women's doubles quarterfinals at the PPA Asia 500 Skechers Shenzhen Open with Yunqi He."
+      },
+      {
+        "q": "Did Zeren Namu play tennis before pickleball?",
+        "a": "Yes. She appeared in ITF junior and professional qualifying draws in China between 2015 and 2018 under the name form ZEREN, Namu."
+      },
+      {
+        "q": "What are Zeren Namu's DUPR ratings?",
+        "a": "No verified DUPR singles or doubles rating was found on the dupr.com public tables or her pickleball.com record as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Zeren Namu là ai?",
+        "a": "Zeren Namu là tay vợt pickleball chuyên nghiệp người Trung Quốc thi đấu tại hệ thống PPA Tour Asia và là cựu tay vợt quần vợt ITF."
+      },
+      {
+        "q": "Zeren Namu xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 266 trên bảng xếp hạng pickleball nữ thế giới với 50 điểm."
+      },
+      {
+        "q": "Kết quả tốt nhất của Zeren Namu năm 2026 là gì?",
+        "a": "Cô vào tứ kết đôi nữ tại PPA Asia 500 Skechers Shenzhen Open cùng Yunqi He."
+      },
+      {
+        "q": "Zeren Namu có thi đấu quần vợt trước pickleball không?",
+        "a": "Có. Cô xuất hiện ở các vòng loại trẻ và chuyên nghiệp của ITF tại Trung Quốc giai đoạn 2015-2018 dưới dạng tên ZEREN, Namu."
+      },
+      {
+        "q": "Điểm DUPR của Zeren Namu là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hay đôi đã xác minh trên các bảng công khai dupr.com hay hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "bio": {
+    "en": [
+      "Zeren Namu is a Chinese professional pickleball player on the PPA Tour Asia circuit. The WPR board lists her name in lowercase as zeren namu. As of December 4, 2026, she is No. 266 in the Women's World Pickleball Rankings with 50 points.",
+      "Namu reached the women's doubles quarterfinals at the PPA Asia 500 Skechers Shenzhen Open in 2026 with Yunqi He, losing to Lingwei Kong and Selina Turulja 11-4, 11-1. Pickleball Navi's own women's doubles world list places her at No. 220 with 100 points under China.",
+      "Before pickleball, Namu played ITF tennis in China, appearing in junior and professional qualifying draws between 2015 and 2018 under the name form ZEREN, Namu. No verified DUPR rating for her was found on the dupr.com public tables or her pickleball.com record as read on December 4, 2026, and the WPR board shows only her initials, so the profile is published without a hero image."
+    ],
+    "vi": [
+      "Zeren Namu là tay vợt pickleball chuyên nghiệp người Trung Quốc thi đấu tại hệ thống PPA Tour Asia. Bảng WPR ghi tên cô ở dạng chữ thường là zeren namu. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 266 trên bảng xếp hạng pickleball nữ thế giới với 50 điểm.",
+      "Namu vào tứ kết đôi nữ tại giải PPA Asia 500 Skechers Shenzhen Open năm 2026 cùng Yunqi He, thua Lingwei Kong và Selina Turulja 11-4, 11-1. Danh sách đôi nữ thế giới riêng của Pickleball Navi xếp cô ở vị trí 220 với 100 điểm dưới tên Trung Quốc.",
+      "Trước pickleball, Namu thi đấu quần vợt ITF tại Trung Quốc, xuất hiện ở các vòng loại trẻ và chuyên nghiệp giai đoạn 2015-2018 dưới dạng tên ZEREN, Namu. Không tìm thấy điểm DUPR đã xác minh của cô trên các bảng công khai dupr.com hay hồ sơ pickleball.com theo kết quả đọc ngày 4 tháng 12 năm 2026, và bảng WPR chỉ hiện chữ cái viết tắt của cô, nên hồ sơ được xuất bản không kèm ảnh hero."
+    ]
+  }
+};
+
+export const ALLIE_DAVIS: PlayerProfile = {
+  "slug": "allie-davis",
+  "name": "Allie Davis",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 267,
+  "wprPoints": "49.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR singles or doubles rating was found for Allie Davis on the dupr.com public rankings page read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Allie Davis trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Coaching credential",
+        "vi": "Chứng chỉ huấn luyện"
+      },
+      "value": {
+        "en": "Racketpro Organization certified instructor",
+        "vi": "Huấn luyện viên được Racketpro Organization chứng nhận"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Allie Davis: Pickleball Profile, Rankings and Results",
+      "description": "Allie Davis pickleball profile with WPR rank 267, 49.8 points, results and DUPR notes read on December 4, 2026."
+    },
+    "vi": {
+      "title": "Allie Davis: Hồ sơ, thứ hạng và kết quả pickleball",
+      "description": "Hồ sơ pickleball của Allie Davis với hạng WPR 267, 49.8 điểm, kết quả và ghi chú DUPR đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "allie-davis",
+  "newsTitleToken": "Allie Davis",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Allie Davis?",
+        "a": "Allie Davis is a professional pickleball player listed at No. 267 in the women's World Pickleball Rankings read on December 4, 2026."
+      },
+      {
+        "q": "What is Allie Davis's WPR ranking?",
+        "a": "Allie Davis is ranked No. 267 with 49.8 WPR points in the PPA Tour table read on December 4, 2026."
+      },
+      {
+        "q": "Which country does Allie Davis compete for?",
+        "a": "Allie Davis competes for the United States, per the nationality listing on her PPA athlete page, the WPR board flag and her pickleball.com profile."
+      },
+      {
+        "q": "What is Allie Davis's DUPR rating?",
+        "a": "No verified DUPR singles or doubles rating was found for Allie Davis on the dupr.com public rankings page read on December 4, 2026."
+      },
+      {
+        "q": "What is a notable result or profile point for Allie Davis?",
+        "a": "Davis has qualified for PPA main draws in mixed doubles and women's doubles and works as a Racketpro Organization certified instructor. Her public coaching profile lists Las Vegas, Nevada as hometown and Colorado Mesa University as her education background."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Allie Davis là ai?",
+        "a": "Allie Davis là vận động viên pickleball chuyên nghiệp đứng hạng 267 trên bảng xếp hạng thế giới nữ đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của Allie Davis là gì?",
+        "a": "Allie Davis đứng hạng 267 với 49.8 điểm WPR trên bảng PPA Tour đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Allie Davis thi đấu cho quốc gia nào?",
+        "a": "Allie Davis thi đấu cho Hoa Kỳ, theo mục quốc tịch trên trang vận động viên PPA của cô, lá cờ trên bảng WPR và hồ sơ pickleball.com của cô."
+      },
+      {
+        "q": "Điểm DUPR của Allie Davis là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Allie Davis trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Kết quả hoặc điểm hồ sơ đáng chú ý của Allie Davis là gì?",
+        "a": "Davis từng vào vòng chính PPA ở đôi nam nữ và đôi nữ, đồng thời là huấn luyện viên được chứng nhận bởi Racketpro Organization. Hồ sơ huấn luyện công khai ghi Las Vegas, Nevada là quê quán và Colorado Mesa University là nền tảng học vấn."
+      }
+    ]
+  },
+  "bio": {
+    "en": [
+      "Allie Davis is listed at No. 267 in the women's World Pickleball Rankings with 49.8 points in the PPA Tour table read on December 4, 2026.",
+      "Davis has qualified for PPA main draws in mixed doubles and women's doubles and works as a Racketpro Organization certified instructor. Her public coaching profile lists Las Vegas, Nevada as hometown and Colorado Mesa University as her education background.",
+      "Allie Davis competes for the United States, per the nationality listing on her PPA athlete page, the WPR board flag and her pickleball.com profile. No verified DUPR singles or doubles rating was found for Allie Davis on the dupr.com public rankings page read on December 4, 2026."
+    ],
+    "vi": [
+      "Allie Davis đứng hạng 267 trên bảng xếp hạng thế giới nữ với 49.8 điểm trong bảng PPA Tour đọc ngày 4 tháng 12 năm 2026.",
+      "Davis từng vào vòng chính PPA ở đôi nam nữ và đôi nữ, đồng thời là huấn luyện viên được chứng nhận bởi Racketpro Organization. Hồ sơ huấn luyện công khai ghi Las Vegas, Nevada là quê quán và Colorado Mesa University là nền tảng học vấn.",
+      "Allie Davis thi đấu cho Hoa Kỳ, theo mục quốc tịch trên trang vận động viên PPA của cô, lá cờ trên bảng WPR và hồ sơ pickleball.com của cô. Thông tin quê quán không được dùng thay quốc tịch. Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Allie Davis trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    ]
+  }
+};
+
+export const JESSICA_HAYWOOD: PlayerProfile = {
+  "slug": "jessica-haywood",
+  "name": "Jessica Haywood",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 268,
+  "wprPoints": "48.9",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR singles or doubles rating was found for Jessica Haywood on the dupr.com public rankings page read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Jessica Haywood trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Virginia Beach Cup",
+        "vi": "PPA Virginia Beach Cup"
+      },
+      "value": {
+        "en": "Women's singles win over Komal Safdar",
+        "vi": "Thắng Komal Safdar ở đơn nữ"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heightCm": 178,
+  "meta": {
+    "en": {
+      "title": "Jessica Haywood: Pickleball Profile, Rankings and Results",
+      "description": "Jessica Haywood pickleball profile with WPR rank 268, 48.9 points, results and DUPR notes read on December 4, 2026."
+    },
+    "vi": {
+      "title": "Jessica Haywood: Hồ sơ, thứ hạng và kết quả pickleball",
+      "description": "Hồ sơ pickleball của Jessica Haywood với hạng WPR 268, 48.9 điểm, kết quả và ghi chú DUPR đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "jessica-haywood",
+  "newsTitleToken": "Jessica Haywood",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jessica Haywood?",
+        "a": "Jessica Haywood is a professional pickleball player listed at No. 268 in the women's World Pickleball Rankings read on December 4, 2026."
+      },
+      {
+        "q": "What is Jessica Haywood's WPR ranking?",
+        "a": "Jessica Haywood is ranked No. 268 with 48.9 WPR points in the PPA Tour table read on December 4, 2026."
+      },
+      {
+        "q": "Which country does Jessica Haywood compete for?",
+        "a": "Jessica Haywood competes for the United States, per the nationality listing on her PPA athlete page, the WPR board flag and her pickleball.com profile."
+      },
+      {
+        "q": "What is Jessica Haywood's DUPR rating?",
+        "a": "No verified DUPR singles or doubles rating was found for Jessica Haywood on the dupr.com public rankings page read on December 4, 2026."
+      },
+      {
+        "q": "What is a notable result or profile point for Jessica Haywood?",
+        "a": "Haywood recorded a PPA women's singles upset win over Komal Safdar at the Virginia Beach Cup, winning in three games after dropping the opener."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jessica Haywood là ai?",
+        "a": "Jessica Haywood là vận động viên pickleball chuyên nghiệp đứng hạng 268 trên bảng xếp hạng thế giới nữ đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của Jessica Haywood là gì?",
+        "a": "Jessica Haywood đứng hạng 268 với 48.9 điểm WPR trên bảng PPA Tour đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Jessica Haywood thi đấu cho quốc gia nào?",
+        "a": "Jessica Haywood thi đấu cho Hoa Kỳ, theo mục quốc tịch trên trang vận động viên PPA của cô, lá cờ trên bảng WPR và hồ sơ pickleball.com của cô."
+      },
+      {
+        "q": "Điểm DUPR của Jessica Haywood là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Jessica Haywood trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Kết quả hoặc điểm hồ sơ đáng chú ý của Jessica Haywood là gì?",
+        "a": "Haywood từng thắng ngược Komal Safdar ở đơn nữ PPA Virginia Beach Cup, thắng sau ba game dù thua game đầu."
+      }
+    ]
+  },
+  "bio": {
+    "en": [
+      "Jessica Haywood is listed at No. 268 in the women's World Pickleball Rankings with 48.9 points in the PPA Tour table read on December 4, 2026.",
+      "Haywood recorded a PPA women's singles upset win over Komal Safdar at the Virginia Beach Cup, winning in three games after dropping the opener.",
+      "Jessica Haywood competes for the United States, per the nationality listing on her PPA athlete page, the WPR board flag and her pickleball.com profile. No verified DUPR singles or doubles rating was found for Jessica Haywood on the dupr.com public rankings page read on December 4, 2026."
+    ],
+    "vi": [
+      "Jessica Haywood đứng hạng 268 trên bảng xếp hạng thế giới nữ với 48.9 điểm trong bảng PPA Tour đọc ngày 4 tháng 12 năm 2026.",
+      "Haywood từng thắng ngược Komal Safdar ở đơn nữ PPA Virginia Beach Cup, thắng sau ba game dù thua game đầu.",
+      "Jessica Haywood thi đấu cho Hoa Kỳ, theo mục quốc tịch trên trang vận động viên PPA của cô, lá cờ trên bảng WPR và hồ sơ pickleball.com của cô. Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Jessica Haywood trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    ]
+  }
+};
+
+export const JAZZ_HEARN: PlayerProfile = {
+  "slug": "jazz-hearn",
+  "name": "Jazz Hearn",
+  "hasVi": true,
+  "country": {
+    "en": "Pakistan",
+    "vi": "Pakistan"
+  },
+  "countryCode": "pk",
+  "tourLabel": "PPA Tour",
+  "wprRank": 269,
+  "wprPoints": "48.2",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR singles or doubles rating was found for Jazz Hearn on the dupr.com public rankings page read on December 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Jazz Hearn trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "meta": {
+    "en": {
+      "title": "Jazz Hearn: Pickleball Profile, Rankings and Results",
+      "description": "Jazz Hearn pickleball profile with WPR rank 269, 48.2 points, results and DUPR notes read on December 4, 2026."
+    },
+    "vi": {
+      "title": "Jazz Hearn: Hồ sơ, thứ hạng và kết quả pickleball",
+      "description": "Hồ sơ pickleball của Jazz Hearn với hạng WPR 269, 48.2 điểm, kết quả và ghi chú DUPR đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "jazz-hearn",
+  "newsTitleToken": "Jazz Hearn",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jazz Hearn?",
+        "a": "Jazz Hearn is a professional pickleball player listed at No. 269 in the women's World Pickleball Rankings read on December 4, 2026."
+      },
+      {
+        "q": "What is Jazz Hearn's WPR ranking?",
+        "a": "Jazz Hearn is ranked No. 269 with 48.2 WPR points in the PPA Tour table read on December 4, 2026."
+      },
+      {
+        "q": "Which country does Jazz Hearn compete for?",
+        "a": "The PPA WPR leaderboard flag for Jazz Hearn is Pakistan."
+      },
+      {
+        "q": "What is Jazz Hearn's DUPR rating?",
+        "a": "No verified DUPR singles or doubles rating was found for Jazz Hearn on the dupr.com public rankings page read on December 4, 2026."
+      },
+      {
+        "q": "What is a notable result or profile point for Jazz Hearn?",
+        "a": "Hearn is listed as Jazz Hearn IV on pickleball.com and appears in PPA and US Open match records, including mixed doubles at PPA Worlds and women's doubles at the Minto US Open."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jazz Hearn là ai?",
+        "a": "Jazz Hearn là vận động viên pickleball chuyên nghiệp đứng hạng 269 trên bảng xếp hạng thế giới nữ đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của Jazz Hearn là gì?",
+        "a": "Jazz Hearn đứng hạng 269 với 48.2 điểm WPR trên bảng PPA Tour đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Jazz Hearn thi đấu cho quốc gia nào?",
+        "a": "Cờ trên bảng WPR của PPA cho Jazz Hearn là Pakistan."
+      },
+      {
+        "q": "Điểm DUPR của Jazz Hearn là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Jazz Hearn trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Kết quả hoặc điểm hồ sơ đáng chú ý của Jazz Hearn là gì?",
+        "a": "Hearn được ghi là Jazz Hearn IV trên pickleball.com và xuất hiện trong hồ sơ trận PPA cùng US Open, gồm đôi nam nữ tại PPA Worlds và đôi nữ tại Minto US Open."
+      }
+    ]
+  },
+  "bio": {
+    "en": [
+      "Jazz Hearn is listed at No. 269 in the women's World Pickleball Rankings with 48.2 points in the PPA Tour table read on December 4, 2026.",
+      "Hearn is listed as Jazz Hearn IV on pickleball.com and appears in PPA and US Open match records, including mixed doubles at PPA Worlds and women's doubles at the Minto US Open.",
+      "The PPA WPR leaderboard flag for Jazz Hearn is Pakistan. No verified DUPR singles or doubles rating was found for Jazz Hearn on the dupr.com public rankings page read on December 4, 2026."
+    ],
+    "vi": [
+      "Jazz Hearn đứng hạng 269 trên bảng xếp hạng thế giới nữ với 48.2 điểm trong bảng PPA Tour đọc ngày 4 tháng 12 năm 2026.",
+      "Hearn được ghi là Jazz Hearn IV trên pickleball.com và xuất hiện trong hồ sơ trận PPA cùng US Open, gồm đôi nam nữ tại PPA Worlds và đôi nữ tại Minto US Open.",
+      "Cờ trên bảng WPR của PPA cho Jazz Hearn là Pakistan. Không tìm thấy điểm DUPR đơn hoặc đôi đã xác minh cho Jazz Hearn trên trang xếp hạng công khai dupr.com đọc ngày 4 tháng 12 năm 2026."
+    ]
+  }
+};
+
+export const VICTORIA_NGUYEN: PlayerProfile = {
+  "slug": "victoria-nguyen",
+  "name": "Victoria Nguyen",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 270,
+  "wprPoints": "47.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Victoria Nguyen is not in the dupr.com Open top-50 tables read December 4, 2026, so no DUPR headline rating is listed for her. She appears in the Junior women's doubles table at 5.064, which is not used as a headline rating.",
+      "vi": "Victoria Nguyen không có tên trong top 50 bảng Open trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR tiêu đề. Cô có tên ở bảng Junior đôi nữ với điểm 5.064, không dùng làm điểm tiêu đề."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Las Vegas",
+        "vi": "PPA Las Vegas"
+      },
+      "value": {
+        "en": "Round of 16",
+        "vi": "Vòng 16"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heightCm": 170,
+  "meta": {
+    "en": {
+      "title": "Victoria Nguyen: Pickleball Profile, Rankings and Results",
+      "description": "Victoria Nguyen pickleball profile with WPR rank 270, 47.8 points, results and DUPR notes read on December 4, 2026."
+    },
+    "vi": {
+      "title": "Victoria Nguyen: Hồ sơ, thứ hạng và kết quả pickleball",
+      "description": "Hồ sơ pickleball của Victoria Nguyen với hạng WPR 270, 47.8 điểm, kết quả và ghi chú DUPR đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "newsSlugToken": "victoria-nguyen",
+  "newsTitleToken": "Victoria Nguyen",
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Victoria Nguyen?",
+        "a": "Victoria Nguyen is a professional pickleball player listed at No. 270 in the women's World Pickleball Rankings read on December 4, 2026."
+      },
+      {
+        "q": "What is Victoria Nguyen's WPR ranking?",
+        "a": "Victoria Nguyen is ranked No. 270 with 47.8 WPR points in the PPA Tour table read on December 4, 2026."
+      },
+      {
+        "q": "Which country does Victoria Nguyen compete for?",
+        "a": "Victoria Nguyen competes for the United States, per the nationality listing on her PPA athlete page, the WPR board flag and her pickleball.com profile."
+      },
+      {
+        "q": "What is Victoria Nguyen's DUPR rating?",
+        "a": "Victoria Nguyen is not in the dupr.com Open top-50 tables read December 4, 2026, so no DUPR headline rating is listed for her. She appears in the Junior women's doubles table at 5.064, which is not used as a headline rating."
+      },
+      {
+        "q": "What is a notable result or profile point for Victoria Nguyen?",
+        "a": "Nguyen is a Houston-based PPA and APP competitor whose coaching profile notes a Round of 16 run at PPA Las Vegas."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Victoria Nguyen là ai?",
+        "a": "Victoria Nguyen là vận động viên pickleball chuyên nghiệp đứng hạng 270 trên bảng xếp hạng thế giới nữ đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Thứ hạng WPR của Victoria Nguyen là gì?",
+        "a": "Victoria Nguyen đứng hạng 270 với 47.8 điểm WPR trên bảng PPA Tour đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Victoria Nguyen thi đấu cho quốc gia nào?",
+        "a": "Victoria Nguyen thi đấu cho Hoa Kỳ, theo mục quốc tịch trên trang vận động viên PPA của cô, lá cờ trên bảng WPR và hồ sơ pickleball.com của cô."
+      },
+      {
+        "q": "Điểm DUPR của Victoria Nguyen là bao nhiêu?",
+        "a": "Victoria Nguyen không có tên trong top 50 bảng Open trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR tiêu đề. Cô có tên ở bảng Junior đôi nữ với điểm 5.064, không dùng làm điểm tiêu đề."
+      },
+      {
+        "q": "Kết quả hoặc điểm hồ sơ đáng chú ý của Victoria Nguyen là gì?",
+        "a": "Nguyen là vận động viên thi đấu PPA và APP đóng tại Houston, hồ sơ huấn luyện ghi nhận thành tích vào vòng 16 tại PPA Las Vegas."
+      }
+    ]
+  },
+  "bio": {
+    "en": [
+      "Victoria Nguyen is listed at No. 270 in the women's World Pickleball Rankings with 47.8 points in the PPA Tour table read on December 4, 2026.",
+      "Nguyen is a Houston-based PPA and APP competitor whose coaching profile notes a Round of 16 run at PPA Las Vegas.",
+      "Victoria Nguyen competes for the United States, per the nationality listing on her PPA athlete page, the WPR board flag and her pickleball.com profile. Victoria Nguyen is not in the dupr.com Open top-50 tables read December 4, 2026, so no DUPR headline rating is listed for her. She appears in the Junior women's doubles table at 5.064, which is not used as a headline rating."
+    ],
+    "vi": [
+      "Victoria Nguyen đứng hạng 270 trên bảng xếp hạng thế giới nữ với 47.8 điểm trong bảng PPA Tour đọc ngày 4 tháng 12 năm 2026.",
+      "Nguyen là vận động viên thi đấu PPA và APP đóng tại Houston, hồ sơ huấn luyện ghi nhận thành tích vào vòng 16 tại PPA Las Vegas.",
+      "Victoria Nguyen thi đấu cho Hoa Kỳ, theo mục quốc tịch trên trang vận động viên PPA của cô, lá cờ trên bảng WPR và hồ sơ pickleball.com của cô. Nơi cư trú và tên không được dùng thay quốc tịch. Victoria Nguyen không có tên trong top 50 bảng Open trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR tiêu đề. Cô có tên ở bảng Junior đôi nữ với điểm 5.064, không dùng làm điểm tiêu đề."
+    ]
+  }
+};
+
 
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
@@ -62453,6 +63597,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "jamie-voelker", name: "Jamie Voelker", countryCode: "us", status: "live", hasVi: true },
   { slug: "christina-chin", name: "Christina Chin", countryCode: "ca", status: "live", hasVi: true },
   { slug: "tran-tue-ngoc", name: "Tran Tue Ngoc", countryCode: "vn", status: "live", hasVi: true },
+  { slug: "louis-laville", name: "Louis Laville", countryCode: "gb", status: "live", hasVi: true },
+  { slug: "ninh-nguyen", name: "Ninh Nguyen", countryCode: "us", status: "live", hasVi: true },
+  { slug: "xavier-richard", name: "Xavier Richard", countryCode: "ca", status: "live", hasVi: true },
+  { slug: "boris-paque", name: "Boris Paque", countryCode: "be", status: "live", hasVi: true },
+  { slug: "erik-pailet", name: "Erik Pailet", countryCode: "us", status: "live", hasVi: true },
+  { slug: "zeren-namu", name: "Zeren Namu", countryCode: "cn", status: "live", hasVi: true },
+  { slug: "allie-davis", name: "Allie Davis", countryCode: "us", status: "live", hasVi: true },
+  { slug: "jessica-haywood", name: "Jessica Haywood", countryCode: "us", status: "live", hasVi: true },
+  { slug: "jazz-hearn", name: "Jazz Hearn", countryCode: "pk", status: "live", hasVi: true },
+  { slug: "victoria-nguyen", name: "Victoria Nguyen", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -62852,6 +64006,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [JAMIE_VOELKER.slug]: JAMIE_VOELKER,
   [CHRISTINA_CHIN.slug]: CHRISTINA_CHIN,
   [TRAN_TUE_NGOC.slug]: TRAN_TUE_NGOC,
+  [LOUIS_LAVILLE.slug]: LOUIS_LAVILLE,
+  [NINH_NGUYEN.slug]: NINH_NGUYEN,
+  [XAVIER_RICHARD.slug]: XAVIER_RICHARD,
+  [BORIS_PAQUE.slug]: BORIS_PAQUE,
+  [ERIK_PAILET.slug]: ERIK_PAILET,
+  [ZEREN_NAMU.slug]: ZEREN_NAMU,
+  [ALLIE_DAVIS.slug]: ALLIE_DAVIS,
+  [JESSICA_HAYWOOD.slug]: JESSICA_HAYWOOD,
+  [JAZZ_HEARN.slug]: JAZZ_HEARN,
+  [VICTORIA_NGUYEN.slug]: VICTORIA_NGUYEN,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
