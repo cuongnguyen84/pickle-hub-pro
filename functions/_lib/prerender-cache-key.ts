@@ -1,3 +1,4 @@
+// v232 - 2026-12-06: player profiles round 39 (WPR 261-265) - 10 new bilingual profiles (Syabil Shaharudin, Muhammad Aiman, Yaamunan Venkatesan, Jose Maria Pague, Mackonner Dy, Morgan Downing, Rachael Fitzgerald, Jamie Voelker, Christina Chin, Tran Tue Ngoc), hub now lists 396 profiles; bump so hub and profile SSR re-render instead of serving the v231 shell.
 // v231 - 2026-12-06: player profiles round 38 (WPR 251-255) - 10 new bilingual profiles (Hoang Nguyen Anh, Aaron Blitz, Tobias Moreno, Alberto Seccia, Nguyen Huy, Anna Clarice Patrimonio, Virvienica Isearis Bejosano, Melissa Bere, Indiana Heather-Pereira, Ashlee Candelaria), hub now lists 386 profiles; bump so hub and profile SSR re-render instead of serving the v230 shell.
 // v230 - 2026-12-06: player profiles round 37 (WPR 241-245) - 10 new bilingual profiles (Nicholas Wiseman, Stephen Madonia, Mark Growcott, Lennard Tebbing, Ryan Henry, Chantal Mabie, Dana Raugust, Bella Nelson, Amanda Teo, Simone Leonard), hub now lists 376 profiles; bump so hub and profile SSR re-render instead of serving the v229 shell.
 // v229 - 2026-12-06: player profiles round 36 (WPR 230-235) - 10 new bilingual profiles (Jesus Garcia Garre, Chrissie Cruz, Matthew Mead, Lynn Lim, Zida Li, Wendy Weston, Stephen Preissler, Polina Libo, Jose Martinez, Clare Butler), hub now lists 366 profiles; bump so hub and profile SSR re-render instead of serving the v228 shell.
@@ -61,5 +62,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v231:${human ? "human:" : ""}${pathname}`;
+  return `pr:v232:${human ? "human:" : ""}${pathname}`;
 }
