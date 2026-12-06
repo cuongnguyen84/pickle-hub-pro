@@ -1,7 +1,7 @@
 // AUDIT-01 (2026-11-10) — <title> is budgeted in CHARACTERS, not UTF-8 bytes.
 // The 60-byte budget cut every VI news title at ~40-50 chars, often mid-name.
 import { describe, expect, it } from "vitest";
-import { buildTitle, truncateForSeo, truncateTitleForSeo } from "../seo-title";
+import { buildTitle, truncateClean, truncateForSeo, truncateTitleClean, truncateTitleForSeo } from "../seo-title";
 
 const chars = (s: string) => Array.from(s).length;
 const bytes = (s: string) => new TextEncoder().encode(s).length;
@@ -75,5 +75,38 @@ describe("truncateForSeo stays byte-budgeted for descriptions", () => {
   it("clamps to 160 UTF-8 bytes", () => {
     const d = truncateForSeo("Giải pickleball đồng đội ".repeat(20), 160);
     expect(bytes(d)).toBeLessThanOrEqual(160);
+  });
+});
+
+describe("truncateTitleClean (news clamp, no ellipsis)", () => {
+  it("leaves short titles untouched", () => {
+    expect(truncateTitleClean("Lịch giải pickleball 2026")).toBe("Lịch giải pickleball 2026");
+    expect(truncateTitleClean("")).toBe("");
+  });
+
+  it("cuts a long VI title at a word boundary with no ellipsis", () => {
+    const t = truncateTitleClean("Minh Vũ - Đức Tuân vô địch đôi hỗn hợp 7.5 tại Cúp Viettel Tammi ở The Global City");
+    expect(Array.from(t).length).toBeLessThanOrEqual(60);
+    expect(t).not.toContain("…");
+    expect(t).not.toContain("...");
+    expect(t.endsWith(" ")).toBe(false);
+  });
+});
+
+describe("truncateClean (news description clamp, no ellipsis)", () => {
+  it("stays inside the 160-byte budget and ends on a whole word", () => {
+    const src = "Cặp Đinh Minh Vũ - Nguyễn Đức Tuân thắng Tuấn Anh - Hùng Anh 15-12 trong trận chung kết đôi hỗn hợp 7.5 để giành chức vô địch và phần thưởng 30 triệu đồng tại Cúp Viettel Tammi 2026";
+    const d = truncateClean(src, 160);
+    expect(new TextEncoder().encode(d).length).toBeLessThanOrEqual(160);
+    expect(d).not.toContain("…");
+    expect(d).not.toContain("...");
+    // Whole-word end: the result is a prefix of the source and the next
+    // source character is the space the cut happened on.
+    expect(src.startsWith(d)).toBe(true);
+    expect(src.charAt(d.length)).toBe(" ");
+  });
+
+  it("leaves short descriptions untouched", () => {
+    expect(truncateClean("Tin pickleball mới nhất", 160)).toBe("Tin pickleball mới nhất");
   });
 });

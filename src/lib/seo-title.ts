@@ -67,6 +67,44 @@ function utf8ByteLength(s: string): number {
   return TEXT_ENCODER.encode(s).length;
 }
 
+/**
+ * Clean clamps for the news template (2026-12-06, Bot SEO audit; the blog
+ * clamp standard of PR #1011 as approved for news): same budgets and the
+ * same word-boundary rule as truncateTitleForSeo / truncateForSeo, but NO
+ * ellipsis is appended - the SERP snippet ends on a whole word instead of
+ * a dangling "..." or a mid-word cut. buildHtml re-clamps with the
+ * ellipsis variants, so callers must pass text already inside the budget
+ * for the clean result to survive (both clamps are no-ops under budget).
+ */
+export function truncateTitleClean(text: string, charLimit = SEO_TITLE_MAX_CHARS): string {
+  if (!text) return text;
+  const chars = Array.from(text);
+  if (chars.length <= charLimit) return text;
+  return cutAtWordClean(chars.slice(0, charLimit).join(""));
+}
+
+export function truncateClean(text: string, byteLimit: number): string {
+  if (!text) return text;
+  if (utf8ByteLength(text) <= byteLimit) return text;
+  const chars = Array.from(text);
+  let bytes = 0;
+  let charIndex = 0;
+  for (let i = 0; i < chars.length; i++) {
+    const cost = utf8ByteLength(chars[i]);
+    if (bytes + cost > byteLimit) break;
+    bytes += cost;
+    charIndex = i + 1;
+  }
+  return cutAtWordClean(chars.slice(0, charIndex).join(""));
+}
+
+function cutAtWordClean(sliced: string): string {
+  const lastSpace = sliced.lastIndexOf(" ");
+  const minKept = Math.floor(sliced.length * 0.6);
+  const base = lastSpace >= minKept ? sliced.slice(0, lastSpace) : sliced;
+  return base.replace(/[\s.,;:!?\-\u2014\u2013]+$/, "").trimEnd();
+}
+
 export function truncateForSeo(text: string, byteLimit: number): string {
   if (!text) return text;
   if (utf8ByteLength(text) <= byteLimit) return text;

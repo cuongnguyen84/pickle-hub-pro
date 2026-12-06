@@ -43,7 +43,7 @@ export function escapeHtml(text: string): string {
     .replace(/'/g, "&#039;");
 }
 
-export { buildTitle } from "../../src/lib/seo-title";
+export { buildTitle, SEO_TITLE_MAX_CHARS, truncateClean, truncateTitleClean } from "../../src/lib/seo-title";
 
 /**
  * Build a meta description between 120-160 chars with fallbacks.
