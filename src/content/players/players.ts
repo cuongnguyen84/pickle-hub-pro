@@ -56334,6 +56334,1753 @@ export const CLARA_CONTIS: PlayerProfile = {
   "newsTitleToken": "Contis"
 };
 
+export const JESUS_GARCIA_GARRE: PlayerProfile = {
+  "slug": "jesus-garcia-garre",
+  "name": "Jesus Garcia Garre",
+  "hasVi": true,
+  "country": {
+    "en": "Spain",
+    "vi": "Tay Ban Nha"
+  },
+  "countryCode": "es",
+  "tourLabel": "PPA Tour",
+  "wprRank": 231,
+  "wprPoints": "124.25",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngay 4 thang 12 nam 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Jesus Garcia Garre is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's doubles rankings (cutoff 6.135) and the Open men's singles rankings (cutoff 5.953).",
+      "vi": "Jesus Garcia Garre khong co ten trong top 50 cong khai tren dupr.com doc ngay 4 thang 12 nam 2026, nen ho so khong ghi diem DUPR. Anh vang mat o ca bang doi nam Open (nguong cuoi bang 6,135) va bang don nam Open (nguong cuoi bang 5,953)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2026 Pickle Pro Tour mixed doubles circuit",
+        "vi": "Giai doi nam nu Pickle Pro Tour 2026"
+      },
+      "value": {
+        "en": "Circuit champion (men)",
+        "vi": "Vo dich giai dau (nam)"
+      },
+      "sub": {
+        "en": "Top of the men's mixed doubles circuit standings; Maria Costantino topped the women's standings",
+        "vi": "Dung dau bang xep hang doi nam nu nam; Maria Costantino dung dau bang nu"
+      }
+    },
+    {
+      "label": {
+        "en": "2026 PPA Tour Europe Barcelona Open",
+        "vi": "PPA Tour Europe Barcelona Open 2026"
+      },
+      "value": {
+        "en": "Men's doubles bronze",
+        "vi": "Huy chuong dong doi nam"
+      },
+      "sub": {
+        "en": "With Arwid Dahlin; gold went to Serrano Ruano and Rodriguez",
+        "vi": "Cung Arwid Dahlin; huy chuong vang thuoc ve Serrano Ruano va Rodriguez"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuan tay phai"
+  },
+  "meta": {
+    "en": {
+      "title": "Jesus Garcia Garre - Profile, Ranking and Titles",
+      "description": "Jesus Garcia Garre profile: WPR world No. 231 with 124.25 points, Spanish PPA Tour pro, 2026 Pickle Pro Tour mixed doubles circuit champion, PPA Tour Europe Barcelona Open men's doubles bronze medallist with Arwid Dahlin, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Jesus Garcia Garre - Ho so, thu hang va danh hieu",
+      "description": "Ho so Jesus Garcia Garre: so 231 the gioi WPR voi 124,25 diem, tay vot nguoi Tay Ban Nha thi dau PPA Tour, vo dich giai doi nam nu Pickle Pro Tour 2026, huy chuong dong doi nam PPA Tour Europe Barcelona Open cung Arwid Dahlin, dong thoi gian su nghiep, tin moi nhat va hoi dap."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jesus Garcia Garre is a Spanish professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 231 in the men's World Pickleball Rankings with 124.25 points. The 28-year-old plays right-handed and lists mixed doubles as his favourite discipline.",
+      "Garcia Garre came to pickleball from professional tennis and padel, introduced to the sport by his sister. He is a regular on the Spanish Pickle Pro Tour, the official circuit of the Royal Spanish Tennis Federation, where he plays men's doubles with David Illescas and mixed doubles with Sabrina Mendez. He also competes on the RTA European circuit and on PPA Tour Europe.",
+      "His best results include the men's doubles title at the 2025 Pickle Pro Tour stop in Malaga with David Illescas, won after a comeback in the second set against Ignasi de Rueda and Pep Canyadell, and the 2026 Pickle Pro Tour mixed doubles circuit championship. In September 2026 he won the men's doubles bronze at the PPA Tour Europe P250 Barcelona Open with Arwid Dahlin, and in November 2026 he won two 4.5 titles at the Top Pickleball Tour stop in Somontes, Madrid, in men's doubles with Jorge Rodriguez and in mixed doubles with Sabrina Mendez. He has no PPA Tour title yet, and his DUPR rating is not on the public top-50 tables read on December 4, 2026."
+    ],
+    "vi": [
+      "Jesus Garcia Garre la van dong vien pickleball chuyen nghiep nguoi Tay Ban Nha, thi dau tren Carvana PPA Tour. Tinh den ngay 4 thang 12 nam 2026, anh xep hang 231 tren bang xep hang WPR nam voi 124,25 diem. Anh nam nay 28 tuoi, thuan tay phai va coi doi nam nu la noi dung yeu thich nhat.",
+      "Garcia Garre den voi pickleball tu quan vot va padel chuyen nghiep, do chi gai gioi thieu. Anh la tay vot thuong xuyen cua Pickle Pro Tour Tay Ban Nha, giai dau chinh thuc cua Lien doan Quan vot Hoang gia Tay Ban Nha, noi anh danh doi nam cung David Illescas va doi nam nu cung Sabrina Mendez. Anh cung thi dau o giai RTA chau Au va PPA Tour Europe.",
+      "Nhung ket qua tot nhat cua anh gom chuc vo dich doi nam tai chang Pickle Pro Tour 2025 o Malaga cung David Illescas, gianh duoc sau man loi nguoc o set hai truoc Ignasi de Rueda va Pep Canyadell, va chuc vo dich giai doi nam nu Pickle Pro Tour 2026. Thang 9 nam 2026, anh gianh huy chuong dong doi nam tai PPA Tour Europe P250 Barcelona Open cung Arwid Dahlin, va thang 11 nam 2026 anh gianh hai danh hieu hang 4.5 tai chang Top Pickleball Tour o Somontes, Madrid, o noi dung doi nam cung Jorge Rodriguez va doi nam nu cung Sabrina Mendez. Anh chua co danh hieu PPA Tour nao, va diem DUPR cua anh khong nam trong top 50 cong khai doc ngay 4 thang 12 nam 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Pickle Pro Tour Malaga men's doubles title",
+        "vi": "Vo dich doi nam Pickle Pro Tour Malaga"
+      },
+      "detail": {
+        "en": "Won the men's doubles title at the 2025 Pickle Pro Tour stop in Malaga with David Illescas, after a comeback in the second set against Ignasi de Rueda and Pep Canyadell.",
+        "vi": "Vo dich doi nam tai chang Pickle Pro Tour 2025 o Malaga cung David Illescas, sau man loi nguoc o set hai truoc Ignasi de Rueda va Pep Canyadell."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Pickle Pro Tour mixed doubles circuit champion",
+        "vi": "Vo dich giai doi nam nu Pickle Pro Tour"
+      },
+      "detail": {
+        "en": "Finished top of the men's mixed doubles circuit standings for the 2026 Pickle Pro Tour regular season, confirmed after the Barcelona Open on October 18, 2026. Maria Costantino finished top of the women's standings.",
+        "vi": "Dung dau bang xep hang doi nam nu nam cua mua giai chinh Pickle Pro Tour 2026, duoc xac nhan sau giai Barcelona Open ngay 18 thang 10 nam 2026. Maria Costantino dung dau bang nu."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Europe Barcelona Open men's doubles bronze",
+        "vi": "Huy chuong dong doi nam PPA Tour Europe Barcelona Open"
+      },
+      "detail": {
+        "en": "Won the men's doubles bronze at the PPA Tour Europe P250 Barcelona Open on September 23-27, 2026, with Arwid Dahlin. Alexander Serrano Ruano and Jorge Rodriguez won the gold, beating Tom Protzek and Lennard Tebbing 11-7, 5-11, 11-5 in the final.",
+        "vi": "Gianh huy chuong dong doi nam tai PPA Tour Europe P250 Barcelona Open ngay 23-27 thang 9 nam 2026 cung Arwid Dahlin. Alexander Serrano Ruano va Jorge Rodriguez gianh huy chuong vang, thang Tom Protzek va Lennard Tebbing 11-7, 5-11, 11-5 o tran chung ket."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Top Pickleball Tour Somontes two 4.5 titles",
+        "vi": "Hai danh hieu hang 4.5 Top Pickleball Tour Somontes"
+      },
+      "detail": {
+        "en": "Won two 4.5 titles at the Top Pickleball Tour stop in Somontes, Madrid, on November 15, 2026: men's doubles with Jorge Rodriguez, beating David Alvarez and Carlos Alberto 21-10, 21-9 in the final, and mixed doubles with Sabrina Mendez, beating Celia Millon and Daniel Vega 21-12, 21-11 in the final.",
+        "vi": "Gianh hai danh hieu hang 4.5 tai chang Top Pickleball Tour o Somontes, Madrid, ngay 15 thang 11 nam 2026: doi nam cung Jorge Rodriguez, thang David Alvarez va Carlos Alberto 21-10, 21-9 o tran chung ket, va doi nam nu cung Sabrina Mendez, thang Celia Millon va Daniel Vega 21-12, 21-11 o tran chung ket."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jesus Garcia Garre?",
+        "a": "Jesus Garcia Garre is a Spanish professional pickleball player on the Carvana PPA Tour. He came to pickleball from professional tennis and padel, introduced to the sport by his sister, and lists mixed doubles as his favourite discipline."
+      },
+      {
+        "q": "What is Jesus Garcia Garre's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 231 in the men's WPR with 124.25 points."
+      },
+      {
+        "q": "What is Jesus Garcia Garre's biggest achievement in 2026?",
+        "a": "He finished top of the men's mixed doubles circuit standings for the 2026 Pickle Pro Tour regular season, and won the men's doubles bronze at the PPA Tour Europe P250 Barcelona Open with Arwid Dahlin."
+      },
+      {
+        "q": "What is Jesus Garcia Garre's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "Who are Jesus Garcia Garre's regular partners?",
+        "a": "He plays men's doubles regularly with David Illescas on the Spanish Pickle Pro Tour and mixed doubles with Sabrina Mendez. At the PPA Tour Europe Barcelona Open he won bronze with Arwid Dahlin."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jesus Garcia Garre la ai?",
+        "a": "Jesus Garcia Garre la van dong vien pickleball chuyen nghiep nguoi Tay Ban Nha, thi dau tren Carvana PPA Tour. Anh den voi pickleball tu quan vot va padel chuyen nghiep, do chi gai gioi thieu, va coi doi nam nu la noi dung yeu thich nhat."
+      },
+      {
+        "q": "Jesus Garcia Garre xep hang bao nhieu the gioi?",
+        "a": "Tinh den ngay 4 thang 12 nam 2026, anh xep hang 231 tren bang WPR nam voi 124,25 diem."
+      },
+      {
+        "q": "Thanh tich lon nhat cua Jesus Garcia Garre trong nam 2026 la gi?",
+        "a": "Anh dung dau bang xep hang doi nam nu nam cua mua giai chinh Pickle Pro Tour 2026, va gianh huy chuong dong doi nam tai PPA Tour Europe P250 Barcelona Open cung Arwid Dahlin."
+      },
+      {
+        "q": "Diem DUPR cua Jesus Garcia Garre la bao nhieu?",
+        "a": "Anh khong co ten trong top 50 cong khai tren dupr.com doc ngay 4 thang 12 nam 2026, o ca don va doi, nen ho so khong ghi diem DUPR."
+      },
+      {
+        "q": "Doi tac thuong xuyen cua Jesus Garcia Garre la ai?",
+        "a": "Anh danh doi nam thuong xuyen cung David Illescas o Pickle Pro Tour Tay Ban Nha va doi nam nu cung Sabrina Mendez. Tai PPA Tour Europe Barcelona Open, anh gianh huy chuong dong cung Arwid Dahlin."
+      }
+    ]
+  },
+  "newsSlugToken": "garcia",
+  "newsTitleToken": "Garcia"
+};
+
+export const CHRISSIE_CRUZ: PlayerProfile = {
+  "slug": "chrissie-cruz",
+  "name": "Chrissie Cruz",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Ky"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 230,
+  "wprPoints": "71.25",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngay 4 thang 12 nam 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Chrissie Cruz is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's doubles rankings (cutoff 5.771) and the Open women's singles rankings (cutoff 5.352).",
+      "vi": "Chrissie Cruz khong co ten trong top 50 cong khai tren dupr.com doc ngay 4 thang 12 nam 2026, nen ho so khong ghi diem DUPR. Co vang mat o ca bang doi nu Open (nguong cuoi bang 5,771) va bang don nu Open (nguong cuoi bang 5,352)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2026 Veolia Chicago Cup",
+        "vi": "Veolia Chicago Cup 2026"
+      },
+      "value": {
+        "en": "Women's doubles round of 32",
+        "vi": "Vong 32 doi nu"
+      },
+      "sub": {
+        "en": "With Janet Liu; beat Bouchard and Ignatowich 11-9, 11-6 in the round of 64, then lost 11-0, 11-1 to Sewing and Johnson",
+        "vi": "Cung Janet Liu; thang Bouchard va Ignatowich 11-9, 11-6 o vong 64, roi thua 11-0, 11-1 truoc Sewing va Johnson"
+      }
+    },
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tong tien thuong su nghiep"
+      },
+      "value": {
+        "en": "$94",
+        "vi": "94 do la"
+      },
+      "sub": {
+        "en": "Per DinkBank, Nov 26, 2026 update; career earnings rank No. 805; UPA contract status unsigned",
+        "vi": "Theo DinkBank, cap nhat ngay 26 thang 11 nam 2026; hang 805 ve tien thuong su nghiep; chua ky hop dong UPA"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuan tay phai"
+  },
+  "meta": {
+    "en": {
+      "title": "Chrissie Cruz - Profile, Ranking and Titles",
+      "description": "Chrissie Cruz profile: WPR world No. 230 with 71.25 points, American PPA Tour pro and Selkirk Emerging Pro, reached the women's doubles round of 32 at the 2026 Veolia Chicago Cup with Janet Liu, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Chrissie Cruz - Ho so, thu hang va danh hieu",
+      "description": "Ho so Chrissie Cruz: so 231 the gioi WPR voi 71,25 diem, tay vot nguoi My thi dau PPA Tour va thanh vien Selkirk Emerging Pro, vao vong 32 doi nu tai Veolia Chicago Cup 2026 cung Janet Liu, dong thoi gian su nghiep, tin moi nhat va hoi dap."
+    }
+  },
+  "bio": {
+    "en": [
+      "Chrissie Cruz is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, she is ranked No. 230 in the women's World Pickleball Rankings with 71.25 points. The 36-year-old plays right-handed and is a member of the Selkirk Emerging Pro team.",
+      "Cruz plays mainly in women's doubles. She competed in the women's doubles 4.5 amateur bracket at the PPA Tour Veolia Milwaukee Open in November 2024, and she reached the women's doubles main draw at the PPA Tour Indoor National Championships in Lakeville, Minnesota, in January 2026, playing with Kathleen Pagel.",
+      "Her best verified PPA Tour result is at the 2026 Veolia Chicago Cup in October 2026, where she and Janet Liu beat Genie Bouchard and Ava Ignatowich 11-9, 11-6 in the round of 64, then lost 11-0, 11-1 to Sofia Sewing and Jorja Johnson in the round of 32. She has no PPA Tour title yet, her career prize money is $94 according to DinkBank, and her DUPR rating is not on the public top-50 tables read on December 4, 2026."
+    ],
+    "vi": [
+      "Chrissie Cruz la van dong vien pickleball chuyen nghiep nguoi My, thi dau tren Carvana PPA Tour. Tinh den ngay 4 thang 12 nam 2026, co xep hang 231 tren bang xep hang WPR nu voi 71,25 diem. Co nam nay 36 tuoi, thuan tay phai va la thanh vien doi Selkirk Emerging Pro.",
+      "Cruz thi dau chu yeu o noi dung doi nu. Co gop mat o bang doi nu 4.5 nghiep du tai PPA Tour Veolia Milwaukee Open thang 11 nam 2024, va vao vong dau chinh doi nu tai PPA Tour Indoor National Championships o Lakeville, Minnesota, thang 1 nam 2026, thi dau cung Kathleen Pagel.",
+      "Ket qua tot nhat cua co tren PPA Tour duoc xac minh la tai Veolia Chicago Cup 2026 thang 10 nam 2026, noi co va Janet Liu thang Genie Bouchard va Ava Ignatowich 11-9, 11-6 o vong 64, roi thua 11-0, 11-1 truoc Sofia Sewing va Jorja Johnson o vong 32. Co chua co danh hieu PPA Tour nao, tong tien thuong su nghiep cua co la 94 do la theo DinkBank, va diem DUPR cua co khong nam trong top 50 cong khai doc ngay 4 thang 12 nam 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "Veolia Milwaukee Open women's doubles 4.5 amateur bracket",
+        "vi": "Bang doi nu 4.5 nghiep du Veolia Milwaukee Open"
+      },
+      "detail": {
+        "en": "Played in the women's doubles 4.5 amateur bracket (age 08-34) at the PPA Tour Veolia Milwaukee Open on November 13-17, 2024, in Milwaukee, Wisconsin.",
+        "vi": "Thi dau o bang doi nu 4.5 nghiep du (nhom tuoi 08-34) tai PPA Tour Veolia Milwaukee Open ngay 13-17 thang 11 nam 2024 o Milwaukee, Wisconsin."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Indoor National Championships women's doubles main draw",
+        "vi": "Vong dau chinh doi nu PPA Indoor National Championships"
+      },
+      "detail": {
+        "en": "Reached the women's doubles main draw at the PPA Tour Indoor National Championships in Lakeville, Minnesota, in January 2026, playing with Kathleen Pagel against Allyce Jones and Mari Humberg.",
+        "vi": "Vao vong dau chinh doi nu tai PPA Tour Indoor National Championships o Lakeville, Minnesota, thang 1 nam 2026, thi dau cung Kathleen Pagel truoc Allyce Jones va Mari Humberg."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Veolia Chicago Cup women's doubles round of 32",
+        "vi": "Vong 32 doi nu Veolia Chicago Cup"
+      },
+      "detail": {
+        "en": "With Janet Liu, beat Genie Bouchard and Ava Ignatowich 11-9, 11-6 in the round of 64 at the Veolia Chicago Cup on October 5-11, 2026, then lost 11-0, 11-1 to Sofia Sewing and Jorja Johnson in the round of 32.",
+        "vi": "Cung Janet Liu, thang Genie Bouchard va Ava Ignatowich 11-9, 11-6 o vong 64 tai Veolia Chicago Cup ngay 5-11 thang 10 nam 2026, roi thua 11-0, 11-1 truoc Sofia Sewing va Jorja Johnson o vong 32."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Chrissie Cruz?",
+        "a": "Chrissie Cruz is an American professional pickleball player on the Carvana PPA Tour who plays mainly in women's doubles. She is a member of the Selkirk Emerging Pro team and plays right-handed."
+      },
+      {
+        "q": "What is Chrissie Cruz's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 230 in the women's WPR with 71.25 points."
+      },
+      {
+        "q": "What is Chrissie Cruz's best PPA Tour result?",
+        "a": "At the 2026 Veolia Chicago Cup she and Janet Liu beat Genie Bouchard and Ava Ignatowich 11-9, 11-6 in the round of 64, reaching the women's doubles round of 32 before losing 11-0, 11-1 to Sofia Sewing and Jorja Johnson."
+      },
+      {
+        "q": "What is Chrissie Cruz's DUPR rating?",
+        "a": "She is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "Has Chrissie Cruz won a PPA Tour title?",
+        "a": "No. She has no PPA Tour title yet. Her career prize money is $94 according to DinkBank, and her UPA contract status is unsigned."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Chrissie Cruz la ai?",
+        "a": "Chrissie Cruz la van dong vien pickleball chuyen nghiep nguoi My, thi dau tren Carvana PPA Tour va chu yeu o noi dung doi nu. Co la thanh vien doi Selkirk Emerging Pro va thuan tay phai."
+      },
+      {
+        "q": "Chrissie Cruz xep hang bao nhieu the gioi?",
+        "a": "Tinh den ngay 4 thang 12 nam 2026, co xep hang 231 tren bang WPR nu voi 71,25 diem."
+      },
+      {
+        "q": "Ket qua tot nhat cua Chrissie Cruz tren PPA Tour la gi?",
+        "a": "Tai Veolia Chicago Cup 2026, co va Janet Liu thang Genie Bouchard va Ava Ignatowich 11-9, 11-6 o vong 64, vao vong 32 doi nu roi thua 11-0, 11-1 truoc Sofia Sewing va Jorja Johnson."
+      },
+      {
+        "q": "Diem DUPR cua Chrissie Cruz la bao nhieu?",
+        "a": "Co khong co ten trong top 50 cong khai tren dupr.com doc ngay 4 thang 12 nam 2026, o ca don va doi, nen ho so khong ghi diem DUPR."
+      },
+      {
+        "q": "Chrissie Cruz da gianh danh hieu PPA Tour nao chua?",
+        "a": "Chua. Co chua co danh hieu PPA Tour nao. Tong tien thuong su nghiep cua co la 94 do la theo DinkBank, va co chua ky hop dong UPA."
+      }
+    ]
+  },
+  "newsSlugToken": "cruz",
+  "newsTitleToken": "Cruz"
+};
+
+export const MATTHEW_MEAD: PlayerProfile = {
+  "slug": "matthew-mead",
+  "name": "Matthew Mead",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 232,
+  "wprPoints": "123.475",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Matthew Mead is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's doubles rankings (cutoff 6.135) and the Open men's singles rankings (cutoff 5.953).",
+      "vi": "Matthew Mead không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Anh vắng mặt ở cả bảng đôi nam Open (ngưỡng cuối bảng 6,135) và bảng đơn nam Open (ngưỡng cuối bảng 5,953)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career-high world rank",
+        "vi": "Thứ hạng thế giới cao nhất sự nghiệp"
+      },
+      "value": {
+        "en": "No. 35 in singles",
+        "vi": "Hạng 35 đơn nam"
+      },
+      "sub": {
+        "en": "No. 38 in mixed doubles, top 50 in men's doubles; per Chapman Newsroom, June 2024",
+        "vi": "Hạng 38 đôi nam nữ, top 50 đôi nam; theo Chapman Newsroom, tháng 6 năm 2024"
+      }
+    },
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$350",
+        "vi": "350 đô la"
+      },
+      "sub": {
+        "en": "Across 6 events on the PPA and APP tours; $200 earned in 2026, per DinkBank",
+        "vi": "Qua 6 giải trên PPA Tour và APP Tour; 200 đô la trong năm 2026, theo DinkBank"
+      }
+    }
+  ],
+  "turnedPro": 2022,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Corona del Mar, California",
+    "vi": "Corona del Mar, California"
+  },
+  "meta": {
+    "en": {
+      "title": "Matthew Mead - Profile, Ranking and Titles",
+      "description": "Matthew Mead profile: WPR world No. 232 with 123.475 points, American PPA Tour pro from Corona del Mar, California, former Chapman University tennis player, career-high world No. 35 in singles, LA Heat signed player for the 2026 Ultimate Pickleball League season, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Matthew Mead - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Matthew Mead: số 232 thế giới WPR với 123,475 điểm, tay vợt người Mỹ thi đấu PPA Tour, quê Corona del Mar, California, cựu tay vợt quần vợt Đại học Chapman, thứ hạng cao nhất sự nghiệp là hạng 35 đơn nam, cầu thủ LA Heat tại mùa giải Ultimate Pickleball League 2026, dòng thời gian sự nghiệp, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Matthew Mead is an American professional pickleball player from Corona del Mar, California. As of December 4, 2026, he is ranked No. 232 in the men's World Pickleball Rankings with 123.475 points, and he competes on the PPA Tour and the APP Tour in men's singles, men's doubles and mixed doubles. The 30-year-old plays right-handed.",
+      "Mead came to pickleball from tennis. He played four years of Division III tennis at Chapman University, competing in the doubles lineup in all four years, and graduated in 2020 with a B.S. in Environmental Science and Policy. He first picked up a paddle in May 2020, practising with his sisters on the street and at the park during the pandemic, and turned professional in 2022. He balanced touring with his job as Chapman's assistant tennis coach before leaving college coaching behind in 2024 to commit to pickleball full time, and he now coaches out of Eagle Glen Pickleball Club in Corona. His sponsors named in 2024 were Thomas James Homes, Selkirk and Pb Sox.",
+      "His career-high world ranking is No. 35 in singles, with No. 38 in mixed doubles and a top-50 ranking in men's doubles, as reported by Chapman University in June 2024. In 2026 he was signed to the LA Heat for the Ultimate Pickleball League's inaugural season, played the PPA Challenger events in Seattle and Boise, and appeared on the PPA Tour Asia circuit at the Macao Open and the Hong Kong Slam. He has not yet won a PPA Tour title, and his career prize money is $350 across 6 events according to DinkBank. His DUPR rating is not on the public top-50 tables read on December 4, 2026."
+    ],
+    "vi": [
+      "Matthew Mead là vận động viên pickleball chuyên nghiệp người Mỹ, quê Corona del Mar, California. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 232 trên bảng xếp hạng WPR nam với 123,475 điểm, thi đấu trên PPA Tour và APP Tour ở các nội dung đơn nam, đôi nam và đôi nam nữ. Anh năm nay 30 tuổi theo trang PPA và thuận tay phải.",
+      "Mead đến với pickleball từ quần vợt. Anh thi đấu bốn năm quần vợt Division III cho Đại học Chapman, góp mặt ở đội hình đôi trong cả bốn năm, và tốt nghiệp năm 2020 với bằng cử nhân Khoa học và Chính sách Môi trường. Anh lần đầu cầm vợt pickleball vào tháng 5 năm 2020, tập luyện cùng các em gái trên đường phố và ở công viên trong thời gian đại dịch, rồi chuyển sang thi đấu chuyên nghiệp năm 2022. Anh vừa thi đấu vừa làm trợ lý huấn luyện viên quần vợt tại Chapman, trước khi rời công việc huấn luyện ở trường đại học vào năm 2024 để toàn tâm với pickleball, và hiện huấn luyện tại Eagle Glen Pickleball Club ở Corona. Các nhà tài trợ của anh được nêu tên năm 2024 gồm Thomas James Homes, Selkirk và Pb Sox.",
+      "Thứ hạng thế giới cao nhất trong sự nghiệp của anh là hạng 35 đơn nam, cùng hạng 38 đôi nam nữ và vị trí trong top 50 đôi nam, theo Đại học Chapman đưa tin tháng 6 năm 2024. Năm 2026, anh ký hợp đồng với LA Heat thi đấu mùa giải đầu tiên của Ultimate Pickleball League, góp mặt tại các giải PPA Challenger ở Seattle và Boise, và thi đấu trên hệ thống PPA Tour Asia tại Macao Open và Hong Kong Slam. Anh chưa giành danh hiệu PPA Tour nào, và tổng tiền thưởng trong sự nghiệp của anh là 350 đô la qua 6 giải theo DinkBank. Điểm DUPR của anh không nằm trong top 50 công khai đọc ngày 4 tháng 12 năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2020,
+      "title": {
+        "en": "Four years of tennis at Chapman University",
+        "vi": "Bốn năm quần vợt tại Đại học Chapman"
+      },
+      "detail": {
+        "en": "Played four years of Division III tennis at Chapman University, competing in the doubles lineup in all four years, and graduated in 2020 with a B.S. in Environmental Science and Policy before joining the coaching staff.",
+        "vi": "Thi đấu bốn năm quần vợt Division III cho Đại học Chapman, góp mặt ở đội hình đôi trong cả bốn năm, và tốt nghiệp năm 2020 với bằng cử nhân Khoa học và Chính sách Môi trường trước khi gia nhập ban huấn luyện."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned professional in 2022 after first picking up a paddle in May 2020, and began competing full time on the PPA and APP tours.",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp năm 2022 sau khi lần đầu cầm vợt vào tháng 5 năm 2020, và bắt đầu thi đấu toàn thời gian trên PPA Tour và APP Tour."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Career-high world No. 35 in singles",
+        "vi": "Thứ hạng cao nhất sự nghiệp: hạng 35 đơn nam"
+      },
+      "detail": {
+        "en": "Ranked as high as No. 35 in singles, No. 38 in mixed doubles and in the top 50 in men's doubles, as reported by Chapman University in June 2024. He also left college coaching behind in 2024 to commit to pickleball full time.",
+        "vi": "Từng xếp cao nhất hạng 35 đơn nam, hạng 38 đôi nam nữ và trong top 50 đôi nam, theo Đại học Chapman đưa tin tháng 6 năm 2024. Anh cũng rời công việc huấn luyện ở trường đại học năm 2024 để toàn tâm với pickleball."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Signed with LA Heat",
+        "vi": "Ký hợp đồng với LA Heat"
+      },
+      "detail": {
+        "en": "Signed to the LA Heat for the Ultimate Pickleball League's 2026 inaugural season, as listed on the team's official site. He also played the 2026 PPA Challenger events in Seattle and Boise and appeared on the PPA Tour Asia circuit at the Macao Open and the Hong Kong Slam.",
+        "vi": "Ký hợp đồng với LA Heat thi đấu mùa giải đầu tiên của Ultimate Pickleball League năm 2026, theo trang chính thức của đội. Anh cũng góp mặt tại các giải PPA Challenger 2026 ở Seattle và Boise và thi đấu trên hệ thống PPA Tour Asia tại Macao Open và Hong Kong Slam."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Matthew Mead?",
+        "a": "Matthew Mead is an American professional pickleball player from Corona del Mar, California, who competes on the PPA Tour and the APP Tour in men's singles, men's doubles and mixed doubles. He is a former Chapman University tennis player who turned to pickleball in May 2020."
+      },
+      {
+        "q": "What is Matthew Mead's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 232 in the men's WPR with 123.475 points."
+      },
+      {
+        "q": "When did Matthew Mead turn professional?",
+        "a": "He turned professional in 2022, about two and a half years after first picking up a paddle in May 2020."
+      },
+      {
+        "q": "What is Matthew Mead's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "What is Matthew Mead's best ranking?",
+        "a": "His career-high world ranking is No. 35 in singles, with No. 38 in mixed doubles and a top-50 ranking in men's doubles, as reported by Chapman University in June 2024. In 2026 he was signed to the LA Heat for the Ultimate Pickleball League's inaugural season."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Matthew Mead là ai?",
+        "a": "Matthew Mead là vận động viên pickleball chuyên nghiệp người Mỹ, quê Corona del Mar, California, thi đấu trên PPA Tour và APP Tour ở các nội dung đơn nam, đôi nam và đôi nam nữ. Anh là cựu tay vợt quần vợt Đại học Chapman và bắt đầu chơi pickleball từ tháng 5 năm 2020."
+      },
+      {
+        "q": "Matthew Mead xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 232 trên bảng WPR nam với 123,475 điểm."
+      },
+      {
+        "q": "Matthew Mead chuyển sang thi đấu chuyên nghiệp khi nào?",
+        "a": "Anh chuyển sang thi đấu chuyên nghiệp năm 2022, khoảng hai năm rưỡi sau khi lần đầu cầm vợt vào tháng 5 năm 2020."
+      },
+      {
+        "q": "Điểm DUPR của Matthew Mead là bao nhiêu?",
+        "a": "Anh không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Thứ hạng tốt nhất của Matthew Mead là gì?",
+        "a": "Thứ hạng thế giới cao nhất trong sự nghiệp của anh là hạng 35 đơn nam, cùng hạng 38 đôi nam nữ và vị trí trong top 50 đôi nam, theo Đại học Chapman đưa tin tháng 6 năm 2024. Năm 2026, anh ký hợp đồng với LA Heat thi đấu mùa giải đầu tiên của Ultimate Pickleball League."
+      }
+    ]
+  },
+  "newsSlugToken": "mead",
+  "newsTitleToken": "Mead"
+};
+
+export const LYNN_LIM: PlayerProfile = {
+  "slug": "lynn-lim",
+  "name": "Lynn Lim",
+  "hasVi": true,
+  "country": {
+    "en": "Malaysia",
+    "vi": "Malaysia"
+  },
+  "countryCode": "my",
+  "tourLabel": "PPA Tour",
+  "wprRank": 233,
+  "wprPoints": "69",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Lynn Lim is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's doubles rankings (cutoff 5.771) and the Open women's singles rankings (cutoff 5.352).",
+      "vi": "Lynn Lim không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Cô vắng mặt ở cả bảng đôi nữ Open (ngưỡng cuối bảng 5,771) và bảng đơn nữ Open (ngưỡng cuối bảng 5,352)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Best result in 2026",
+        "vi": "Kết quả tốt nhất năm 2026"
+      },
+      "value": {
+        "en": "Shenzhen Open singles round of 32",
+        "vi": "Vòng 32 đơn nữ Shenzhen Open"
+      },
+      "sub": {
+        "en": "Qualified for the main draw, beat Tya Karina 11-7, 11-5; PPA Asia 500",
+        "vi": "Vượt qua vòng loại vào vòng đấu chính, thắng Tya Karina 11-7, 11-5; PPA Asia 500"
+      }
+    },
+    {
+      "label": {
+        "en": "PCL Asia Rising Stars 2026",
+        "vi": "PCL Asia Rising Stars 2026"
+      },
+      "value": {
+        "en": "Team gold with Team Kuala Lumpur",
+        "vi": "Vô địch đồng đội cùng Team Kuala Lumpur"
+      },
+      "sub": {
+        "en": "Beat Team Surabaya 21-16, 21-8, 21-17 in the U-19 final in Hainan; Asia Elite Pickleball Academy scholarship",
+        "vi": "Thắng Team Surabaya 21-16, 21-8, 21-17 ở chung kết U-19 tại Hải Nam; học bổng Học viện Asia Elite Pickleball Academy"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Lynn Lim - Profile, Ranking and Titles",
+      "description": "Lynn Lim profile: WPR world No. 233 with 69 points, Malaysian PPA Tour Asia player and U-19 junior, 2026 PCL Asia Rising Stars team champion with Team Kuala Lumpur, qualified for the Shenzhen Open women's singles main draw, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Lynn Lim - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Lynn Lim: số 233 thế giới WPR với 69 điểm, tay vợt trẻ U-19 người Malaysia thi đấu PPA Tour Asia, vô địch đồng đội PCL Asia Rising Stars 2026 cùng Team Kuala Lumpur, vượt qua vòng loại đơn nữ Shenzhen Open, dòng thời gian sự nghiệp, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Lynn Lim is a Malaysian professional pickleball player and U-19 junior competing on the PPA Tour Asia circuit. As of December 4, 2026, she is ranked No. 233 in the women's World Pickleball Rankings with 69 points on the leaderboard display, a rounded figure whose full points value could not be verified because she has no PPA athlete page. She plays women's singles, women's doubles and mixed doubles.",
+      "Lim came through Malaysia's junior pathway. She won the girls' title at the Malaysian U-19 national qualifiers for the Pickleball Champions League Asia Rising Stars, then helped Team Kuala Lumpur win the Rising Stars Grand Finals in Hainan, China, on April 1-5, 2026, beating Team Surabaya 21-16, 21-8, 21-17 in the final. The win earned her and her teammates Irfan Kamil, Chan Yu Chi and Farreez Isqandar automatic scholarships to the newly established Asia Elite Pickleball Academy.",
+      "Her best result on the PPA Tour Asia circuit in 2026 came at the Skechers Shenzhen Open, a PPA Asia 500 event held August 20-23, where she qualified for the women's singles main draw and beat Tya Karina of Indonesia 11-7, 11-5 in the round of 32. She also played the 2026 Beijing Open, Ho Chi Minh City Open, Kuala Lumpur Cup and Hong Kong Slam, and in October she played an exhibition women's doubles match with former badminton international Goh Liu Ying against Anna Leigh Waters and Joe Yan at the Franklin Malaysia showcase, losing 15-7. She has not yet won a PPA Tour Asia pro title, and her DUPR rating is not on the public top-50 tables read on December 4, 2026."
+    ],
+    "vi": [
+      "Lynn Lim là vận động viên pickleball chuyên nghiệp người Malaysia và là tay vợt trẻ U-19 thi đấu trên hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 233 trên bảng xếp hạng WPR nữ với 69 điểm theo số hiển thị trên bảng xếp hạng, là số làm tròn và chưa xác minh được điểm đầy đủ vì cô không có trang vận động viên trên PPA. Cô thi đấu ở các nội dung đơn nữ, đôi nữ và đôi nam nữ.",
+      "Lim trưởng thành từ hệ thống đào tạo trẻ của Malaysia. Cô vô địch nội dung nữ tại vòng loại quốc gia U-19 Malaysia của Pickleball Champions League Asia Rising Stars, rồi cùng Team Kuala Lumpur vô địch vòng chung kết Rising Stars tại Hải Nam, Trung Quốc, ngày 1-5 tháng 4 năm 2026, thắng Team Surabaya 21-16, 21-8, 21-17 ở trận chung kết. Chiến thắng này giúp cô cùng các đồng đội Irfan Kamil, Chan Yu Chi và Farreez Isqandar nhận học bổng vào Học viện Asia Elite Pickleball Academy mới thành lập.",
+      "Kết quả tốt nhất của cô trên hệ thống PPA Tour Asia năm 2026 là tại Skechers Shenzhen Open, giải PPA Asia 500 diễn ra ngày 20-23 tháng 8, nơi cô vượt qua vòng loại vào vòng đấu chính đơn nữ và thắng Tya Karina của Indonesia 11-7, 11-5 ở vòng 32. Cô cũng thi đấu các giải Beijing Open, Ho Chi Minh City Open, Kuala Lumpur Cup và Hong Kong Slam năm 2026, và tháng 10 cô đánh một trận đôi nữ biểu diễn cùng cựu tuyển thủ cầu lông Goh Liu Ying gặp Anna Leigh Waters và Joe Yan tại sự kiện Franklin Malaysia, thua 15-7. Cô chưa giành danh hiệu chuyên nghiệp nào trên PPA Tour Asia, và điểm DUPR của cô không nằm trong top 50 công khai đọc ngày 4 tháng 12 năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Malaysian U-19 national qualifier girls' champion",
+        "vi": "Vô địch nữ vòng loại quốc gia U-19 Malaysia"
+      },
+      "detail": {
+        "en": "Won the girls' title at the Malaysian U-19 national qualifiers for the PCL Asia Rising Stars at the Grand Pickleball Arena, earning a place at the Grand Finale in Hainan, China. Some Malaysian reports list her as Lim Lynn, the family-name-first form of the same name.",
+        "vi": "Vô địch nội dung nữ tại vòng loại quốc gia U-19 Malaysia của PCL Asia Rising Stars tại Grand Pickleball Arena, giành suất dự vòng chung kết tại Hải Nam, Trung Quốc. Một số báo Malaysia ghi tên cô là Lim Lynn, dạng viết họ trước tên sau của cùng một cái tên."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PCL Asia Rising Stars Grand Finals champion",
+        "vi": "Vô địch chung kết PCL Asia Rising Stars"
+      },
+      "detail": {
+        "en": "Won the PCL Asia Rising Stars Grand Finals with Team Kuala Lumpur in Hainan, China, on April 1-5, 2026, beating Team Surabaya 21-16, 21-8, 21-17 in the U-19 final. The win earned automatic scholarships to the Asia Elite Pickleball Academy for Lim, Irfan Kamil, Chan Yu Chi and Farreez Isqandar.",
+        "vi": "Cùng Team Kuala Lumpur vô địch chung kết PCL Asia Rising Stars tại Hải Nam, Trung Quốc, ngày 1-5 tháng 4 năm 2026, thắng Team Surabaya 21-16, 21-8, 21-17 ở chung kết U-19. Chiến thắng giúp Lim, Irfan Kamil, Chan Yu Chi và Farreez Isqandar nhận học bổng vào Học viện Asia Elite Pickleball Academy."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Shenzhen Open women's singles main draw",
+        "vi": "Vòng đấu chính đơn nữ Shenzhen Open"
+      },
+      "detail": {
+        "en": "Qualified for the women's singles main draw at the Skechers Shenzhen Open, a PPA Asia 500 event held August 20-23, 2026, and beat Tya Karina of Indonesia 11-7, 11-5 in the round of 32. She also played women's doubles with Athilla Miasara Bt Azizul Azhar and mixed doubles at the same event.",
+        "vi": "Vượt qua vòng loại vào vòng đấu chính đơn nữ tại Skechers Shenzhen Open, giải PPA Asia 500 diễn ra ngày 20-23 tháng 8 năm 2026, và thắng Tya Karina của Indonesia 11-7, 11-5 ở vòng 32. Cô cũng đánh đôi nữ cùng Athilla Miasara Bt Azizul Azhar và đôi nam nữ tại cùng giải đấu."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Franklin Malaysia showcase exhibition",
+        "vi": "Trận biểu diễn tại sự kiện Franklin Malaysia"
+      },
+      "detail": {
+        "en": "Played an exhibition women's doubles match with former badminton international Goh Liu Ying against Anna Leigh Waters and Joe Yan at the Franklin Pickleball Asia Pro Showcase 3 in Petaling Jaya on October 17, 2026, losing 15-7.",
+        "vi": "Đánh một trận đôi nữ biểu diễn cùng cựu tuyển thủ cầu lông Goh Liu Ying gặp Anna Leigh Waters và Joe Yan tại Franklin Pickleball Asia Pro Showcase 3 ở Petaling Jaya ngày 17 tháng 10 năm 2026, thua 15-7."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Lynn Lim?",
+        "a": "Lynn Lim is a Malaysian professional pickleball player and U-19 junior competing on the PPA Tour Asia circuit in women's singles, women's doubles and mixed doubles. She plays for Team Kuala Lumpur in junior team events."
+      },
+      {
+        "q": "What is Lynn Lim's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 233 in the women's WPR with 69 points on the leaderboard display. The 69 is a rounded leaderboard figure; her full points value could not be verified because she has no PPA athlete page."
+      },
+      {
+        "q": "What is Lynn Lim's biggest result in 2026?",
+        "a": "Winning the PCL Asia Rising Stars Grand Finals with Team Kuala Lumpur in Hainan in April 2026, beating Team Surabaya 21-16, 21-8, 21-17 in the final. On the PPA Tour Asia circuit her best result was reaching the women's singles round of 32 at the Shenzhen Open."
+      },
+      {
+        "q": "What is Lynn Lim's DUPR rating?",
+        "a": "She is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "Is Lynn Lim a junior player?",
+        "a": "Yes. She competed in the U-19 PCL Asia Rising Stars programme in 2026, winning the Malaysian national qualifier and the Grand Finals with Team Kuala Lumpur. No date of birth has been published, so her exact age is not listed."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Lynn Lim là ai?",
+        "a": "Lynn Lim là vận động viên pickleball chuyên nghiệp người Malaysia và là tay vợt trẻ U-19 thi đấu trên hệ thống PPA Tour Asia ở các nội dung đơn nữ, đôi nữ và đôi nam nữ. Cô thi đấu cho Team Kuala Lumpur ở các giải đồng đội trẻ."
+      },
+      {
+        "q": "Lynn Lim xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 233 trên bảng WPR nữ với 69 điểm theo số hiển thị trên bảng xếp hạng. Con số 69 là số làm tròn trên bảng hiển thị; chưa xác minh được điểm đầy đủ vì cô không có trang vận động viên trên PPA."
+      },
+      {
+        "q": "Kết quả lớn nhất của Lynn Lim trong năm 2026 là gì?",
+        "a": "Vô địch chung kết PCL Asia Rising Stars cùng Team Kuala Lumpur tại Hải Nam tháng 4 năm 2026, thắng Team Surabaya 21-16, 21-8, 21-17 ở trận chung kết. Trên hệ thống PPA Tour Asia, kết quả tốt nhất của cô là vào vòng 32 đơn nữ tại Shenzhen Open."
+      },
+      {
+        "q": "Điểm DUPR của Lynn Lim là bao nhiêu?",
+        "a": "Cô không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Lynn Lim có phải là tay vợt trẻ không?",
+        "a": "Đúng. Cô thi đấu chương trình U-19 PCL Asia Rising Stars năm 2026, vô địch vòng loại quốc gia Malaysia và vòng chung kết cùng Team Kuala Lumpur. Chưa có ngày sinh được công bố nên hồ sơ không ghi tuổi chính xác của cô."
+      }
+    ]
+  },
+  "newsSlugToken": "lim",
+  "newsTitleToken": "Lim"
+};
+
+export const ZIDA_LI: PlayerProfile = {
+  "slug": "zida-li",
+  "name": "Zida Li",
+  "hasVi": true,
+  "country": {
+    "en": "China",
+    "vi": "Trung Quốc"
+  },
+  "countryCode": "cn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 233,
+  "wprPoints": "121.125",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Zida Li is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's doubles rankings (cutoff 6.135) and the Open men's singles rankings (cutoff 5.953).",
+      "vi": "Zida Li không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Anh vắng mặt ở cả bảng đôi nam Open (ngưỡng cuối bảng 6,135) và bảng đơn nam Open (ngưỡng cuối bảng 5,953)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Hong Kong Slam 2026",
+        "vi": "Hong Kong Slam 2026"
+      },
+      "value": {
+        "en": "Main-draw singles, round of 64",
+        "vi": "Vòng đấu chính đơn nam, vòng 64"
+      },
+      "sub": {
+        "en": "Qualified on Oct 19, 2026, then lost 11-9, 11-5 to Hong Kit Wong",
+        "vi": "Vượt qua vòng loại ngày 19 tháng 10 năm 2026, rồi thua 11-9, 11-5 trước Hong Kit Wong"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Tour Asia 2026",
+        "vi": "PPA Tour Asia 2026"
+      },
+      "value": {
+        "en": "4 PPA Tour Asia events",
+        "vi": "4 giải PPA Tour Asia"
+      },
+      "sub": {
+        "en": "Hong Kong Slam, Shenzhen Open, Shandong Challenger, Nanjing Challenger",
+        "vi": "Hong Kong Slam, Shenzhen Open, Shandong Challenger, Nanjing Challenger"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Zida Li - Profile, Ranking and Titles",
+      "description": "Zida Li profile: WPR world No. 233 with 121.125 points, Chinese PPA Tour Asia pro, qualified for the 2026 Hong Kong Slam main draw, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Zida Li - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Zida Li: số 233 thế giới WPR với 121,125 điểm, tay vợt người Trung Quốc thi đấu PPA Tour Asia, vượt qua vòng loại vào vòng đấu chính Hong Kong Slam 2026, dòng thời gian sự nghiệp, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Zida Li is a Chinese professional pickleball player on the PPA Tour. As of December 4, 2026, he is ranked No. 233 in the men's World Pickleball Rankings with 121.125 points, and he competes on PPA Tour Asia in men's singles, men's doubles and mixed doubles. The 25-year-old plays right-handed.",
+      "Li's 2026 season has been built on PPA Tour Asia. He came through qualifying into the men's singles main draw of the Hang Seng Bank Hong Kong Slam in October 2026, where he lost in the round of 64 to Hong Kong's seventh seed Hong Kit Wong 11-9, 11-5. At the Skechers Shenzhen Open he played men's doubles with Ryan Ng of Singapore, losing in the round of 32 to Cameron Luhring and Adam Harvey 11-0, 11-3.",
+      "He also played the PPA Asia 125 Skechers Challengers in Shandong and Nanjing in 2026, contesting singles against Yaxi Pintado Xu and Xiang Cai and men's doubles with Guangmao Wang. He has not yet won a PPA Tour title, and his DUPR rating is not on the public top-50 tables read on December 4, 2026."
+    ],
+    "vi": [
+      "Zida Li là vận động viên pickleball chuyên nghiệp người Trung Quốc thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 233 trên bảng xếp hạng WPR nam với 121,125 điểm, thi đấu trên PPA Tour Asia ở các nội dung đơn nam, đôi nam và đôi nam nữ. Anh năm nay 25 tuổi và thuận tay phải.",
+      "Mùa giải 2026 của Li gắn với PPA Tour Asia. Anh vượt qua vòng loại để vào vòng đấu chính đơn nam của Hang Seng Bank Hong Kong Slam tháng 10 năm 2026, nơi anh thua ở vòng 64 trước hạt giống số 7 của chủ nhà Hong Kong là Hong Kit Wong với tỉ số 11-9, 11-5. Tại Skechers Shenzhen Open, anh đánh đôi nam cùng Ryan Ng của Singapore, thua ở vòng 32 trước Cameron Luhring và Adam Harvey 11-0, 11-3.",
+      "Anh cũng thi đấu các giải PPA Asia 125 Skechers Challenger tại Shandong và Nanjing năm 2026, đánh đơn gặp Yaxi Pintado Xu và Xiang Cai, đánh đôi nam cùng Guangmao Wang. Anh chưa giành danh hiệu PPA Tour nào, và điểm DUPR của anh không nằm trong top 50 công khai đọc ngày 4 tháng 12 năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Qualified for the Hong Kong Slam main draw",
+        "vi": "Vượt qua vòng loại Hong Kong Slam vào vòng đấu chính"
+      },
+      "detail": {
+        "en": "Came through qualifying on Oct 19, 2026 into the men's singles main draw of the Hang Seng Bank Hong Kong Slam, then lost in the round of 64 to seventh seed Hong Kit Wong 11-9, 11-5 on Oct 20, 2026.",
+        "vi": "Vượt qua vòng loại ngày 19 tháng 10 năm 2026 để vào vòng đấu chính đơn nam của Hang Seng Bank Hong Kong Slam, rồi thua ở vòng 64 trước hạt giống số 7 Hong Kit Wong 11-9, 11-5 ngày 20 tháng 10 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Skechers Shenzhen Open men's doubles",
+        "vi": "Đôi nam Skechers Shenzhen Open"
+      },
+      "detail": {
+        "en": "Played the men's doubles round of 32 with Ryan Ng of Singapore at the Skechers Shenzhen Open, losing 11-0, 11-3 to Cameron Luhring and Adam Harvey.",
+        "vi": "Đánh đôi nam vòng 32 cùng Ryan Ng của Singapore tại Skechers Shenzhen Open, thua 11-0, 11-3 trước Cameron Luhring và Adam Harvey."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Asia 125 Challengers in Shandong and Nanjing",
+        "vi": "PPA Asia 125 Challenger tại Shandong và Nanjing"
+      },
+      "detail": {
+        "en": "Played singles against Yaxi Pintado Xu at the Shandong Challenger and Xiang Cai at the Nanjing Challenger, and men's doubles with Guangmao Wang at both PPA Asia 125 Skechers Challenger events in 2026.",
+        "vi": "Đánh đơn gặp Yaxi Pintado Xu tại Shandong Challenger và Xiang Cai tại Nanjing Challenger, đồng thời đánh đôi nam cùng Guangmao Wang ở cả hai giải PPA Asia 125 Skechers Challenger năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Zida Li?",
+        "a": "Zida Li is a Chinese professional pickleball player on the PPA Tour who competes on PPA Tour Asia in men's singles, men's doubles and mixed doubles. He is 25 years old and plays right-handed."
+      },
+      {
+        "q": "What is Zida Li's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 233 in the men's WPR with 121.125 points."
+      },
+      {
+        "q": "What was Zida Li's best result in 2026?",
+        "a": "Qualifying for the men's singles main draw of the Hang Seng Bank Hong Kong Slam, where he lost in the round of 64 to seventh seed Hong Kit Wong 11-9, 11-5."
+      },
+      {
+        "q": "What is Zida Li's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "Has Zida Li won a PPA Tour title?",
+        "a": "No. He has no PPA Tour titles. His 2026 events include the Hong Kong Slam, the Shenzhen Open and the Shandong and Nanjing Challengers on PPA Tour Asia."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Zida Li là ai?",
+        "a": "Zida Li là vận động viên pickleball chuyên nghiệp người Trung Quốc thi đấu trên PPA Tour, tranh tài trên PPA Tour Asia ở các nội dung đơn nam, đôi nam và đôi nam nữ. Anh năm nay 25 tuổi và thuận tay phải."
+      },
+      {
+        "q": "Zida Li xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 233 trên bảng WPR nam với 121,125 điểm."
+      },
+      {
+        "q": "Kết quả tốt nhất của Zida Li trong năm 2026 là gì?",
+        "a": "Vượt qua vòng loại để vào vòng đấu chính đơn nam của Hang Seng Bank Hong Kong Slam, nơi anh thua ở vòng 64 trước hạt giống số 7 Hong Kit Wong 11-9, 11-5."
+      },
+      {
+        "q": "Điểm DUPR của Zida Li là bao nhiêu?",
+        "a": "Anh không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Zida Li đã giành danh hiệu PPA Tour nào chưa?",
+        "a": "Chưa. Anh chưa có danh hiệu PPA Tour nào. Các giải anh thi đấu năm 2026 gồm Hong Kong Slam, Shenzhen Open và các giải Challenger tại Shandong và Nanjing trên PPA Tour Asia."
+      }
+    ]
+  },
+  "newsSlugToken": "li",
+  "newsTitleToken": "Li"
+};
+
+export const WENDY_WESTON: PlayerProfile = {
+  "heroImage": "/images/players/wendy-weston-hero.webp",
+  "heroImage768": "/images/players/wendy-weston-hero-768.webp",
+  "heroAlt": {
+    "en": "Wendy Weston in a PPA selfie portrait wearing a white Adidas cap and a blue top.",
+    "vi": "Wendy Weston trong ảnh chân dung selfie PPA, đội mũ Adidas trắng, mặc áo xanh."
+  },
+  "slug": "wendy-weston",
+  "name": "Wendy Weston",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 232,
+  "wprPoints": "68.975",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Wendy Weston is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's doubles rankings (cutoff 5.771) and the Open women's singles rankings (cutoff 5.352).",
+      "vi": "Wendy Weston không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Cô vắng mặt ở cả bảng đôi nữ Open (ngưỡng cuối bảng 5,771) và bảng đơn nữ Open (ngưỡng cuối bảng 5,352)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2026 PPA Challenger season",
+        "vi": "Mùa PPA Challenger 2026"
+      },
+      "value": {
+        "en": "Seattle and Wisconsin",
+        "vi": "Seattle và Wisconsin"
+      },
+      "sub": {
+        "en": "Mixed doubles with Devon Sikora and Antonio Medina; women's doubles with Courtenay Leonard",
+        "vi": "Đôi nam nữ cùng Devon Sikora và Antonio Medina; đôi nữ cùng Courtenay Leonard"
+      }
+    },
+    {
+      "label": {
+        "en": "Pickleball.com doubles rating",
+        "vi": "Điểm đôi trên pickleball.com"
+      },
+      "value": {
+        "en": "4.828",
+        "vi": "4,828"
+      },
+      "sub": {
+        "en": "Recorded after the Southern Colorado Championship on Sep 13, 2025; not a DUPR rating",
+        "vi": "Ghi nhận sau giải Southern Colorado Championship ngày 13 tháng 9 năm 2025; không phải điểm DUPR"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Centennial, Colorado",
+    "vi": "Centennial, Colorado"
+  },
+  "meta": {
+    "en": {
+      "title": "Wendy Weston - Profile, Ranking and Titles",
+      "description": "Wendy Weston profile: WPR world No. 232 with 68.975 points, American PPA Tour pro from Centennial, Colorado, 2026 Seattle and Wisconsin PPA Challenger player, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Wendy Weston - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Wendy Weston: số 232 thế giới WPR với 68,975 điểm, tay vợt người Mỹ thi đấu PPA Tour, quê Centennial, Colorado, thi đấu Seattle và Wisconsin PPA Challenger 2026, dòng thời gian sự nghiệp, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Wendy Weston is an American professional pickleball player from Centennial, Colorado. As of December 4, 2026, she is ranked No. 232 in the women's World Pickleball Rankings with 68.975 points, and she competes on the PPA Tour in women's doubles and mixed doubles. The 30-year-old plays right-handed.",
+      "Weston's 2026 season has been built on the PPA Challenger Series. At the Seattle PPA Challenger in August 2026 she played mixed doubles with Devon Sikora and women's doubles with Courtenay Leonard, and at the Wisconsin PPA Challenger she played mixed doubles with Antonio Medina. Her PPA athlete page lists highlights from two tournaments.",
+      "Before the Challenger season she played regularly in Colorado events, including winning the women's doubles 4.5 title with Grace Moyer at the Rally in the Valley tournament in Salida in September 2024, women's doubles with Emily Mone at the 2025 Mountain Town Classic and mixed doubles with Noah Ivey at the 2024 Colorado State Championship. She has not yet won a PPA Tour title, and her DUPR rating is not on the public top-50 tables read on December 4, 2026."
+    ],
+    "vi": [
+      "Wendy Weston là vận động viên pickleball chuyên nghiệp người Mỹ, quê Centennial, Colorado. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 232 trên bảng xếp hạng WPR nữ với 68,975 điểm, thi đấu trên PPA Tour ở các nội dung đôi nữ và đôi nam nữ. Cô năm nay 30 tuổi và thuận tay phải.",
+      "Mùa giải 2026 của Weston gắn với PPA Challenger Series. Tại Seattle PPA Challenger tháng 8 năm 2026, cô đánh đôi nam nữ cùng Devon Sikora và đôi nữ cùng Courtenay Leonard; tại Wisconsin PPA Challenger, cô đánh đôi nam nữ cùng Antonio Medina. Trang VĐV PPA của cô liệt kê highlights từ hai giải đấu.",
+      "Trước mùa Challenger, cô thi đấu thường xuyên tại các giải ở Colorado, trong đó có chức vô địch đôi nữ 4.5 cùng Grace Moyer tại giải Rally in the Valley ở Salida tháng 9 năm 2024, đôi nữ cùng Emily Mone tại Mountain Town Classic 2025 và đôi nam nữ cùng Noah Ivey tại Colorado State Championship 2024. Cô chưa giành danh hiệu PPA Tour nào, và điểm DUPR của cô không nằm trong top 50 công khai đọc ngày 4 tháng 12 năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "Rally in the Valley women's doubles 4.5 champion",
+        "vi": "Vô địch đôi nữ 4.5 Rally in the Valley"
+      },
+      "detail": {
+        "en": "Won the women's doubles 4.5 title with Grace Moyer at the Rally in the Valley tournament in Salida, Colorado, on Sep 6-8, 2024.",
+        "vi": "Vô địch nội dung đôi nữ 4.5 cùng Grace Moyer tại giải Rally in the Valley ở Salida, Colorado, ngày 6-8 tháng 9 năm 2024."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "Colorado State Championship mixed doubles",
+        "vi": "Đôi nam nữ Colorado State Championship"
+      },
+      "detail": {
+        "en": "Played mixed doubles with Noah Ivey at the 2024 Colorado State Championship.",
+        "vi": "Đánh đôi nam nữ cùng Noah Ivey tại Colorado State Championship 2024."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Mountain Town Classic women's doubles",
+        "vi": "Đôi nữ Mountain Town Classic"
+      },
+      "detail": {
+        "en": "Played women's doubles with Emily Mone at the 2025 Mountain Town Classic hosted by Kyle Yates and presented by The Picklr.",
+        "vi": "Đánh đôi nữ cùng Emily Mone tại Mountain Town Classic 2025 do Kyle Yates tổ chức và The Picklr tài trợ."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Seattle PPA Challenger",
+        "vi": "Seattle PPA Challenger"
+      },
+      "detail": {
+        "en": "Played mixed doubles with Devon Sikora and women's doubles with Courtenay Leonard at the Seattle PPA Challenger on Aug 14-16, 2026.",
+        "vi": "Đánh đôi nam nữ cùng Devon Sikora và đôi nữ cùng Courtenay Leonard tại Seattle PPA Challenger ngày 14-16 tháng 8 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Wisconsin PPA Challenger",
+        "vi": "Wisconsin PPA Challenger"
+      },
+      "detail": {
+        "en": "Played mixed doubles with Antonio Medina at the 2026 Wisconsin PPA Challenger.",
+        "vi": "Đánh đôi nam nữ cùng Antonio Medina tại Wisconsin PPA Challenger 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Wendy Weston?",
+        "a": "Wendy Weston is an American professional pickleball player from Centennial, Colorado, who competes on the PPA Tour in women's doubles and mixed doubles. She is 30 years old and plays right-handed."
+      },
+      {
+        "q": "What is Wendy Weston's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 232 in the women's WPR with 68.975 points."
+      },
+      {
+        "q": "What did Wendy Weston play in 2026?",
+        "a": "Mixed doubles with Devon Sikora and women's doubles with Courtenay Leonard at the Seattle PPA Challenger, and mixed doubles with Antonio Medina at the Wisconsin PPA Challenger."
+      },
+      {
+        "q": "What is Wendy Weston's DUPR rating?",
+        "a": "She is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "Has Wendy Weston won a PPA Tour title?",
+        "a": "No. She has no PPA Tour titles. Her best-known win is the women's doubles 4.5 title with Grace Moyer at the Rally in the Valley tournament in Salida, Colorado, in September 2024."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Wendy Weston là ai?",
+        "a": "Wendy Weston là vận động viên pickleball chuyên nghiệp người Mỹ, quê Centennial, Colorado, thi đấu trên PPA Tour ở các nội dung đôi nữ và đôi nam nữ. Cô năm nay 30 tuổi và thuận tay phải."
+      },
+      {
+        "q": "Wendy Weston xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 232 trên bảng WPR nữ với 68,975 điểm."
+      },
+      {
+        "q": "Wendy Weston đã thi đấu những giải nào trong năm 2026?",
+        "a": "Đôi nam nữ cùng Devon Sikora và đôi nữ cùng Courtenay Leonard tại Seattle PPA Challenger, và đôi nam nữ cùng Antonio Medina tại Wisconsin PPA Challenger."
+      },
+      {
+        "q": "Điểm DUPR của Wendy Weston là bao nhiêu?",
+        "a": "Cô không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Wendy Weston đã giành danh hiệu PPA Tour nào chưa?",
+        "a": "Chưa. Cô chưa có danh hiệu PPA Tour nào. Chiến thắng đáng chú ý nhất của cô là chức vô địch đôi nữ 4.5 cùng Grace Moyer tại giải Rally in the Valley ở Salida, Colorado, tháng 9 năm 2024."
+      }
+    ]
+  },
+  "newsSlugToken": "weston",
+  "newsTitleToken": "Weston"
+};
+
+export const STEPHEN_PREISSLER: PlayerProfile = {
+  "slug": "stephen-preissler",
+  "name": "Stephen Preissler",
+  "hasVi": true,
+  "country": {
+    "en": "Austria",
+    "vi": "Áo"
+  },
+  "countryCode": "at",
+  "tourLabel": "PPA Tour",
+  "wprRank": 234,
+  "wprPoints": "120.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngay 4 thang 12 nam 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Stephen Preissler is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's doubles rankings (cutoff 6.135) and the Open men's singles rankings (cutoff 5.953).",
+      "vi": "Stephen Preissler khong co ten trong top 50 cong khai tren dupr.com doc ngay 4 thang 12 nam 2026, nen ho so khong ghi diem DUPR. Anh vang mat o ca bang doi nam Open (nguong cuoi bang 6,135) va bang don nam Open (nguong cuoi bang 5,953)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2025 European Championships",
+        "vi": "Giai vo dich Chau Au 2025"
+      },
+      "value": {
+        "en": "Men's doubles gold for Austria",
+        "vi": "Huy chuong vang doi nam cho doi tuyen Ao"
+      },
+      "sub": {
+        "en": "With Prycen Haas; beat Spain in the Rome final",
+        "vi": "Cung Prycen Haas; thang Tay Ban Nha o tran chung ket tai Rome"
+      }
+    },
+    {
+      "label": {
+        "en": "2026 BaseX Austrian Open",
+        "vi": "BaseX Austrian Open 2026"
+      },
+      "value": {
+        "en": "Doubles gold, singles bronze",
+        "vi": "Vang doi nam, dong don nam"
+      },
+      "sub": {
+        "en": "Men's doubles title with Prycen Haas; first singles medal",
+        "vi": "Vo dich doi nam cung Prycen Haas; huy chuong don dau tien"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuan tay phai"
+  },
+  "residence": {
+    "en": "Ponte Vedra, Florida",
+    "vi": "Ponte Vedra, Florida"
+  },
+  "meta": {
+    "en": {
+      "title": "Stephen Preissler - Profile, Ranking and Titles",
+      "description": "Stephen Preissler profile: WPR world No. 234 with 120.6 points, PPA Tour pro based in Ponte Vedra, Florida, 2025 European Championships men's doubles gold medallist for Austria with Prycen Haas, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Stephen Preissler - Ho so, thu hang va danh hieu",
+      "description": "Ho so Stephen Preissler: so 234 the gioi WPR voi 120,6 diem, tay vot PPA Tour, song o Ponte Vedra, Florida, huy chuong vang doi nam giai vo dich Chau Au 2025 cho doi tuyen Ao cung Prycen Haas, dong thoi gian su nghiep, tin moi nhat va hoi dap."
+    }
+  },
+  "bio": {
+    "en": [
+      "Stephen Preissler is a professional pickleball player based in Ponte Vedra, Florida. As of December 4, 2026, he is ranked No. 234 in the men's World Pickleball Rankings with 120.6 points, and he competes on the PPA Tour in men's singles, men's doubles and mixed doubles. He is 24 years old and plays right-handed.",
+      "Preissler came to pickleball as his first paddle sport. His mother got him hitting wooden paddles over two-by-fours in the driveway, he went 0-7 in his first tournament and swore off the sport, then came all the way back. He earned a finance degree from Stetson University and worked at Fidelity Investments before deciding in December to leave his nine-to-five job and go all in on professional pickleball. He plays in the All Florida Pro League for the St. Pete Iceburgs.",
+      "His biggest result is the men's doubles gold medal for Austria at the 2025 European Championships in Rome, won with Prycen Haas. Austria beat England in the quarter-finals and Lithuania in the semi-finals, then came back against Spain in the final after losing the second game and trailing 6-0 in the decider, rattling off 11 unanswered points to take gold. In June 2026 he won the men's doubles title with Haas and the men's singles bronze at the inaugural BaseX Austrian Open in Oberpullendorf, his first singles medal. On the PPA Tour in 2026 he played men's doubles with Ahmad El-Zarif at the World Championships and mixed doubles with Haley Ferguson at the Macon Challenger. His career prize money is $31 according to DinkBank, and his DUPR rating is not on the public top-50 tables read on December 4, 2026."
+    ],
+    "vi": [
+      "Stephen Preissler la van dong vien pickleball chuyen nghiep, song o Ponte Vedra, Florida. Tinh den ngay 4 thang 12 nam 2026, anh xep hang 234 tren bang xep hang WPR nam voi 120,6 diem, thi dau tren PPA Tour o cac noi dung don nam, doi nam va doi nam nu. Anh nam nay 24 tuoi va thuan tay phai.",
+      "Preissler den voi pickleball nhu mon vot dau tien trong doi. Me anh cho anh tap danh bang vot go qua nhung thanh go hai-bon o san truoc nha, anh thua 0-7 o giai dau tien va the khong choi nua, roi sau do quay tro lai. Anh tot nghiep nganh tai chinh o Dai hoc Stetson va lam viec tai Fidelity Investments truoc khi quyet dinh vao thang 12 roi bo cong viec van phong de theo duoi pickleball chuyen nghiep toan thoi gian. Anh thi dau o All Florida Pro League cho doi St. Pete Iceburgs.",
+      "Ket qua lon nhat cua anh la huy chuong vang doi nam cho doi tuyen Ao tai giai vo dich Chau Au 2025 o Rome, gianh duoc cung Prycen Haas. Doi Ao thang Anh o tu ket va Litva o ban ket, roi nguoc dong truoc Tay Ban Nha o tran chung ket sau khi thua van hai va bi dan 6-0 o van quyet dinh, ghi lien 11 diem de gianh vang. Thang 6 nam 2026, anh vo dich doi nam cung Haas va gianh huy chuong dong don nam tai BaseX Austrian Open lan dau to chuc o Oberpullendorf, huy chuong don dau tien trong su nghiep. Tren PPA Tour nam 2026, anh danh doi nam cung Ahmad El-Zarif tai World Championships va doi nam nu cung Haley Ferguson tai Macon Challenger. Tong tien thuong su nghiep cua anh la 31 do la theo DinkBank, va diem DUPR cua anh khong nam trong top 50 cong khai doc ngay 4 thang 12 nam 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "European Championships men's doubles quarter-final",
+        "vi": "Tu ket doi nam giai vo dich Chau Au"
+      },
+      "detail": {
+        "en": "Reached the men's doubles quarter-finals with Thomas Knapp at the first European Championships in Southampton in November 2024, losing 15-17 to eventual bronze medallists Germany after missing seven match points. The pair had already won the pre-tournament at the same venue.",
+        "vi": "Vao tu ket doi nam cung Thomas Knapp tai giai vo dich Chau Au lan dau o Southampton thang 11 nam 2024, thua 15-17 truoc doi Duc, doi sau do gianh huy chuong dong, sau khi bo lo bay match point. Cap doi nay truoc do da vo dich giai tien giai dau tai cung dia diem."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "European Championships men's doubles champion",
+        "vi": "Vo dich doi nam giai vo dich Chau Au"
+      },
+      "detail": {
+        "en": "Won the men's doubles gold medal for Austria with Prycen Haas at the 2025 European Championships in Rome, beating Spain in the final after losing the second game and trailing 6-0 in the deciding game, then winning 11 unanswered points. Austria had beaten England in the quarter-finals and Lithuania in the semi-finals.",
+        "vi": "Gianh huy chuong vang doi nam cho doi tuyen Ao cung Prycen Haas tai giai vo dich Chau Au 2025 o Rome, thang Tay Ban Nha o tran chung ket sau khi thua van hai va bi dan 6-0 o van quyet dinh, roi ghi lien 11 diem. Doi Ao truoc do da thang Anh o tu ket va Litva o ban ket."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "BaseX Austrian Open doubles champion and singles bronze",
+        "vi": "Vo dich doi nam va huy chuong dong don nam BaseX Austrian Open"
+      },
+      "detail": {
+        "en": "Won the men's doubles title with Prycen Haas and took the men's singles bronze at the inaugural BaseX Austrian Open in Oberpullendorf on June 26-28, 2026, his first medal in a singles event. It was the pair's first tournament together since the 2025 European Championships.",
+        "vi": "Vo dich doi nam cung Prycen Haas va gianh huy chuong dong don nam tai BaseX Austrian Open lan dau to chuc o Oberpullendorf ngay 26-28 thang 6 nam 2026, huy chuong don dau tien trong su nghiep. Day la giai dau tien cap doi nay danh cung nhau ke tu giai vo dich Chau Au 2025."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA World Championships men's doubles",
+        "vi": "Doi nam PPA World Championships"
+      },
+      "detail": {
+        "en": "Played men's doubles with Ahmad El-Zarif at the 2026 PPA World Championships, losing to Andrei Daescu and Christian Alshon 11-0, 11-9. He also played mixed doubles with Haley Ferguson at the 2026 Macon PPA Challenger and men's doubles with El-Zarif at the Proton Daytona Beach Open.",
+        "vi": "Danh doi nam cung Ahmad El-Zarif tai PPA World Championships 2026, thua Andrei Daescu va Christian Alshon 11-0, 11-9. Anh cung danh doi nam nu cung Haley Ferguson tai Macon PPA Challenger 2026 va doi nam cung El-Zarif tai Proton Daytona Beach Open."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Stephen Preissler?",
+        "a": "Stephen Preissler is a professional pickleball player based in Ponte Vedra, Florida, who competes on the PPA Tour and in the All Florida Pro League for the St. Pete Iceburgs. He plays right-handed and is 24 years old."
+      },
+      {
+        "q": "What is Stephen Preissler's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 234 in the men's WPR with 120.6 points."
+      },
+      {
+        "q": "What country does Stephen Preissler represent?",
+        "a": "Stephen Preissler represents Austria. He won the men's doubles gold medal for Austria at the 2025 European Championships in Rome with Prycen Haas, was named to Austria's national team squad, and was honoured with the Austrian team in the Austrian Parliament. His PPA athlete page lists the United States, where he lives in Ponte Vedra, Florida."
+      },
+      {
+        "q": "What is Stephen Preissler's biggest pickleball title?",
+        "a": "The men's doubles gold medal at the 2025 European Championships in Rome, won for Austria with Prycen Haas after a comeback against Spain in the final. In June 2026 he also won the men's doubles title at the inaugural BaseX Austrian Open with Haas."
+      },
+      {
+        "q": "What is Stephen Preissler's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Stephen Preissler la ai?",
+        "a": "Stephen Preissler la van dong vien pickleball chuyen nghiep, song o Ponte Vedra, Florida, thi dau tren PPA Tour va o All Florida Pro League cho doi St. Pete Iceburgs. Anh thuan tay phai va nam nay 24 tuoi."
+      },
+      {
+        "q": "Stephen Preissler xep hang bao nhieu the gioi?",
+        "a": "Tinh den ngay 4 thang 12 nam 2026, anh xep hang 234 tren bang WPR nam voi 120,6 diem."
+      },
+      {
+        "q": "Stephen Preissler thi dau cho quoc gia nao?",
+        "a": "Stephen Preissler thi đấu cho đội tuyển Áo. Anh đã giành huy chương vàng đôi nam cho Áo tại giải vô địch châu Âu 2025 ở Rome cùng Prycen Haas, được chọn vào đội tuyển quốc gia Áo và được vinh danh cùng đội tuyển Áo tại Quốc hội Áo. Trang VĐV PPA của anh ghi United States, nơi anh đang sống ở Ponte Vedra, Florida."
+      },
+      {
+        "q": "Danh hieu pickleball lon nhat cua Stephen Preissler la gi?",
+        "a": "Huy chuong vang doi nam tai giai vo dich Chau Au 2025 o Rome, gianh cho doi tuyen Ao cung Prycen Haas sau man nguoc dong truoc Tay Ban Nha o tran chung ket. Thang 6 nam 2026, anh cung vo dich doi nam tai BaseX Austrian Open lan dau to chuc cung Haas."
+      },
+      {
+        "q": "Diem DUPR cua Stephen Preissler la bao nhieu?",
+        "a": "Anh khong co ten trong top 50 cong khai tren dupr.com doc ngay 4 thang 12 nam 2026, o ca don va doi, nen ho so khong ghi diem DUPR."
+      }
+    ]
+  },
+  "newsSlugToken": "preissler",
+  "newsTitleToken": "Preissler"
+};
+
+export const POLINA_LIBO: PlayerProfile = {
+  "heroImage": "/images/players/polina-libo-hero.webp",
+  "heroImage768": "/images/players/polina-libo-hero-768.webp",
+  "heroAlt": {
+    "en": "Polina Libo in a PPA studio portrait against a black background.",
+    "vi": "Polina Libo trong ảnh chân dung studio PPA trên nền đen."
+  },
+  "slug": "polina-libo",
+  "name": "Polina Libo",
+  "hasVi": true,
+  "country": {
+    "en": "",
+    "vi": ""
+  },
+  "countryCode": "",
+  "tourLabel": "PPA Tour",
+  "wprRank": 234,
+  "wprPoints": "68.75",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngay 4 thang 12 nam 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Polina Libo is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's doubles rankings (cutoff 5.771) and the Open women's singles rankings (cutoff 5.352).",
+      "vi": "Polina Libo khong co ten trong top 50 cong khai tren dupr.com doc ngay 4 thang 12 nam 2026, nen ho so khong ghi diem DUPR. Co vang mat o ca bang doi nu Open (nguong cuoi bang 5,771) va bang don nu Open (nguong cuoi bang 5,352)."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2025 Wisconsin PPA Challenger",
+        "vi": "Wisconsin PPA Challenger 2025"
+      },
+      "value": {
+        "en": "Women's singles bronze",
+        "vi": "Huy chuong dong don nu"
+      },
+      "sub": {
+        "en": "Beat Caitlin Klaassen 15-13; also women's doubles bronze with Klaassen",
+        "vi": "Thang Caitlin Klaassen 15-13; cung gianh huy chuong dong doi nu cung Klaassen"
+      }
+    },
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tong tien thuong su nghiep"
+      },
+      "value": {
+        "en": "$1,308",
+        "vi": "1.308 do la"
+      },
+      "sub": {
+        "en": "Per DinkBank, Nov 26, 2026 update; career earnings rank No. 444",
+        "vi": "Theo DinkBank, cap nhat ngay 26 thang 11 nam 2026; hang 444 ve tien thuong su nghiep"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Polina Libo - Profile, Ranking and Titles",
+      "description": "Polina Libo profile: WPR world No. 234 with 68.75 points, PPA Tour pro in women's singles, women's doubles and mixed doubles, former top junior tennis player and Selkirk-sponsored athlete, 2025 Wisconsin PPA Challenger women's singles bronze medallist, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Polina Libo - Ho so, thu hang va danh hieu",
+      "description": "Ho so Polina Libo: so 234 the gioi WPR voi 68,75 diem, tay vot PPA Tour o cac noi dung don nu, doi nu va doi nam nu, cuu tay vot tre hang dau mon quan vot va van dong vien duoc Selkirk tai tro, huy chuong dong don nu Wisconsin PPA Challenger 2025, dong thoi gian su nghiep, tin moi nhat va hoi dap."
+    }
+  },
+  "bio": {
+    "en": [
+      "Polina Libo is a professional pickleball player competing on the PPA Tour in women's singles, women's doubles and mixed doubles. As of December 4, 2026, she is ranked No. 234 in the women's World Pickleball Rankings with 68.75 points. She is 38 years old, a former top junior tennis player turned pickleball and tennis instructor, and a dedicated mother of two.",
+      "Libo's tennis career began in her earliest years, when she became one of the top national juniors and later played on the STA Tour, earning a full scholarship at Rutgers University in New Jersey. After graduating she became a USPTA national tennis coach and also worked as a special education teacher. After the pandemic, her son Sam discovered pickleball and changed everything for the whole family, and today her children also compete on the tour. She signed with Selkirk as a PPA pro in 2025, and away from the court she competes in half and full marathons.",
+      "Her best results include the women's singles bronze medal at the 2025 Wisconsin PPA Challenger in Lake Hallie, where she beat Caitlin Klaassen 15-13 in the third-place match, and a women's singles win over Martina Frantova 11-3, 11-6 at the 2025 Atlanta Pickleball Championships. In 2026 she won her opening women's singles match at the PPA Arizona Open, beating Hannah Blatt 12-10, 5-11, 11-8, and she reached the women's doubles main draw with Luana Stanciu at the 2025 Pickleball World Championships. Her career prize money is $1,308 according to DinkBank, and her DUPR rating is not on the public top-50 tables read on December 4, 2026."
+    ],
+    "vi": [
+      "Polina Libo la van dong vien pickleball chuyen nghiep, thi dau tren PPA Tour o cac noi dung don nu, doi nu va doi nam nu. Tinh den ngay 4 thang 12 nam 2026, co xep hang 234 tren bang xep hang WPR nu voi 68,75 diem. Co nam nay 38 tuoi, la cuu tay vot tre hang dau mon quan vot chuyen sang lam huan luyen vien pickleball va quan vot, va la mot nguoi me tan tuy cua hai con.",
+      "Su nghiep quan vot cua Libo bat dau tu khi co con rat nho, khi co tro thanh mot trong nhung tay vot tre hang dau quoc gia roi sau do thi dau o STA Tour, gianh hoc bong toan phan tai Dai hoc Rutgers o New Jersey. Sau khi tot nghiep, co tro thanh huan luyen vien quan vot quoc gia cua USPTA va cung lam giao vien giao duc dac biet. Sau dai dich, con trai Sam cua co phat hien ra pickleball va thay doi moi thu voi ca gia dinh, va ngay nay cac con cua co cung thi dau tren tour. Co ky hop dong voi Selkirk voi tu cach tay vot PPA nam 2025, va ngoai san dau co tham gia chay half marathon va full marathon.",
+      "Nhung ket qua tot nhat cua co gom huy chuong dong don nu tai Wisconsin PPA Challenger 2025 o Lake Hallie, noi co thang Caitlin Klaassen 15-13 o tran tranh hang ba, va tran thang don nu truoc Martina Frantova 11-3, 11-6 tai Atlanta Pickleball Championships 2025. Nam 2026, co thang tran don nu mo man tai PPA Arizona Open truoc Hannah Blatt 12-10, 5-11, 11-8, va co vao vong dau chinh doi nu cung Luana Stanciu tai Pickleball World Championships 2025. Tong tien thuong su nghiep cua co la 1.308 do la theo DinkBank, va diem DUPR cua co khong nam trong top 50 cong khai doc ngay 4 thang 12 nam 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Atlanta Slam women's singles first-round win",
+        "vi": "Tran thang vong mot don nu Atlanta Slam"
+      },
+      "detail": {
+        "en": "As a recently signed Selkirk PPA pro, defeated Martina Frantova in straight games, 11-3, 11-6, in the first round of the Atlanta Pickleball Championships on May 13, 2025, then faced Salome Devidze in the round of 32.",
+        "vi": "Voi tu cach tay vot PPA moi ky hop dong voi Selkirk, thang Martina Frantova sau hai van dau, 11-3, 11-6, o vong mot Atlanta Pickleball Championships ngay 13 thang 5 nam 2025, roi gap Salome Devidze o vong 32."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Wisconsin PPA Challenger women's singles bronze",
+        "vi": "Huy chuong dong don nu Wisconsin PPA Challenger"
+      },
+      "detail": {
+        "en": "Won the women's singles bronze medal at the Wisconsin PPA Challenger in Lake Hallie on July 25, 2025, beating Caitlin Klaassen 15-13 in the third-place match. She and Klaassen also won the women's doubles bronze at the same event.",
+        "vi": "Gianh huy chuong dong don nu tai Wisconsin PPA Challenger o Lake Hallie ngay 25 thang 7 nam 2025, thang Caitlin Klaassen 15-13 o tran tranh hang ba. Co va Klaassen cung gianh huy chuong dong doi nu tai cung giai dau."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "World Championships women's doubles main draw",
+        "vi": "Vong dau chinh doi nu World Championships"
+      },
+      "detail": {
+        "en": "Reached the women's doubles pro main draw with Luana Stanciu at the 2025 Pickleball World Championships, playing Zoeya Khan and Paula Rives in the round of 64 on November 5, 2025.",
+        "vi": "Vao vong dau chinh doi nu chuyen nghiep cung Luana Stanciu tai Pickleball World Championships 2025, gap Zoeya Khan va Paula Rives o vong 64 ngay 5 thang 11 nam 2025."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Arizona Open women's singles opening win",
+        "vi": "Tran thang mo man don nu PPA Arizona Open"
+      },
+      "detail": {
+        "en": "Beat Hannah Blatt 12-10, 5-11, 11-8 in the opening round of the women's singles at the PPA Arizona Open in 2026, then faced Isabella Dunlap in the round of 32.",
+        "vi": "Thang Hannah Blatt 12-10, 5-11, 11-8 o vong mo man don nu tai PPA Arizona Open nam 2026, roi gap Isabella Dunlap o vong 32."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Polina Libo?",
+        "a": "Polina Libo is a professional pickleball player who competes on the PPA Tour in women's singles, women's doubles and mixed doubles. She is 38 years old, a former top junior tennis player turned pickleball and tennis instructor, and a mother of two whose children also compete on the tour."
+      },
+      {
+        "q": "What is Polina Libo's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 234 in the women's WPR with 68.75 points."
+      },
+      {
+        "q": "What country does Polina Libo represent?",
+        "a": "That is unresolved in this profile. Her PPA athlete page lists Belarus, but the same page shows a United States flag icon, and other sources describe her as a US-based player. No country is listed in this profile until that conflict is resolved."
+      },
+      {
+        "q": "What is Polina Libo's best result?",
+        "a": "The women's singles bronze medal at the 2025 Wisconsin PPA Challenger in Lake Hallie, where she beat Caitlin Klaassen 15-13 in the third-place match. She also beat Martina Frantova 11-3, 11-6 at the 2025 Atlanta Pickleball Championships."
+      },
+      {
+        "q": "What is Polina Libo's DUPR rating?",
+        "a": "She is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Polina Libo la ai?",
+        "a": "Polina Libo la van dong vien pickleball chuyen nghiep, thi dau tren PPA Tour o cac noi dung don nu, doi nu va doi nam nu. Co nam nay 38 tuoi, la cuu tay vot tre hang dau mon quan vot chuyen sang lam huan luyen vien pickleball va quan vot, va la me cua hai con, cac con cua co cung thi dau tren tour."
+      },
+      {
+        "q": "Polina Libo xep hang bao nhieu the gioi?",
+        "a": "Tinh den ngay 4 thang 12 nam 2026, co xep hang 234 tren bang WPR nu voi 68,75 diem."
+      },
+      {
+        "q": "Polina Libo thi dau cho quoc gia nao?",
+        "a": "Day la diem chua giai quyet duoc trong ho so nay. Trang VDV PPA cua co ghi Belarus, nhung cung trang do lai hien thi bieu tuong co Hoa Ky, va cac nguon khac mo ta co la tay vot song o My. Ho so nay khong ghi quoc tich cho den khi xung dot duoc giai quyet."
+      },
+      {
+        "q": "Ket qua tot nhat cua Polina Libo la gi?",
+        "a": "Huy chuong dong don nu tai Wisconsin PPA Challenger 2025 o Lake Hallie, noi co thang Caitlin Klaassen 15-13 o tran tranh hang ba. Co cung thang Martina Frantova 11-3, 11-6 tai Atlanta Pickleball Championships 2025."
+      },
+      {
+        "q": "Diem DUPR cua Polina Libo la bao nhieu?",
+        "a": "Co khong co ten trong top 50 cong khai tren dupr.com doc ngay 4 thang 12 nam 2026, o ca don va doi, nen ho so khong ghi diem DUPR."
+      }
+    ]
+  },
+  "newsSlugToken": "libo",
+  "newsTitleToken": "Libo"
+};
+
+export const JOSE_MARTINEZ: PlayerProfile = {
+  "slug": "jose-martinez",
+  "name": "Jose Martinez",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 235,
+  "wprPoints": "118.425",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Jose Martinez is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for him. He is absent from both the Open men's doubles rankings (cutoff 6.135) and the Open men's singles rankings (cutoff 5.953).",
+      "vi": "Jose Martinez không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Anh vắng mặt ở cả bảng đôi nam Open (ngưỡng cuối bảng 6,135) và bảng đơn nam Open (ngưỡng cuối bảng 5,953)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger men's doubles finals",
+        "vi": "Chung kết đôi nam PPA Challenger"
+      },
+      "value": {
+        "en": "2 finals in 2025",
+        "vi": "2 trận chung kết năm 2025"
+      },
+      "sub": {
+        "en": "Wisconsin with Naveen Beasley; Baton Rouge with Bret Berryman",
+        "vi": "Wisconsin cùng Naveen Beasley; Baton Rouge cùng Bret Berryman"
+      }
+    },
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$600",
+        "vi": "600 đô la"
+      },
+      "sub": {
+        "en": "Per DinkBank, Nov 26, 2026 update; career earnings rank No. 545",
+        "vi": "Theo DinkBank, cập nhật ngày 26 tháng 11 năm 2026; hạng 545 về tiền thưởng sự nghiệp"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Houston, Texas",
+    "vi": "Houston, Texas"
+  },
+  "meta": {
+    "en": {
+      "title": "Jose Martinez - Profile, Ranking and Titles",
+      "description": "Jose Martinez profile: WPR world No. 235 with 118.425 points, American PPA Tour pro from Houston, Texas, two-time PPA Challenger men's doubles finalist in 2025, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Jose Martinez - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Jose Martinez: số 235 thế giới WPR với 118,425 điểm, tay vợt người Mỹ thi đấu PPA Tour, quê Houston, Texas, hai lần vào chung kết đôi nam PPA Challenger năm 2025, dòng thời gian sự nghiệp, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jose Martinez is an American professional pickleball player from Houston, Texas. As of December 4, 2026, he is ranked No. 235 in the men's World Pickleball Rankings with 118.425 points, and he competes on the PPA Tour and the PPA Challenger Series in men's doubles and mixed doubles. The 33-year-old plays right-handed.",
+      "His best results came in the 2025 PPA Challenger season, when he reached two men's doubles finals. At the Wisconsin Challenger on July 26, 2025, he and Naveen Beasley lost the final 11-5, 11-5 to Juan Benitez and Mohaned Alhouni. At the Baton Rouge Challenger on April 5, 2025, he and Bret Berryman lost the final 8-11, 11-9, 11-8 to Mark Growcott and Chris Jammal. At Baton Rouge he also played the mixed doubles bronze-medal match with Tatiana Ruhl, losing 11-3, 2-11, 11-6 to Yufei Long and Marco Leung on April 6, 2025.",
+      "In 2026 he played men's doubles with Connor Mogle at the Punta Gorda PPA Challenger. He has not yet won a PPA Tour title, and his career prize money is $600, all earned on the PPA Tour in 2025, according to DinkBank. His UPA contract status is unsigned, and his DUPR rating is not on the public top-50 tables read on December 4, 2026."
+    ],
+    "vi": [
+      "Jose Martinez là vận động viên pickleball chuyên nghiệp người Mỹ, quê Houston, Texas. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 235 trên bảng xếp hạng WPR nam với 118,425 điểm, thi đấu trên PPA Tour và PPA Challenger Series ở các nội dung đôi nam và đôi nam nữ. Anh năm nay 33 tuổi và thuận tay phải.",
+      "Kết quả tốt nhất của anh đến ở mùa PPA Challenger 2025, khi anh hai lần vào chung kết đôi nam. Tại Wisconsin Challenger ngày 26 tháng 7 năm 2025, anh và Naveen Beasley thua trận chung kết 11-5, 11-5 trước Juan Benitez và Mohaned Alhouni. Tại Baton Rouge Challenger ngày 5 tháng 4 năm 2025, anh và Bret Berryman thua trận chung kết 8-11, 11-9, 11-8 trước Mark Growcott và Chris Jammal. Cũng tại Baton Rouge, anh đánh trận tranh huy chương đồng đôi nam nữ cùng Tatiana Ruhl, thua 11-3, 2-11, 11-6 trước Yufei Long và Marco Leung ngày 6 tháng 4 năm 2025.",
+      "Năm 2026, anh đánh đôi nam cùng Connor Mogle tại Punta Gorda PPA Challenger. Anh chưa giành danh hiệu PPA Tour nào, và tổng tiền thưởng trong sự nghiệp của anh là 600 đô la, toàn bộ kiếm được trên PPA Tour năm 2025, theo DinkBank. Anh chưa ký hợp đồng UPA, và điểm DUPR của anh không nằm trong top 50 công khai đọc ngày 4 tháng 12 năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Wisconsin PPA Challenger men's doubles final",
+        "vi": "Chung kết đôi nam Wisconsin PPA Challenger"
+      },
+      "detail": {
+        "en": "Reached the men's doubles final with Naveen Beasley at the Wisconsin PPA Challenger on July 26, 2025, losing 11-5, 11-5 to Juan Benitez and Mohaned Alhouni.",
+        "vi": "Vào chung kết đôi nam cùng Naveen Beasley tại Wisconsin PPA Challenger ngày 26 tháng 7 năm 2025, thua 11-5, 11-5 trước Juan Benitez và Mohaned Alhouni."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Baton Rouge PPA Challenger men's doubles final",
+        "vi": "Chung kết đôi nam Baton Rouge PPA Challenger"
+      },
+      "detail": {
+        "en": "Reached the men's doubles final with Bret Berryman at the Baton Rouge PPA Challenger on April 5, 2025, losing 8-11, 11-9, 11-8 to Mark Growcott and Chris Jammal.",
+        "vi": "Vào chung kết đôi nam cùng Bret Berryman tại Baton Rouge PPA Challenger ngày 5 tháng 4 năm 2025, thua 8-11, 11-9, 11-8 trước Mark Growcott và Chris Jammal."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Baton Rouge PPA Challenger mixed doubles bronze-medal match",
+        "vi": "Trận tranh huy chương đồng đôi nam nữ Baton Rouge PPA Challenger"
+      },
+      "detail": {
+        "en": "Played the mixed doubles bronze-medal match with Tatiana Ruhl at the Baton Rouge PPA Challenger on April 6, 2025, losing 11-3, 2-11, 11-6 to Yufei Long and Marco Leung.",
+        "vi": "Đánh trận tranh huy chương đồng đôi nam nữ cùng Tatiana Ruhl tại Baton Rouge PPA Challenger ngày 6 tháng 4 năm 2025, thua 11-3, 2-11, 11-6 trước Yufei Long và Marco Leung."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Punta Gorda PPA Challenger men's doubles",
+        "vi": "Đôi nam Punta Gorda PPA Challenger"
+      },
+      "detail": {
+        "en": "Played men's doubles with Connor Mogle at the 2026 Punta Gorda PPA Challenger.",
+        "vi": "Thi đấu đôi nam cùng Connor Mogle tại Punta Gorda PPA Challenger 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jose Martinez?",
+        "a": "Jose Martinez is an American professional pickleball player from Houston, Texas, who competes on the PPA Tour and the PPA Challenger Series in men's doubles and mixed doubles. He plays right-handed and is 33 years old."
+      },
+      {
+        "q": "What is Jose Martinez's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 235 in the men's WPR with 118.425 points."
+      },
+      {
+        "q": "What is Jose Martinez's best result?",
+        "a": "He reached two men's doubles finals on the 2025 PPA Challenger Series: Wisconsin with Naveen Beasley and Baton Rouge with Bret Berryman."
+      },
+      {
+        "q": "What is Jose Martinez's DUPR rating?",
+        "a": "He is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for him."
+      },
+      {
+        "q": "Has Jose Martinez won a PPA Tour title?",
+        "a": "No. He has no PPA Tour titles, finals or semifinals. His career prize money is $600, all earned on the PPA Tour in 2025, according to DinkBank, and his UPA contract status is unsigned."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jose Martinez là ai?",
+        "a": "Jose Martinez là vận động viên pickleball chuyên nghiệp người Mỹ, quê Houston, Texas, thi đấu trên PPA Tour và PPA Challenger Series ở các nội dung đôi nam và đôi nam nữ. Anh thuận tay phải và năm nay 33 tuổi."
+      },
+      {
+        "q": "Jose Martinez xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 235 trên bảng WPR nam với 118,425 điểm."
+      },
+      {
+        "q": "Kết quả tốt nhất của Jose Martinez là gì?",
+        "a": "Anh hai lần vào chung kết đôi nam ở PPA Challenger Series 2025: giải Wisconsin cùng Naveen Beasley và giải Baton Rouge cùng Bret Berryman."
+      },
+      {
+        "q": "Điểm DUPR của Jose Martinez là bao nhiêu?",
+        "a": "Anh không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Jose Martinez đã giành danh hiệu PPA Tour nào chưa?",
+        "a": "Chưa. Anh chưa có danh hiệu, trận chung kết hay bán kết nào trên PPA Tour. Tổng tiền thưởng trong sự nghiệp của anh là 600 đô la, toàn bộ kiếm được trên PPA Tour năm 2025, theo DinkBank, và anh chưa ký hợp đồng UPA."
+      }
+    ]
+  },
+  "newsSlugToken": "martinez",
+  "newsTitleToken": "Martinez"
+};
+
+export const CLARE_BUTLER: PlayerProfile = {
+  "slug": "clare-butler",
+  "name": "Clare Butler",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 235,
+  "wprPoints": "67.75",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "Clare Butler is not on the public top-50 tables on dupr.com read Dec 4, 2026, so no DUPR rating is listed for her. She is absent from both the Open women's doubles rankings (cutoff 5.771) and the Open women's singles rankings (cutoff 5.352).",
+      "vi": "Clare Butler không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR. Cô vắng mặt ở cả bảng đôi nữ Open (ngưỡng cuối bảng 5,771) và bảng đơn nữ Open (ngưỡng cuối bảng 5,352)."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2026 Walker Australia Pickleball Cup",
+        "vi": "Walker Australia Pickleball Cup 2026"
+      },
+      "value": {
+        "en": "Women's doubles gold (amateur 19+)",
+        "vi": "Vô địch đôi nữ (nghiệp dư 19+)"
+      },
+      "sub": {
+        "en": "DUPR 4.5+ division, with Chau Vo, Brisbane, October 2026",
+        "vi": "Nhóm DUPR 4.5+, cùng Chau Vo, Brisbane, tháng 10 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "National Pickleball League",
+        "vi": "Giải National Pickleball League"
+      },
+      "value": {
+        "en": "Roos Division 2",
+        "vi": "Roos Division 2"
+      },
+      "sub": {
+        "en": "Drafted for ahm NPL '26; two Division 2 seasons, National Finals both years",
+        "vi": "Được chọn cho ahm NPL '26; hai mùa Division 2, vào chung kết quốc gia cả hai mùa"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Thuận tay phải"
+  },
+  "residence": {
+    "en": "Melbourne, Victoria",
+    "vi": "Melbourne, Victoria"
+  },
+  "meta": {
+    "en": {
+      "title": "Clare Butler - Profile, Ranking and Titles",
+      "description": "Clare Butler profile: WPR world No. 235 with 67.75 points, Australian PPA Tour pro from Melbourne, Victoria, 2026 Walker Australia Pickleball Cup amateur women's doubles gold medallist with Chau Vo and NPL Roos Division 2 player, career timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Clare Butler - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Clare Butler: số 235 thế giới WPR với 67,75 điểm, tay vợt người Úc thi đấu PPA Tour, quê Melbourne, Victoria, huy chương vàng đôi nữ nghiệp dư Walker Australia Pickleball Cup 2026 cùng Chau Vo và tay vợt Roos Division 2 giải NPL, dòng thời gian sự nghiệp, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Clare Butler is an Australian professional pickleball player from Melbourne, Victoria. As of December 4, 2026, she is ranked No. 235 in the women's World Pickleball Rankings with 67.75 points, and she competes on the PPA Tour in women's singles, women's doubles and mixed doubles. The 32-year-old plays right-handed and coaches at Pickle Haus in Brooklyn, Victoria.",
+      "Her standout result of 2026 came at the Walker Australia Pickleball Cup in Brisbane in October, where she won gold in the amateur 19+ women's doubles (DUPR 4.5+) with Chau Vo. She also played in the professional draws at the same event, losing in women's singles to Yufei Long 11-0, 11-4 and in women's doubles with Chau Vo to Katerina Valos and Brittany Yang 11-5, 11-3.",
+      "Butler plays in Australia's National Pickleball League, where she was drafted to the Roos Division 2 side for the ahm NPL '26 season. According to her Pickle Haus coaching bio, she has played two Division 2 seasons, with her teams reaching the Division 2 National Finals in both years. She has not yet won a PPA Tour title, and her DUPR rating is not on the public top-50 tables read on December 4, 2026."
+    ],
+    "vi": [
+      "Clare Butler là vận động viên pickleball chuyên nghiệp người Úc, quê Melbourne, Victoria. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 235 trên bảng xếp hạng WPR nữ với 67,75 điểm, thi đấu trên PPA Tour ở các nội dung đơn nữ, đôi nữ và đôi nam nữ. Cô năm nay 32 tuổi, thuận tay phải và làm huấn luyện viên tại Pickle Haus ở Brooklyn, Victoria.",
+      "Kết quả nổi bật nhất của cô trong năm 2026 là tại Walker Australia Pickleball Cup ở Brisbane vào tháng 10, nơi cô giành huy chương vàng đôi nữ nghiệp dư 19+ (DUPR 4.5+) cùng Chau Vo. Cô cũng thi đấu ở các nội dung chuyên nghiệp tại cùng giải, thua đơn nữ trước Yufei Long 11-0, 11-4 và thua đôi nữ cùng Chau Vo trước Katerina Valos và Brittany Yang 11-5, 11-3.",
+      "Butler thi đấu tại National Pickleball League của Úc, nơi cô được chọn vào đội Roos Division 2 cho mùa ahm NPL '26. Theo tiểu sử huấn luyện viên của cô trên trang Pickle Haus, cô đã thi đấu hai mùa Division 2 và đội của cô vào chung kết quốc gia Division 2 trong cả hai mùa. Cô chưa giành danh hiệu PPA Tour nào, và điểm DUPR của cô không nằm trong top 50 công khai đọc ngày 4 tháng 12 năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Walker Australia Pickleball Cup amateur women's doubles gold",
+        "vi": "Huy chương vàng đôi nữ nghiệp dư Walker Australia Pickleball Cup"
+      },
+      "detail": {
+        "en": "Won gold in the amateur 19+ women's doubles (DUPR 4.5+) with Chau Vo at the 2026 Walker Australia Pickleball Cup in Brisbane in October 2026.",
+        "vi": "Giành huy chương vàng đôi nữ nghiệp dư 19+ (DUPR 4.5+) cùng Chau Vo tại Walker Australia Pickleball Cup 2026 ở Brisbane tháng 10 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Walker Australia Pickleball Cup professional draws",
+        "vi": "Các nội dung chuyên nghiệp Walker Australia Pickleball Cup"
+      },
+      "detail": {
+        "en": "Played in the professional draws at the 2026 Walker Australia Pickleball Cup in Brisbane, losing in women's singles to Yufei Long 11-0, 11-4 and in women's doubles with Chau Vo to Katerina Valos and Brittany Yang 11-5, 11-3.",
+        "vi": "Thi đấu ở các nội dung chuyên nghiệp tại Walker Australia Pickleball Cup 2026 ở Brisbane, thua đơn nữ trước Yufei Long 11-0, 11-4 và thua đôi nữ cùng Chau Vo trước Katerina Valos và Brittany Yang 11-5, 11-3."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Drafted to Roos Division 2, ahm NPL '26",
+        "vi": "Được chọn vào Roos Division 2, ahm NPL '26"
+      },
+      "detail": {
+        "en": "Drafted to the Roos Division 2 side for the ahm NPL '26 season, Australia's first full-length national teams pickleball season, with seven rounds across the country and Finals in Melbourne from August 28 to 30, 2026.",
+        "vi": "Được chọn vào đội Roos Division 2 cho mùa ahm NPL '26, mùa giải đồng đội quốc gia trọn vẹn đầu tiên của Úc, gồm bảy vòng đấu trên cả nước và vòng chung kết tại Melbourne từ ngày 28 đến 30 tháng 8 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Clare Butler?",
+        "a": "Clare Butler is an Australian professional pickleball player from Melbourne, Victoria, who competes on the PPA Tour and coaches at Pickle Haus in Brooklyn, Victoria. She plays right-handed and is 32 years old."
+      },
+      {
+        "q": "What is Clare Butler's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 235 in the women's WPR with 67.75 points."
+      },
+      {
+        "q": "What is Clare Butler's best result?",
+        "a": "Gold in the amateur 19+ women's doubles (DUPR 4.5+) with Chau Vo at the 2026 Walker Australia Pickleball Cup in Brisbane in October 2026."
+      },
+      {
+        "q": "What is Clare Butler's DUPR rating?",
+        "a": "She is not on the public top-50 tables on dupr.com read on December 4, 2026, in singles or doubles, so no DUPR rating is listed for her."
+      },
+      {
+        "q": "Which NPL team does Clare Butler play for?",
+        "a": "She plays Division 2 for the Roos, drafted for the ahm NPL '26 season. According to her Pickle Haus bio, she has played two Division 2 seasons, with her teams reaching the Division 2 National Finals in both years."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Clare Butler là ai?",
+        "a": "Clare Butler là vận động viên pickleball chuyên nghiệp người Úc, quê Melbourne, Victoria, thi đấu trên PPA Tour và làm huấn luyện viên tại Pickle Haus ở Brooklyn, Victoria. Cô thuận tay phải và năm nay 32 tuổi."
+      },
+      {
+        "q": "Clare Butler xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 235 trên bảng WPR nữ với 67,75 điểm."
+      },
+      {
+        "q": "Kết quả tốt nhất của Clare Butler là gì?",
+        "a": "Huy chương vàng đôi nữ nghiệp dư 19+ (DUPR 4.5+) cùng Chau Vo tại Walker Australia Pickleball Cup 2026 ở Brisbane tháng 10 năm 2026."
+      },
+      {
+        "q": "Điểm DUPR của Clare Butler là bao nhiêu?",
+        "a": "Cô không có tên trong top 50 công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, ở cả đơn và đôi, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Clare Butler thi đấu cho đội NPL nào?",
+        "a": "Cô thi đấu Division 2 cho đội Roos, được chọn cho mùa ahm NPL '26. Theo tiểu sử trên trang Pickle Haus, cô đã thi đấu hai mùa Division 2 và đội của cô vào chung kết quốc gia Division 2 trong cả hai mùa."
+      }
+    ]
+  },
+  "newsSlugToken": "butler",
+  "newsTitleToken": "Butler"
+};
+
 
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
@@ -56692,6 +58439,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "courtenay-leonard", name: "Courtenay Leonard", countryCode: "us", status: "live", hasVi: true },
   { slug: "gina-li", name: "Gina Li", countryCode: "us", status: "live", hasVi: true },
   { slug: "clara-contis", name: "Clara Contis", countryCode: "es", status: "live", hasVi: true },
+  { slug: "jesus-garcia-garre", name: "Jesus Garcia Garre", countryCode: "es", status: "live", hasVi: true },
+  { slug: "chrissie-cruz", name: "Chrissie Cruz", countryCode: "us", status: "live", hasVi: true },
+  { slug: "matthew-mead", name: "Matthew Mead", countryCode: "us", status: "live", hasVi: true },
+  { slug: "lynn-lim", name: "Lynn Lim", countryCode: "my", status: "live", hasVi: true },
+  { slug: "zida-li", name: "Zida Li", countryCode: "cn", status: "live", hasVi: true },
+  { slug: "wendy-weston", name: "Wendy Weston", countryCode: "us", status: "live", hasVi: true },
+  { slug: "stephen-preissler", name: "Stephen Preissler", countryCode: "at", status: "live", hasVi: true },
+  { slug: "polina-libo", name: "Polina Libo", countryCode: "", status: "live", hasVi: true },
+  { slug: "jose-martinez", name: "Jose Martinez", countryCode: "us", status: "live", hasVi: true },
+  { slug: "clare-butler", name: "Clare Butler", countryCode: "au", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -57051,6 +58808,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [COURTENAY_LEONARD.slug]: COURTENAY_LEONARD,
   [GINA_LI.slug]: GINA_LI,
   [CLARA_CONTIS.slug]: CLARA_CONTIS,
+  [JESUS_GARCIA_GARRE.slug]: JESUS_GARCIA_GARRE,
+  [CHRISSIE_CRUZ.slug]: CHRISSIE_CRUZ,
+  [MATTHEW_MEAD.slug]: MATTHEW_MEAD,
+  [LYNN_LIM.slug]: LYNN_LIM,
+  [ZIDA_LI.slug]: ZIDA_LI,
+  [WENDY_WESTON.slug]: WENDY_WESTON,
+  [STEPHEN_PREISSLER.slug]: STEPHEN_PREISSLER,
+  [POLINA_LIBO.slug]: POLINA_LIBO,
+  [JOSE_MARTINEZ.slug]: JOSE_MARTINEZ,
+  [CLARE_BUTLER.slug]: CLARE_BUTLER,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
