@@ -478,9 +478,9 @@ describe("shop SSR — 2026-08-29 audit fixes", () => {
     expect(en).toMatch(/<title>Selkirk Vanguard —/);
   });
 
-  it("x-default points at the Vietnamese URL on both the page and the alternates", async () => {
+  it("x-default points at the English URL on both the page and the alternates", async () => {
     const html = await product({}, "en");
-    expect(html).toContain(`hreflang="x-default" href="${SITE}/vi/shop/product/kaiwin-diamond"`);
+    expect(html).toContain(`hreflang="x-default" href="${SITE}/shop/product/kaiwin-diamond"`);
   });
 
   it("names the category in English on the EN page", async () => {
