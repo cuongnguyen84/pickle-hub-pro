@@ -54112,6 +54112,1237 @@ export const EDDY_KIM: PlayerProfile = {
   "newsTitleToken": "Eddy Kim"
 };
 
+export const BEN_CAWSTON: PlayerProfile = {
+  "heroImage": "/images/players/ben-cawston-hero.webp",
+  "heroImage768": "/images/players/ben-cawston-hero-768.webp",
+  "heroAlt": {
+    "en": "Ben Cawston smiling and holding a trophy in a blue Rome Open shirt.",
+    "vi": "Ben Cawston mỉm cười cầm cúp trong chiếc áo xanh Rome Open."
+  },
+  "slug": "ben-cawston",
+  "name": "Ben Cawston",
+  "hasVi": true,
+  "country": {
+    "en": "United Kingdom",
+    "vi": "Vương quốc Anh"
+  },
+  "countryCode": "gb",
+  "tourLabel": "PPA Tour",
+  "wprRank": 221,
+  "wprPoints": "132.4",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "RTA European men's doubles No. 1",
+        "vi": "Số 1 đôi nam RTA châu Âu"
+      },
+      "value": {
+        "en": "Unbeaten in Europe with Theo Platel",
+        "vi": "Bất bại ở châu Âu cùng Theo Platel"
+      },
+      "sub": {
+        "en": "17 European pro gold medals with Platel, World Pickleball Magazine, March 2026",
+        "vi": "17 huy chương vàng chuyên nghiệp châu Âu cùng Platel, World Pickleball Magazine, tháng 3 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "United Kingdom, HAM",
+    "vi": "United Kingdom, HAM"
+  },
+  "meta": {
+    "en": {
+      "title": "Ben Cawston - Profile, Ranking and Titles",
+      "description": "Ben Cawston profile: WPR world No. 221 with 132.4 points, British pro and former rackets world champion, RTA European men's doubles No. 1, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ben Cawston - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ben Cawston: số 221 thế giới WPR với 132,4 điểm, tay vợt chuyên nghiệp người Anh và cựu vô địch thế giới môn rackets, số 1 đôi nam RTA châu Âu, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ben Cawston is a British professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 221 in the men's World Pickleball Rankings with 132.4 points. He is 27 years old, plays right-handed, and is based in the United Kingdom, according to his PPA Tour profile.",
+      "Cawston came to pickleball from rackets, the British racquet sport, where he was world champion, the youngest world champion in more than a century at age 23 in April 2023, and a former World No. 1. He switched to pickleball in 2023 and quickly became a force in Europe, reaching No. 1 in the RTA European men's doubles rankings and going unbeaten on the continent with partner Theo Platel, with whom he has won 17 European pro gold medals.",
+      "In 2025 he won the RTA European men's doubles championship and the Swedish Open, and he took his first major pickleball gold in men's doubles at the Paris Open with Louis Laville. In November 2026 he won silver in men's open doubles at the inaugural European Open in Manavgat, Turkey, with Laville, losing to Platel and Cyril Peltier, and rose to 51st in the global Men's Heat Check standings. He has also played PPA Tour events in the United States and Asia. He has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables or his pickleball.com profile."
+    ],
+    "vi": [
+      "Ben Cawston là vận động viên pickleball chuyên nghiệp người Anh thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 221 trên bảng xếp hạng WPR nam với 132,4 điểm. Anh 27 tuổi, thuận tay phải và sống tại Vương quốc Anh, theo hồ sơ PPA Tour của anh.",
+      "Cawston đến với pickleball từ môn rackets, môn thể thao vợt của Anh, nơi anh từng là vô địch thế giới, nhà vô địch thế giới trẻ nhất trong hơn một thế kỷ ở tuổi 23 vào tháng 4 năm 2023, và cựu số 1 thế giới. Anh chuyển sang pickleball năm 2023 và nhanh chóng trở thành một tên tuổi ở châu Âu, vươn lên số 1 đôi nam RTA châu Âu và bất bại trên lục địa cùng đối tác Theo Platel, người cùng anh giành 17 huy chương vàng chuyên nghiệp châu Âu.",
+      "Năm 2025 anh vô địch đôi nam RTA châu Âu và vô địch Swedish Open, đồng thời giành huy chương vàng pickleball lớn đầu tiên ở nội dung đôi nam tại Paris Open cùng Louis Laville. Tháng 11 năm 2026 anh giành huy chương bạc đôi nam mở rộng tại European Open đầu tiên ở Manavgat, Thổ Nhĩ Kỳ, cùng Laville, thua Platel và Cyril Peltier, rồi vươn lên hạng 51 bảng Men's Heat Check toàn cầu. Anh cũng đã dự các giải PPA Tour tại Hoa Kỳ và châu Á. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "RTA European men's doubles champion",
+        "vi": "Vô địch đôi nam RTA châu Âu"
+      },
+      "detail": {
+        "en": "Won the 2025 RTA European men's doubles title with Theo Platel.",
+        "vi": "Vô địch đôi nam RTA châu Âu 2025 cùng Theo Platel."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Paris Open men's doubles gold",
+        "vi": "Huy chương vàng đôi nam Paris Open"
+      },
+      "detail": {
+        "en": "First major pickleball gold, in men's doubles at the Paris Open with Louis Laville.",
+        "vi": "Huy chương vàng pickleball lớn đầu tiên, ở nội dung đôi nam tại Paris Open cùng Louis Laville."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "European Open men's doubles silver",
+        "vi": "Huy chương bạc đôi nam European Open"
+      },
+      "detail": {
+        "en": "Silver in men's open doubles at the inaugural European Open in Manavgat, Turkey, with Louis Laville, losing to Theo Platel and Cyril Peltier.",
+        "vi": "Huy chương bạc đôi nam mở rộng tại European Open đầu tiên ở Manavgat, Thổ Nhĩ Kỳ, cùng Louis Laville, thua Theo Platel và Cyril Peltier."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ben Cawston?",
+        "a": "Ben Cawston is a British professional pickleball player, 27 years old, right-handed, who came to pickleball from rackets, where he was world champion and a former World No. 1."
+      },
+      {
+        "q": "What is Ben Cawston's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 221 in the men's WPR with 132.4 points."
+      },
+      {
+        "q": "What are Ben Cawston's biggest pickleball results?",
+        "a": "He is the RTA European men's doubles No. 1, unbeaten in Europe with Theo Platel. He won the 2025 RTA European men's doubles title, the 2025 Swedish Open, and men's doubles gold at the 2025 Paris Open with Louis Laville, plus doubles silver at the 2026 European Open."
+      },
+      {
+        "q": "What is Ben Cawston's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read December 4, 2026."
+      },
+      {
+        "q": "Where is Ben Cawston based?",
+        "a": "His PPA Tour profile lists him as based in the United Kingdom, shown as 'United Kingdom, HAM'."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ben Cawston là ai?",
+        "a": "Ben Cawston là vận động viên pickleball chuyên nghiệp người Anh, 27 tuổi, thuận tay phải, đến với pickleball từ môn rackets, nơi anh từng là vô địch thế giới và cựu số 1 thế giới."
+      },
+      {
+        "q": "Ben Cawston xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 221 trên bảng WPR nam với 132,4 điểm."
+      },
+      {
+        "q": "Thành tích pickleball lớn nhất của Ben Cawston là gì?",
+        "a": "Anh là số 1 đôi nam RTA châu Âu, bất bại ở châu Âu cùng Theo Platel. Anh vô địch đôi nam RTA châu Âu 2025, vô địch Swedish Open 2025, giành huy chương vàng đôi nam Paris Open 2025 cùng Louis Laville và huy chương bạc đôi nam European Open 2026."
+      },
+      {
+        "q": "Điểm DUPR của Ben Cawston là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Ben Cawston sống ở đâu?",
+        "a": "Hồ sơ PPA Tour của anh ghi anh sống tại Vương quốc Anh, hiển thị là 'United Kingdom, HAM'."
+      }
+    ]
+  },
+  "newsSlugToken": "cawston",
+  "newsTitleToken": "Cawston"
+};
+
+export const JAIKIN_GOMEZ: PlayerProfile = {
+  "slug": "jaikin-gomez",
+  "name": "Jaikin Gomez",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 222,
+  "wprPoints": "131",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Houston, TX",
+    "vi": "Houston, TX"
+  },
+  "meta": {
+    "en": {
+      "title": "Jaikin Gomez - Profile, Ranking and Titles",
+      "description": "Jaikin Gomez profile: WPR world No. 222 with 131 points, American pro from Houston, left-handed, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Jaikin Gomez - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Jaikin Gomez: số 222 thế giới WPR với 131 điểm, tay vợt chuyên nghiệp người Mỹ đến từ Houston, thuận tay trái, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jaikin Gomez is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 222 in the men's World Pickleball Rankings with 131 points. He is 25 years old, plays left-handed, and is based in Houston, TX, according to his PPA Tour profile.",
+      "Gomez plays mainly on the PPA Challenger circuit in the United States. In 2026 he played the Boise PPA Challenger, in men's singles and in men's doubles with Mouaad Alhouni, and the Houston PPA Challenger, in men's doubles with Easton Horricks. His first PPA activity found dates to 2025, at the 2025 Pickleball World Championships, where he played men's singles and mixed doubles with Natalie Hur.",
+      "At the 2026 Opendoor Pickleball World Championships at Brookhaven Country Club from November 2 to 8, 2026, he played men's doubles with Oliver Frank, losing to Riley Newman and Noe Khlif 11-4, 11-1. No title, final or medal has been found for him in the sources read, and he has no DUPR rating on the public Open top-50 tables or his pickleball.com profile. His profile is thin because little about him is published; no fact has been guessed."
+    ],
+    "vi": [
+      "Jaikin Gomez là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 222 trên bảng xếp hạng WPR nam với 131 điểm. Anh 25 tuổi, thuận tay trái và sống tại Houston, TX, theo hồ sơ PPA Tour của anh.",
+      "Gomez chủ yếu thi đấu trên hệ thống PPA Challenger tại Hoa Kỳ. Năm 2026 anh dự Boise PPA Challenger, ở nội dung đơn nam và đôi nam cùng Mouaad Alhouni, và Houston PPA Challenger, ở nội dung đôi nam cùng Easton Horricks. Hoạt động PPA đầu tiên tìm được của anh là năm 2025, tại Pickleball World Championships 2025, nơi anh đánh đơn nam và đôi nam nữ cùng Natalie Hur.",
+      "Tại Opendoor Pickleball World Championships 2026 ở Brookhaven Country Club từ ngày 2 đến ngày 8 tháng 11 năm 2026, anh đánh đôi nam cùng Oliver Frank, thua Riley Newman và Noe Khlif 11-4, 11-1. Không tìm thấy danh hiệu, trận chung kết hay huy chương nào của anh trong các nguồn đã đọc, và anh không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình. Hồ sơ của anh mỏng vì ít thông tin về anh được công bố; không có dữ kiện nào được suy đoán."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jaikin Gomez?",
+        "a": "Jaikin Gomez is an American professional pickleball player, 25 years old, left-handed, based in Houston, TX, who plays mainly on the PPA Challenger circuit."
+      },
+      {
+        "q": "What is Jaikin Gomez's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 222 in the men's WPR with 131 points."
+      },
+      {
+        "q": "What events has Jaikin Gomez played in 2026?",
+        "a": "He played the Boise PPA Challenger and the Houston PPA Challenger, and men's doubles with Oliver Frank at the 2026 Opendoor Pickleball World Championships, losing to Riley Newman and Noe Khlif 11-4, 11-1."
+      },
+      {
+        "q": "Has Jaikin Gomez won a title?",
+        "a": "No title, final or medal has been found for him in the sources read as of December 4, 2026."
+      },
+      {
+        "q": "What is Jaikin Gomez's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jaikin Gomez là ai?",
+        "a": "Jaikin Gomez là vận động viên pickleball chuyên nghiệp người Mỹ, 25 tuổi, thuận tay trái, sống tại Houston, TX, chủ yếu thi đấu trên hệ thống PPA Challenger."
+      },
+      {
+        "q": "Jaikin Gomez xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 222 trên bảng WPR nam với 131 điểm."
+      },
+      {
+        "q": "Jaikin Gomez đã dự những giải nào năm 2026?",
+        "a": "Anh dự Boise PPA Challenger và Houston PPA Challenger, và đánh đôi nam cùng Oliver Frank tại Opendoor Pickleball World Championships 2026, thua Riley Newman và Noe Khlif 11-4, 11-1."
+      },
+      {
+        "q": "Jaikin Gomez đã vô địch giải nào chưa?",
+        "a": "Không tìm thấy danh hiệu, trận chung kết hay huy chương nào của anh trong các nguồn đã đọc tính đến ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Điểm DUPR của Jaikin Gomez là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "gomez",
+  "newsTitleToken": "Gomez"
+};
+
+export const JASE_EDWARDS: PlayerProfile = {
+  "heroImage": "/images/players/jase-edwards-hero.webp",
+  "heroImage768": "/images/players/jase-edwards-hero-768.webp",
+  "heroAlt": {
+    "en": "Jase Edwards in a black-and-white studio portrait wearing a black Selkirk shirt.",
+    "vi": "Jase Edwards trong ảnh chân dung studio đen trắng, mặc áo đen Selkirk."
+  },
+  "slug": "jase-edwards",
+  "name": "Jase Edwards",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 223,
+  "wprPoints": "130.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$150",
+        "vi": "150 đô la Mỹ"
+      },
+      "sub": {
+        "en": "2025 $150, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Năm 2025 150 đô la Mỹ, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Spokane Valley, WA",
+    "vi": "Spokane Valley, WA"
+  },
+  "meta": {
+    "en": {
+      "title": "Jase Edwards - Profile, Ranking and Titles",
+      "description": "Jase Edwards profile: WPR world No. 223 with 130.5 points, American pro from Spokane Valley, right-handed, Selkirk Emerging Pro, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Jase Edwards - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Jase Edwards: số 223 thế giới WPR với 130,5 điểm, tay vợt chuyên nghiệp người Mỹ đến từ Spokane Valley, thuận tay phải, thành viên Selkirk Emerging Pro, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jase Edwards is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 223 in the men's World Pickleball Rankings with 130.5 points. He is 26 years old, plays right-handed, and is based in Spokane Valley, WA, according to his PPA Tour profile.",
+      "Edwards plays mainly on the PPA Challenger circuit in the Pacific Northwest. His first PPA activity found dates to the 2025 Boise PPA Challenger, and in 2026 he played the Boise PPA Challenger again and the Seattle PPA Challenger, as well as PPA Tour events including the Greater Zion Cup at Black Desert Resort and the Carvana PPA Masters. He is listed on the Selkirk Emerging Pros team.",
+      "At the 2026 Seattle PPA Challenger he played men's singles, losing to Michael Loyd 11-9, 10-12, 11-4, and men's doubles with Cade Edwards and mixed doubles with Anna Lenhart. At the 2026 Opendoor Pickleball World Championships he played men's doubles with Jake Anderson, losing to CJ Klinger and Eric Oncins 11-7, 11-2. He has no title, final or medal found in the sources read, and no DUPR rating on the public Open top-50 tables or his pickleball.com profile. His career prize money stands at $150, all from PPA play in 2025."
+    ],
+    "vi": [
+      "Jase Edwards là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 223 trên bảng xếp hạng WPR nam với 130,5 điểm. Anh 26 tuổi, thuận tay phải và sống tại Spokane Valley, WA, theo hồ sơ PPA Tour của anh.",
+      "Edwards chủ yếu thi đấu trên hệ thống PPA Challenger ở vùng Tây Bắc Thái Bình Dương. Hoạt động PPA đầu tiên tìm được của anh là Boise PPA Challenger 2025, và năm 2026 anh lại dự Boise PPA Challenger và Seattle PPA Challenger, cùng các giải PPA Tour như Greater Zion Cup tại Black Desert Resort và Carvana PPA Masters. Anh có tên trong đội Selkirk Emerging Pro.",
+      "Tại Seattle PPA Challenger 2026 anh đánh đơn nam, thua Michael Loyd 11-9, 10-12, 11-4, và đánh đôi nam cùng Cade Edwards và đôi nam nữ cùng Anna Lenhart. Tại Opendoor Pickleball World Championships 2026 anh đánh đôi nam cùng Jake Anderson, thua CJ Klinger và Eric Oncins 11-7, 11-2. Không tìm thấy danh hiệu, trận chung kết hay huy chương nào của anh trong các nguồn đã đọc, và anh không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình. Tổng tiền thưởng sự nghiệp của anh là 150 đô la Mỹ, toàn bộ từ PPA năm 2025."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jase Edwards?",
+        "a": "Jase Edwards is an American professional pickleball player, 26 years old, right-handed, based in Spokane Valley, WA, who plays mainly on the PPA Challenger circuit and is listed on the Selkirk Emerging Pros team."
+      },
+      {
+        "q": "What is Jase Edwards's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 223 in the men's WPR with 130.5 points."
+      },
+      {
+        "q": "What events has Jase Edwards played in 2026?",
+        "a": "He played the Boise and Seattle PPA Challengers, the Greater Zion Cup and the Carvana PPA Masters, and men's doubles with Jake Anderson at the 2026 Opendoor Pickleball World Championships."
+      },
+      {
+        "q": "Has Jase Edwards won a title?",
+        "a": "No title, final or medal has been found for him in the sources read as of December 4, 2026."
+      },
+      {
+        "q": "What is Jase Edwards's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jase Edwards là ai?",
+        "a": "Jase Edwards là vận động viên pickleball chuyên nghiệp người Mỹ, 26 tuổi, thuận tay phải, sống tại Spokane Valley, WA, chủ yếu thi đấu trên hệ thống PPA Challenger và có tên trong đội Selkirk Emerging Pro."
+      },
+      {
+        "q": "Jase Edwards xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 223 trên bảng WPR nam với 130,5 điểm."
+      },
+      {
+        "q": "Jase Edwards đã dự những giải nào năm 2026?",
+        "a": "Anh dự Boise và Seattle PPA Challenger, Greater Zion Cup và Carvana PPA Masters, và đánh đôi nam cùng Jake Anderson tại Opendoor Pickleball World Championships 2026."
+      },
+      {
+        "q": "Jase Edwards đã vô địch giải nào chưa?",
+        "a": "Không tìm thấy danh hiệu, trận chung kết hay huy chương nào của anh trong các nguồn đã đọc tính đến ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Điểm DUPR của Jase Edwards là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "edwards",
+  "newsTitleToken": "Edwards"
+};
+
+export const NGUYEN_HUNG_ANH: PlayerProfile = {
+  "heroImage": "/images/players/nguyen-hung-anh-hero.webp",
+  "heroImage768": "/images/players/nguyen-hung-anh-hero-768.webp",
+  "heroAlt": {
+    "en": "Nguyen Hung Anh holding a Zocker Aspire paddle in a studio portrait.",
+    "vi": "Nguyen Hung Anh cầm vợt Zocker Aspire trong ảnh chân dung studio."
+  },
+  "slug": "nguyen-hung-anh",
+  "name": "Nguyen Hung Anh",
+  "hasVi": true,
+  "country": {
+    "en": "Vietnam",
+    "vi": "Việt Nam"
+  },
+  "countryCode": "vn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 224,
+  "wprPoints": "130",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Nguyen Hung Anh - Profile, Ranking and Titles",
+      "description": "Nguyen Hung Anh profile: WPR world No. 224 with 130 points, Vietnamese pro and Panas Kuala Lumpur Open 2026 men's singles bronze medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Nguyen Hung Anh - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Nguyen Hung Anh: số 224 thế giới WPR với 130 điểm, tay vợt chuyên nghiệp người Việt Nam và huy chương đồng đơn nam Panas Kuala Lumpur Open 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Nguyen Hung Anh is a Vietnamese professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, he is ranked No. 224 in the men's World Pickleball Rankings with 130 points. He is 21 years old and plays right-handed, according to his PPA Tour profile. His full name is also given as Nguyen Huu Hung Anh in Vietnamese sources.",
+      "Nguyen plays mainly on the PPA Tour Asia circuit. In 2026 he entered the MB Hanoi Cup, the Panas Kuala Lumpur Open, the Leapmotor Singapore Open, the Capital Securities Beijing Open, the Skechers Shenzhen Open and the Hang Seng Bank Hong Kong Slam. His best result came at the Panas Kuala Lumpur Open in May 2026, where he took the men's singles bronze medal as a qualifier.",
+      "At the Panas Kuala Lumpur Open he beat Jace Morris in a comeback on day one, then beat 15-year-old American Tama Shimabukuro and Vanshik Kapadia of India to reach the semifinals, where he lost to Truong Vinh Hien, before beating Wil Shaffer of the United States in the bronze-medal match. He also won the Top Four category at the SeABank Pickleball Championship in Hanoi in April 2026 with Truong Vinh Hien, and he was named one of five emerging Asian pickleball players to watch after the Kuala Lumpur event. He has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables or his pickleball.com profile."
+    ],
+    "vi": [
+      "Nguyen Hung Anh là vận động viên pickleball chuyên nghiệp người Việt Nam thi đấu trên hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 224 trên bảng xếp hạng WPR nam với 130 điểm. Anh 21 tuổi và thuận tay phải, theo hồ sơ PPA Tour của anh. Tên đầy đủ của anh cũng được ghi là Nguyen Huu Hung Anh trong các nguồn Việt Nam.",
+      "Nguyen chủ yếu thi đấu trên hệ thống PPA Tour Asia. Năm 2026 anh dự MB Hanoi Cup, Panas Kuala Lumpur Open, Leapmotor Singapore Open, Capital Securities Beijing Open, Skechers Shenzhen Open và Hang Seng Bank Hong Kong Slam. Thành tích tốt nhất của anh đến tại Panas Kuala Lumpur Open tháng 5 năm 2026, nơi anh giành huy chương đồng đơn nam với tư cách tay vợt vượt qua vòng loại.",
+      "Tại Panas Kuala Lumpur Open, anh thắng Jace Morris sau khi bị dẫn trước trong ngày đầu tiên, rồi thắng Tama Shimabukuro người Mỹ 15 tuổi và Vanshik Kapadia người Ấn Độ để vào bán kết, nơi anh thua Truong Vinh Hien, trước khi thắng Wil Shaffer người Mỹ trong trận tranh huy chương đồng. Anh cũng vô địch hạng mục Top Four tại SeABank Pickleball Championship ở Hà Nội tháng 4 năm 2026 cùng Truong Vinh Hien, và được nêu tên trong số 5 tay vợt pickleball châu Á mới nổi đáng xem sau giải Kuala Lumpur. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Panas Kuala Lumpur Open men's singles bronze",
+        "vi": "Huy chương đồng đơn nam Panas Kuala Lumpur Open"
+      },
+      "detail": {
+        "en": "Men's singles bronze at the Panas Kuala Lumpur Open (PPA Asia 500), coming through qualifying and beating Wil Shaffer in the bronze-medal match.",
+        "vi": "Huy chương đồng đơn nam tại Panas Kuala Lumpur Open (PPA Asia 500), vượt qua vòng loại rồi thắng Wil Shaffer trong trận tranh huy chương đồng."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "SeABank Pickleball Championship Top Four winner",
+        "vi": "Vô địch hạng mục Top Four SeABank Pickleball Championship"
+      },
+      "detail": {
+        "en": "Won the Top Four category at the SeABank Pickleball Championship in Hanoi with Truong Vinh Hien.",
+        "vi": "Vô địch hạng mục Top Four tại SeABank Pickleball Championship ở Hà Nội cùng Truong Vinh Hien."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Nguyen Hung Anh?",
+        "a": "Nguyen Hung Anh is a Vietnamese professional pickleball player, 21 years old, right-handed, who plays mainly on the PPA Tour Asia circuit. His full name is also given as Nguyen Huu Hung Anh."
+      },
+      {
+        "q": "What is Nguyen Hung Anh's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 224 in the men's WPR with 130 points."
+      },
+      {
+        "q": "What is Nguyen Hung Anh's best result?",
+        "a": "He took the men's singles bronze medal at the Panas Kuala Lumpur Open in May 2026, coming through qualifying and beating Wil Shaffer in the bronze-medal match. He also won the Top Four category at the SeABank Pickleball Championship in Hanoi in April 2026 with Truong Vinh Hien."
+      },
+      {
+        "q": "Did Nguyen Hung Anh win the Panas Kuala Lumpur Open singles title?",
+        "a": "No. He took the bronze medal; Hien Truong won the gold, beating Nasa Hatakeyama in the final. One online article wrongly credits Nguyen with the title, and this profile does not repeat that error."
+      },
+      {
+        "q": "What is Nguyen Hung Anh's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Nguyen Hung Anh là ai?",
+        "a": "Nguyen Hung Anh là vận động viên pickleball chuyên nghiệp người Việt Nam, 21 tuổi, thuận tay phải, chủ yếu thi đấu trên hệ thống PPA Tour Asia. Tên đầy đủ của anh cũng được ghi là Nguyen Huu Hung Anh."
+      },
+      {
+        "q": "Nguyen Hung Anh xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 224 trên bảng WPR nam với 130 điểm."
+      },
+      {
+        "q": "Thành tích tốt nhất của Nguyen Hung Anh là gì?",
+        "a": "Anh giành huy chương đồng đơn nam tại Panas Kuala Lumpur Open tháng 5 năm 2026, vượt qua vòng loại rồi thắng Wil Shaffer trong trận tranh huy chương đồng. Anh cũng vô địch hạng mục Top Four tại SeABank Pickleball Championship ở Hà Nội tháng 4 năm 2026 cùng Truong Vinh Hien."
+      },
+      {
+        "q": "Nguyen Hung Anh có vô địch đơn nam Panas Kuala Lumpur Open không?",
+        "a": "Không. Anh giành huy chương đồng; Hien Truong vô địch, thắng Nasa Hatakeyama trong trận chung kết. Một bài viết trực tuyến ghi sai rằng Nguyen vô địch, và hồ sơ này không lặp lại lỗi đó."
+      },
+      {
+        "q": "Điểm DUPR của Nguyen Hung Anh là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "nguyen-hung-anh",
+  "newsTitleToken": "Nguyen Hung Anh"
+};
+
+export const GEORGE_PATRICK_MENDOZA: PlayerProfile = {
+  "heroImage": "/images/players/george-patrick-mendoza-hero.webp",
+  "heroImage768": "/images/players/george-patrick-mendoza-hero-768.webp",
+  "heroAlt": {
+    "en": "George Patrick Mendoza holding a Vole paddle in a white studio portrait.",
+    "vi": "George Patrick Mendoza cầm vợt Vole trong ảnh chân dung studio nền trắng."
+  },
+  "slug": "george-patrick-mendoza",
+  "name": "George Patrick Mendoza",
+  "hasVi": true,
+  "country": {
+    "en": "Philippines",
+    "vi": "Philippines"
+  },
+  "countryCode": "ph",
+  "tourLabel": "PPA Tour",
+  "wprRank": 225,
+  "wprPoints": "127.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "George Patrick Mendoza - Profile, Ranking and Titles",
+      "description": "George Patrick Mendoza profile: WPR world No. 225 with 127.5 points, Filipino pro and Malaysia Tomaz Cup 2026 men's doubles silver medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "George Patrick Mendoza - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ George Patrick Mendoza: số 225 thế giới WPR với 127,5 điểm, tay vợt chuyên nghiệp người Philippines và huy chương bạc đôi nam Malaysia Tomaz Cup 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "George Patrick Mendoza is a Filipino professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, he is ranked No. 225 in the men's World Pickleball Rankings with 127.5 points. He is 26 years old and plays right-handed, according to his PPA Tour profile.",
+      "Mendoza plays for the Philippines on the PPA Tour Asia circuit, where he broke through in 2026. At the Leapmotor Singapore Open in July 2026 he came through men's singles qualifying and won a main-draw match for the first time on PPA Tour Asia, beating Aryaan Bhatia of India 12-10, 11-2 in the Round of 32 on his way to the main-draw quarterfinals. At the Leapmotor Kuala Lumpur Cup in September 2026 he qualified into both the men's singles and men's doubles main draws on the same day.",
+      "At the Malaysia Tomaz Cup in August 2026 he won the men's doubles silver medal with Leander Lazaro, losing the final to Ryan Lam and Hong Kit Wong of Hong Kong 10-12, 11-4, 11-7. He also entered the MB Hanoi Cup, the Macao Open, the Panas Kuala Lumpur Open and the Hang Seng Bank Hong Kong Slam in 2026. He has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables or his pickleball.com profile."
+    ],
+    "vi": [
+      "George Patrick Mendoza là vận động viên pickleball chuyên nghiệp người Philippines thi đấu trên hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 225 trên bảng xếp hạng WPR nam với 127,5 điểm. Anh 26 tuổi và thuận tay phải, theo hồ sơ PPA Tour của anh.",
+      "Mendoza thi đấu cho Philippines trên hệ thống PPA Tour Asia, nơi anh bứt phá vào năm 2026. Tại Leapmotor Singapore Open tháng 7 năm 2026, anh vượt qua vòng loại đơn nam và thắng trận vòng đấu chính đầu tiên trên PPA Tour Asia, đánh bại Aryaan Bhatia người Ấn Độ 12-10, 11-2 ở vòng 32 trên đường vào tứ kết vòng đấu chính. Tại Leapmotor Kuala Lumpur Cup tháng 9 năm 2026, anh vượt qua vòng loại vào cả hai vòng đấu chính đơn nam và đôi nam trong cùng một ngày.",
+      "Tại Malaysia Tomaz Cup tháng 8 năm 2026, anh giành huy chương bạc đôi nam cùng Leander Lazaro, thua Ryan Lam và Hong Kit Wong của Hong Kong 10-12, 11-4, 11-7 trong trận chung kết. Anh cũng dự MB Hanoi Cup, Macao Open, Panas Kuala Lumpur Open và Hang Seng Bank Hong Kong Slam năm 2026. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Malaysia Tomaz Cup men's doubles silver",
+        "vi": "Huy chương bạc đôi nam Malaysia Tomaz Cup"
+      },
+      "detail": {
+        "en": "Men's doubles silver at the Malaysia Tomaz Cup (PPA Asia 125) with Leander Lazaro, losing the final to Ryan Lam and Hong Kit Wong 10-12, 11-4, 11-7.",
+        "vi": "Huy chương bạc đôi nam tại Malaysia Tomaz Cup (PPA Asia 125) cùng Leander Lazaro, thua Ryan Lam và Hong Kit Wong 10-12, 11-4, 11-7 trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is George Patrick Mendoza?",
+        "a": "George Patrick Mendoza is a Filipino professional pickleball player, 26 years old, right-handed, who plays on the PPA Tour Asia circuit."
+      },
+      {
+        "q": "What is George Patrick Mendoza's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 225 in the men's WPR with 127.5 points."
+      },
+      {
+        "q": "What is George Patrick Mendoza's best result?",
+        "a": "He won the men's doubles silver medal at the Malaysia Tomaz Cup in August 2026 with Leander Lazaro, and he reached the main-draw singles quarterfinals at the Leapmotor Singapore Open in July 2026 after winning his first PPA Tour Asia main-draw match."
+      },
+      {
+        "q": "How old is George Patrick Mendoza?",
+        "a": "His PPA Tour profile lists him as 26 years old. A news line calling an 18-year-old player at the Singapore Open refers to Le Xuan Duc of Vietnam, not to Mendoza."
+      },
+      {
+        "q": "What is George Patrick Mendoza's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "George Patrick Mendoza là ai?",
+        "a": "George Patrick Mendoza là vận động viên pickleball chuyên nghiệp người Philippines, 26 tuổi, thuận tay phải, thi đấu trên hệ thống PPA Tour Asia."
+      },
+      {
+        "q": "George Patrick Mendoza xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 225 trên bảng WPR nam với 127,5 điểm."
+      },
+      {
+        "q": "Thành tích tốt nhất của George Patrick Mendoza là gì?",
+        "a": "Anh giành huy chương bạc đôi nam tại Malaysia Tomaz Cup tháng 8 năm 2026 cùng Leander Lazaro, và vào tứ kết đơn nam vòng đấu chính tại Leapmotor Singapore Open tháng 7 năm 2026 sau khi thắng trận vòng đấu chính đầu tiên trên PPA Tour Asia."
+      },
+      {
+        "q": "George Patrick Mendoza bao nhiêu tuổi?",
+        "a": "Hồ sơ PPA Tour của anh ghi anh 26 tuổi. Một dòng tin gọi một VĐV 18 tuổi tại Singapore Open nói về Le Xuan Duc người Việt Nam, không phải Mendoza."
+      },
+      {
+        "q": "Điểm DUPR của George Patrick Mendoza là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "mendoza",
+  "newsTitleToken": "Mendoza"
+};
+
+export const ARIANA_AJANI: PlayerProfile = {
+  "heroImage": "/images/players/ariana-ajani-hero.webp",
+  "heroImage768": "/images/players/ariana-ajani-hero-768.webp",
+  "heroAlt": {
+    "en": "Ariana Ajani holding her Proton paddle and two Veolia Chicago Cup 2026 medals.",
+    "vi": "Ariana Ajani cầm vợt Proton cùng hai huy chương Veolia Chicago Cup 2026."
+  },
+  "slug": "ariana-ajani",
+  "name": "Ariana Ajani",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 221,
+  "wprPoints": "76.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and no rating is published on her pickleball.com profile, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và hồ sơ pickleball.com của cô cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$47",
+        "vi": "47 đô la Mỹ"
+      },
+      "sub": {
+        "en": "2026 $47, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Năm 2026 47 đô la Mỹ, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Northbrook, IL",
+    "vi": "Northbrook, IL"
+  },
+  "meta": {
+    "en": {
+      "title": "Ariana Ajani - Profile, Ranking and Titles",
+      "description": "Ariana Ajani profile: WPR world No. 221 with 76.3 points, American junior pro from Northbrook, 2026 US Open junior mixed doubles gold medallist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ariana Ajani - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ariana Ajani: số 221 thế giới WPR với 76,3 điểm, tay vợt trẻ chuyên nghiệp người Mỹ đến từ Northbrook, huy chương vàng đôi nam nữ trẻ US Open 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ariana Ajani is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, she is ranked No. 221 in the women's World Pickleball Rankings with 76.3 points. She is 16 years old, plays right-handed, and is based in Northbrook, IL, USA, according to her PPA Tour profile.",
+      "Ajani is a junior standout who already plays PPA Tour events. At the 2026 US Open Pickleball Championships she won gold in Junior Mixed Doubles 18U with Ryder Brown, silver in Junior Girls Doubles 18U with Ella Oh, and bronze in Junior Girls Singles 18U. She also took bronze in Women's Singles Skill 5.0 And Above at the 2026 Grand Rapids BEER CITY OPEN.",
+      "In 2026 she played PPA Tour events including the Proton Daytona Beach Open, the Veolia Chicago Cup and the 2026 Opendoor Pickleball World Championships, and she played mixed pro doubles with Ryder Brown at the Pickleball World Cup 2026 in Da Nang. She is playing the 2026 Junior PPA Finals in Newport Beach, CA, from December 3 to 5, 2026. She has no PPA Tour pro title yet and no DUPR rating on the public Open top-50 tables or her pickleball.com profile. Her career prize money stands at $47, all from PPA play in 2026."
+    ],
+    "vi": [
+      "Ariana Ajani là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 221 trên bảng xếp hạng WPR nữ với 76,3 điểm. Cô 16 tuổi, thuận tay phải và sống tại Northbrook, IL, Hoa Kỳ, theo hồ sơ PPA Tour của cô.",
+      "Ajani là một tay vợt trẻ nổi bật đã thi đấu tại các giải PPA Tour. Tại US Open Pickleball Championships 2026, cô giành huy chương vàng đôi nam nữ trẻ 18U cùng Ryder Brown, huy chương bạc đôi nữ trẻ 18U cùng Ella Oh và huy chương đồng đơn nữ trẻ 18U. Cô cũng giành huy chương đồng đơn nữ trình độ 5.0 trở lên tại Grand Rapids BEER CITY OPEN 2026.",
+      "Năm 2026 cô dự các giải PPA Tour gồm Proton Daytona Beach Open, Veolia Chicago Cup và Opendoor Pickleball World Championships 2026, đồng thời đánh đôi nam nữ chuyên nghiệp cùng Ryder Brown tại Pickleball World Cup 2026 ở Đà Nẵng. Cô đang thi đấu tại Junior PPA Finals 2026 ở Newport Beach, CA, từ ngày 3 đến ngày 5 tháng 12 năm 2026. Cô chưa có danh hiệu PPA Tour chuyên nghiệp nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình. Tổng tiền thưởng sự nghiệp của cô là 47 đô la Mỹ, toàn bộ từ PPA năm 2026."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "US Open Junior Mixed Doubles 18U gold",
+        "vi": "Huy chương vàng đôi nam nữ trẻ 18U US Open"
+      },
+      "detail": {
+        "en": "Gold in Junior Mixed Doubles 18U at the 2026 US Open Pickleball Championships with Ryder Brown.",
+        "vi": "Huy chương vàng đôi nam nữ trẻ 18U tại US Open Pickleball Championships 2026 cùng Ryder Brown."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ariana Ajani?",
+        "a": "Ariana Ajani is an American professional pickleball player, 16 years old, right-handed, based in Northbrook, IL, who already plays PPA Tour events as a junior standout."
+      },
+      {
+        "q": "What is Ariana Ajani's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 221 in the women's WPR with 76.3 points."
+      },
+      {
+        "q": "What did Ariana Ajani win at the 2026 US Open?",
+        "a": "She won gold in Junior Mixed Doubles 18U with Ryder Brown, silver in Junior Girls Doubles 18U with Ella Oh, and bronze in Junior Girls Singles 18U at the 2026 US Open Pickleball Championships."
+      },
+      {
+        "q": "What is Ariana Ajani doing in December 2026?",
+        "a": "She is playing the 2026 Junior PPA Finals in Newport Beach, CA, from December 3 to 5, 2026."
+      },
+      {
+        "q": "What is Ariana Ajani's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and no rating is published on her pickleball.com profile, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ariana Ajani là ai?",
+        "a": "Ariana Ajani là vận động viên pickleball chuyên nghiệp người Mỹ, 16 tuổi, thuận tay phải, sống tại Northbrook, IL, đã thi đấu tại các giải PPA Tour dù còn là tay vợt trẻ."
+      },
+      {
+        "q": "Ariana Ajani xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 221 trên bảng WPR nữ với 76,3 điểm."
+      },
+      {
+        "q": "Ariana Ajani đã giành gì tại US Open 2026?",
+        "a": "Cô giành huy chương vàng đôi nam nữ trẻ 18U cùng Ryder Brown, huy chương bạc đôi nữ trẻ 18U cùng Ella Oh và huy chương đồng đơn nữ trẻ 18U tại US Open Pickleball Championships 2026."
+      },
+      {
+        "q": "Ariana Ajani đang làm gì trong tháng 12 năm 2026?",
+        "a": "Cô đang thi đấu tại Junior PPA Finals 2026 ở Newport Beach, CA, từ ngày 3 đến ngày 5 tháng 12 năm 2026."
+      },
+      {
+        "q": "Điểm DUPR của Ariana Ajani là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và hồ sơ pickleball.com của cô cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "ajani",
+  "newsTitleToken": "Ajani"
+};
+
+export const MARIA_PINTOR_RODRIGUEZ: PlayerProfile = {
+  "slug": "maria-pintor-rodriguez",
+  "name": "María Pintor Rodríguez",
+  "hasVi": true,
+  "country": {
+    "en": "Spain",
+    "vi": "Tây Ban Nha"
+  },
+  "countryCode": "es",
+  "tourLabel": "PPA Tour",
+  "wprRank": 222,
+  "wprPoints": "75.4",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and no rating is published on her pickleball.com profile, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và hồ sơ pickleball.com của cô cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "María Pintor Rodríguez - Profile, Ranking and Titles",
+      "description": "María Pintor Rodríguez profile: WPR world No. 222 with 75.4 points, Spanish pro and former tennis player, Andalucia Pickleball Championships 2025 women's singles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "María Pintor Rodríguez - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ María Pintor Rodríguez: số 222 thế giới WPR với 75,4 điểm, tay vợt chuyên nghiệp người Tây Ban Nha và cựu VĐV quần vợt, vô địch đơn nữ Andalucia Pickleball Championships 2025, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "María Pintor Rodríguez is a Spanish professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, she is ranked No. 222 in the women's World Pickleball Rankings with 75.4 points. She is 25 years old and plays right-handed, according to her PPA Tour profile. She is a former tennis player who also appears in the FIP padel rankings.",
+      "Pintor Rodríguez plays mainly on the European pickleball circuit. In 2025 she won the women's singles gold at the Andalucia Pickleball Championships in Rota, reached the women's singles semifinals at the Pickle Pro Tour Gran Canaria Open, and finished 8th in women's singles, 7th in women's doubles with Viktoria Kanichova and 8th in mixed doubles with Mateusz Matysik at the RTA European Finals in St. Anton am Arlberg.",
+      "In 2026 she reached the women's singles final at the Pickle Pro Tour Costa del Sol Mijas Open, losing to Raquel Amaro 21-17, 21-16, and the women's doubles final with Clara Contis. Her PPA Tour athlete page lists no tournament highlights and no past PPA results, so how her 75.4 WPR points were earned is not explained by any source read. She has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables or her pickleball.com profile."
+    ],
+    "vi": [
+      "María Pintor Rodríguez là vận động viên pickleball chuyên nghiệp người Tây Ban Nha thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 222 trên bảng xếp hạng WPR nữ với 75,4 điểm. Cô 25 tuổi và thuận tay phải, theo hồ sơ PPA Tour của cô. Cô là cựu VĐV quần vợt và cũng xuất hiện trong bảng xếp hạng padel của FIP.",
+      "Pintor Rodríguez chủ yếu thi đấu trên hệ thống pickleball châu Âu. Năm 2025 cô giành huy chương vàng đơn nữ tại Andalucia Pickleball Championships ở Rota, vào bán kết đơn nữ tại Pickle Pro Tour Gran Canaria Open, và xếp hạng 8 đơn nữ, hạng 7 đôi nữ cùng Viktoria Kanichova và hạng 8 đôi nam nữ cùng Mateusz Matysik tại RTA European Finals ở St. Anton am Arlberg.",
+      "Năm 2026 cô vào chung kết đơn nữ tại Pickle Pro Tour Costa del Sol Mijas Open, thua Raquel Amaro 21-17, 21-16, và vào chung kết đôi nữ cùng Clara Contis. Trang VĐV PPA Tour của cô không liệt kê điểm nhấn giải đấu nào và không có kết quả PPA nào trước đây, nên 75,4 điểm WPR của cô lấy từ đâu không được nguồn nào đã đọc giải thích. Cô chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Andalucia Pickleball Championships women's singles gold",
+        "vi": "Huy chương vàng đơn nữ Andalucia Pickleball Championships"
+      },
+      "detail": {
+        "en": "Women's singles gold at the Andalucia Pickleball Championships 2025 in Rota.",
+        "vi": "Huy chương vàng đơn nữ tại Andalucia Pickleball Championships 2025 ở Rota."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is María Pintor Rodríguez?",
+        "a": "María Pintor Rodríguez is a Spanish professional pickleball player, 25 years old, right-handed, a former tennis player who plays mainly on the European pickleball circuit."
+      },
+      {
+        "q": "What is María Pintor Rodríguez's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 222 in the women's WPR with 75.4 points."
+      },
+      {
+        "q": "What is María Pintor Rodríguez's biggest result?",
+        "a": "She won the women's singles gold at the Andalucia Pickleball Championships 2025 in Rota, and she reached the women's singles final at the Pickle Pro Tour Costa del Sol Mijas Open in 2026."
+      },
+      {
+        "q": "Has María Pintor Rodríguez played on the PPA Tour?",
+        "a": "Her PPA Tour athlete page lists no tournament highlights and no past PPA results as of December 4, 2026, and no PPA main-draw result for her was found in the sources read."
+      },
+      {
+        "q": "What is María Pintor Rodríguez's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and no rating is published on her pickleball.com profile, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "María Pintor Rodríguez là ai?",
+        "a": "María Pintor Rodríguez là vận động viên pickleball chuyên nghiệp người Tây Ban Nha, 25 tuổi, thuận tay phải, cựu VĐV quần vợt, chủ yếu thi đấu trên hệ thống pickleball châu Âu."
+      },
+      {
+        "q": "María Pintor Rodríguez xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 222 trên bảng WPR nữ với 75,4 điểm."
+      },
+      {
+        "q": "Thành tích lớn nhất của María Pintor Rodríguez là gì?",
+        "a": "Cô giành huy chương vàng đơn nữ tại Andalucia Pickleball Championships 2025 ở Rota, và vào chung kết đơn nữ tại Pickle Pro Tour Costa del Sol Mijas Open năm 2026."
+      },
+      {
+        "q": "María Pintor Rodríguez đã thi đấu trên PPA Tour chưa?",
+        "a": "Trang VĐV PPA Tour của cô không liệt kê điểm nhấn giải đấu nào và không có kết quả PPA nào trước đây tính đến ngày 4 tháng 12 năm 2026, và không tìm thấy kết quả vòng đấu chính PPA nào của cô trong các nguồn đã đọc."
+      },
+      {
+        "q": "Điểm DUPR của María Pintor Rodríguez là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và hồ sơ pickleball.com của cô cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "rodriguez",
+  "newsTitleToken": "Rodriguez"
+};
+
+export const FRIDA_MUDSAM: PlayerProfile = {
+  "slug": "frida-mudsam",
+  "name": "Frida Mudsam",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 223,
+  "wprPoints": "75.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and no rating is published on her pickleball.com profile, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và hồ sơ pickleball.com của cô cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$33",
+        "vi": "33 đô la Mỹ"
+      },
+      "sub": {
+        "en": "2026 $33, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Năm 2026 33 đô la Mỹ, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    },
+    {
+      "label": {
+        "en": "PPA Challenger Series women's singles No. 24",
+        "vi": "Số 24 đơn nữ PPA Challenger Series"
+      },
+      "value": {
+        "en": "92 points",
+        "vi": "92 điểm"
+      },
+      "sub": {
+        "en": "Last updated October 6, 2026",
+        "vi": "Cập nhật lần cuối ngày 6 tháng 10 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Frida Mudsam - Profile, Ranking and Titles",
+      "description": "Frida Mudsam profile: WPR world No. 223 with 75.1 points, American pro and PPA Challenger Series women's singles No. 24, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Frida Mudsam - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Frida Mudsam: số 223 thế giới WPR với 75,1 điểm, tay vợt chuyên nghiệp người Mỹ và số 24 đơn nữ PPA Challenger Series, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Frida Mudsam is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, she is ranked No. 223 in the women's World Pickleball Rankings with 75.1 points. She is 26 years old and plays right-handed, according to her PPA Tour profile. She is ranked No. 24 in the PPA Challenger Series women's singles with 92 points.",
+      "Mudsam plays PPA Tour and PPA Challenger events. At the 2026 Opendoor Pickleball World Championships in Farmers Branch, TX, from November 2 to 8, 2026, she played women's singles, losing to Brooke Buckner 9-11, 11-3, 11-5. At the Veolia Pickleball National Championships 2026 in Cary, NC, a PPA Major, she advanced on a walkover from 18-seed Lara Giltinan as the 44-seed.",
+      "At the PPA Veolia Arizona Open 2026 she played women's singles, losing to Isabella Dunlap 11-4, 11-9, and mixed doubles with Daniel Traxler. At the 2026 Seattle PPA Challenger she played women's singles and doubles with Eileen Tran and mixed doubles with Eli Steiner. She has no PPA Tour title yet and no pro main-draw singles win documented in the sources read, and no DUPR rating on the public Open top-50 tables or her pickleball.com profile. Her career prize money stands at $33, all from PPA play in 2026."
+    ],
+    "vi": [
+      "Frida Mudsam là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 223 trên bảng xếp hạng WPR nữ với 75,1 điểm. Cô 26 tuổi và thuận tay phải, theo hồ sơ PPA Tour của cô. Cô xếp hạng 24 đơn nữ PPA Challenger Series với 92 điểm.",
+      "Mudsam thi đấu tại các giải PPA Tour và PPA Challenger. Tại Opendoor Pickleball World Championships 2026 ở Farmers Branch, TX, từ ngày 2 đến ngày 8 tháng 11 năm 2026, cô đánh đơn nữ, thua Brooke Buckner 9-11, 11-3, 11-5. Tại Veolia Pickleball National Championships 2026 ở Cary, NC, một giải PPA Major, cô đi tiếp nhờ đối thủ hạt giống số 18 Lara Giltinan bỏ cuộc khi cô là hạt giống số 44.",
+      "Tại PPA Veolia Arizona Open 2026, cô đánh đơn nữ, thua Isabella Dunlap 11-4, 11-9, và đánh đôi nam nữ cùng Daniel Traxler. Tại Seattle PPA Challenger 2026, cô đánh đơn nữ và đôi nữ cùng Eileen Tran và đôi nam nữ cùng Eli Steiner. Cô chưa có danh hiệu PPA Tour nào và không có trận thắng đơn vòng đấu chính chuyên nghiệp nào được ghi nhận trong các nguồn đã đọc, và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình. Tổng tiền thưởng sự nghiệp của cô là 33 đô la Mỹ, toàn bộ từ PPA năm 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Frida Mudsam?",
+        "a": "Frida Mudsam is an American professional pickleball player, 26 years old, right-handed, ranked No. 24 in the PPA Challenger Series women's singles."
+      },
+      {
+        "q": "What is Frida Mudsam's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 223 in the women's WPR with 75.1 points."
+      },
+      {
+        "q": "What events has Frida Mudsam played in 2026?",
+        "a": "She played the Opendoor Pickleball World Championships, the Veolia Pickleball National Championships, the PPA Veolia Arizona Open, the Veolia Chicago Cup and the Seattle PPA Challenger in 2026."
+      },
+      {
+        "q": "Has Frida Mudsam won a title?",
+        "a": "No PPA Tour title has been found for her in the sources read as of December 4, 2026, and no pro main-draw singles win is documented."
+      },
+      {
+        "q": "What is Frida Mudsam's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and no rating is published on her pickleball.com profile, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Frida Mudsam là ai?",
+        "a": "Frida Mudsam là vận động viên pickleball chuyên nghiệp người Mỹ, 26 tuổi, thuận tay phải, xếp hạng 24 đơn nữ PPA Challenger Series."
+      },
+      {
+        "q": "Frida Mudsam xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 223 trên bảng WPR nữ với 75,1 điểm."
+      },
+      {
+        "q": "Frida Mudsam đã dự những giải nào năm 2026?",
+        "a": "Cô dự Opendoor Pickleball World Championships, Veolia Pickleball National Championships, PPA Veolia Arizona Open, Veolia Chicago Cup và Seattle PPA Challenger năm 2026."
+      },
+      {
+        "q": "Frida Mudsam đã vô địch giải nào chưa?",
+        "a": "Không tìm thấy danh hiệu PPA Tour nào của cô trong các nguồn đã đọc tính đến ngày 4 tháng 12 năm 2026, và không có trận thắng đơn vòng đấu chính chuyên nghiệp nào được ghi nhận."
+      },
+      {
+        "q": "Điểm DUPR của Frida Mudsam là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và hồ sơ pickleball.com của cô cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "mudsam",
+  "newsTitleToken": "Mudsam"
+};
+
+export const KAYLA_WILLIAMS: PlayerProfile = {
+  "slug": "kayla-williams",
+  "name": "Kayla Williams",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 224,
+  "wprPoints": "75.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and no rating is published on her pickleball.com profile, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và hồ sơ pickleball.com của cô cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$1,700",
+        "vi": "1.700 đô la Mỹ"
+      },
+      "sub": {
+        "en": "2025 $1,700, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Năm 2025 1.700 đô la Mỹ, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Peachtree Corners, GA",
+    "vi": "Peachtree Corners, GA"
+  },
+  "meta": {
+    "en": {
+      "title": "Kayla Williams - Profile, Ranking and Titles",
+      "description": "Kayla Williams profile: WPR world No. 224 with 75.1 points, American junior pro from Peachtree Corners, right-handed, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Kayla Williams - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Kayla Williams: số 224 thế giới WPR với 75,1 điểm, tay vợt trẻ chuyên nghiệp người Mỹ đến từ Peachtree Corners, thuận tay phải, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Kayla Williams is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, she is ranked No. 224 in the women's World Pickleball Rankings with 75.1 points. She is 16 years old, plays right-handed, and is based in Peachtree Corners, GA, USA, according to her PPA Tour profile.",
+      "Williams plays mainly on the PPA Challenger circuit. In 2026 she played women's doubles with Keilly Ulery at the Punta Gorda PPA Challenger and mixed doubles with Parth Mody at the Charleston Metro PPA Challenger. Her PPA athlete page lists four tournaments in its highlights, but no match details were retrievable from the page text.",
+      "She has no PPA Tour main-draw result, no title and no singles result found in any source read, and her competitive record in the sources read is Challenger-only in 2026. Her career prize money stands at $1,700, all from PPA play in 2025, although which 2025 event or events produced that money has not been identified. She has no DUPR rating on the public Open top-50 tables or her pickleball.com profile."
+    ],
+    "vi": [
+      "Kayla Williams là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 224 trên bảng xếp hạng WPR nữ với 75,1 điểm. Cô 16 tuổi, thuận tay phải và sống tại Peachtree Corners, GA, Hoa Kỳ, theo hồ sơ PPA Tour của cô.",
+      "Williams chủ yếu thi đấu trên hệ thống PPA Challenger. Năm 2026 cô đánh đôi nữ cùng Keilly Ulery tại Punta Gorda PPA Challenger và đôi nam nữ cùng Parth Mody tại Charleston Metro PPA Challenger. Trang VĐV PPA của cô liệt kê 4 giải đấu trong phần highlights, nhưng không lấy được chi tiết trận đấu nào từ văn bản trang.",
+      "Cô không có kết quả vòng đấu chính PPA Tour, danh hiệu hay kết quả đơn nào tìm được trong bất kỳ nguồn nào đã đọc, và thành tích thi đấu của cô trong các nguồn đã đọc chỉ gồm Challenger năm 2026. Tổng tiền thưởng sự nghiệp của cô là 1.700 đô la Mỹ, toàn bộ từ PPA năm 2025, mặc dù chưa xác định được giải đấu năm 2025 nào đã tạo ra số tiền đó. Cô không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Kayla Williams?",
+        "a": "Kayla Williams is an American professional pickleball player, 16 years old, right-handed, based in Peachtree Corners, GA, who plays mainly on the PPA Challenger circuit."
+      },
+      {
+        "q": "What is Kayla Williams's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 224 in the women's WPR with 75.1 points."
+      },
+      {
+        "q": "What events has Kayla Williams played in 2026?",
+        "a": "She played women's doubles with Keilly Ulery at the Punta Gorda PPA Challenger and mixed doubles with Parth Mody at the Charleston Metro PPA Challenger in 2026."
+      },
+      {
+        "q": "What is Kayla Williams's career prize money?",
+        "a": "Her career prize money stands at $1,700, all from PPA play in 2025, according to DinkBank. Which 2025 event or events produced that money has not been identified."
+      },
+      {
+        "q": "What is Kayla Williams's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and no rating is published on her pickleball.com profile, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Kayla Williams là ai?",
+        "a": "Kayla Williams là vận động viên pickleball chuyên nghiệp người Mỹ, 16 tuổi, thuận tay phải, sống tại Peachtree Corners, GA, chủ yếu thi đấu trên hệ thống PPA Challenger."
+      },
+      {
+        "q": "Kayla Williams xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 224 trên bảng WPR nữ với 75,1 điểm."
+      },
+      {
+        "q": "Kayla Williams đã dự những giải nào năm 2026?",
+        "a": "Cô đánh đôi nữ cùng Keilly Ulery tại Punta Gorda PPA Challenger và đôi nam nữ cùng Parth Mody tại Charleston Metro PPA Challenger năm 2026."
+      },
+      {
+        "q": "Tổng tiền thưởng sự nghiệp của Kayla Williams là bao nhiêu?",
+        "a": "Tổng tiền thưởng sự nghiệp của cô là 1.700 đô la Mỹ, toàn bộ từ PPA năm 2025, theo DinkBank. Chưa xác định được giải đấu năm 2025 nào đã tạo ra số tiền đó."
+      },
+      {
+        "q": "Điểm DUPR của Kayla Williams là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và hồ sơ pickleball.com của cô cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "williams",
+  "newsTitleToken": "Williams"
+};
+
+export const ELISE_FORTINO: PlayerProfile = {
+  "slug": "elise-fortino",
+  "name": "Elise Fortino",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 225,
+  "wprPoints": "74.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and no rating is published on her pickleball.com profile, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và hồ sơ pickleball.com của cô cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Denver, CO",
+    "vi": "Denver, CO"
+  },
+  "meta": {
+    "en": {
+      "title": "Elise Fortino - Profile, Ranking and Titles",
+      "description": "Elise Fortino profile: WPR world No. 225 with 74.5 points, American pro from Denver and former college golfer, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Elise Fortino - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Elise Fortino: số 225 thế giới WPR với 74,5 điểm, tay vợt chuyên nghiệp người Mỹ đến từ Denver và cựu VĐV golf đại học, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Elise Fortino is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, she is ranked No. 225 in the women's World Pickleball Rankings with 74.5 points. She is 25 years old, plays right-handed, and is based in Denver, CO, USA, according to her PPA Tour profile. She previously played college golf.",
+      "Fortino plays mainly on the PPA Challenger circuit and in Colorado regional events. At the 2026 Seattle PPA Challenger she played women's doubles with Elissa Lind and mixed doubles with Mackonner Dy. At the Colorado Cup Denver Qualifier by DPC in July 2026 she took 3rd place in women's doubles OPEN DUPR 4.5+ with Alicia Lai, and she also played the 2026 Mountain Town Classic and The Relish Open 2026.",
+      "Earlier, at the Raleigh PPA Challenger in December 2025, she played in the women's doubles pro main draw with Alicia Lai. She also played in the MLP Colorado Showcase in January 2024 at The Picklr Loveland as one of 24 top Colorado players. She has no PPA Tour main-draw result and no pro title found in any source read, and no DUPR rating on the public Open top-50 tables or her pickleball.com profile. Her career prize money is not published because her DinkBank page could not be read on December 4, 2026."
+    ],
+    "vi": [
+      "Elise Fortino là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 225 trên bảng xếp hạng WPR nữ với 74,5 điểm. Cô 25 tuổi, thuận tay phải và sống tại Denver, CO, Hoa Kỳ, theo hồ sơ PPA Tour của cô. Trước đây cô chơi golf đại học.",
+      "Fortino chủ yếu thi đấu trên hệ thống PPA Challenger và các giải khu vực Colorado. Tại Seattle PPA Challenger 2026, cô đánh đôi nữ cùng Elissa Lind và đôi nam nữ cùng Mackonner Dy. Tại Colorado Cup Denver Qualifier by DPC tháng 7 năm 2026, cô giành hạng 3 đôi nữ OPEN DUPR 4.5+ cùng Alicia Lai, và cô cũng dự Mountain Town Classic 2026 và The Relish Open 2026.",
+      "Trước đó, tại Raleigh PPA Challenger tháng 12 năm 2025, cô đánh vòng đấu chính chuyên nghiệp đôi nữ cùng Alicia Lai. Cô cũng dự MLP Colorado Showcase tháng 1 năm 2024 tại The Picklr Loveland với tư cách một trong 24 VĐV hàng đầu Colorado. Cô không có kết quả vòng đấu chính PPA Tour và danh hiệu chuyên nghiệp nào tìm được trong bất kỳ nguồn nào đã đọc, và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình. Tiền thưởng sự nghiệp của cô không được công bố vì trang DinkBank của cô không đọc được ngày 4 tháng 12 năm 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Elise Fortino?",
+        "a": "Elise Fortino is an American professional pickleball player, 25 years old, right-handed, based in Denver, CO, and a former college golfer who plays mainly on the PPA Challenger circuit and in Colorado regional events."
+      },
+      {
+        "q": "What is Elise Fortino's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 225 in the women's WPR with 74.5 points."
+      },
+      {
+        "q": "What events has Elise Fortino played in 2026?",
+        "a": "She played the Seattle PPA Challenger, the Colorado Cup Denver Qualifier, the Mountain Town Classic and The Relish Open in 2026, plus the Raleigh PPA Challenger in December 2025."
+      },
+      {
+        "q": "Has Elise Fortino won a title?",
+        "a": "No PPA Tour title has been found for her in the sources read as of December 4, 2026. Her best noted result is 3rd place in women's doubles OPEN DUPR 4.5+ at the Colorado Cup Denver Qualifier in July 2026 with Alicia Lai."
+      },
+      {
+        "q": "What is Elise Fortino's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and no rating is published on her pickleball.com profile, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Elise Fortino là ai?",
+        "a": "Elise Fortino là vận động viên pickleball chuyên nghiệp người Mỹ, 25 tuổi, thuận tay phải, sống tại Denver, CO, và cựu VĐV golf đại học, chủ yếu thi đấu trên hệ thống PPA Challenger và các giải khu vực Colorado."
+      },
+      {
+        "q": "Elise Fortino xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 225 trên bảng WPR nữ với 74,5 điểm."
+      },
+      {
+        "q": "Elise Fortino đã dự những giải nào năm 2026?",
+        "a": "Cô dự Seattle PPA Challenger, Colorado Cup Denver Qualifier, Mountain Town Classic và The Relish Open năm 2026, cùng Raleigh PPA Challenger tháng 12 năm 2025."
+      },
+      {
+        "q": "Elise Fortino đã vô địch giải nào chưa?",
+        "a": "Không tìm thấy danh hiệu PPA Tour nào của cô trong các nguồn đã đọc tính đến ngày 4 tháng 12 năm 2026. Thành tích đáng chú ý nhất của cô là hạng 3 đôi nữ OPEN DUPR 4.5+ tại Colorado Cup Denver Qualifier tháng 7 năm 2026 cùng Alicia Lai."
+      },
+      {
+        "q": "Điểm DUPR của Elise Fortino là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và hồ sơ pickleball.com của cô cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "fortino",
+  "newsTitleToken": "Fortino"
+};
+
 
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
@@ -54452,6 +55683,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "david-litvinov", name: "David Litvinov", countryCode: "us", status: "live", hasVi: true },
   { slug: "naomi-de-hart", name: "Naomi de Hart", countryCode: "nl", status: "live", hasVi: true },
   { slug: "eddy-kim", name: "Eddy Kim", countryCode: "us", status: "live", hasVi: true },
+  { slug: "ben-cawston", name: "Ben Cawston", countryCode: "gb", status: "live", hasVi: true },
+  { slug: "jaikin-gomez", name: "Jaikin Gomez", countryCode: "us", status: "live", hasVi: true },
+  { slug: "jase-edwards", name: "Jase Edwards", countryCode: "us", status: "live", hasVi: true },
+  { slug: "nguyen-hung-anh", name: "Nguyen Hung Anh", countryCode: "vn", status: "live", hasVi: true },
+  { slug: "george-patrick-mendoza", name: "George Patrick Mendoza", countryCode: "ph", status: "live", hasVi: true },
+  { slug: "ariana-ajani", name: "Ariana Ajani", countryCode: "us", status: "live", hasVi: true },
+  { slug: "maria-pintor-rodriguez", name: "María Pintor Rodríguez", countryCode: "es", status: "live", hasVi: true },
+  { slug: "frida-mudsam", name: "Frida Mudsam", countryCode: "us", status: "live", hasVi: true },
+  { slug: "kayla-williams", name: "Kayla Williams", countryCode: "us", status: "live", hasVi: true },
+  { slug: "elise-fortino", name: "Elise Fortino", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -54793,6 +56034,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [DAVID_LITVINOV.slug]: DAVID_LITVINOV,
   [NAOMI_DE_HART.slug]: NAOMI_DE_HART,
   [EDDY_KIM.slug]: EDDY_KIM,
+  [BEN_CAWSTON.slug]: BEN_CAWSTON,
+  [JAIKIN_GOMEZ.slug]: JAIKIN_GOMEZ,
+  [JASE_EDWARDS.slug]: JASE_EDWARDS,
+  [NGUYEN_HUNG_ANH.slug]: NGUYEN_HUNG_ANH,
+  [GEORGE_PATRICK_MENDOZA.slug]: GEORGE_PATRICK_MENDOZA,
+  [ARIANA_AJANI.slug]: ARIANA_AJANI,
+  [MARIA_PINTOR_RODRIGUEZ.slug]: MARIA_PINTOR_RODRIGUEZ,
+  [FRIDA_MUDSAM.slug]: FRIDA_MUDSAM,
+  [KAYLA_WILLIAMS.slug]: KAYLA_WILLIAMS,
+  [ELISE_FORTINO.slug]: ELISE_FORTINO,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
