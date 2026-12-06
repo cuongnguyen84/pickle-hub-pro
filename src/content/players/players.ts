@@ -59304,6 +59304,1546 @@ export const SIMONE_LEONARD: PlayerProfile = {
   "newsTitleToken": "Simone Leonard"
 };
 
+export const HOANG_NGUYEN_ANH: PlayerProfile = {
+  "slug": "hoang-nguyen-anh",
+  "name": "Hoang Nguyen Anh",
+  "hasVi": true,
+  "country": {
+    "en": "Vietnam",
+    "vi": "Việt Nam"
+  },
+  "countryCode": "vn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 251,
+  "wprPoints": "105",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "4.871",
+    "doubles": "4.732",
+    "note": {
+      "en": "DUPR ratings from his DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PANAS Kuala Lumpur Open 2026 - men's doubles quarterfinals",
+        "vi": "PANAS Kuala Lumpur Open 2026 - tứ kết đôi nam"
+      },
+      "value": {
+        "en": "With Tiến Đạt Lê",
+        "vi": "Cùng Tiến Đạt Lê"
+      },
+      "sub": {
+        "en": "Beat Nasa Hatakeyama and Marco Leung 10-12, 11-6, 11-6 in the round of 32.",
+        "vi": "Thắng Nasa Hatakeyama và Marco Leung 10-12, 11-6, 11-6 ở vòng 32."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Hoang Nguyen Anh - Profile, Rankings, Titles and News",
+      "description": "Hoang Nguyen Anh is a Vietnamese pickleball player, a 2026 PANAS Kuala Lumpur Open men's doubles quarterfinalist and the men's world No. 251 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Hoang Nguyen Anh - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Hoang Nguyen Anh là tay vợt pickleball người Việt Nam, vào tứ kết đôi nam tại PANAS Kuala Lumpur Open 2026 và đứng số 251 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Hoang Nguyen Anh is a Vietnamese professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, he is No. 251 in the Men's World Pickleball Rankings with 105 points. The 16-year-old, nicknamed Samurai, plays right-handed.",
+      "Hoang's best result of 2026 came at the PANAS Kuala Lumpur Open in May, where he and Tiến Đạt Lê reached the men's doubles quarterfinals. They beat Nasa Hatakeyama of Japan and Marco Leung of Macao 10-12, 11-6, 11-6 in the round of 32, then lost the quarterfinal to Len Yang and Collin Johns of the United States 11-3, 11-2.",
+      "At the Leapmotor Singapore Open in 2026, Hoang qualified for the men's doubles main draw with Nguyen Tien and lost in the round of 32 to Purav Raja and Aryaan Bhatia of India 11-1, 11-2. At the Leapmotor Kuala Lumpur Cup in September he lost an all-Vietnamese men's singles round of 64 to Anh Pham, and at the Hang Seng Bank Hong Kong Slam in October he gave walkovers in men's singles to Wil Shaffer and in men's doubles with Nguyen Tien to Easton Horricks and Julian Chow. His DUPR ratings are 4.871 in singles and 4.732 in doubles."
+    ],
+    "vi": [
+      "Hoang Nguyen Anh là tay vợt pickleball chuyên nghiệp người Việt Nam thi đấu tại hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 251 trên bảng xếp hạng pickleball nam thế giới với 105 điểm. Tay vợt 16 tuổi này, có biệt danh Samurai, thuận tay phải.",
+      "Kết quả tốt nhất năm 2026 của Hoang đến tại giải PANAS Kuala Lumpur Open tháng 5, nơi anh cùng Tiến Đạt Lê vào tứ kết đôi nam. Họ thắng Nasa Hatakeyama của Nhật Bản và Marco Leung của Macao 10-12, 11-6, 11-6 ở vòng 32, rồi thua trận tứ kết trước Len Yang và Collin Johns của Hoa Kỳ 11-3, 11-2.",
+      "Tại giải Leapmotor Singapore Open năm 2026, Hoang vượt qua vòng loại vào vòng đấu chính đôi nam cùng Nguyễn Tiến và thua ở vòng 32 trước Purav Raja và Aryaan Bhatia của Ấn Độ 11-1, 11-2. Tại giải Leapmotor Kuala Lumpur Cup tháng 9, anh thua trận vòng 64 đơn nam toàn Việt Nam trước Anh Phạm, và tại giải Hang Seng Bank Hong Kong Slam tháng 10, anh bỏ cuộc ở nội dung đơn nam trước Wil Shaffer và ở nội dung đôi nam cùng Nguyễn Tiến trước Easton Horricks và Julian Chow. Điểm DUPR của anh là 4.871 ở nội dung đơn và 4.732 ở nội dung đôi."
+    ]
+  },
+  "newsSlugToken": "hoang-nguyen-anh",
+  "newsTitleToken": "Hoang Nguyen Anh",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PANAS Kuala Lumpur Open - Men's Doubles Quarterfinals",
+        "vi": "PANAS Kuala Lumpur Open - Tứ kết đôi nam"
+      },
+      "detail": {
+        "en": "Reached the quarterfinals with Tiến Đạt Lê, beating Nasa Hatakeyama and Marco Leung 10-12, 11-6, 11-6 in the round of 32 before losing to Len Yang and Collin Johns 11-3, 11-2.",
+        "vi": "Vào tứ kết cùng Tiến Đạt Lê, thắng Nasa Hatakeyama và Marco Leung 10-12, 11-6, 11-6 ở vòng 32 rồi thua Len Yang và Collin Johns 11-3, 11-2."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Singapore Open - Men's Doubles Round of 32",
+        "vi": "Singapore Open - Vòng 32 đôi nam"
+      },
+      "detail": {
+        "en": "Qualified for the main draw with Nguyen Tien and lost in the round of 32 to Purav Raja and Aryaan Bhatia 11-1, 11-2.",
+        "vi": "Vượt qua vòng loại vào vòng đấu chính cùng Nguyễn Tiến và thua ở vòng 32 trước Purav Raja và Aryaan Bhatia 11-1, 11-2."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Hoang Nguyen Anh?",
+        "a": "Hoang Nguyen Anh is a 16-year-old Vietnamese professional pickleball player on the PPA Tour Asia circuit, nicknamed Samurai, who plays right-handed."
+      },
+      {
+        "q": "What is Hoang Nguyen Anh's world ranking?",
+        "a": "As of December 4, 2026, he is No. 251 in the Men's World Pickleball Rankings with 105 points."
+      },
+      {
+        "q": "What are Hoang Nguyen Anh's DUPR ratings?",
+        "a": "His DUPR ratings are 4.871 in singles and 4.732 in doubles, according to his DUPR-powered pickleball.com record read on December 4, 2026."
+      },
+      {
+        "q": "What was Hoang's best result in 2026?",
+        "a": "He reached the men's doubles quarterfinals at the PANAS Kuala Lumpur Open with Tiến Đạt Lê, beating Nasa Hatakeyama and Marco Leung 10-12, 11-6, 11-6 in the round of 32."
+      },
+      {
+        "q": "What is Hoang Nguyen Anh's next event?",
+        "a": "No upcoming tournament is listed on his pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Hoang Nguyen Anh là ai?",
+        "a": "Hoang Nguyen Anh là tay vợt pickleball chuyên nghiệp người Việt Nam 16 tuổi thi đấu tại hệ thống PPA Tour Asia, có biệt danh Samurai, thuận tay phải."
+      },
+      {
+        "q": "Hoang Nguyen Anh xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 251 trên bảng xếp hạng pickleball nam thế giới với 105 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Hoang Nguyen Anh là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 4.871 ở nội dung đơn và 4.732 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Kết quả tốt nhất của Hoang trong năm 2026 là gì?",
+        "a": "Anh vào tứ kết đôi nam tại PANAS Kuala Lumpur Open cùng Tiến Đạt Lê, thắng Nasa Hatakeyama và Marco Leung 10-12, 11-6, 11-6 ở vòng 32."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Hoang Nguyen Anh là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const AARON_BLITZ: PlayerProfile = {
+  "heroImage": "/images/players/aaron-blitz-hero.webp",
+  "heroImage768": "/images/players/aaron-blitz-hero-768.webp",
+  "heroAlt": {
+    "en": "Aaron Blitz in a Melbourne Mavericks shirt, with his name shown below the portrait.",
+    "vi": "Aaron Blitz trong áo Melbourne Mavericks, tên của anh hiển thị dưới chân dung."
+  },
+  "slug": "aaron-blitz",
+  "name": "Aaron Blitz",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 252,
+  "wprPoints": "102.9",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Melbourne Mavericks captain - MLP Australia",
+        "vi": "Đội trưởng Melbourne Mavericks - MLP Australia"
+      },
+      "value": {
+        "en": "Captain since the 2023 launch",
+        "vi": "Đội trưởng từ khi ra mắt năm 2023"
+      },
+      "sub": {
+        "en": "JOOLA-sponsored athlete on the PPA Tour in Australia.",
+        "vi": "Tay vợt được JOOLA tài trợ thi đấu tại PPA Tour ở Úc."
+      }
+    },
+    {
+      "label": {
+        "en": "Australian National Championships 2019 - singles and doubles gold",
+        "vi": "Vô địch quốc gia Úc 2019 - vàng đơn và đôi"
+      },
+      "value": {
+        "en": "Also a multiple state champion",
+        "vi": "Đồng thời nhiều lần vô địch bang"
+      },
+      "sub": {
+        "en": "Won state titles across Victoria and Queensland.",
+        "vi": "Vô địch bang tại Victoria và Queensland."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Mornington, Vic",
+    "vi": "Mornington, Vic"
+  },
+  "meta": {
+    "en": {
+      "title": "Aaron Blitz - Profile, Rankings, Titles and News",
+      "description": "Aaron Blitz is an Australian pickleball pioneer, captain of the Melbourne Mavericks in MLP Australia and the men's world No. 252 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Aaron Blitz - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Aaron Blitz là người tiên phong pickleball tại Úc, đội trưởng Melbourne Mavericks tại MLP Australia và đứng số 252 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Aaron Blitz is an Australian professional pickleball player from Mornington, Victoria. As of December 4, 2026, the 30-year-old, nicknamed Blitzy, is No. 252 in the Men's World Pickleball Rankings with 102.9 points. He plays right-handed.",
+      "Blitz is a pioneer of Australian pickleball. He founded the Southeast Melbourne Pickleball Club, became the founding Secretary of Pickleball Victoria and served on its board for several years, and began playing while studying for a Business degree at Monash University and working part-time as a tennis coach. In 2018, when he started, Victoria had just one net and four paddles. He won the Australian National Championships in 2019 in both singles and doubles, won multiple state championships across Victoria and Queensland, and represented Victoria as the state's top-ranked male player. He is a JOOLA-sponsored athlete, a teacher, and a Hodgkin's lymphoma survivor.",
+      "Blitz has captained the Melbourne Mavericks in Major League Pickleball Australia since the league launched in 2023, and he played the AO Pickleball Slam, the world's first $100,000 pickleball tournament, held with the Australian Open tennis. At the 2026 WALKER Australia Pickleball Cup in Brisbane in October, he lost in men's singles to Liam Lamb 11-3, 11-6, in men's doubles with David Richardson to Jimmy Liong Kai Long and Nasa Hatakeyama 11-2, 11-7, and in mixed doubles with Jessica Christie to Lachy Donnelly and Seina Shima 11-1, 1-11, 11-5. His next event is the PPA125 Adelaide on December 11-13, 2026."
+    ],
+    "vi": [
+      "Aaron Blitz là tay vợt pickleball chuyên nghiệp người Úc đến từ Mornington, Victoria. Tính đến ngày 4 tháng 12 năm 2026, tay vợt 30 tuổi này, có biệt danh Blitzy, đứng số 252 trên bảng xếp hạng pickleball nam thế giới với 102.9 điểm. Anh thuận tay phải.",
+      "Blitz là người tiên phong của pickleball Úc. Anh sáng lập Câu lạc bộ Pickleball Đông Nam Melbourne, trở thành Thư ký sáng lập của Pickleball Victoria và tham gia ban điều hành trong nhiều năm, và bắt đầu chơi pickleball trong lúc học bằng Kinh doanh tại Đại học Monash và làm huấn luyện viên quần vợt bán thời gian. Năm 2018, khi anh bắt đầu, toàn bang Victoria chỉ có một lưới và bốn vợt. Anh vô địch quốc gia Úc năm 2019 ở cả nội dung đơn và đôi, nhiều lần vô địch bang tại Victoria và Queensland, và đại diện Victoria với tư cách tay vợt nam số một của bang. Anh là tay vợt được JOOLA tài trợ, một giáo viên, và là người đã vượt qua bệnh Hodgkin's lymphoma.",
+      "Blitz làm đội trưởng đội Melbourne Mavericks tại Major League Pickleball Australia từ khi giải đấu ra mắt năm 2023, và từng thi đấu giải AO Pickleball Slam, giải pickleball 100.000 đô la đầu tiên trên thế giới, tổ chức cùng giải quần vợt Australian Open. Tại giải WALKER Australia Pickleball Cup 2026 ở Brisbane tháng 10, anh thua đơn nam trước Liam Lamb 11-3, 11-6, thua đôi nam cùng David Richardson trước Jimmy Liong Kai Long và Nasa Hatakeyama 11-2, 11-7, và thua đôi nam nữ cùng Jessica Christie trước Lachy Donnelly và Seina Shima 11-1, 1-11, 11-5. Giải đấu tiếp theo của anh là PPA125 Adelaide từ ngày 11 đến ngày 13 tháng 12 năm 2026."
+    ]
+  },
+  "nextEvent": {
+    "name": "PPA125 - Adelaide",
+    "dates": {
+      "en": "Dec 11-13, 2026",
+      "vi": "Ngày 11-13 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "Elizabeth East, SA, Australia",
+      "vi": "Elizabeth East, SA, Úc"
+    }
+  },
+  "newsSlugToken": "aaron-blitz",
+  "newsTitleToken": "Aaron Blitz",
+  "titles": [
+    {
+      "year": 2019,
+      "title": {
+        "en": "Australian National Championships - Singles Gold",
+        "vi": "Vô địch quốc gia Úc - Vàng đơn nam"
+      },
+      "detail": {
+        "en": "Won the men's singles title at the Australian National Championships in 2019.",
+        "vi": "Vô địch đơn nam tại giải vô địch quốc gia Úc năm 2019."
+      }
+    },
+    {
+      "year": 2019,
+      "title": {
+        "en": "Australian National Championships - Doubles Gold",
+        "vi": "Vô địch quốc gia Úc - Vàng đôi nam"
+      },
+      "detail": {
+        "en": "Won the men's doubles title at the Australian National Championships in 2019.",
+        "vi": "Vô địch đôi nam tại giải vô địch quốc gia Úc năm 2019."
+      }
+    },
+    {
+      "year": 2023,
+      "title": {
+        "en": "Melbourne Mavericks captain - MLP Australia launch",
+        "vi": "Đội trưởng Melbourne Mavericks - MLP Australia ra mắt"
+      },
+      "detail": {
+        "en": "Selected as captain of the Melbourne Mavericks when the PPA Tour and MLP Australia launched in 2023 with a $1 million prize pool.",
+        "vi": "Được chọn làm đội trưởng Melbourne Mavericks khi PPA Tour và MLP Australia ra mắt năm 2023 với tổng tiền thưởng 1 triệu đô la."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Aaron Blitz?",
+        "a": "Aaron Blitz is an Australian professional pickleball player from Mornington, Victoria, a pioneer of the sport in Australia and captain of the Melbourne Mavericks in MLP Australia."
+      },
+      {
+        "q": "What is Aaron Blitz's world ranking?",
+        "a": "As of December 4, 2026, he is No. 252 in the Men's World Pickleball Rankings with 102.9 points."
+      },
+      {
+        "q": "What are Aaron Blitz's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What did Blitz achieve in Australian pickleball?",
+        "a": "He founded the Southeast Melbourne Pickleball Club, won the 2019 Australian National Championships in singles and doubles, and has captained the Melbourne Mavericks since MLP Australia launched in 2023."
+      },
+      {
+        "q": "What is Aaron Blitz's next event?",
+        "a": "The PPA125 Adelaide in Elizabeth East, South Australia, on December 11-13, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Aaron Blitz là ai?",
+        "a": "Aaron Blitz là tay vợt pickleball chuyên nghiệp người Úc đến từ Mornington, Victoria, người tiên phong của môn thể thao này tại Úc và đội trưởng Melbourne Mavericks tại MLP Australia."
+      },
+      {
+        "q": "Aaron Blitz xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 252 trên bảng xếp hạng pickleball nam thế giới với 102.9 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Aaron Blitz là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Blitz đã đạt được gì trong làng pickleball Úc?",
+        "a": "Anh sáng lập Câu lạc bộ Pickleball Đông Nam Melbourne, vô địch quốc gia Úc 2019 ở cả nội dung đơn và đôi, và làm đội trưởng Melbourne Mavericks từ khi MLP Australia ra mắt năm 2023."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Aaron Blitz là gì?",
+        "a": "Giải PPA125 Adelaide tại Elizabeth East, Nam Úc, từ ngày 11 đến ngày 13 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const TOBIAS_MORENO: PlayerProfile = {
+  "heroImage": "/images/players/tobias-moreno-hero.webp",
+  "heroImage768": "/images/players/tobias-moreno-hero-768.webp",
+  "heroAlt": {
+    "en": "Tobias Moreno smiling in a portrait, wearing a green patterned shirt.",
+    "vi": "Tobias Moreno mỉm cười trong ảnh chân dung, mặc áo họa tiết xanh lá."
+  },
+  "slug": "tobias-moreno",
+  "name": "Tobias Moreno",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 253,
+  "wprPoints": "102.45",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour 2026 - four tournaments played",
+        "vi": "PPA Tour 2026 - thi đấu bốn giải"
+      },
+      "value": {
+        "en": "Career prize money $75",
+        "vi": "Tiền thưởng sự nghiệp 75 đô la"
+      },
+      "sub": {
+        "en": "All from 2026 on the PPA Tour, per DinkBank.",
+        "vi": "Tất cả từ năm 2026 tại PPA Tour, theo DinkBank."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Jacksonville, FL",
+    "vi": "Jacksonville, FL"
+  },
+  "meta": {
+    "en": {
+      "title": "Tobias Moreno - Profile, Rankings, Titles and News",
+      "description": "Tobias Moreno is an American pickleball player from Jacksonville and the men's world No. 253 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Tobias Moreno - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Tobias Moreno là tay vợt pickleball người Mỹ đến từ Jacksonville và đứng số 253 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Tobias Moreno is an American professional pickleball player from Jacksonville, Florida. As of December 4, 2026, the 33-year-old, nicknamed Tobi, is No. 253 in the Men's World Pickleball Rankings with 102.45 points. He plays left-handed.",
+      "Moreno has played four PPA tournaments, according to his PPA Tour athlete page, and his career prize money stands at $75 from 2026, all on the PPA Tour. His contract status with the UPA is unsigned.",
+      "No verified match results, background, prior sport or turned-pro year was found for Moreno in the sources read on December 4, 2026, and he is not registered for any upcoming tournament on his pickleball.com profile. His profile is kept to the verified ranking, DUPR and earnings facts until further sourced results appear."
+    ],
+    "vi": [
+      "Tobias Moreno là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Jacksonville, Florida. Tính đến ngày 4 tháng 12 năm 2026, tay vợt 33 tuổi này, có biệt danh Tobi, đứng số 253 trên bảng xếp hạng pickleball nam thế giới với 102.45 điểm. Anh thuận tay trái.",
+      "Moreno đã thi đấu bốn giải PPA, theo trang vận động viên PPA Tour của anh, và tổng tiền thưởng sự nghiệp của anh là 75 đô la từ năm 2026, tất cả tại PPA Tour. Anh chưa ký hợp đồng với UPA.",
+      "Không tìm thấy kết quả trận đấu, thông tin nền tảng, môn thể thao trước đây hay năm chuyển sang thi đấu chuyên nghiệp đã xác minh của Moreno trong các nguồn đã đọc ngày 4 tháng 12 năm 2026, và anh không đăng ký giải đấu sắp tới nào trên hồ sơ pickleball.com của mình. Hồ sơ này chỉ ghi các dữ kiện đã xác minh về thứ hạng, DUPR và tiền thưởng cho đến khi có thêm kết quả có nguồn."
+    ]
+  },
+  "newsSlugToken": "tobias-moreno",
+  "newsTitleToken": "Tobias Moreno",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour - Men's World No. 253",
+        "vi": "PPA Tour - Số 253 thế giới nam"
+      },
+      "detail": {
+        "en": "Reached No. 253 in the Men's World Pickleball Rankings with 102.45 points as of December 4, 2026, after four PPA tournaments.",
+        "vi": "Đạt số 253 trên bảng xếp hạng pickleball nam thế giới với 102.45 điểm tính đến ngày 4 tháng 12 năm 2026, sau bốn giải PPA."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Tobias Moreno?",
+        "a": "Tobias Moreno is an American professional pickleball player from Jacksonville, Florida, who plays left-handed and is nicknamed Tobi."
+      },
+      {
+        "q": "What is Tobias Moreno's world ranking?",
+        "a": "As of December 4, 2026, he is No. 253 in the Men's World Pickleball Rankings with 102.45 points."
+      },
+      {
+        "q": "What are Tobias Moreno's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "How many PPA tournaments has Moreno played?",
+        "a": "Four PPA tournaments, according to his PPA Tour athlete page. His career prize money stands at $75 from 2026, all on the PPA Tour."
+      },
+      {
+        "q": "What is Tobias Moreno's next event?",
+        "a": "No upcoming tournament is listed on his pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Tobias Moreno là ai?",
+        "a": "Tobias Moreno là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Jacksonville, Florida, thuận tay trái và có biệt danh Tobi."
+      },
+      {
+        "q": "Tobias Moreno xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 253 trên bảng xếp hạng pickleball nam thế giới với 102.45 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Tobias Moreno là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Moreno đã thi đấu bao nhiêu giải PPA?",
+        "a": "Bốn giải PPA, theo trang vận động viên PPA Tour của anh. Tổng tiền thưởng sự nghiệp của anh là 75 đô la từ năm 2026, tất cả tại PPA Tour."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Tobias Moreno là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const ALBERTO_SECCIA: PlayerProfile = {
+  "heroImage": "/images/players/alberto-seccia-hero.webp",
+  "heroImage768": "/images/players/alberto-seccia-hero-768.webp",
+  "heroAlt": {
+    "en": "Alberto Seccia in a white Arronax polo and blue cap, arms crossed, in a studio portrait.",
+    "vi": "Alberto Seccia trong áo polo Arronax trắng và mũ xanh, khoanh tay, ảnh chân dung studio."
+  },
+  "slug": "alberto-seccia",
+  "name": "Alberto Seccia",
+  "hasVi": true,
+  "country": {
+    "en": "Italy",
+    "vi": "Ý"
+  },
+  "countryCode": "it",
+  "tourLabel": "PPA Tour",
+  "wprRank": 254,
+  "wprPoints": "101.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.357",
+    "doubles": "5.539",
+    "note": {
+      "en": "Headline DUPR ratings shown on his DUPR-powered pickleball.com record, read Dec 4, 2026. Not listed on the dupr.com public Top Rankings as rendered that day.",
+      "vi": "Điểm DUPR tiêu đề hiển thị trên hồ sơ DUPR pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026. Không có tên trên bảng xếp hạng công khai dupr.com theo hiển thị ngày hôm đó."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2025 European Championships - singles bronze for Italy",
+        "vi": "European Championships 2025 - đồng đơn nam cho Ý"
+      },
+      "value": {
+        "en": "Also 2025 Italian singles champion",
+        "vi": "Đồng thời vô địch đơn Ý 2025"
+      },
+      "sub": {
+        "en": "Represented Italy at the European Championships and World Cup.",
+        "vi": "Đại diện Ý tại European Championships và World Cup."
+      }
+    },
+    {
+      "label": {
+        "en": "2026 Italian doubles champion",
+        "vi": "Vô địch đôi Ý 2026"
+      },
+      "value": {
+        "en": "Also won the 2026 Italian Team Championships",
+        "vi": "Đồng thời vô địch giải đồng đội Ý 2026"
+      },
+      "sub": {
+        "en": "Won 13 medals across the European circuit.",
+        "vi": "Giành 13 huy chương trên hệ thống châu Âu."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Alberto Seccia - Profile, Rankings, Titles and News",
+      "description": "Alberto Seccia is an Italian pickleball player, a 2025 European Championships singles bronze medallist and the men's world No. 254 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Alberto Seccia - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Alberto Seccia là tay vợt pickleball người Ý, huy chương đồng đơn nam tại European Championships 2025 và đứng số 254 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Alberto Seccia is an Italian professional pickleball player from Rome, a 5.0 FITP player who turned professional in 2024. As of December 4, 2026, he is No. 254 in the Men's World Pickleball Rankings with 101.6 points. He plays right-handed.",
+      "Seccia is a member of the Italian National Team and represented Italy at the European Championships and the World Cup. At the 2025 European Championships in Rome he won singles bronze for Italy, and he played for Team Europe at the 2025 WPC Masters. He is the 2025 Italian singles champion and the 2026 Italian doubles champion, won the 2026 Italian Team Championships, and won 13 medals across the European circuit. PickleballSpot Italy rated him its Best Player of 2025, with a No. 1 seed at 10.271 and top final ranking of 706.271.",
+      "At the Rome Open 2026 on October 16-18, Seccia won men's singles bronze and men's doubles silver with Georgi Nikolov, losing the final 15-0 to Louis Laville and Ben Cawston. At the PPA Tour Europe P125 in Lille on November 13-15, 2026, he won men's doubles silver with Davide Vendrame, beating Theo Platel and Boris Paque 11-8, 11-7 in the semi-final and losing the final to James Ling and Martin Thomas 3-11, 6-11. He beat Benoit Vinchent 11-0, 11-1 in singles, lost to James Ling 1-11, 3-11, and lost the mixed doubles bronze-medal match with Anne Servaes 16-18 to James Ling and Ellie Tomkinson. No upcoming tournament is listed on his pickleball.com profile."
+    ],
+    "vi": [
+      "Alberto Seccia là tay vợt pickleball chuyên nghiệp người Ý đến từ Rome, tay vợt 5.0 FITP chuyển sang thi đấu chuyên nghiệp năm 2024. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 254 trên bảng xếp hạng pickleball nam thế giới với 101.6 điểm. Anh thuận tay phải.",
+      "Seccia là thành viên đội tuyển quốc gia Ý và đại diện Ý tại European Championships và World Cup. Tại European Championships 2025 ở Rome, anh giành huy chương đồng đơn nam cho Ý, và thi đấu cho Team Europe tại WPC Masters 2025. Anh là nhà vô địch đơn Ý 2025 và vô địch đôi Ý 2026, vô địch giải đồng đội Ý 2026, và giành 13 huy chương trên hệ thống châu Âu. PickleballSpot Italy xếp anh là Tay vợt xuất sắc nhất năm 2025, với vị trí hạt giống số 1 ở mức 10.271 và thứ hạng chung kết cao nhất 706.271.",
+      "Tại giải Rome Open 2026 từ ngày 16 đến ngày 18 tháng 10, Seccia giành huy chương đồng đơn nam và huy chương bạc đôi nam cùng Georgi Nikolov, thua trận chung kết 15-0 trước Louis Laville và Ben Cawston. Tại giải PPA Tour Europe P125 ở Lille từ ngày 13 đến ngày 15 tháng 11 năm 2026, anh giành huy chương bạc đôi nam cùng Davide Vendrame, thắng Theo Platel và Boris Paque 11-8, 11-7 tại bán kết và thua trận chung kết trước James Ling và Martin Thomas 3-11, 6-11. Anh thắng Benoit Vinchent 11-0, 11-1 ở nội dung đơn, thua James Ling 1-11, 3-11, và thua trận tranh huy chương đồng đôi nam nữ cùng Anne Servaes 16-18 trước James Ling và Ellie Tomkinson. Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của anh."
+    ]
+  },
+  "newsSlugToken": "alberto-seccia",
+  "newsTitleToken": "Alberto Seccia",
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "European Championships - Singles Bronze",
+        "vi": "European Championships - Đồng đơn nam"
+      },
+      "detail": {
+        "en": "Won singles bronze for Italy at the 2025 European Championships in Rome.",
+        "vi": "Giành huy chương đồng đơn nam cho Ý tại European Championships 2025 ở Rome."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Italian National Championships - Singles Champion",
+        "vi": "Vô địch quốc gia Ý - Vô địch đơn nam"
+      },
+      "detail": {
+        "en": "Won the 2025 Italian singles title.",
+        "vi": "Vô địch đơn nam Ý năm 2025."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "PickleballSpot Italy - Best Player of the Year",
+        "vi": "PickleballSpot Italy - Tay vợt xuất sắc nhất năm"
+      },
+      "detail": {
+        "en": "Rated No. 1 seed at 10.271 and topped the final rankings at 706.271.",
+        "vi": "Được xếp hạt giống số 1 ở mức 10.271 và đứng đầu bảng xếp hạng chung kết với 706.271."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Italian National Championships - Doubles Champion",
+        "vi": "Vô địch quốc gia Ý - Vô địch đôi nam"
+      },
+      "detail": {
+        "en": "Won the 2026 Italian doubles title and the 2026 Italian Team Championships.",
+        "vi": "Vô địch đôi nam Ý năm 2026 và giải đồng đội Ý năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Rome Open - Men's Doubles Silver",
+        "vi": "Rome Open - Bạc đôi nam"
+      },
+      "detail": {
+        "en": "Won men's doubles silver with Georgi Nikolov and men's singles bronze at the Rome Open on October 16-18, 2026.",
+        "vi": "Giành huy chương bạc đôi nam cùng Georgi Nikolov và huy chương đồng đơn nam tại Rome Open từ ngày 16 đến ngày 18 tháng 10 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Europe P125 Lille - Men's Doubles Silver",
+        "vi": "PPA Tour Europe P125 Lille - Bạc đôi nam"
+      },
+      "detail": {
+        "en": "Won men's doubles silver with Davide Vendrame, losing the final to James Ling and Martin Thomas 3-11, 6-11.",
+        "vi": "Giành huy chương bạc đôi nam cùng Davide Vendrame, thua trận chung kết trước James Ling và Martin Thomas 3-11, 6-11."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Alberto Seccia?",
+        "a": "Alberto Seccia is an Italian professional pickleball player from Rome, a member of the Italian National Team who turned professional in 2024."
+      },
+      {
+        "q": "What is Alberto Seccia's world ranking?",
+        "a": "As of December 4, 2026, he is No. 254 in the Men's World Pickleball Rankings with 101.6 points."
+      },
+      {
+        "q": "What are Alberto Seccia's DUPR ratings?",
+        "a": "His headline DUPR ratings are singles 5.357 and doubles 5.539, as shown on his DUPR-powered pickleball.com record on December 4, 2026."
+      },
+      {
+        "q": "What did Seccia win at the 2025 European Championships?",
+        "a": "He won singles bronze for Italy at the 2025 European Championships in Rome, and he also played for Team Europe at the 2025 WPC Masters."
+      },
+      {
+        "q": "What is Alberto Seccia's next event?",
+        "a": "No upcoming tournament is listed on his pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Alberto Seccia là ai?",
+        "a": "Alberto Seccia là tay vợt pickleball chuyên nghiệp người Ý đến từ Rome, thành viên đội tuyển quốc gia Ý, chuyển sang thi đấu chuyên nghiệp năm 2024."
+      },
+      {
+        "q": "Alberto Seccia xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 254 trên bảng xếp hạng pickleball nam thế giới với 101.6 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Alberto Seccia là bao nhiêu?",
+        "a": "Điểm DUPR tiêu đề của anh là đơn 5.357 và đôi 5.539, theo hiển thị trên hồ sơ DUPR pickleball.com của anh ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Seccia đã giành được gì tại European Championships 2025?",
+        "a": "Anh giành huy chương đồng đơn nam cho Ý tại European Championships 2025 ở Rome, và cũng thi đấu cho Team Europe tại WPC Masters 2025."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Alberto Seccia là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const NGUYEN_HUY: PlayerProfile = {
+  "heroImage": "/images/players/nguyen-huy-hero.webp",
+  "heroImage768": "/images/players/nguyen-huy-hero-768.webp",
+  "heroAlt": {
+    "en": "Nguyen Huy in a Kamito RX1 shirt pointing both index fingers up in a studio portrait.",
+    "vi": "Nguyễn Huy trong áo Kamito RX1, giơ hai ngón trỏ, ảnh chân dung studio."
+  },
+  "slug": "nguyen-huy",
+  "name": "Nguyen Huy",
+  "hasVi": true,
+  "country": {
+    "en": "Vietnam",
+    "vi": "Việt Nam"
+  },
+  "countryCode": "vn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 255,
+  "wprPoints": "100.9",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Nguyen Huy - Profile, Rankings, Titles and News",
+      "description": "Nguyen Huy is a Vietnamese pickleball player on the PPA Tour Asia circuit and the men's world No. 255 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Nguyễn Huy - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Nguyễn Huy là tay vợt pickleball người Việt Nam thi đấu tại hệ thống PPA Tour Asia và đứng số 255 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Nguyen Huy is a Vietnamese professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, he is No. 255 in the Men's World Pickleball Rankings with 100.9 points. He plays right-handed.",
+      "At the Hong Kong Slam in 2026 he played men's doubles with Le Xuan Duc, losing to Ben Johns and Gabriel Tardio 11-1, 11-4. At the Hong Kong Open in 2025 he played men's doubles with Hung Pham against George Wall and Joseph Wild.",
+      "His career prize money stands at $275 from 2025, all on the PPA Tour, and his contract status with the UPA is unsigned. His PPA Tour athlete page returns a 404 error, so his rank and points are taken from the PPA Tour men's leaderboard board as read on December 4, 2026, and his full age and residence are not listed in the verified sources read. He is not registered for any upcoming tournament on his pickleball.com profile."
+    ],
+    "vi": [
+      "Nguyễn Huy là tay vợt pickleball chuyên nghiệp người Việt Nam thi đấu tại hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 255 trên bảng xếp hạng pickleball nam thế giới với 100.9 điểm. Anh thuận tay phải.",
+      "Tại Hong Kong Slam năm 2026, anh đánh đôi nam cùng Lê Xuân Đức, thua Ben Johns và Gabriel Tardio 11-1, 11-4. Tại Hong Kong Open năm 2025, anh đánh đôi nam cùng Hùng Phạm trước George Wall và Joseph Wild.",
+      "Tổng tiền thưởng sự nghiệp của anh là 275 đô la từ năm 2025, tất cả tại PPA Tour, và anh chưa ký hợp đồng với UPA. Trang vận động viên PPA Tour của anh trả về lỗi 404, vì vậy thứ hạng và điểm số của anh được lấy từ bảng xếp hạng nam PPA Tour theo kết quả đọc ngày 4 tháng 12 năm 2026, và tuổi đầy đủ cùng nơi cư trú của anh không được ghi trong các nguồn đã xác minh đã đọc. Anh không đăng ký giải đấu sắp tới nào trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "newsSlugToken": "nguyen-huy",
+  "newsTitleToken": "Nguyen Huy",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Hong Kong Slam - Men's Doubles",
+        "vi": "Hong Kong Slam - Đôi nam"
+      },
+      "detail": {
+        "en": "Played men's doubles with Le Xuan Duc and lost to Ben Johns and Gabriel Tardio 11-1, 11-4.",
+        "vi": "Đánh đôi nam cùng Lê Xuân Đức và thua Ben Johns và Gabriel Tardio 11-1, 11-4."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Nguyen Huy?",
+        "a": "Nguyen Huy is a Vietnamese professional pickleball player on the PPA Tour Asia circuit who plays right-handed."
+      },
+      {
+        "q": "What is Nguyen Huy's world ranking?",
+        "a": "As of December 4, 2026, he is No. 255 in the Men's World Pickleball Rankings with 100.9 points, as read from the PPA Tour men's leaderboard."
+      },
+      {
+        "q": "What are Nguyen Huy's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What did Nguyen Huy play at the Hong Kong Slam 2026?",
+        "a": "He played men's doubles with Le Xuan Duc, beating Longsheng Liu and Hai Dang Ngo 11-3, 11-7 in the round of 64 and losing to Ben Johns and Gabriel Tardio 11-1, 11-4 in the round of 32."
+      },
+      {
+        "q": "What is Nguyen Huy's next event?",
+        "a": "No upcoming tournament is listed on his pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Nguyễn Huy là ai?",
+        "a": "Nguyễn Huy là tay vợt pickleball chuyên nghiệp người Việt Nam thi đấu tại hệ thống PPA Tour Asia, thuận tay phải."
+      },
+      {
+        "q": "Nguyễn Huy xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 255 trên bảng xếp hạng pickleball nam thế giới với 100.9 điểm, theo kết quả đọc từ bảng xếp hạng nam PPA Tour."
+      },
+      {
+        "q": "Điểm DUPR của Nguyễn Huy là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Nguyễn Huy đã thi đấu gì tại Hong Kong Slam 2026?",
+        "a": "Anh thi đấu đôi nam cùng Lê Xuân Đức, thắng Longsheng Liu và Hai Dang Ngo 11-3, 11-7 ở vòng 64 và thua Ben Johns và Gabriel Tardio 11-1, 11-4 ở vòng 32."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Nguyễn Huy là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const ANNA_CLARICE_PATRIMONIO: PlayerProfile = {
+  "heroImage": "/images/players/anna-clarice-patrimonio-hero.webp",
+  "heroImage768": "/images/players/anna-clarice-patrimonio-hero-768.webp",
+  "heroAlt": {
+    "en": "Anna Clarice Patrimonio smiling in a portrait at an indoor pickleball arena, wearing a paddle-shaped necklace.",
+    "vi": "Anna Clarice Patrimonio mỉm cười trong ảnh chân dung tại nhà thi đấu pickleball, đeo dây chuyền hình vợt."
+  },
+  "slug": "anna-clarice-patrimonio",
+  "name": "Anna Clarice Patrimonio",
+  "hasVi": true,
+  "country": {
+    "en": "Philippines",
+    "vi": "Philippines"
+  },
+  "countryCode": "ph",
+  "tourLabel": "PPA Tour",
+  "wprRank": 251,
+  "wprPoints": "57.95",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "WPC Asia Pickleball Open 2025 - women's singles 19+ Open gold",
+        "vi": "WPC Asia Pickleball Open 2025 - vàng đơn nữ 19+ Open"
+      },
+      "value": {
+        "en": "Beat Mihika Yadav 21-17 in the final",
+        "vi": "Thắng Mihika Yadav 21-17 trong trận chung kết"
+      },
+      "sub": {
+        "en": "Also women's doubles 19+ Open silver at the same event.",
+        "vi": "Đồng thời giành bạc đôi nữ 19+ Open tại cùng giải đấu."
+      }
+    },
+    {
+      "label": {
+        "en": "World Pickleball Championship 2025 - women's singles 19+ Open gold",
+        "vi": "World Pickleball Championship 2025 - vàng đơn nữ 19+ Open"
+      },
+      "value": {
+        "en": "Hoiana, Vietnam",
+        "vi": "Hoiana, Việt Nam"
+      },
+      "sub": {
+        "en": "Also won a bronze medal at the same event.",
+        "vi": "Đồng thời giành một huy chương đồng tại cùng giải đấu."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Quezon City, Philippines",
+    "vi": "Quezon City, Philippines"
+  },
+  "meta": {
+    "en": {
+      "title": "Anna Clarice Patrimonio - Profile, Rankings, Titles and News",
+      "description": "Anna Clarice Patrimonio is a Filipino pickleball player, a WPC Asia Open and World Championship singles gold medallist and the women's world No. 251 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Anna Clarice Patrimonio - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Anna Clarice Patrimonio là tay vợt pickleball người Philippines, nhà vô địch đơn nữ tại WPC Asia Open và World Championship, đứng số 251 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Anna Clarice Patrimonio is a Filipino professional pickleball player from Quezon City, Philippines. As of December 4, 2026, she is No. 251 in the Women's World Pickleball Rankings with 57.95 points. The 33-year-old, a former tennis star and the daughter of basketball legend Alvin Patrimonio, plays right-handed.",
+      "Patrimonio's best results came in 2025. At the WPC Asia Pickleball Open in Pattaya, Thailand, in March 2025, she won the women's singles 19+ Open gold, beating Mihika Yadav of India 21-17 in the final, and took women's doubles 19+ Open silver with Karina Dwipayani of Indonesia, losing the final 21-5 to Kaifen Yi and Ting Wen Wang. Earlier in 2025 she won women's singles 19+ Open gold at the World Pickleball Championship in Hoiana, Vietnam, and added a bronze medal at the same event.",
+      "At the WPC Asia Grand Slam in China in 2025, Patrimonio won silver in the women's singles 19+ Open and bronze in the team event with Team Philippines. On the PPA Tour Asia circuit she played the Vibrant Linping Hangzhou Open in 2025, the PPA Asia 125 Tomaz Cup in 2026 in women's doubles with Miyu Hazawa, and the PPA Asia 1000 MB Hanoi Cup in 2026 in women's doubles with Christy Sanosa. Her career prize money stands at $585 from 2025, all on the PPA Tour, and she is not registered for any upcoming tournament on her pickleball.com profile."
+    ],
+    "vi": [
+      "Anna Clarice Patrimonio là tay vợt pickleball chuyên nghiệp người Philippines đến từ Quezon City, Philippines. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 251 trên bảng xếp hạng pickleball nữ thế giới với 57.95 điểm. Tay vợt 33 tuổi này, từng là ngôi sao quần vợt và là con gái của huyền thoại bóng rổ Alvin Patrimonio, thuận tay phải.",
+      "Kết quả tốt nhất của Patrimonio đến trong năm 2025. Tại giải WPC Asia Pickleball Open ở Pattaya, Thái Lan, tháng 3 năm 2025, cô vô địch đơn nữ 19+ Open, thắng Mihika Yadav của Ấn Độ 21-17 trong trận chung kết, và giành huy chương bạc đôi nữ 19+ Open cùng Karina Dwipayani của Indonesia, thua trận chung kết 21-5 trước Kaifen Yi và Ting Wen Wang. Đầu năm 2025, cô vô địch đơn nữ 19+ Open tại World Pickleball Championship ở Hoiana, Việt Nam, và giành thêm một huy chương đồng tại cùng giải đấu.",
+      "Tại giải WPC Asia Grand Slam ở Trung Quốc năm 2025, Patrimonio giành huy chương bạc đơn nữ 19+ Open và huy chương đồng đồng đội cùng đội tuyển Philippines. Trên hệ thống PPA Tour Asia, cô thi đấu giải Vibrant Linping Hangzhou Open năm 2025, giải PPA Asia 125 Tomaz Cup năm 2026 ở nội dung đôi nữ cùng Miyu Hazawa, và giải PPA Asia 1000 MB Hanoi Cup năm 2026 ở nội dung đôi nữ cùng Christy Sanosa. Tổng tiền thưởng sự nghiệp của cô là 585 đô la từ năm 2025, tất cả tại PPA Tour, và cô không đăng ký giải đấu sắp tới nào trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "newsSlugToken": "anna-clarice-patrimonio",
+  "newsTitleToken": "Anna Clarice Patrimonio",
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "WPC Asia Pickleball Open - Women's Singles 19+ Open Gold",
+        "vi": "WPC Asia Pickleball Open - Vàng đơn nữ 19+ Open"
+      },
+      "detail": {
+        "en": "Beat Mihika Yadav of India 21-17 in the final in Pattaya, Thailand.",
+        "vi": "Thắng Mihika Yadav của Ấn Độ 21-17 trong trận chung kết tại Pattaya, Thái Lan."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "WPC Asia Pickleball Open - Women's Doubles 19+ Open Silver",
+        "vi": "WPC Asia Pickleball Open - Bạc đôi nữ 19+ Open"
+      },
+      "detail": {
+        "en": "Took silver with Karina Dwipayani, losing the final 21-5 to Kaifen Yi and Ting Wen Wang.",
+        "vi": "Giành huy chương bạc cùng Karina Dwipayani, thua trận chung kết 21-5 trước Kaifen Yi và Ting Wen Wang."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "World Pickleball Championship - Women's Singles 19+ Open Gold",
+        "vi": "World Pickleball Championship - Vàng đơn nữ 19+ Open"
+      },
+      "detail": {
+        "en": "Won gold in Hoiana, Vietnam, and added a bronze medal at the same event.",
+        "vi": "Vô địch tại Hoiana, Việt Nam, và giành thêm một huy chương đồng tại cùng giải đấu."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "WPC Asia Grand Slam - Women's Singles 19+ Open Silver",
+        "vi": "WPC Asia Grand Slam - Bạc đơn nữ 19+ Open"
+      },
+      "detail": {
+        "en": "Took silver in China and bronze in the team event with Team Philippines.",
+        "vi": "Giành huy chương bạc tại Trung Quốc và huy chương đồng đồng đội cùng đội tuyển Philippines."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Anna Clarice Patrimonio?",
+        "a": "Anna Clarice Patrimonio is a Filipino professional pickleball player from Quezon City, a former tennis star and the daughter of basketball legend Alvin Patrimonio."
+      },
+      {
+        "q": "What is Anna Clarice Patrimonio's world ranking?",
+        "a": "As of December 4, 2026, she is No. 251 in the Women's World Pickleball Rankings with 57.95 points."
+      },
+      {
+        "q": "What are Anna Clarice Patrimonio's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What did Patrimonio win at the WPC Asia Pickleball Open 2025?",
+        "a": "She won the women's singles 19+ Open gold, beating Mihika Yadav 21-17 in the final, and took women's doubles 19+ Open silver with Karina Dwipayani."
+      },
+      {
+        "q": "What is Anna Clarice Patrimonio's next event?",
+        "a": "No upcoming tournament is listed on her pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Anna Clarice Patrimonio là ai?",
+        "a": "Anna Clarice Patrimonio là tay vợt pickleball chuyên nghiệp người Philippines đến từ Quezon City, từng là ngôi sao quần vợt và là con gái của huyền thoại bóng rổ Alvin Patrimonio."
+      },
+      {
+        "q": "Anna Clarice Patrimonio xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 251 trên bảng xếp hạng pickleball nữ thế giới với 57.95 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Anna Clarice Patrimonio là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của cô."
+      },
+      {
+        "q": "Patrimonio đã giành được gì tại WPC Asia Pickleball Open 2025?",
+        "a": "Cô vô địch đơn nữ 19+ Open, thắng Mihika Yadav 21-17 trong trận chung kết, và giành huy chương bạc đôi nữ 19+ Open cùng Karina Dwipayani."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Anna Clarice Patrimonio là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const VIRVIENICA_ISEARIS_BEJOSANO: PlayerProfile = {
+  "slug": "virvienica-isearis-bejosano",
+  "name": "Virvienica Isearis Bejosano",
+  "hasVi": true,
+  "country": {
+    "en": "Philippines",
+    "vi": "Philippines"
+  },
+  "countryCode": "ph",
+  "tourLabel": "PPA Tour",
+  "wprRank": 252,
+  "wprPoints": "57.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Skechers International 2026 - Open 19+ women's singles 2nd runner-up",
+        "vi": "Skechers International 2026 - hạng ba đơn nữ 19+ Open"
+      },
+      "value": {
+        "en": "Tomaz Pickleball Club, Subang Jaya",
+        "vi": "Câu lạc bộ Pickleball Tomaz, Subang Jaya"
+      },
+      "sub": {
+        "en": "Jas Almaguer won the title; Angie Bong was 1st runner-up.",
+        "vi": "Jas Almaguer vô địch; Angie Bong hạng nhì."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Virvienica Isearis Bejosano - Profile, Rankings, Titles and News",
+      "description": "Virvienica Isearis Bejosano is a Filipino pickleball player on the PPA Tour Asia circuit and the women's world No. 252 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Virvienica Isearis Bejosano - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Virvienica Isearis Bejosano là tay vợt pickleball người Philippines thi đấu tại hệ thống PPA Tour Asia và đứng số 252 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Virvienica Isearis Bejosano is a Filipino professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, the 25-year-old is No. 252 in the Women's World Pickleball Rankings with 57.8 points. She plays right-handed.",
+      "Bejosano's best result of 2026 came at the Skechers International Pickleball Tournament, Malaysia Edition, at Tomaz Pickleball Club in Subang Jaya on May 8-10, 2026, where she finished 2nd runner-up in the Open 19+ women's singles. Jas Almaguer won the title and Angie Bong was 1st runner-up, in a field of 1,282 players from 14 countries.",
+      "At the PPA Asia 125 Tomaz Cup in Subang Jaya in 2026, Bejosano played mixed doubles with George Patrick Mendoza and lost the bronze-medal match 11-3, 4-11, 11-4 to Gianni Martine and Zefeng Li, finishing fourth. She also played women's doubles at the same event with Joanne Wong against Miyu Hazawa and Anna Clarice Patrimonio. No verified background, prior sport or turned-pro year was found for her in the sources read, and she is not registered for any upcoming tournament on her pickleball.com profile."
+    ],
+    "vi": [
+      "Virvienica Isearis Bejosano là tay vợt pickleball chuyên nghiệp người Philippines thi đấu tại hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, tay vợt 25 tuổi này đứng số 252 trên bảng xếp hạng pickleball nữ thế giới với 57.8 điểm. Cô thuận tay phải.",
+      "Kết quả tốt nhất năm 2026 của Bejosano đến tại giải Skechers International Pickleball Tournament, phiên bản Malaysia, ở Câu lạc bộ Pickleball Tomaz tại Subang Jaya từ ngày 8 đến ngày 10 tháng 5 năm 2026, nơi cô xếp hạng ba nội dung đơn nữ 19+ Open. Jas Almaguer vô địch và Angie Bong xếp hạng nhì, trong tổng số 1.282 tay vợt đến từ 14 quốc gia.",
+      "Tại giải PPA Asia 125 Tomaz Cup ở Subang Jaya năm 2026, Bejosano đánh đôi nam nữ cùng George Patrick Mendoza và thua trận tranh huy chương đồng 11-3, 4-11, 11-4 trước Gianni Martine và Zefeng Li, xếp hạng tư chung cuộc. Cô cũng đánh đôi nữ tại cùng giải đấu cùng Joanne Wong trước Miyu Hazawa và Anna Clarice Patrimonio. Không tìm thấy thông tin nền tảng, môn thể thao trước đây hay năm chuyển sang thi đấu chuyên nghiệp đã xác minh của cô trong các nguồn đã đọc, và cô không đăng ký giải đấu sắp tới nào trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "newsSlugToken": "virvienica-isearis-bejosano",
+  "newsTitleToken": "Virvienica Isearis Bejosano",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Skechers International Malaysia - Open 19+ Women's Singles 2nd Runner-Up",
+        "vi": "Skechers International Malaysia - Hạng ba đơn nữ 19+ Open"
+      },
+      "detail": {
+        "en": "Finished 2nd runner-up in the Open 19+ women's singles at Tomaz Pickleball Club, Subang Jaya; Jas Almaguer won the title and Angie Bong was 1st runner-up.",
+        "vi": "Xếp hạng ba nội dung đơn nữ 19+ Open tại Câu lạc bộ Pickleball Tomaz, Subang Jaya; Jas Almaguer vô địch và Angie Bong xếp hạng nhì."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Tomaz Cup - Mixed Doubles 4th Place",
+        "vi": "Tomaz Cup - Hạng tư đôi nam nữ"
+      },
+      "detail": {
+        "en": "Finished fourth with George Patrick Mendoza, losing the bronze-medal match 11-3, 4-11, 11-4 to Gianni Martine and Zefeng Li.",
+        "vi": "Xếp hạng tư cùng George Patrick Mendoza, thua trận tranh huy chương đồng 11-3, 4-11, 11-4 trước Gianni Martine và Zefeng Li."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Virvienica Isearis Bejosano?",
+        "a": "Virvienica Isearis Bejosano is a Filipino professional pickleball player on the PPA Tour Asia circuit who plays right-handed."
+      },
+      {
+        "q": "What is Virvienica Isearis Bejosano's world ranking?",
+        "a": "As of December 4, 2026, she is No. 252 in the Women's World Pickleball Rankings with 57.8 points."
+      },
+      {
+        "q": "What are Virvienica Isearis Bejosano's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What was Bejosano's best result in 2026?",
+        "a": "She finished 2nd runner-up in the Open 19+ women's singles at the Skechers International Pickleball Tournament in Malaysia, and fourth in mixed doubles at the Tomaz Cup with George Patrick Mendoza."
+      },
+      {
+        "q": "What is Virvienica Isearis Bejosano's next event?",
+        "a": "No upcoming tournament is listed on her pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Virvienica Isearis Bejosano là ai?",
+        "a": "Virvienica Isearis Bejosano là tay vợt pickleball chuyên nghiệp người Philippines thi đấu tại hệ thống PPA Tour Asia, thuận tay phải."
+      },
+      {
+        "q": "Virvienica Isearis Bejosano xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 252 trên bảng xếp hạng pickleball nữ thế giới với 57.8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Virvienica Isearis Bejosano là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của cô."
+      },
+      {
+        "q": "Kết quả tốt nhất của Bejosano trong năm 2026 là gì?",
+        "a": "Cô xếp hạng ba nội dung đơn nữ 19+ Open tại giải Skechers International Pickleball Tournament ở Malaysia, và hạng tư nội dung đôi nam nữ tại Tomaz Cup cùng George Patrick Mendoza."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Virvienica Isearis Bejosano là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const MELISSA_BERE: PlayerProfile = {
+  "slug": "melissa-bere",
+  "name": "Melissa Beré",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 253,
+  "wprPoints": "57.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026. Match-level records on pickleball.com show her doubles rating around 4.585 and her singles rating around 4.351 in November 2026; no headline value was found.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026. Các bản ghi trận đấu trên pickleball.com cho thấy điểm đôi của cô khoảng 4.585 và điểm đơn khoảng 4.351 vào tháng 11 năm 2026; không tìm thấy điểm tiêu đề."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Arizona, USA",
+    "vi": "Arizona, Hoa Kỳ"
+  },
+  "meta": {
+    "en": {
+      "title": "Melissa Beré - Profile, Rankings, Titles and News",
+      "description": "Melissa Beré is an American pickleball player from Arizona, a 2026 World Championships competitor and the women's world No. 253 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Melissa Beré - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Melissa Beré là tay vợt pickleball người Mỹ đến từ Arizona, từng thi đấu World Championships 2026 và đứng số 253 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Melissa Beré is an American professional pickleball player from Arizona, USA. As of December 4, 2026, the 40-year-old is No. 253 in the Women's World Pickleball Rankings with 57.8 points. She plays right-handed.",
+      "Beré played the 2026 Opendoor Pickleball World Championships on November 2, 2026. She played mixed doubles with Hayden Rand, losing to Ryan Torresin and Victoria DiMuzio 9-11, 4-11, and lost in singles to Frida Mudsam 2-11, 5-11.",
+      "At the Proton National Tour event in Mesa on October 12, 2026, Beré played singles, beating Kristin Vogel 15-12 and losing to Rozalina Youseva and Christina Chai. Her next event is the PPA Tour Veolia Malibu Showcase in Malibu, California, on December 14-20, 2026. No verified background, prior sport or turned-pro year was found for her in the sources read."
+    ],
+    "vi": [
+      "Melissa Beré là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Arizona, Hoa Kỳ. Tính đến ngày 4 tháng 12 năm 2026, tay vợt 40 tuổi này đứng số 253 trên bảng xếp hạng pickleball nữ thế giới với 57.8 điểm. Cô thuận tay phải.",
+      "Beré thi đấu giải Opendoor Pickleball World Championships 2026 ngày 2 tháng 11 năm 2026. Cô đánh đôi nam nữ cùng Hayden Rand, thua Ryan Torresin và Victoria DiMuzio 9-11, 4-11, và thua đơn nữ trước Frida Mudsam 2-11, 5-11.",
+      "Tại giải Proton National Tour ở Mesa ngày 12 tháng 10 năm 2026, Beré đánh đơn nữ, thắng Kristin Vogel 15-12 và thua Rozalina Youseva và Christina Chai. Giải đấu tiếp theo của cô là PPA Tour Veolia Malibu Showcase tại Malibu, California, từ ngày 14 đến ngày 20 tháng 12 năm 2026. Không tìm thấy thông tin nền tảng, môn thể thao trước đây hay năm chuyển sang thi đấu chuyên nghiệp đã xác minh của cô trong các nguồn đã đọc."
+    ]
+  },
+  "nextEvent": {
+    "name": "PPA Tour: Veolia Malibu Showcase",
+    "dates": {
+      "en": "Dec 14-20, 2026",
+      "vi": "Ngày 14-20 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "Malibu, CA, USA",
+      "vi": "Malibu, CA, Hoa Kỳ"
+    }
+  },
+  "newsSlugToken": "melissa-bere",
+  "newsTitleToken": "Melissa Beré",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "World Championships - Mixed Doubles and Singles",
+        "vi": "World Championships - Đôi nam nữ và đơn nữ"
+      },
+      "detail": {
+        "en": "Played mixed doubles with Hayden Rand and singles at the 2026 Opendoor Pickleball World Championships on November 2, 2026.",
+        "vi": "Thi đấu đôi nam nữ cùng Hayden Rand và đơn nữ tại giải Opendoor Pickleball World Championships 2026 ngày 2 tháng 11 năm 2026."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Proton National Tour Mesa - Singles",
+        "vi": "Proton National Tour Mesa - Đơn nữ"
+      },
+      "detail": {
+        "en": "Played singles at the Proton National Tour event in Mesa on October 12, 2026, beating Kristin Vogel 15-12.",
+        "vi": "Thi đấu đơn nữ tại giải Proton National Tour ở Mesa ngày 12 tháng 10 năm 2026, thắng Kristin Vogel 15-12."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Melissa Beré?",
+        "a": "Melissa Beré is an American professional pickleball player from Arizona, USA, who plays right-handed."
+      },
+      {
+        "q": "What is Melissa Beré's world ranking?",
+        "a": "As of December 4, 2026, she is No. 253 in the Women's World Pickleball Rankings with 57.8 points."
+      },
+      {
+        "q": "What are Melissa Beré's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026. Match-level records show her doubles rating around 4.585 and her singles rating around 4.351 in November 2026."
+      },
+      {
+        "q": "What did Beré play at the 2026 World Championships?",
+        "a": "She played mixed doubles with Hayden Rand, losing to Ryan Torresin and Victoria DiMuzio 9-11, 4-11, and lost in singles to Frida Mudsam 2-11, 5-11."
+      },
+      {
+        "q": "What is Melissa Beré's next event?",
+        "a": "The PPA Tour Veolia Malibu Showcase in Malibu, California, on December 14-20, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Melissa Beré là ai?",
+        "a": "Melissa Beré là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Arizona, Hoa Kỳ, thuận tay phải."
+      },
+      {
+        "q": "Melissa Beré xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 253 trên bảng xếp hạng pickleball nữ thế giới với 57.8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Melissa Beré là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026. Các bản ghi trận đấu cho thấy điểm đôi của cô khoảng 4.585 và điểm đơn khoảng 4.351 vào tháng 11 năm 2026."
+      },
+      {
+        "q": "Beré đã thi đấu gì tại World Championships 2026?",
+        "a": "Cô đánh đôi nam nữ cùng Hayden Rand, thua Ryan Torresin và Victoria DiMuzio 9-11, 4-11, và thua đơn nữ trước Frida Mudsam 2-11, 5-11."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Melissa Beré là gì?",
+        "a": "Giải PPA Tour Veolia Malibu Showcase tại Malibu, California, từ ngày 14 đến ngày 20 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const INDIANA_HEATHER_PEREIRA: PlayerProfile = {
+  "slug": "indiana-heather-pereira",
+  "name": "Indiana Heather-Pereira",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 254,
+  "wprPoints": "55.975",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026. Match-level records on pickleball.com show her doubles rating around 4.465-4.482 in MLP Australia matches in late November 2026; no headline value was found.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026. Các bản ghi trận đấu trên pickleball.com cho thấy điểm đôi của cô khoảng 4.465-4.482 trong các trận MLP Australia cuối tháng 11 năm 2026; không tìm thấy điểm tiêu đề."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "ahm NPL 2026 Round 5 - QLD Female MVP",
+        "vi": "ahm NPL 2026 vòng 5 - MVP nữ QLD"
+      },
+      "value": {
+        "en": "Went 6-0 with the Setters",
+        "vi": "Thắng 6-0 cùng đội Setters"
+      },
+      "sub": {
+        "en": "Played women's singles rubbers for the Setters in NPL Division 2.",
+        "vi": "Đánh đơn nữ cho đội Setters tại NPL Division 2."
+      }
+    },
+    {
+      "label": {
+        "en": "Brisbane Pickleball Open 2025 - Junior Girls Singles 16U gold",
+        "vi": "Brisbane Pickleball Open 2025 - vàng đơn nữ thiếu niên 16U"
+      },
+      "value": {
+        "en": "Beat her younger sister Irie in the final",
+        "vi": "Thắng em gái Irie trong trận chung kết"
+      },
+      "sub": {
+        "en": "Won the three-game final at the PPA Tour Australia event.",
+        "vi": "Vô địch trận chung kết ba ván tại giải PPA Tour Australia."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Brisbane, Qld",
+    "vi": "Brisbane, Qld"
+  },
+  "meta": {
+    "en": {
+      "title": "Indiana Heather-Pereira - Profile, Rankings, Titles and News",
+      "description": "Indiana Heather-Pereira is an Australian junior pickleball player from Brisbane, an NPL Academy athlete and the women's world No. 254 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Indiana Heather-Pereira - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Indiana Heather-Pereira là tay vợt pickleball trẻ người Úc đến từ Brisbane, vận động viên NPL Academy và đứng số 254 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Indiana Heather-Pereira is an Australian junior professional pickleball player from Brisbane, Queensland. As of December 4, 2026, the 17-year-old is No. 254 in the Women's World Pickleball Rankings with 55.975 points. She plays left-handed.",
+      "Heather-Pereira is a crafty left-hander and an NPL Academy athlete. In 2026 she played her second season of NPL Division 2 with the Setters under captain Sonia Bailey. In Round 5 of the 2026 ahm NPL season she was named QLD Female MVP, going 6-0 with the Setters and starting in the women's singles rubbers, including 8-3 against the Reef and 8-1 against the Outback.",
+      "At the PPA Tour Australia Brisbane Pickleball Open in 2025, Heather-Pereira won the Junior Girls Singles 16U gold, beating her younger sister Irie in a three-game final. At the 2026 WALKER Australia Pickleball Cup in Brisbane in October, she played mixed doubles with Luther Ferris, losing to Daiki Tanabe and Katerina Valos 11-1, 11-2, and entered the 18U junior mixed doubles. She also played women's doubles with her sister Irie at the 2024 Trilogy Funds Australian Pickleball Championships and with Memory Lelenoa at the 2026 Stockland Australian Pickleball Championships. No upcoming tournament is listed on her pickleball.com profile."
+    ],
+    "vi": [
+      "Indiana Heather-Pereira là tay vợt pickleball trẻ chuyên nghiệp người Úc đến từ Brisbane, Queensland. Tính đến ngày 4 tháng 12 năm 2026, tay vợt 17 tuổi này đứng số 254 trên bảng xếp hạng pickleball nữ thế giới với 55.975 điểm. Cô thuận tay trái.",
+      "Heather-Pereira là tay vợt thuận tay trái đầy khéo léo và là vận động viên của NPL Academy. Năm 2026, cô thi đấu mùa thứ hai tại NPL Division 2 cùng đội Setters dưới sự dẫn dắt của đội trưởng Sonia Bailey. Ở vòng 5 mùa giải ahm NPL 2026, cô được bầu là MVP nữ QLD, thắng 6-0 cùng đội Setters và đánh chính trong các trận đơn nữ, trong đó có trận thắng 8-3 trước Reef và 8-1 trước Outback.",
+      "Tại giải PPA Tour Australia Brisbane Pickleball Open năm 2025, Heather-Pereira vô địch đơn nữ thiếu niên 16U, thắng em gái Irie trong trận chung kết ba ván. Tại giải WALKER Australia Pickleball Cup 2026 ở Brisbane tháng 10, cô đánh đôi nam nữ cùng Luther Ferris, thua Daiki Tanabe và Katerina Valos 11-1, 11-2, và đăng ký thi đấu đôi nam nữ thiếu niên 18U. Cô cũng đánh đôi nữ cùng em gái Irie tại giải Trilogy Funds Australian Pickleball Championships 2024 và cùng Memory Lelenoa tại giải Stockland Australian Pickleball Championships 2026. Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của cô."
+    ]
+  },
+  "newsSlugToken": "indiana-heather-pereira",
+  "newsTitleToken": "Indiana Heather-Pereira",
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Brisbane Pickleball Open - Junior Girls Singles 16U Gold",
+        "vi": "Brisbane Pickleball Open - Vàng đơn nữ thiếu niên 16U"
+      },
+      "detail": {
+        "en": "Beat her younger sister Irie in a three-game final at the PPA Tour Australia event.",
+        "vi": "Thắng em gái Irie trong trận chung kết ba ván tại giải PPA Tour Australia."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "ahm NPL - QLD Female MVP, Round 5",
+        "vi": "ahm NPL - MVP nữ QLD, vòng 5"
+      },
+      "detail": {
+        "en": "Named QLD Female MVP in Round 5 of the 2026 ahm NPL season, going 6-0 with the Setters in NPL Division 2.",
+        "vi": "Được bầu là MVP nữ QLD ở vòng 5 mùa giải ahm NPL 2026, thắng 6-0 cùng đội Setters tại NPL Division 2."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Indiana Heather-Pereira?",
+        "a": "Indiana Heather-Pereira is a 17-year-old Australian junior pickleball player from Brisbane, Queensland, an NPL Academy athlete who plays left-handed."
+      },
+      {
+        "q": "What is Indiana Heather-Pereira's world ranking?",
+        "a": "As of December 4, 2026, she is No. 254 in the Women's World Pickleball Rankings with 55.975 points."
+      },
+      {
+        "q": "What are Indiana Heather-Pereira's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026. Match-level records show her doubles rating around 4.465-4.482 in MLP Australia matches in late November 2026."
+      },
+      {
+        "q": "Who is Irie Heather-Pereira?",
+        "a": "Irie Heather-Pereira is Indiana's younger sister, a 15-year-old junior player who also plays in the NPL Academy. The two are different players and their results are kept separate in this profile."
+      },
+      {
+        "q": "What is Indiana Heather-Pereira's next event?",
+        "a": "No upcoming tournament is listed on her pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Indiana Heather-Pereira là ai?",
+        "a": "Indiana Heather-Pereira là tay vợt pickleball trẻ 17 tuổi người Úc đến từ Brisbane, Queensland, vận động viên của NPL Academy, thuận tay trái."
+      },
+      {
+        "q": "Indiana Heather-Pereira xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 254 trên bảng xếp hạng pickleball nữ thế giới với 55.975 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Indiana Heather-Pereira là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026. Các bản ghi trận đấu cho thấy điểm đôi của cô khoảng 4.465-4.482 trong các trận MLP Australia cuối tháng 11 năm 2026."
+      },
+      {
+        "q": "Irie Heather-Pereira là ai?",
+        "a": "Irie Heather-Pereira là em gái của Indiana, tay vợt trẻ 15 tuổi cũng thi đấu tại NPL Academy. Hai người là hai tay vợt khác nhau và kết quả của họ được tách riêng trong hồ sơ này."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Indiana Heather-Pereira là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const ASHLEE_CANDELARIA: PlayerProfile = {
+  "slug": "ashlee-candelaria",
+  "name": "Ashlee Candelaria",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 255,
+  "wprPoints": "55.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Former collegiate tennis player at Arizona State",
+        "vi": "Cựu tay vợt quần vợt đại học tại Arizona State"
+      },
+      "value": {
+        "en": "Now a pickleball coach in Phoenix",
+        "vi": "Hiện là huấn luyện viên pickleball tại Phoenix"
+      },
+      "sub": {
+        "en": "Personal coach of Phoenix junior pro Kelly Goodnow.",
+        "vi": "Huấn luyện viên riêng của tay vợt trẻ chuyên nghiệp Kelly Goodnow tại Phoenix."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Scottsdale, AZ",
+    "vi": "Scottsdale, AZ"
+  },
+  "meta": {
+    "en": {
+      "title": "Ashlee Candelaria - Profile, Rankings, Titles and News",
+      "description": "Ashlee Candelaria is an American pickleball player and coach from Scottsdale, Arizona, and the women's world No. 255 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Ashlee Candelaria - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Ashlee Candelaria là tay vợt pickleball và huấn luyện viên người Mỹ đến từ Scottsdale, Arizona, đứng số 255 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ashlee Candelaria is an American professional pickleball player from Scottsdale, Arizona. As of December 4, 2026, the 37-year-old is No. 255 in the Women's World Pickleball Rankings with 55.5 points. She plays right-handed.",
+      "Candelaria is a former collegiate tennis player at Arizona State University. She played professional pickleball for about a year before transitioning to coaching, and she is now the personal coach of Phoenix junior pro Kelly Goodnow, who signed with the PPA Tour in spring 2026 at age 13. She has no career pro medals, according to PickleWave in December 2026.",
+      "At the 2026 Tucson PPA Challenger, Candelaria played women's doubles with Kelly Goodnow against Allison Phillips and Samantha Parker. At the 2026 Carvana Mesa Cup on February 20-22, she played the women's doubles 5.0 skill draw with Goodnow. She also played mixed doubles with Ryan Finley on the PPA Tour in Phoenix against Michael Loyd and Brooke Revuelta, and played for the Gilbert Gladiators in the Arizona Pickleball League. Her career prize money stands at $647, and she is not registered for any upcoming tournament on her pickleball.com profile."
+    ],
+    "vi": [
+      "Ashlee Candelaria là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Scottsdale, Arizona. Tính đến ngày 4 tháng 12 năm 2026, tay vợt 37 tuổi này đứng số 255 trên bảng xếp hạng pickleball nữ thế giới với 55.5 điểm. Cô thuận tay phải.",
+      "Candelaria là cựu tay vợt quần vợt đại học tại Đại học Arizona State. Cô thi đấu pickleball chuyên nghiệp khoảng một năm trước khi chuyển sang huấn luyện, và hiện là huấn luyện viên riêng của tay vợt trẻ chuyên nghiệp Kelly Goodnow tại Phoenix, người đã ký hợp đồng với PPA Tour vào mùa xuân năm 2026 khi 13 tuổi. Cô chưa có huy chương chuyên nghiệp nào, theo PickleWave tháng 12 năm 2026.",
+      "Tại giải PPA Challenger Tucson 2026, Candelaria đánh đôi nữ cùng Kelly Goodnow trước Allison Phillips và Samantha Parker. Tại giải Carvana Mesa Cup 2026 từ ngày 20 đến ngày 22 tháng 2, cô đánh nội dung đôi nữ 5.0 cùng Goodnow. Cô cũng đánh đôi nam nữ cùng Ryan Finley tại PPA Tour ở Phoenix trước Michael Loyd và Brooke Revuelta, và thi đấu cho đội Gilbert Gladiators tại Arizona Pickleball League. Tổng tiền thưởng sự nghiệp của cô là 647 đô la, và cô không đăng ký giải đấu sắp tới nào trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "newsSlugToken": "ashlee-candelaria",
+  "newsTitleToken": "Ashlee Candelaria",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Tucson PPA Challenger - Women's Doubles",
+        "vi": "Tucson PPA Challenger - Đôi nữ"
+      },
+      "detail": {
+        "en": "Played women's doubles with Kelly Goodnow against Allison Phillips and Samantha Parker.",
+        "vi": "Đánh đôi nữ cùng Kelly Goodnow trước Allison Phillips và Samantha Parker."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Carvana Mesa Cup - Women's Doubles 5.0",
+        "vi": "Carvana Mesa Cup - Đôi nữ 5.0"
+      },
+      "detail": {
+        "en": "Played the women's doubles 5.0 skill draw with Kelly Goodnow on February 20-22, 2026.",
+        "vi": "Đánh nội dung đôi nữ 5.0 cùng Kelly Goodnow từ ngày 20 đến ngày 22 tháng 2 năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ashlee Candelaria?",
+        "a": "Ashlee Candelaria is an American professional pickleball player and coach from Scottsdale, Arizona, a former collegiate tennis player at Arizona State University."
+      },
+      {
+        "q": "What is Ashlee Candelaria's world ranking?",
+        "a": "As of December 4, 2026, she is No. 255 in the Women's World Pickleball Rankings with 55.5 points."
+      },
+      {
+        "q": "What are Ashlee Candelaria's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "Who does Candelaria coach?",
+        "a": "She is the personal coach of Phoenix junior pro Kelly Goodnow, who signed with the PPA Tour in spring 2026 at age 13."
+      },
+      {
+        "q": "What is Ashlee Candelaria's next event?",
+        "a": "No upcoming tournament is listed on her pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ashlee Candelaria là ai?",
+        "a": "Ashlee Candelaria là tay vợt pickleball chuyên nghiệp và huấn luyện viên người Mỹ đến từ Scottsdale, Arizona, cựu tay vợt quần vợt đại học tại Đại học Arizona State."
+      },
+      {
+        "q": "Ashlee Candelaria xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 255 trên bảng xếp hạng pickleball nữ thế giới với 55.5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Ashlee Candelaria là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của cô."
+      },
+      {
+        "q": "Candelaria huấn luyện ai?",
+        "a": "Cô là huấn luyện viên riêng của tay vợt trẻ chuyên nghiệp Kelly Goodnow tại Phoenix, người đã ký hợp đồng với PPA Tour vào mùa xuân năm 2026 khi 13 tuổi."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Ashlee Candelaria là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
 
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
@@ -59682,6 +61222,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "bella-nelson", name: "Bella Nelson", countryCode: "us", status: "live", hasVi: true },
   { slug: "amanda-teo", name: "Amanda Teo", countryCode: "sg", status: "live", hasVi: true },
   { slug: "simone-leonard", name: "Simone Leonard", countryCode: "us", status: "live", hasVi: true },
+  { slug: "hoang-nguyen-anh", name: "Hoang Nguyen Anh", countryCode: "vn", status: "live", hasVi: true },
+  { slug: "aaron-blitz", name: "Aaron Blitz", countryCode: "au", status: "live", hasVi: true },
+  { slug: "tobias-moreno", name: "Tobias Moreno", countryCode: "us", status: "live", hasVi: true },
+  { slug: "alberto-seccia", name: "Alberto Seccia", countryCode: "it", status: "live", hasVi: true },
+  { slug: "nguyen-huy", name: "Nguyen Huy", countryCode: "vn", status: "live", hasVi: true },
+  { slug: "anna-clarice-patrimonio", name: "Anna Clarice Patrimonio", countryCode: "ph", status: "live", hasVi: true },
+  { slug: "virvienica-isearis-bejosano", name: "Virvienica Isearis Bejosano", countryCode: "ph", status: "live", hasVi: true },
+  { slug: "melissa-bere", name: "Melissa Beré", countryCode: "us", status: "live", hasVi: true },
+  { slug: "indiana-heather-pereira", name: "Indiana Heather-Pereira", countryCode: "au", status: "live", hasVi: true },
+  { slug: "ashlee-candelaria", name: "Ashlee Candelaria", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -60061,6 +61611,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [BELLA_NELSON.slug]: BELLA_NELSON,
   [AMANDA_TEO.slug]: AMANDA_TEO,
   [SIMONE_LEONARD.slug]: SIMONE_LEONARD,
+  [HOANG_NGUYEN_ANH.slug]: HOANG_NGUYEN_ANH,
+  [AARON_BLITZ.slug]: AARON_BLITZ,
+  [TOBIAS_MORENO.slug]: TOBIAS_MORENO,
+  [ALBERTO_SECCIA.slug]: ALBERTO_SECCIA,
+  [NGUYEN_HUY.slug]: NGUYEN_HUY,
+  [ANNA_CLARICE_PATRIMONIO.slug]: ANNA_CLARICE_PATRIMONIO,
+  [VIRVIENICA_ISEARIS_BEJOSANO.slug]: VIRVIENICA_ISEARIS_BEJOSANO,
+  [MELISSA_BERE.slug]: MELISSA_BERE,
+  [INDIANA_HEATHER_PEREIRA.slug]: INDIANA_HEATHER_PEREIRA,
+  [ASHLEE_CANDELARIA.slug]: ASHLEE_CANDELARIA,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
