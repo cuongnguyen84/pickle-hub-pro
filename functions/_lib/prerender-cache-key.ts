@@ -1,3 +1,4 @@
+// v225 - 2026-12-06: player profiles round 33 (WPR 201-205) - 10 new bilingual profiles (Connor McCartney, Yuhan Tao, Jace Howard, Maria Fernandez Costantino, Raymond Chang, Crystal Mildwaters, Park Seong Yong, Claudia Caymel Romero, Daniel Traxler, Alia Brown), hub now lists 328 profiles; bump so hub and profile SSR re-render instead of serving the v224 shell.
 // v224 - 2026-12-06: news article title/description clamp unified to the clean blog standard (word-boundary cut, no ellipsis) in render/news.ts; bump so news SSR re-renders instead of serving the v223 shell.
 // v223 - 2026-12-06: shop x-default hreflang unified to the EN URL (render/shop.ts + sitemap-shop.xml.ts) to match the rest of the site; bump so shop SSR re-renders instead of serving the v222 shell.
 // v222 - 2026-12-05: Google Discover - buildHtml now emits a default robots meta (max-image-preview:large) on content pages that do not pass their own robots meta; bump so blog, news, player and tournament SSR re-renders instead of serving the v221 shell.
@@ -54,5 +55,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v224:${human ? "human:" : ""}${pathname}`;
+  return `pr:v225:${human ? "human:" : ""}${pathname}`;
 }

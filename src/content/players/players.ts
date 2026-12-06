@@ -51086,6 +51086,1549 @@ export const MINGYANG_LIU: PlayerProfile = {
   "newsTitleToken": "Liu"
 };
 
+export const CONNOR_MCCARTNEY: PlayerProfile = {
+  "slug": "connor-mccartney",
+  "name": "Connor McCartney",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 201,
+  "wprPoints": "160.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Challenger Showdown 2026 - men's doubles silver",
+        "vi": "Challenger Showdown 2026 - bạc đôi nam"
+      },
+      "value": {
+        "en": "With Wade Heerboth",
+        "vi": "Cùng Wade Heerboth"
+      },
+      "sub": {
+        "en": "Lost the final 6-11, 11-7, 11-6 to Riley Inn and Alex Emery.",
+        "vi": "Thua trận chung kết 6-11, 11-7, 11-6 trước Riley Inn và Alex Emery."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "San Diego, CA",
+    "vi": "San Diego, CA"
+  },
+  "meta": {
+    "en": {
+      "title": "Connor McCartney - Profile, Rankings, Titles and News",
+      "description": "Connor McCartney is an American pickleball player from San Diego, a 2026 Challenger Showdown men's doubles finalist and the men's world No. 201 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Connor McCartney - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Connor McCartney là tay vợt pickleball người Mỹ đến từ San Diego, á quân đôi nam tại Challenger Showdown 2026 và đứng số 201 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Connor McCartney is an American professional pickleball player from San Diego, California. As of December 4, 2026, he is No. 201 in the Men's World Pickleball Rankings with 160.1 points. He plays right-handed.",
+      "McCartney's best result came at the 2026 PPA Challenger Showdown at Brookhaven Country Club in Farmers Branch, Texas, on November 5-7, 2026, where he and Wade Heerboth reached the men's doubles final. They beat Eli Steiner and Jackson Ayotte 6-11, 11-9, 11-3 in the semifinal after coming from a game down, then lost the final to Riley Inn and Alex Emery 6-11, 11-7, 11-6, having won the opening game 11-6. The silver was his first PPA final, and the Showdown brought together the highest-ranked unsigned players and teams of the 2026 Challenger season.",
+      "McCartney has played six PPA tournaments, according to his PPA Tour athlete page, and his career prize money stands at $300 from 2026, all on the PPA Tour. No verified background, prior sport, education or turned-pro year was found for him in the sources read, and he is not registered for any upcoming tournament on his pickleball.com profile."
+    ],
+    "vi": [
+      "Connor McCartney là tay vợt pickleball chuyên nghiệp người Mỹ đến từ San Diego, California. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 201 trên bảng xếp hạng pickleball nam thế giới với 160.1 điểm. Anh thuận tay phải.",
+      "Kết quả tốt nhất của McCartney đến tại giải PPA Challenger Showdown 2026 ở Brookhaven Country Club, Farmers Branch, Texas, từ ngày 5 đến ngày 7 tháng 11 năm 2026, nơi anh cùng Wade Heerboth vào chung kết đôi nam. Họ thắng Eli Steiner và Jackson Ayotte 6-11, 11-9, 11-3 ở bán kết sau khi bị dẫn trước một ván, rồi thua trận chung kết trước Riley Inn và Alex Emery 6-11, 11-7, 11-6 dù đã thắng ván mở màn 11-6. Huy chương bạc này là trận chung kết PPA đầu tiên của anh, và Showdown quy tụ những tay vợt và cặp đôi chưa ký hợp đồng có thứ hạng cao nhất của mùa Challenger 2026.",
+      "McCartney đã thi đấu sáu giải PPA, theo trang vận động viên PPA Tour của anh, và tổng tiền thưởng sự nghiệp của anh là 300 đô la từ năm 2026, tất cả tại PPA Tour. Không tìm thấy thông tin nền tảng, môn thể thao trước đây, học vấn hay năm chuyển sang thi đấu chuyên nghiệp đã xác minh của anh trong các nguồn đã đọc, và anh không đăng ký giải đấu sắp tới nào trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "newsSlugToken": "connor-mccartney",
+  "newsTitleToken": "Connor McCartney",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Challenger Showdown - Men's Doubles Silver",
+        "vi": "PPA Challenger Showdown - Bạc đôi nam"
+      },
+      "detail": {
+        "en": "Lost the final 6-11, 11-7, 11-6 to Riley Inn and Alex Emery with Wade Heerboth, after beating Eli Steiner and Jackson Ayotte 6-11, 11-9, 11-3 in the semifinal.",
+        "vi": "Cùng Wade Heerboth thua trận chung kết 6-11, 11-7, 11-6 trước Riley Inn và Alex Emery, sau khi thắng Eli Steiner và Jackson Ayotte 6-11, 11-9, 11-3 ở bán kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Connor McCartney?",
+        "a": "Connor McCartney is an American professional pickleball player from San Diego, California, who plays right-handed."
+      },
+      {
+        "q": "What is Connor McCartney's world ranking?",
+        "a": "As of December 4, 2026, he is No. 201 in the Men's World Pickleball Rankings with 160.1 points."
+      },
+      {
+        "q": "What are Connor McCartney's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What was McCartney's best result in 2026?",
+        "a": "He reached the men's doubles final at the 2026 PPA Challenger Showdown with Wade Heerboth, losing 6-11, 11-7, 11-6 to Riley Inn and Alex Emery after beating Eli Steiner and Jackson Ayotte in the semifinal."
+      },
+      {
+        "q": "What is Connor McCartney's next event?",
+        "a": "No upcoming tournament is listed on his pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Connor McCartney là ai?",
+        "a": "Connor McCartney là tay vợt pickleball chuyên nghiệp người Mỹ đến từ San Diego, California, thuận tay phải."
+      },
+      {
+        "q": "Connor McCartney xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 201 trên bảng xếp hạng pickleball nam thế giới với 160.1 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Connor McCartney là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Kết quả tốt nhất của McCartney trong năm 2026 là gì?",
+        "a": "Anh vào chung kết đôi nam tại PPA Challenger Showdown 2026 cùng Wade Heerboth, thua 6-11, 11-7, 11-6 trước Riley Inn và Alex Emery sau khi thắng Eli Steiner và Jackson Ayotte ở bán kết."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Connor McCartney là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const YUHAN_TAO: PlayerProfile = {
+  "heroImage": "/images/players/yuhan-tao-hero.webp",
+  "heroImage768": "/images/players/yuhan-tao-hero-768.webp",
+  "heroAlt": {
+    "en": "Yuhan Tao smiling in a close-up portrait against a blue wall.",
+    "vi": "Yuhan Tao mỉm cười trong ảnh chân dung cận mặt trên nền tường xanh."
+  },
+  "slug": "yuhan-tao",
+  "name": "Yuhan Tao",
+  "hasVi": true,
+  "country": {
+    "en": "China",
+    "vi": "Trung Quốc"
+  },
+  "countryCode": "cn",
+  "tourLabel": "PPA Tour",
+  "wprRank": 201,
+  "wprPoints": "101.25",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026. Match-level records on pickleball.com show her doubles rating around 4.62-4.66 in November 2026; no singles value was found.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026. Các bản ghi trận đấu trên pickleball.com cho thấy điểm đôi của cô khoảng 4.62-4.66 vào tháng 11 năm 2026; không tìm thấy điểm đơn."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Asia 2026 - four main-tour stops",
+        "vi": "PPA Tour Asia 2026 - bốn chặng chính"
+      },
+      "value": {
+        "en": "PANAS Kuala Lumpur, Beijing, Shenzhen, Nanjing",
+        "vi": "PANAS Kuala Lumpur, Bắc Kinh, Thâm Quyến, Nam Kinh"
+      },
+      "sub": {
+        "en": "Women's doubles and mixed doubles.",
+        "vi": "Nội dung đôi nữ và đôi nam nữ."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "residence": {
+    "en": "Zhejiang, China",
+    "vi": "Chiết Giang, Trung Quốc"
+  },
+  "meta": {
+    "en": {
+      "title": "Yuhan Tao - Profile, Rankings, Titles and News",
+      "description": "Yuhan Tao is a Chinese pickleball player on the PPA Tour Asia circuit and the women's world No. 201 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Yuhan Tao - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Yuhan Tao là tay vợt pickleball người Trung Quốc thi đấu tại hệ thống PPA Tour Asia và đứng số 201 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Yuhan Tao is a Chinese professional pickleball player from Zhejiang, China. As of December 4, 2026, she is No. 201 in the Women's World Pickleball Rankings with 101.25 points. The 37-year-old plays left-handed.",
+      "Tao is a regular on the PPA Tour Asia circuit. In 2026 she played the PANAS Kuala Lumpur Open in May, the Capital Securities Beijing Open in June, the Skechers Shenzhen Open in August and the PPA Asia 125 Skechers Nanjing Challenger in November. At the Beijing Open she reached the women's doubles round of 16 with Wenbo Wang, losing to Kwan Wun Man and Tya Karina 4-11, 12-10, 11-0, and at the PANAS Kuala Lumpur Open she lost in the women's doubles round of 32 with Anni Xie to Kara Wheatley and Nok Yiu Tang 11-2, 11-3.",
+      "At the Nanjing Challenger on November 5, 2026, Tao played mixed doubles with Phoenix He, and at the Shenzhen Open she played mixed doubles with Marco Leung. She also played the Vibrant Linping Hangzhou Open in 2025, in women's doubles with Anni Xie and mixed doubles with Phoenix He. No verified background, prior sport or turned-pro year was found for her in the sources read, and she is not registered for any upcoming tournament on her pickleball.com profile."
+    ],
+    "vi": [
+      "Yuhan Tao là tay vợt pickleball chuyên nghiệp người Trung Quốc đến từ Chiết Giang, Trung Quốc. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 201 trên bảng xếp hạng pickleball nữ thế giới với 101.25 điểm. Tay vợt 37 tuổi này thuận tay trái.",
+      "Tao là gương mặt quen thuộc của hệ thống PPA Tour Asia. Năm 2026, cô thi đấu giải PANAS Kuala Lumpur Open tháng 5, giải Capital Securities Beijing Open tháng 6, giải Skechers Shenzhen Open tháng 8 và giải PPA Asia 125 Skechers Nanjing Challenger tháng 11. Tại Beijing Open, cô vào vòng 16 đôi nữ cùng Wenbo Wang, thua Kwan Wun Man và Tya Karina 4-11, 12-10, 11-0, và tại PANAS Kuala Lumpur Open, cô thua ở vòng 32 đôi nữ cùng Anni Xie trước Kara Wheatley và Nok Yiu Tang 11-2, 11-3.",
+      "Tại giải Nanjing Challenger ngày 5 tháng 11 năm 2026, Tao đánh đôi nam nữ cùng Phoenix He, và tại Shenzhen Open, cô đánh đôi nam nữ cùng Marco Leung. Cô cũng từng thi đấu giải Vibrant Linping Hangzhou Open năm 2025, ở nội dung đôi nữ cùng Anni Xie và đôi nam nữ cùng Phoenix He. Không tìm thấy thông tin nền tảng, môn thể thao trước đây hay năm chuyển sang thi đấu chuyên nghiệp đã xác minh của cô trong các nguồn đã đọc, và cô không đăng ký giải đấu sắp tới nào trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "newsSlugToken": "yuhan-tao",
+  "newsTitleToken": "Yuhan Tao",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Beijing Open - Women's Doubles Round of 16",
+        "vi": "Beijing Open - Vòng 16 đôi nữ"
+      },
+      "detail": {
+        "en": "Reached the round of 16 with Wenbo Wang, losing to Kwan Wun Man and Tya Karina 4-11, 12-10, 11-0.",
+        "vi": "Vào vòng 16 cùng Wenbo Wang, thua Kwan Wun Man và Tya Karina 4-11, 12-10, 11-0."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Asia - Four main-tour stops",
+        "vi": "PPA Tour Asia - Bốn chặng chính"
+      },
+      "detail": {
+        "en": "Played the PANAS Kuala Lumpur Open, Beijing Open, Shenzhen Open and Nanjing Challenger in 2026.",
+        "vi": "Thi đấu các giải PANAS Kuala Lumpur Open, Beijing Open, Shenzhen Open và Nanjing Challenger trong năm 2026."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Yuhan Tao?",
+        "a": "Yuhan Tao is a Chinese professional pickleball player from Zhejiang, China, who plays left-handed and competes on the PPA Tour Asia circuit."
+      },
+      {
+        "q": "What is Yuhan Tao's world ranking?",
+        "a": "As of December 4, 2026, she is No. 201 in the Women's World Pickleball Rankings with 101.25 points."
+      },
+      {
+        "q": "What are Yuhan Tao's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026. Match-level records show her doubles rating around 4.62-4.66 in November 2026."
+      },
+      {
+        "q": "What did Tao achieve on the PPA Tour Asia circuit in 2026?",
+        "a": "She played four main-tour stops: the PANAS Kuala Lumpur Open, the Beijing Open, where she reached the women's doubles round of 16 with Wenbo Wang, the Shenzhen Open and the Nanjing Challenger."
+      },
+      {
+        "q": "What is Yuhan Tao's next event?",
+        "a": "No upcoming tournament is listed on her pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Yuhan Tao là ai?",
+        "a": "Yuhan Tao là tay vợt pickleball chuyên nghiệp người Trung Quốc đến từ Chiết Giang, Trung Quốc, thuận tay trái và thi đấu tại hệ thống PPA Tour Asia."
+      },
+      {
+        "q": "Yuhan Tao xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 201 trên bảng xếp hạng pickleball nữ thế giới với 101.25 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Yuhan Tao là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026. Các bản ghi trận đấu cho thấy điểm đôi của cô khoảng 4.62-4.66 vào tháng 11 năm 2026."
+      },
+      {
+        "q": "Tao đã đạt được gì tại hệ thống PPA Tour Asia năm 2026?",
+        "a": "Cô thi đấu bốn chặng chính: PANAS Kuala Lumpur Open, Beijing Open, nơi cô vào vòng 16 đôi nữ cùng Wenbo Wang, Shenzhen Open và Nanjing Challenger."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Yuhan Tao là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const JACE_HOWARD: PlayerProfile = {
+  "heroImage": "/images/players/jace-howard-hero.webp",
+  "heroImage768": "/images/players/jace-howard-hero-768.webp",
+  "heroAlt": {
+    "en": "Jace Howard in a black Holbrook polo shirt against a white background.",
+    "vi": "Jace Howard mặc áo polo đen Holbrook trên nền trắng."
+  },
+  "slug": "jace-howard",
+  "name": "Jace Howard",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 202,
+  "wprPoints": "156.825",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "singles": "5.356",
+    "doubles": "5.638",
+    "note": {
+      "en": "DUPR ratings from his DUPR-powered pickleball.com record, read on December 4, 2026.",
+      "vi": "Điểm DUPR theo hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour signed touring professional",
+        "vi": "Tay vợt ký hợp đồng lưu diễn PPA Tour"
+      },
+      "value": {
+        "en": "Signed in 2026",
+        "vi": "Được ký hợp đồng năm 2026"
+      },
+      "sub": {
+        "en": "Trains daily at Hypesol Academy in Gilbert, Arizona.",
+        "vi": "Tập luyện hằng ngày tại Hypesol Academy ở Gilbert, Arizona."
+      }
+    }
+  ],
+  "turnedPro": 2026,
+  "heightCm": 177,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Queen Creek, AZ",
+    "vi": "Queen Creek, AZ"
+  },
+  "meta": {
+    "en": {
+      "title": "Jace Howard - Profile, Rankings, Titles and News",
+      "description": "Jace Howard is an American pickleball player from Queen Creek, a signed PPA Tour touring professional and the men's world No. 202 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Jace Howard - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Jace Howard là tay vợt pickleball người Mỹ đến từ Queen Creek, tay vợt ký hợp đồng lưu diễn PPA Tour và đứng số 202 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Jace Howard is an American professional pickleball player from Queen Creek, Arizona. As of December 4, 2026, the 18-year-old is No. 202 in the Men's World Pickleball Rankings with 156.825 points. He turned professional in 2026 and plays right-handed.",
+      "Howard was introduced to pickleball near the end of 2020 at the age of 12, as cross-training while he competed in baseball and football, after a local park in Gilbert, Arizona, put in 16 pickleball courts. He entered his first tournament in March 2022 at the PPA Red Rock in St. George, Utah, taking bronze with Alli Phillips, and he now trains daily at Hypesol Academy in Gilbert, Arizona. His pickleball.com profile describes him as an officially signed touring professional on the PPA Tour.",
+      "In 2026, Howard played PPA Challenger events in Boise, Seattle and Tucson, the Daytona Beach Open in November, where he and Wil Shaffer lost in the men's doubles round of 64 to Maverick Messinger and Armaan Jiwa Mawji 11-8, 11-6, and the World Championships in November, where he and Ethan Bakalinsky lost in men's doubles to Pablo Tellez and Roscoe Bellamy 11-5, 11-4. His DUPR ratings are 5.356 in singles and 5.638 in doubles."
+    ],
+    "vi": [
+      "Jace Howard là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Queen Creek, Arizona. Tính đến ngày 4 tháng 12 năm 2026, tay vợt 18 tuổi này đứng số 202 trên bảng xếp hạng pickleball nam thế giới với 156.825 điểm. Anh chuyển sang thi đấu chuyên nghiệp năm 2026 và thuận tay phải.",
+      "Howard biết đến pickleball vào cuối năm 2020 khi 12 tuổi, như một môn tập bổ trợ trong lúc thi đấu bóng chày và bóng bầu dục, sau khi một công viên địa phương ở Gilbert, Arizona, lắp 16 sân pickleball. Anh tham dự giải đấu đầu tiên vào tháng 3 năm 2022 tại PPA Red Rock ở St. George, Utah, giành huy chương đồng cùng Alli Phillips, và hiện tập luyện hằng ngày tại Hypesol Academy ở Gilbert, Arizona. Hồ sơ pickleball.com của anh mô tả anh là tay vợt lưu diễn đã ký hợp đồng chính thức với PPA Tour.",
+      "Năm 2026, Howard thi đấu các giải PPA Challenger tại Boise, Seattle và Tucson, giải Daytona Beach Open tháng 11, nơi anh cùng Wil Shaffer thua ở vòng 64 đôi nam trước Maverick Messinger và Armaan Jiwa Mawji 11-8, 11-6, và giải World Championships tháng 11, nơi anh cùng Ethan Bakalinsky thua ở nội dung đôi nam trước Pablo Tellez và Roscoe Bellamy 11-5, 11-4. Điểm DUPR của anh là 5.356 ở nội dung đơn và 5.638 ở nội dung đôi."
+    ]
+  },
+  "newsSlugToken": "jace-howard",
+  "newsTitleToken": "Jace Howard",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Turned professional",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp"
+      },
+      "detail": {
+        "en": "Turned professional in 2026 and became an officially signed touring professional on the PPA Tour.",
+        "vi": "Chuyển sang thi đấu chuyên nghiệp năm 2026 và trở thành tay vợt lưu diễn đã ký hợp đồng chính thức với PPA Tour."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "First PPA tournament - Bronze",
+        "vi": "Giải PPA đầu tiên - Huy chương đồng"
+      },
+      "detail": {
+        "en": "Took bronze with Alli Phillips at the PPA Red Rock in St. George, Utah, in March 2022; the division is not stated on the source.",
+        "vi": "Giành huy chương đồng cùng Alli Phillips tại giải PPA Red Rock ở St. George, Utah, tháng 3 năm 2022; nguồn không ghi rõ nội dung thi đấu."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Jace Howard?",
+        "a": "Jace Howard is an 18-year-old American professional pickleball player from Queen Creek, Arizona, who turned professional in 2026."
+      },
+      {
+        "q": "What is Jace Howard's world ranking?",
+        "a": "As of December 4, 2026, he is No. 202 in the Men's World Pickleball Rankings with 156.825 points."
+      },
+      {
+        "q": "What are Jace Howard's DUPR ratings?",
+        "a": "His DUPR ratings are 5.356 in singles and 5.638 in doubles, according to his DUPR-powered pickleball.com record read on December 4, 2026."
+      },
+      {
+        "q": "How did Howard get into pickleball?",
+        "a": "He was introduced to pickleball near the end of 2020 at the age of 12, as cross-training while he competed in baseball and football, and he entered his first tournament in March 2022 at the PPA Red Rock, taking bronze with Alli Phillips."
+      },
+      {
+        "q": "Where does Howard train?",
+        "a": "He trains daily at Hypesol Academy in Gilbert, Arizona, and he is an officially signed touring professional on the PPA Tour."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Jace Howard là ai?",
+        "a": "Jace Howard là tay vợt pickleball chuyên nghiệp người Mỹ 18 tuổi đến từ Queen Creek, Arizona, chuyển sang thi đấu chuyên nghiệp năm 2026."
+      },
+      {
+        "q": "Jace Howard xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 202 trên bảng xếp hạng pickleball nam thế giới với 156.825 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Jace Howard là bao nhiêu?",
+        "a": "Điểm DUPR của anh là 5.356 ở nội dung đơn và 5.638 ở nội dung đôi, theo hồ sơ DUPR trên pickleball.com được đọc ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Howard đến với pickleball như thế nào?",
+        "a": "Anh biết đến pickleball vào cuối năm 2020 khi 12 tuổi, như một môn tập bổ trợ trong lúc thi đấu bóng chày và bóng bầu dục, và tham dự giải đấu đầu tiên vào tháng 3 năm 2022 tại PPA Red Rock, giành huy chương đồng cùng Alli Phillips."
+      },
+      {
+        "q": "Howard tập luyện ở đâu?",
+        "a": "Anh tập luyện hằng ngày tại Hypesol Academy ở Gilbert, Arizona, và là tay vợt lưu diễn đã ký hợp đồng chính thức với PPA Tour."
+      }
+    ]
+  }
+};
+
+export const MARIA_FERNANDEZ_COSTANTINO: PlayerProfile = {
+  "slug": "maria-fernandez-costantino",
+  "name": "María Fernández Costantino",
+  "hasVi": true,
+  "country": {
+    "en": "Spain",
+    "vi": "Tây Ban Nha"
+  },
+  "countryCode": "es",
+  "tourLabel": "PPA Tour",
+  "wprRank": 202,
+  "wprPoints": "99.35",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Malaga Spanish Open 2026 - mixed doubles gold",
+        "vi": "Malaga Spanish Open 2026 - vàng đôi nam nữ"
+      },
+      "value": {
+        "en": "With Ignasi de Rueda",
+        "vi": "Cùng Ignasi de Rueda"
+      },
+      "sub": {
+        "en": "Also women's singles silver and women's doubles silver at the same event.",
+        "vi": "Đồng thời giành bạc đơn nữ và bạc đôi nữ tại cùng giải đấu."
+      }
+    },
+    {
+      "label": {
+        "en": "PCL Europe 2026 - Spain 19+ champions",
+        "vi": "PCL Europe 2026 - Tây Ban Nha vô địch nhóm 19+"
+      },
+      "value": {
+        "en": "Costantino went 8-1",
+        "vi": "Costantino đạt thành tích 8-1"
+      },
+      "sub": {
+        "en": "Spain beat the Netherlands 4-0 in the final in Malaga.",
+        "vi": "Tây Ban Nha thắng Hà Lan 4-0 trong trận chung kết tại Malaga."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Malaga, MA",
+    "vi": "Malaga, MA"
+  },
+  "meta": {
+    "en": {
+      "title": "María Fernández Costantino - Profile, Rankings, Titles and News",
+      "description": "María Fernández Costantino is a Spanish pickleball player, a mixed doubles champion at the 2026 Malaga Spanish Open and the women's world No. 202 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "María Fernández Costantino - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "María Fernández Costantino là tay vợt pickleball người Tây Ban Nha, nhà vô địch đôi nam nữ tại Malaga Spanish Open 2026 và đứng số 202 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "María Fernández Costantino is a Spanish professional pickleball player from Malaga, Spain. As of December 4, 2026, she is No. 202 in the Women's World Pickleball Rankings with 99.35 points. The 25-year-old plays right-handed.",
+      "Costantino's best weekend came at the Malaga Spanish Open on May 10, 2026, on the Cervezas Victoria Pickle Pro Tour, in front of a home crowd in Malaga. She reached the women's singles final, losing to Britain's Katie Morris, won the mixed doubles title with Ignasi de Rueda, beating Morris and Mateusz Matysik in the final, and took women's doubles silver with Sabrina Mendez, losing the final to Marina Sicic and Karolina Owczarek.",
+      "Costantino also represents Spain in team competition: at the PCL Europe 19+ event in Malaga she went 8-1 as Spain beat the Netherlands 4-0 in the final. At the Arlberg Pickleball Championship 2025 in St. Anton am Arlberg, Austria, in December 2025, she took bronze in women's doubles with Thaddea Lock and bronze in mixed doubles with Mauro Garcia, and she played the PPA Tour Europe P250 Barcelona in September 2026 in women's doubles with Mendez. She is not registered for any upcoming tournament on her pickleball.com profile."
+    ],
+    "vi": [
+      "María Fernández Costantino là tay vợt pickleball chuyên nghiệp người Tây Ban Nha đến từ Malaga, Tây Ban Nha. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 202 trên bảng xếp hạng pickleball nữ thế giới với 99.35 điểm. Tay vợt 25 tuổi này thuận tay phải.",
+      "Cuối tuần thi đấu hay nhất của Costantino đến tại giải Malaga Spanish Open ngày 10 tháng 5 năm 2026, thuộc hệ thống Cervezas Victoria Pickle Pro Tour, trước khán giả nhà ở Malaga. Cô vào chung kết đơn nữ, thua tay vợt người Anh Katie Morris, vô địch đôi nam nữ cùng Ignasi de Rueda, đánh bại Morris và Mateusz Matysik trong trận chung kết, và giành huy chương bạc đôi nữ cùng Sabrina Mendez, thua Marina Sicic và Karolina Owczarek trong trận chung kết.",
+      "Costantino cũng khoác áo Tây Ban Nha ở nội dung đồng đội: tại giải PCL Europe nhóm 19+ ở Malaga, cô đạt thành tích 8-1 khi Tây Ban Nha thắng Hà Lan 4-0 trong trận chung kết. Tại giải Arlberg Pickleball Championship 2025 ở St. Anton am Arlberg, Áo, tháng 12 năm 2025, cô giành huy chương đồng đôi nữ cùng Thaddea Lock và huy chương đồng đôi nam nữ cùng Mauro Garcia, và thi đấu giải PPA Tour Europe P250 Barcelona tháng 9 năm 2026 ở nội dung đôi nữ cùng Mendez. Cô không đăng ký giải đấu sắp tới nào trên hồ sơ pickleball.com của mình."
+    ]
+  },
+  "newsSlugToken": "maria-fernandez-costantino",
+  "newsTitleToken": "María Fernández Costantino",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Malaga Spanish Open - Mixed Doubles Gold",
+        "vi": "Malaga Spanish Open - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won with Ignasi de Rueda, beating Katie Morris and Mateusz Matysik in the final.",
+        "vi": "Vô địch cùng Ignasi de Rueda, đánh bại Katie Morris và Mateusz Matysik trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Malaga Spanish Open - Women's Singles Silver",
+        "vi": "Malaga Spanish Open - Bạc đơn nữ"
+      },
+      "detail": {
+        "en": "Lost the final to Katie Morris of Great Britain in front of a home crowd in Malaga.",
+        "vi": "Thua Katie Morris của Anh trong trận chung kết trước khán giả nhà tại Malaga."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Malaga Spanish Open - Women's Doubles Silver",
+        "vi": "Malaga Spanish Open - Bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Took silver with Sabrina Mendez, losing the final to Marina Sicic and Karolina Owczarek.",
+        "vi": "Giành huy chương bạc cùng Sabrina Mendez, thua Marina Sicic và Karolina Owczarek trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Arlberg Pickleball Championship - Women's Doubles Bronze",
+        "vi": "Arlberg Pickleball Championship - Đồng đôi nữ"
+      },
+      "detail": {
+        "en": "Took bronze with Thaddea Lock at the RTA European Finals in St. Anton am Arlberg, Austria.",
+        "vi": "Giành huy chương đồng cùng Thaddea Lock tại vòng chung kết châu Âu RTA ở St. Anton am Arlberg, Áo."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Arlberg Pickleball Championship - Mixed Doubles Bronze",
+        "vi": "Arlberg Pickleball Championship - Đồng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Took bronze with Mauro Garcia at the RTA European Finals in St. Anton am Arlberg, Austria.",
+        "vi": "Giành huy chương đồng cùng Mauro Garcia tại vòng chung kết châu Âu RTA ở St. Anton am Arlberg, Áo."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is María Fernández Costantino?",
+        "a": "María Fernández Costantino is a Spanish professional pickleball player from Malaga, Spain, who plays right-handed."
+      },
+      {
+        "q": "What is María Fernández Costantino's world ranking?",
+        "a": "As of December 4, 2026, she is No. 202 in the Women's World Pickleball Rankings with 99.35 points."
+      },
+      {
+        "q": "What are María Fernández Costantino's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What did Costantino win at the Malaga Spanish Open 2026?",
+        "a": "She won the mixed doubles gold with Ignasi de Rueda, took women's singles silver behind Katie Morris and women's doubles silver with Sabrina Mendez."
+      },
+      {
+        "q": "Does Costantino play team pickleball for Spain?",
+        "a": "Yes. At the PCL Europe 19+ event in Malaga she went 8-1 as Spain beat the Netherlands 4-0 in the final."
+      }
+    ],
+    "vi": [
+      {
+        "q": "María Fernández Costantino là ai?",
+        "a": "María Fernández Costantino là tay vợt pickleball chuyên nghiệp người Tây Ban Nha đến từ Malaga, Tây Ban Nha, thuận tay phải."
+      },
+      {
+        "q": "María Fernández Costantino xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 202 trên bảng xếp hạng pickleball nữ thế giới với 99.35 điểm."
+      },
+      {
+        "q": "Điểm DUPR của María Fernández Costantino là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của cô."
+      },
+      {
+        "q": "Costantino đã giành được gì tại Malaga Spanish Open 2026?",
+        "a": "Cô vô địch đôi nam nữ cùng Ignasi de Rueda, giành huy chương bạc đơn nữ sau Katie Morris và huy chương bạc đôi nữ cùng Sabrina Mendez."
+      },
+      {
+        "q": "Costantino có thi đấu đồng đội cho Tây Ban Nha không?",
+        "a": "Có. Tại giải PCL Europe nhóm 19+ ở Malaga, cô đạt thành tích 8-1 khi Tây Ban Nha thắng Hà Lan 4-0 trong trận chung kết."
+      }
+    ]
+  }
+};
+
+export const RAYMOND_CHANG: PlayerProfile = {
+  "slug": "raymond-chang",
+  "name": "Raymond Chang",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 203,
+  "wprPoints": "154.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Asia 2026 - three main-tour stops",
+        "vi": "PPA Tour Asia 2026 - ba chặng chính"
+      },
+      "value": {
+        "en": "PANAS Kuala Lumpur, Beijing, Shenzhen",
+        "vi": "PANAS Kuala Lumpur, Bắc Kinh, Thâm Quyến"
+      },
+      "sub": {
+        "en": "Plus the Nanjing Challenger in November 2026.",
+        "vi": "Cộng thêm giải Nanjing Challenger tháng 11 năm 2026."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Leawood, KS",
+    "vi": "Leawood, KS"
+  },
+  "meta": {
+    "en": {
+      "title": "Raymond Chang - Profile, Rankings, Titles and News",
+      "description": "Raymond Chang is an American pickleball player from Leawood, a regular on the PPA Tour Asia circuit and the men's world No. 203 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Raymond Chang - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Raymond Chang là tay vợt pickleball người Mỹ đến từ Leawood, gương mặt quen thuộc của hệ thống PPA Tour Asia và đứng số 203 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Raymond Chang is an American professional pickleball player from Leawood, Kansas. As of December 4, 2026, he is No. 203 in the Men's World Pickleball Rankings with 154.6 points. The 43-year-old plays right-handed.",
+      "Chang played the 2026 PPA Tour Asia circuit in China and Malaysia. At the PANAS Kuala Lumpur Open in May he played men's doubles with Julian Chow, losing in the round of 32 to Syed Uzair Sufi and Jason Taylor 11-3, 11-13, 11-3. At the Capital Securities Beijing Open in June he qualified for the main draw in men's doubles with Miao Liu and reached the round of 16, losing to Nasa Hatakeyama and Marco Leung 11-5, 11-0, and he also played mixed doubles with Ying Suet Lam.",
+      "At the Skechers Shenzhen Open in August, Chang played men's doubles with Longsheng Liu, losing in the round of 32 to Loh Shi Sheng and Jimmy Liong Kai Long 10-12, 11-8, 11-7, and at the PPA Asia 125 Skechers Nanjing Challenger in November he played men's doubles with Zengrui Yang. His career prize money stands at $585 from 2025, all on the PPA Tour, and he is not registered for any upcoming tournament on his pickleball.com profile. No verified background, prior sport or turned-pro year was found for him in the sources read."
+    ],
+    "vi": [
+      "Raymond Chang là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Leawood, Kansas. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 203 trên bảng xếp hạng pickleball nam thế giới với 154.6 điểm. Tay vợt 43 tuổi này thuận tay phải.",
+      "Chang thi đấu hệ thống PPA Tour Asia 2026 tại Trung Quốc và Malaysia. Tại giải PANAS Kuala Lumpur Open tháng 5, anh đánh đôi nam cùng Julian Chow, thua ở vòng 32 trước Syed Uzair Sufi và Jason Taylor 11-3, 11-13, 11-3. Tại giải Capital Securities Beijing Open tháng 6, anh vượt qua vòng loại vào vòng đấu chính đôi nam cùng Miao Liu và vào vòng 16, thua Nasa Hatakeyama và Marco Leung 11-5, 11-0, đồng thời đánh đôi nam nữ cùng Ying Suet Lam.",
+      "Tại giải Skechers Shenzhen Open tháng 8, Chang đánh đôi nam cùng Longsheng Liu, thua ở vòng 32 trước Loh Shi Sheng và Jimmy Liong Kai Long 10-12, 11-8, 11-7, và tại giải PPA Asia 125 Skechers Nanjing Challenger tháng 11, anh đánh đôi nam cùng Zengrui Yang. Tổng tiền thưởng sự nghiệp của anh là 585 đô la từ năm 2025, tất cả tại PPA Tour, và anh không đăng ký giải đấu sắp tới nào trên hồ sơ pickleball.com của mình. Không tìm thấy thông tin nền tảng, môn thể thao trước đây hay năm chuyển sang thi đấu chuyên nghiệp đã xác minh của anh trong các nguồn đã đọc."
+    ]
+  },
+  "newsSlugToken": "raymond-chang",
+  "newsTitleToken": "Raymond Chang",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Beijing Open - Men's Doubles Round of 16",
+        "vi": "Beijing Open - Vòng 16 đôi nam"
+      },
+      "detail": {
+        "en": "Qualified for the main draw with Miao Liu and reached the round of 16, losing to Nasa Hatakeyama and Marco Leung 11-5, 11-0.",
+        "vi": "Vượt qua vòng loại vào vòng đấu chính cùng Miao Liu và vào vòng 16, thua Nasa Hatakeyama và Marco Leung 11-5, 11-0."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Raymond Chang?",
+        "a": "Raymond Chang is an American professional pickleball player from Leawood, Kansas, who plays right-handed and competes on the PPA Tour Asia circuit."
+      },
+      {
+        "q": "What is Raymond Chang's world ranking?",
+        "a": "As of December 4, 2026, he is No. 203 in the Men's World Pickleball Rankings with 154.6 points."
+      },
+      {
+        "q": "What are Raymond Chang's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What did Chang achieve on the PPA Tour Asia circuit in 2026?",
+        "a": "He played three main-tour stops plus the Nanjing Challenger, reaching the men's doubles round of 16 at the Beijing Open with Miao Liu after coming through qualifying."
+      },
+      {
+        "q": "What is Raymond Chang's next event?",
+        "a": "No upcoming tournament is listed on his pickleball.com profile as read on December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Raymond Chang là ai?",
+        "a": "Raymond Chang là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Leawood, Kansas, thuận tay phải và thi đấu tại hệ thống PPA Tour Asia."
+      },
+      {
+        "q": "Raymond Chang xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 203 trên bảng xếp hạng pickleball nam thế giới với 154.6 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Raymond Chang là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Chang đã đạt được gì tại hệ thống PPA Tour Asia năm 2026?",
+        "a": "Anh thi đấu ba chặng chính cộng thêm giải Nanjing Challenger, vào vòng 16 đôi nam tại Beijing Open cùng Miao Liu sau khi vượt qua vòng loại."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Raymond Chang là gì?",
+        "a": "Không có giải đấu sắp tới nào được liệt kê trên hồ sơ pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const CRYSTAL_MILDWATERS: PlayerProfile = {
+  "heroImage": "/images/players/crystal-mildwaters-hero.webp",
+  "heroImage768": "/images/players/crystal-mildwaters-hero-768.webp",
+  "heroAlt": {
+    "en": "Crystal Mildwaters in a black Sypik Australia shirt with sunglasses resting on her head, arms crossed.",
+    "vi": "Crystal Mildwaters mặc áo đen Sypik Australia, kính râm cài trên đầu, khoanh tay."
+  },
+  "slug": "crystal-mildwaters",
+  "name": "Crystal Mildwaters",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 203,
+  "wprPoints": "97.15",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "ahm NPL 2026 champions - Opals captain",
+        "vi": "Vô địch ahm NPL 2026 - đội trưởng Opals"
+      },
+      "value": {
+        "en": "Beat Heat 3-0 in the final",
+        "vi": "Thắng Heat 3-0 trong trận chung kết"
+      },
+      "sub": {
+        "en": "Finals at The Jar, Maidstone, August 28-30, 2026.",
+        "vi": "Vòng chung kết tại The Jar, Maidstone, từ ngày 28 đến ngày 30 tháng 8 năm 2026."
+      }
+    },
+    {
+      "label": {
+        "en": "Tennis - No. 1 in Australia for her birth year",
+        "vi": "Quần vợt - số 1 tại Úc theo năm sinh"
+      },
+      "value": {
+        "en": "National title at 14, first WTA point at 15",
+        "vi": "Vô địch quốc gia lúc 14 tuổi, điểm WTA đầu tiên lúc 15 tuổi"
+      },
+      "sub": {
+        "en": "Born and raised in Perth, Western Australia.",
+        "vi": "Sinh ra và lớn lên tại Perth, Tây Úc."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Brisbane, Qld",
+    "vi": "Brisbane, Qld"
+  },
+  "meta": {
+    "en": {
+      "title": "Crystal Mildwaters - Profile, Rankings, Titles and News",
+      "description": "Crystal Mildwaters is an Australian pickleball player from Brisbane, the 2026 ahm NPL champion captain and the women's world No. 203 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Crystal Mildwaters - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Crystal Mildwaters là tay vợt pickleball người Úc đến từ Brisbane, đội trưởng vô địch ahm NPL 2026 và đứng số 203 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Crystal Mildwaters is an Australian professional pickleball player from Brisbane, Queensland. As of December 4, 2026, she is No. 203 in the Women's World Pickleball Rankings with 97.15 points. The 24-year-old plays right-handed.",
+      "Mildwaters was born and raised in Perth, Western Australia, and was the No. 1 ranked tennis player in Australia for her birth year. She won an Australian national tennis title at 14 and earned her first WTA professional point at 15. She started playing pickleball at the start of 2025, when she was the last female draft pick in Queensland for the National Pickleball League, and her team, the Outback, won the season. She works full time as a teacher and is a Sypik Australia sponsored player.",
+      "In 2026, Mildwaters captained the Opals in the ahm NPL, alongside Nicola Schoeman, Hamish Bartos and Aaron Johnson, and the Opals won the Pro Tour championship, beating Heat 3-0 in the final at The Jar in Maidstone on August 28-30, 2026. She went 4-0 with a +33 points difference in Round 1 and 4-0 with a +40 points difference in Round 2, including a 15-0 women's singles win with Schoeman against the Brumbies. She also played women's doubles on the PPA Tour Asia with Sophia Nhi Huynh at the MB Vietnam Cup 2025, played Premier MLP Australia as an alternate and was signed by the Brisbane Breakers in MLP Australia's Challenger League."
+    ],
+    "vi": [
+      "Crystal Mildwaters là tay vợt pickleball chuyên nghiệp người Úc đến từ Brisbane, Queensland. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 203 trên bảng xếp hạng pickleball nữ thế giới với 97.15 điểm. Tay vợt 24 tuổi này thuận tay phải.",
+      "Mildwaters sinh ra và lớn lên tại Perth, Tây Úc, và từng là tay vợt quần vợt số 1 tại Úc theo năm sinh của mình. Cô vô địch quần vợt quốc gia Úc lúc 14 tuổi và giành điểm WTA chuyên nghiệp đầu tiên lúc 15 tuổi. Cô bắt đầu chơi pickleball vào đầu năm 2025, khi là lượt chọn nữ cuối cùng tại Queensland cho giải National Pickleball League, và đội Outback của cô đã vô địch cả mùa giải. Cô làm giáo viên toàn thời gian và là tay vợt được Sypik Australia tài trợ.",
+      "Năm 2026, Mildwaters làm đội trưởng đội Opals tại giải ahm NPL, cùng Nicola Schoeman, Hamish Bartos và Aaron Johnson, và Opals vô địch Pro Tour, thắng Heat 3-0 trong trận chung kết tại The Jar ở Maidstone từ ngày 28 đến ngày 30 tháng 8 năm 2026. Cô đạt thành tích 4-0 với hiệu số điểm +33 ở vòng 1 và 4-0 với hiệu số điểm +40 ở vòng 2, trong đó có chiến thắng 15-0 ở nội dung đơn nữ cùng Schoeman trước Brumbies. Cô cũng từng đánh đôi nữ tại PPA Tour Asia cùng Sophia Nhi Huynh tại MB Vietnam Cup 2025, thi đấu Premier MLP Australia với tư cách dự bị và được Brisbane Breakers ký hợp đồng tại Challenger League của MLP Australia."
+    ]
+  },
+  "newsSlugToken": "crystal-mildwaters",
+  "newsTitleToken": "Crystal Mildwaters",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "ahm NPL - Pro Tour Champions, Opals captain",
+        "vi": "ahm NPL - Vô địch Pro Tour, đội trưởng Opals"
+      },
+      "detail": {
+        "en": "Captained the Opals to the 2026 Pro Tour title, beating Heat 3-0 in the final at The Jar, Maidstone.",
+        "vi": "Dẫn dắt Opals vô địch Pro Tour 2026, thắng Heat 3-0 trong trận chung kết tại The Jar, Maidstone."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Australia Challenger League - Brisbane Breakers",
+        "vi": "Challenger League MLP Australia - Brisbane Breakers"
+      },
+      "detail": {
+        "en": "Signed by the Brisbane Breakers in MLP Australia's Challenger League.",
+        "vi": "Được Brisbane Breakers ký hợp đồng tại Challenger League của MLP Australia."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "NPL - Champions with the Outback",
+        "vi": "NPL - Vô địch cùng Outback"
+      },
+      "detail": {
+        "en": "Won the season with the Outback after being the last female draft pick in Queensland.",
+        "vi": "Vô địch cả mùa giải cùng Outback sau khi là lượt chọn nữ cuối cùng tại Queensland."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Crystal Mildwaters?",
+        "a": "Crystal Mildwaters is an Australian professional pickleball player from Brisbane, Queensland, who played tennis before pickleball and works full time as a teacher."
+      },
+      {
+        "q": "What is Crystal Mildwaters' world ranking?",
+        "a": "As of December 4, 2026, she is No. 203 in the Women's World Pickleball Rankings with 97.15 points."
+      },
+      {
+        "q": "What are Crystal Mildwaters' DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What was Mildwaters' tennis background?",
+        "a": "She was born and raised in Perth, Western Australia, and was the No. 1 ranked tennis player in Australia for her birth year, winning a national title at 14 and earning her first WTA point at 15."
+      },
+      {
+        "q": "What did Mildwaters win in 2026?",
+        "a": "She captained the Opals to the 2026 ahm NPL Pro Tour championship, beating Heat 3-0 in the final, after winning the 2025 NPL season with the Outback."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Crystal Mildwaters là ai?",
+        "a": "Crystal Mildwaters là tay vợt pickleball chuyên nghiệp người Úc đến từ Brisbane, Queensland, từng chơi quần vợt trước khi đến với pickleball và làm giáo viên toàn thời gian."
+      },
+      {
+        "q": "Crystal Mildwaters xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 203 trên bảng xếp hạng pickleball nữ thế giới với 97.15 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Crystal Mildwaters là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của cô."
+      },
+      {
+        "q": "Nền tảng quần vợt của Mildwaters như thế nào?",
+        "a": "Cô sinh ra và lớn lên tại Perth, Tây Úc, từng là tay vợt quần vợt số 1 tại Úc theo năm sinh của mình, vô địch quốc gia lúc 14 tuổi và giành điểm WTA đầu tiên lúc 15 tuổi."
+      },
+      {
+        "q": "Mildwaters đã giành được gì trong năm 2026?",
+        "a": "Cô dẫn dắt Opals vô địch Pro Tour ahm NPL 2026, thắng Heat 3-0 trong trận chung kết, sau khi vô địch mùa giải NPL 2025 cùng Outback."
+      }
+    ]
+  }
+};
+
+export const PARK_SEONG_YONG: PlayerProfile = {
+  "slug": "park-seong-yong",
+  "name": "Park Seong Yong",
+  "hasVi": true,
+  "country": {
+    "en": "South Korea",
+    "vi": "Hàn Quốc"
+  },
+  "countryCode": "kr",
+  "tourLabel": "PPA Tour",
+  "wprRank": 204,
+  "wprPoints": "153.45",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Kuala Lumpur Cup 2026 - took game 1 off the top seeds",
+        "vi": "Kuala Lumpur Cup 2026 - thắng ván 1 trước hạt giống số 1"
+      },
+      "value": {
+        "en": "11-3 vs Tardio and Khlif",
+        "vi": "11-3 trước Tardio và Khlif"
+      },
+      "sub": {
+        "en": "Men's doubles round of 16 with Syed Uzair Sufi.",
+        "vi": "Vòng 16 đôi nam cùng Syed Uzair Sufi."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
+  "meta": {
+    "en": {
+      "title": "Park Seong Yong - Profile, Rankings, Titles and News",
+      "description": "Park Seong Yong, known as Dragon, is a South Korean pickleball player on the PPA Tour Asia circuit and the men's world No. 204 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Park Seong Yong - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Park Seong Yong, thường được gọi là Dragon, là tay vợt pickleball người Hàn Quốc thi đấu tại hệ thống PPA Tour Asia và đứng số 204 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Park Seong Yong, known as Dragon, is a South Korean professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, he is No. 204 in the Men's World Pickleball Rankings with 153.45 points. The 27-year-old plays left-handed.",
+      "Park's best result of 2026 came at the PPA Asia 1000 Leapmotor Kuala Lumpur Cup in September, where he and Syed Uzair Sufi of Malaysia reached the men's doubles round of 16 and took the opening game 11-3 against the top seeds Gabriel Tardio and Noe Khlif before losing 3-11, 11-5, 11-1. At the Skechers Shenzhen Open in August, he qualified for the main draw in men's doubles with Takumi Matsuda of Japan and lost in the round of 32 to Prycen Haas and Aryaan Bhatia 11-6, 11-9.",
+      "At the Hong Kong Slam in October 2026, Park and Joshua Yoo of South Korea advanced in men's doubles by walkover, and in 2025 he played the PJF Pickleball Championships in Ariake, Tokyo, in men's doubles with Han Hyuck Chu. No verified background, prior sport, education or turned-pro year was found for him in the sources read. His next event is the PPA Asia 125 PJ Tokyo Challenger in Koto-ku, Japan, on December 7-9, 2026."
+    ],
+    "vi": [
+      "Park Seong Yong, thường được gọi là Dragon, là tay vợt pickleball chuyên nghiệp người Hàn Quốc thi đấu tại hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 204 trên bảng xếp hạng pickleball nam thế giới với 153.45 điểm. Tay vợt 27 tuổi này thuận tay trái.",
+      "Kết quả tốt nhất năm 2026 của Park đến tại giải PPA Asia 1000 Leapmotor Kuala Lumpur Cup tháng 9, nơi anh cùng Syed Uzair Sufi của Malaysia vào vòng 16 đôi nam và thắng ván mở màn 11-3 trước cặp hạt giống số 1 Gabriel Tardio và Noe Khlif, rồi thua 3-11, 11-5, 11-1. Tại giải Skechers Shenzhen Open tháng 8, anh vượt qua vòng loại vào vòng đấu chính đôi nam cùng Takumi Matsuda của Nhật Bản và thua ở vòng 32 trước Prycen Haas và Aryaan Bhatia 11-6, 11-9.",
+      "Tại giải Hong Kong Slam tháng 10 năm 2026, Park cùng Joshua Yoo của Hàn Quốc đi tiếp ở nội dung đôi nam nhờ đối thủ bỏ cuộc, và năm 2025, anh thi đấu giải PJF Pickleball Championships ở Ariake, Tokyo, nội dung đôi nam cùng Han Hyuck Chu. Không tìm thấy thông tin nền tảng, môn thể thao trước đây, học vấn hay năm chuyển sang thi đấu chuyên nghiệp đã xác minh của anh trong các nguồn đã đọc. Giải đấu tiếp theo của anh là PPA Asia 125 PJ Tokyo Challenger tại Koto-ku, Nhật Bản, từ ngày 7 đến ngày 9 tháng 12 năm 2026."
+    ]
+  },
+  "nextEvent": {
+    "name": "PPA Asia 125 PJ Tokyo Challenger 2026",
+    "dates": {
+      "en": "Dec 7-9, 2026",
+      "vi": "Ngày 7-9 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "Koto-ku, Japan",
+      "vi": "Koto-ku, Nhật Bản"
+    }
+  },
+  "newsSlugToken": "park-seong-yong",
+  "newsTitleToken": "Park Seong Yong",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Kuala Lumpur Cup - Men's Doubles Round of 16",
+        "vi": "Kuala Lumpur Cup - Vòng 16 đôi nam"
+      },
+      "detail": {
+        "en": "Reached the round of 16 with Syed Uzair Sufi, taking the opening game 11-3 against top seeds Gabriel Tardio and Noe Khlif before losing 3-11, 11-5, 11-1.",
+        "vi": "Vào vòng 16 cùng Syed Uzair Sufi, thắng ván mở màn 11-3 trước cặp hạt giống số 1 Gabriel Tardio và Noe Khlif, rồi thua 3-11, 11-5, 11-1."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Shenzhen Open - Men's Doubles Round of 32",
+        "vi": "Shenzhen Open - Vòng 32 đôi nam"
+      },
+      "detail": {
+        "en": "Qualified for the main draw with Takumi Matsuda and lost in the round of 32 to Prycen Haas and Aryaan Bhatia 11-6, 11-9.",
+        "vi": "Vượt qua vòng loại vào vòng đấu chính cùng Takumi Matsuda và thua ở vòng 32 trước Prycen Haas và Aryaan Bhatia 11-6, 11-9."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Park Seong Yong?",
+        "a": "Park Seong Yong, known as Dragon, is a South Korean professional pickleball player on the PPA Tour Asia circuit who plays left-handed."
+      },
+      {
+        "q": "What is Park Seong Yong's world ranking?",
+        "a": "As of December 4, 2026, he is No. 204 in the Men's World Pickleball Rankings with 153.45 points."
+      },
+      {
+        "q": "What are Park Seong Yong's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What was Park's best result in 2026?",
+        "a": "At the Leapmotor Kuala Lumpur Cup he and Syed Uzair Sufi reached the men's doubles round of 16 and took the opening game 11-3 against the top seeds Gabriel Tardio and Noe Khlif."
+      },
+      {
+        "q": "What is Park Seong Yong's next event?",
+        "a": "The PPA Asia 125 PJ Tokyo Challenger 2026 in Koto-ku, Japan, on December 7-9, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Park Seong Yong là ai?",
+        "a": "Park Seong Yong, thường được gọi là Dragon, là tay vợt pickleball chuyên nghiệp người Hàn Quốc thi đấu tại hệ thống PPA Tour Asia, thuận tay trái."
+      },
+      {
+        "q": "Park Seong Yong xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 204 trên bảng xếp hạng pickleball nam thế giới với 153.45 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Park Seong Yong là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Kết quả tốt nhất của Park trong năm 2026 là gì?",
+        "a": "Tại giải Leapmotor Kuala Lumpur Cup, anh cùng Syed Uzair Sufi vào vòng 16 đôi nam và thắng ván mở màn 11-3 trước cặp hạt giống số 1 Gabriel Tardio và Noe Khlif."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Park Seong Yong là gì?",
+        "a": "PPA Asia 125 PJ Tokyo Challenger 2026 tại Koto-ku, Nhật Bản, từ ngày 7 đến ngày 9 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const CLAUDIA_CAYMEL_ROMERO: PlayerProfile = {
+  "slug": "claudia-caymel-romero",
+  "name": "Claudia Caymel Romero",
+  "hasVi": true,
+  "country": {
+    "en": "Spain",
+    "vi": "Tây Ban Nha"
+  },
+  "countryCode": "es",
+  "tourLabel": "PPA Tour",
+  "wprRank": 204,
+  "wprPoints": "97.15",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "RTA European Finals 2025 - mixed doubles champion",
+        "vi": "Chung kết châu Âu RTA 2025 - vô địch đôi nam nữ"
+      },
+      "value": {
+        "en": "With Pep Canyadell",
+        "vi": "Cùng Pep Canyadell"
+      },
+      "sub": {
+        "en": "Arlberg Pickleball Championship, St. Anton am Arlberg.",
+        "vi": "Giải Arlberg Pickleball Championship, St. Anton am Arlberg."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Claudia Caymel Romero - Profile, Rankings, Titles and News",
+      "description": "Claudia Caymel Romero is a Spanish pickleball player, the 2025 RTA European mixed doubles champion and the women's world No. 204 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Claudia Caymel Romero - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Claudia Caymel Romero là tay vợt pickleball người Tây Ban Nha, nhà vô địch đôi nam nữ châu Âu RTA 2025 và đứng số 204 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Claudia Caymel Romero, known as Claudia Caymel, is a Spanish professional pickleball player. As of December 4, 2026, she is No. 204 in the Women's World Pickleball Rankings with 97.15 points. The 28-year-old plays right-handed.",
+      "Caymel's biggest title came at the Arlberg Pickleball Championship 2025, the RTA European Finals in St. Anton am Arlberg, Austria, on December 19-21, 2025, where she and Pep Canyadell won the mixed doubles gold, beating Caroline Nothnagel and Felix Grunert in the final. She also finished fourth in women's singles at the same event, and she ended the 2025 RTA season ranked fourth in women's singles and fifth in women's doubles with Sara Lidon.",
+      "On the Spanish Pickle Pro Tour, Caymel won two titles at the Barcelona Open 2025, the women's doubles with Maria Fernandez Costantino and the mixed doubles with Canyadell, and she won the mixed doubles gold again at the Barcelona Open 2026 on October 18, 2026, beating Ignasi de Rueda and Maria Fernandez Costantino 21-11, 17-21, 21-18 in the final with Canyadell. She is not registered for any upcoming tournament on her pickleball.com profile, and no verified background, prior sport or turned-pro year was found for her in the sources read."
+    ],
+    "vi": [
+      "Claudia Caymel Romero, thường được gọi là Claudia Caymel, là tay vợt pickleball chuyên nghiệp người Tây Ban Nha. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 204 trên bảng xếp hạng pickleball nữ thế giới với 97.15 điểm. Tay vợt 28 tuổi này thuận tay phải.",
+      "Danh hiệu lớn nhất của Caymel đến tại giải Arlberg Pickleball Championship 2025, vòng chung kết châu Âu RTA ở St. Anton am Arlberg, Áo, từ ngày 19 đến ngày 21 tháng 12 năm 2025, nơi cô cùng Pep Canyadell vô địch đôi nam nữ, đánh bại Caroline Nothnagel và Felix Grunert trong trận chung kết. Cô cũng xếp hạng 4 đơn nữ tại cùng giải đấu, và kết thúc mùa RTA 2025 ở vị trí số 4 đơn nữ và số 5 đôi nữ cùng Sara Lidon.",
+      "Tại hệ thống Pickle Pro Tour Tây Ban Nha, Caymel giành hai danh hiệu tại Barcelona Open 2025, nội dung đôi nữ cùng Maria Fernandez Costantino và đôi nam nữ cùng Canyadell, và vô địch đôi nam nữ lần nữa tại Barcelona Open 2026 ngày 18 tháng 10 năm 2026, đánh bại Ignasi de Rueda và Maria Fernandez Costantino 21-11, 17-21, 21-18 trong trận chung kết cùng Canyadell. Cô không đăng ký giải đấu sắp tới nào trên hồ sơ pickleball.com của mình, và không tìm thấy thông tin nền tảng, môn thể thao trước đây hay năm chuyển sang thi đấu chuyên nghiệp đã xác minh của cô trong các nguồn đã đọc."
+    ]
+  },
+  "newsSlugToken": "claudia-caymel-romero",
+  "newsTitleToken": "Claudia Caymel Romero",
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Barcelona Open - Mixed Doubles Gold",
+        "vi": "Barcelona Open - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won with Pep Canyadell, beating Ignasi de Rueda and Maria Fernandez Costantino 21-11, 17-21, 21-18 in the final on October 18, 2026.",
+        "vi": "Vô địch cùng Pep Canyadell, đánh bại Ignasi de Rueda và Maria Fernandez Costantino 21-11, 17-21, 21-18 trong trận chung kết ngày 18 tháng 10 năm 2026."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Arlberg Pickleball Championship - Mixed Doubles Gold",
+        "vi": "Arlberg Pickleball Championship - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won the RTA European Finals title with Pep Canyadell, beating Caroline Nothnagel and Felix Grunert in the final.",
+        "vi": "Vô địch vòng chung kết châu Âu RTA cùng Pep Canyadell, đánh bại Caroline Nothnagel và Felix Grunert trong trận chung kết."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Barcelona Open - Women's Doubles Gold",
+        "vi": "Barcelona Open - Vàng đôi nữ"
+      },
+      "detail": {
+        "en": "Won with Maria Fernandez Costantino in three games.",
+        "vi": "Vô địch cùng Maria Fernandez Costantino sau ba ván đấu."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "Barcelona Open - Mixed Doubles Gold",
+        "vi": "Barcelona Open - Vàng đôi nam nữ"
+      },
+      "detail": {
+        "en": "Won with Pep Canyadell, beating Ignasi de Rueda and Eleana Rodino 17-21, 22-20, 22-21 in the final.",
+        "vi": "Vô địch cùng Pep Canyadell, đánh bại Ignasi de Rueda và Eleana Rodino 17-21, 22-20, 22-21 trong trận chung kết."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Claudia Caymel Romero?",
+        "a": "Claudia Caymel Romero, known as Claudia Caymel, is a Spanish professional pickleball player who plays right-handed."
+      },
+      {
+        "q": "What is Claudia Caymel Romero's world ranking?",
+        "a": "As of December 4, 2026, she is No. 204 in the Women's World Pickleball Rankings with 97.15 points."
+      },
+      {
+        "q": "What are Claudia Caymel Romero's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What is Caymel's biggest title?",
+        "a": "The mixed doubles gold at the Arlberg Pickleball Championship 2025, the RTA European Finals, which she won with Pep Canyadell."
+      },
+      {
+        "q": "What did Caymel win on the Spanish Pickle Pro Tour?",
+        "a": "She won the women's doubles and mixed doubles at the Barcelona Open 2025, and the mixed doubles gold again at the Barcelona Open 2026 with Pep Canyadell."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Claudia Caymel Romero là ai?",
+        "a": "Claudia Caymel Romero, thường được gọi là Claudia Caymel, là tay vợt pickleball chuyên nghiệp người Tây Ban Nha, thuận tay phải."
+      },
+      {
+        "q": "Claudia Caymel Romero xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 204 trên bảng xếp hạng pickleball nữ thế giới với 97.15 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Claudia Caymel Romero là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của cô."
+      },
+      {
+        "q": "Danh hiệu lớn nhất của Caymel là gì?",
+        "a": "Huy chương vàng đôi nam nữ tại giải Arlberg Pickleball Championship 2025, vòng chung kết châu Âu RTA, mà cô giành được cùng Pep Canyadell."
+      },
+      {
+        "q": "Caymel đã giành được gì tại Pickle Pro Tour Tây Ban Nha?",
+        "a": "Cô vô địch đôi nữ và đôi nam nữ tại Barcelona Open 2025, và vô địch đôi nam nữ lần nữa tại Barcelona Open 2026 cùng Pep Canyadell."
+      }
+    ]
+  }
+};
+
+export const DANIEL_TRAXLER: PlayerProfile = {
+  "slug": "daniel-traxler",
+  "name": "Daniel Traxler",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 205,
+  "wprPoints": "153.15",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "UC San Diego tennis - all-time Division I singles wins leader",
+        "vi": "Quần vợt UC San Diego - người thắng đơn Division I nhiều nhất lịch sử"
+      },
+      "value": {
+        "en": "All-time leader on graduation in 2024",
+        "vi": "Dẫn đầu lịch sử khi tốt nghiệp năm 2024"
+      },
+      "sub": {
+        "en": "Played tennis for UC San Diego 2020-24.",
+        "vi": "Thi đấu quần vợt cho UC San Diego giai đoạn 2020-24."
+      }
+    }
+  ],
+  "heightCm": 188,
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Oceanside, CA",
+    "vi": "Oceanside, CA"
+  },
+  "meta": {
+    "en": {
+      "title": "Daniel Traxler - Profile, Rankings, Titles and News",
+      "description": "Daniel Traxler, known as Dan, is an American pickleball player from Oceanside, a former UC San Diego tennis record holder and the men's world No. 205 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Daniel Traxler - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Daniel Traxler, thường được gọi là Dan, là tay vợt pickleball người Mỹ đến từ Oceanside, cựu kỷ lục gia quần vợt UC San Diego và đứng số 205 thế giới nam tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Daniel Traxler, known as Dan, is an American professional pickleball player from Oceanside, California. As of December 4, 2026, he is No. 205 in the Men's World Pickleball Rankings with 153.15 points. The 25-year-old plays right-handed and is 188 cm tall.",
+      "Traxler played tennis at UC San Diego from 2020 to 2024, studying Real Estate and Development at Marshall College, and graduated in 2024 as the men's program's all-time leader in Division I singles wins. He started playing pickleball in the summer before his senior year, playing with his father, and he was one of 12 rising pros selected for Selkirk's first-ever pickleball combine in Coeur d'Alene, Idaho, in September 2025.",
+      "On the PPA Tour, Traxler played the Tucson Challenger in January 2026 and the Veolia Arizona Open in 2026, where he and Mike Radermacher lost in men's doubles to Austin Bricker and James Loyd 11-2, 11-7, and he played the 2026 Pickleball World Championships in November 2026. He also played the Newport Beach Challenger in April 2026 in men's doubles with Jackson Ayotte. His next event is the Veolia Malibu Showcase in Malibu, California, on December 14-20, 2026."
+    ],
+    "vi": [
+      "Daniel Traxler, thường được gọi là Dan, là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Oceanside, California. Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 205 trên bảng xếp hạng pickleball nam thế giới với 153.15 điểm. Tay vợt 25 tuổi này thuận tay phải và cao 188 cm.",
+      "Traxler thi đấu quần vợt tại UC San Diego từ năm 2020 đến năm 2024, học ngành Bất động sản và Phát triển tại Marshall College, và tốt nghiệp năm 2024 với tư cách người thắng đơn Division I nhiều nhất lịch sử của đội nam. Anh bắt đầu chơi pickleball vào mùa hè trước năm học cuối, chơi cùng cha mình, và là một trong 12 tay vợt trẻ được chọn tham dự buổi tuyển chọn pickleball đầu tiên của Selkirk tại Coeur d'Alene, Idaho, vào tháng 9 năm 2025.",
+      "Tại PPA Tour, Traxler thi đấu giải Tucson Challenger tháng 1 năm 2026 và Veolia Arizona Open năm 2026, nơi anh cùng Mike Radermacher thua đôi nam trước Austin Bricker và James Loyd 11-2, 11-7, và anh thi đấu Giải vô địch thế giới pickleball năm 2026 vào tháng 11 năm 2026. Anh cũng thi đấu giải Newport Beach Challenger tháng 4 năm 2026 nội dung đôi nam cùng Jackson Ayotte. Giải đấu tiếp theo của anh là Veolia Malibu Showcase tại Malibu, California, từ ngày 14 đến ngày 20 tháng 12 năm 2026."
+    ]
+  },
+  "nextEvent": {
+    "name": "Veolia Malibu Showcase",
+    "dates": {
+      "en": "Dec 14-20, 2026",
+      "vi": "Ngày 14-20 tháng 12 năm 2026"
+    },
+    "location": {
+      "en": "Malibu, CA",
+      "vi": "Malibu, CA"
+    }
+  },
+  "newsSlugToken": "daniel-traxler",
+  "newsTitleToken": "Daniel Traxler",
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Selkirk Combine - one of 12 rising pros selected",
+        "vi": "Selkirk Combine - một trong 12 tay vợt trẻ được chọn"
+      },
+      "detail": {
+        "en": "Selected for Selkirk's first-ever pickleball combine in Coeur d'Alene, Idaho, in September 2025.",
+        "vi": "Được chọn tham dự buổi tuyển chọn pickleball đầu tiên của Selkirk tại Coeur d'Alene, Idaho, vào tháng 9 năm 2025."
+      }
+    },
+    {
+      "year": 2024,
+      "title": {
+        "en": "UC San Diego - all-time Division I singles wins leader",
+        "vi": "UC San Diego - người thắng đơn Division I nhiều nhất lịch sử"
+      },
+      "detail": {
+        "en": "Graduated in 2024 as the men's tennis program's all-time leader in Division I singles wins.",
+        "vi": "Tốt nghiệp năm 2024 với tư cách người thắng đơn Division I nhiều nhất lịch sử của đội quần vợt nam."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Daniel Traxler?",
+        "a": "Daniel Traxler, known as Dan, is an American professional pickleball player from Oceanside, California, who played college tennis at UC San Diego before switching to pickleball."
+      },
+      {
+        "q": "What is Daniel Traxler's world ranking?",
+        "a": "As of December 4, 2026, he is No. 205 in the Men's World Pickleball Rankings with 153.15 points."
+      },
+      {
+        "q": "What are Daniel Traxler's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or his DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What was Traxler's tennis background?",
+        "a": "He played tennis at UC San Diego from 2020 to 2024 and graduated in 2024 as the men's program's all-time leader in Division I singles wins, then started pickleball in the summer before his senior year."
+      },
+      {
+        "q": "What is Daniel Traxler's next event?",
+        "a": "The Veolia Malibu Showcase in Malibu, California, on December 14-20, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Daniel Traxler là ai?",
+        "a": "Daniel Traxler, thường được gọi là Dan, là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Oceanside, California, từng chơi quần vợt đại học tại UC San Diego trước khi chuyển sang pickleball."
+      },
+      {
+        "q": "Daniel Traxler xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh đứng số 205 trên bảng xếp hạng pickleball nam thế giới với 153.15 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Daniel Traxler là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của anh."
+      },
+      {
+        "q": "Nền tảng quần vợt của Traxler như thế nào?",
+        "a": "Anh thi đấu quần vợt tại UC San Diego từ năm 2020 đến năm 2024 và tốt nghiệp năm 2024 với tư cách người thắng đơn Division I nhiều nhất lịch sử của đội nam, rồi bắt đầu chơi pickleball vào mùa hè trước năm học cuối."
+      },
+      {
+        "q": "Giải đấu tiếp theo của Daniel Traxler là gì?",
+        "a": "Veolia Malibu Showcase tại Malibu, California, từ ngày 14 đến ngày 20 tháng 12 năm 2026."
+      }
+    ]
+  }
+};
+
+export const ALIA_BROWN: PlayerProfile = {
+  "slug": "alia-brown",
+  "name": "Alia Brown",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 205,
+  "wprPoints": "96.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No verified DUPR rating found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record, read Dec 4, 2026.",
+      "vi": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Began playing pickleball in June 2022",
+        "vi": "Bắt đầu chơi pickleball tháng 6 năm 2022"
+      },
+      "value": {
+        "en": "Sponsored by Swell Pickleball",
+        "vi": "Được Swell Pickleball tài trợ"
+      },
+      "sub": {
+        "en": "Competes in singles, women's doubles and mixed doubles.",
+        "vi": "Thi đấu đơn, đôi nữ và đôi nam nữ."
+      }
+    },
+    {
+      "label": {
+        "en": "Career earnings",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$4,154 across 2023-2025",
+        "vi": "4.154 đô la trong giai đoạn 2023-2025"
+      },
+      "sub": {
+        "en": "2023 APP $1,050; 2024 $1,404; 2025 PPA $1,700.",
+        "vi": "APP 2023: 1.050 đô la; năm 2024: 1.404 đô la; PPA 2025: 1.700 đô la."
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Boynton Beach, FL",
+    "vi": "Boynton Beach, FL"
+  },
+  "meta": {
+    "en": {
+      "title": "Alia Brown - Profile, Rankings, Titles and News",
+      "description": "Alia Brown is an American pickleball player from Boynton Beach, a 2025 Challenger Showdown women's doubles silver medallist and the women's world No. 205 as of December 4, 2026."
+    },
+    "vi": {
+      "title": "Alia Brown - Hồ sơ, thứ hạng, danh hiệu và tin tức",
+      "description": "Alia Brown là tay vợt pickleball người Mỹ đến từ Boynton Beach, huy chương bạc đôi nữ Challenger Showdown 2025 và đứng số 205 thế giới nữ tính đến ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "bio": {
+    "en": [
+      "Alia Brown is an American professional pickleball player from Boynton Beach, Florida. As of December 4, 2026, she is No. 205 in the Women's World Pickleball Rankings with 96.6 points. The 20-year-old plays right-handed.",
+      "Brown began playing pickleball in June 2022 and is sponsored by Swell Pickleball. She competes in singles, women's doubles and mixed doubles, and her career earnings total $4,154 across 2023 to 2025, including $1,050 on the APP in 2023, $1,404 in 2024 and $1,700 on the PPA in 2025. She played nine APP events.",
+      "Her best result came at the 2025 Challenger Showdown in Dallas, Texas, in November 2025, where she and Marisa Ruiz won the women's doubles silver. In 2025 she also reached the women's singles round of 32 at the APP Fort Lauderdale Open, losing to Madalina Grigoriu 15-7, 16-18, 15-6, and she played mixed doubles with Thomas Yu at the CIBC Texas Open in March 2025. In 2026 she played mixed pro doubles with Zirui Zou at the World Cup in Da Nang."
+    ],
+    "vi": [
+      "Alia Brown là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Boynton Beach, Florida. Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 205 trên bảng xếp hạng pickleball nữ thế giới với 96.6 điểm. Tay vợt 20 tuổi này thuận tay phải.",
+      "Brown bắt đầu chơi pickleball vào tháng 6 năm 2022 và được Swell Pickleball tài trợ. Cô thi đấu đơn, đôi nữ và đôi nam nữ, và tổng tiền thưởng sự nghiệp của cô là 4.154 đô la trong giai đoạn 2023 đến 2025, gồm 1.050 đô la tại APP năm 2023, 1.404 đô la năm 2024 và 1.700 đô la tại PPA năm 2025. Cô đã thi đấu 9 giải APP.",
+      "Kết quả tốt nhất của cô đến tại giải Challenger Showdown 2025 ở Dallas, Texas, vào tháng 11 năm 2025, nơi cô cùng Marisa Ruiz giành huy chương bạc đôi nữ. Năm 2025, cô cũng vào vòng 32 đơn nữ tại APP Fort Lauderdale Open, thua Madalina Grigoriu 15-7, 16-18, 15-6, và đánh đôi nam nữ cùng Thomas Yu tại CIBC Texas Open tháng 3 năm 2025. Năm 2026, cô đánh đôi nam nữ chuyên nghiệp cùng Zirui Zou tại World Cup ở Đà Nẵng."
+    ]
+  },
+  "newsSlugToken": "alia-brown",
+  "newsTitleToken": "Alia Brown",
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Challenger Showdown - Women's Doubles Silver",
+        "vi": "Challenger Showdown - Bạc đôi nữ"
+      },
+      "detail": {
+        "en": "Won silver with Marisa Ruiz at the 2025 Challenger Showdown in Dallas, Texas, in November 2025.",
+        "vi": "Giành huy chương bạc cùng Marisa Ruiz tại giải Challenger Showdown 2025 ở Dallas, Texas, vào tháng 11 năm 2025."
+      }
+    },
+    {
+      "year": 2022,
+      "title": {
+        "en": "Began playing pickleball",
+        "vi": "Bắt đầu chơi pickleball"
+      },
+      "detail": {
+        "en": "Started playing pickleball in June 2022.",
+        "vi": "Bắt đầu chơi pickleball vào tháng 6 năm 2022."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Alia Brown?",
+        "a": "Alia Brown is an American professional pickleball player from Boynton Beach, Florida, who began playing pickleball in June 2022 and is sponsored by Swell Pickleball."
+      },
+      {
+        "q": "What is Alia Brown's world ranking?",
+        "a": "As of December 4, 2026, she is No. 205 in the Women's World Pickleball Rankings with 96.6 points."
+      },
+      {
+        "q": "What are Alia Brown's DUPR ratings?",
+        "a": "No verified DUPR rating was found on the dupr.com public Top Rankings or her DUPR-powered pickleball.com record as read on December 4, 2026, so none is listed here."
+      },
+      {
+        "q": "What is Alia Brown's best result?",
+        "a": "The women's doubles silver with Marisa Ruiz at the 2025 Challenger Showdown in Dallas, Texas, in November 2025."
+      },
+      {
+        "q": "How much has Alia Brown earned in her career?",
+        "a": "Her career earnings total $4,154 across 2023 to 2025, including $1,050 on the APP in 2023, $1,404 in 2024 and $1,700 on the PPA in 2025."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Alia Brown là ai?",
+        "a": "Alia Brown là tay vợt pickleball chuyên nghiệp người Mỹ đến từ Boynton Beach, Florida, bắt đầu chơi pickleball vào tháng 6 năm 2022 và được Swell Pickleball tài trợ."
+      },
+      {
+        "q": "Alia Brown xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô đứng số 205 trên bảng xếp hạng pickleball nữ thế giới với 96.6 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Alia Brown là bao nhiêu?",
+        "a": "Không tìm thấy điểm DUPR đã xác minh trên bảng xếp hạng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của cô theo kết quả đọc ngày 4 tháng 12 năm 2026, vì vậy hồ sơ này không ghi điểm DUPR của cô."
+      },
+      {
+        "q": "Kết quả tốt nhất của Alia Brown là gì?",
+        "a": "Huy chương bạc đôi nữ cùng Marisa Ruiz tại giải Challenger Showdown 2025 ở Dallas, Texas, vào tháng 11 năm 2025."
+      },
+      {
+        "q": "Alia Brown đã kiếm được bao nhiêu tiền thưởng trong sự nghiệp?",
+        "a": "Tổng tiền thưởng sự nghiệp của cô là 4.154 đô la trong giai đoạn 2023 đến 2025, gồm 1.050 đô la tại APP năm 2023, 1.404 đô la năm 2024 và 1.700 đô la tại PPA năm 2025."
+      }
+    ]
+  }
+};
+
 
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
@@ -51406,6 +52949,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "bryanna-ojeda", name: "Bryanna Ojeda", countryCode: "", status: "live", hasVi: true },
   { slug: "oliver-gray", name: "Oliver Gray", countryCode: "au", status: "live", hasVi: true },
   { slug: "mingyang-liu", name: "Mingyang Liu", countryCode: "cn", status: "live", hasVi: true },
+  { slug: "connor-mccartney", name: "Connor McCartney", countryCode: "us", status: "live", hasVi: true },
+  { slug: "yuhan-tao", name: "Yuhan Tao", countryCode: "cn", status: "live", hasVi: true },
+  { slug: "jace-howard", name: "Jace Howard", countryCode: "us", status: "live", hasVi: true },
+  { slug: "maria-fernandez-costantino", name: "María Fernández Costantino", countryCode: "es", status: "live", hasVi: true },
+  { slug: "raymond-chang", name: "Raymond Chang", countryCode: "us", status: "live", hasVi: true },
+  { slug: "crystal-mildwaters", name: "Crystal Mildwaters", countryCode: "au", status: "live", hasVi: true },
+  { slug: "park-seong-yong", name: "Park Seong Yong", countryCode: "kr", status: "live", hasVi: true },
+  { slug: "claudia-caymel-romero", name: "Claudia Caymel Romero", countryCode: "es", status: "live", hasVi: true },
+  { slug: "daniel-traxler", name: "Daniel Traxler", countryCode: "us", status: "live", hasVi: true },
+  { slug: "alia-brown", name: "Alia Brown", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -51727,6 +53280,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [BRYANNA_OJEDA.slug]: BRYANNA_OJEDA,
   [OLIVER_GRAY.slug]: OLIVER_GRAY,
   [MINGYANG_LIU.slug]: MINGYANG_LIU,
+  [CONNOR_MCCARTNEY.slug]: CONNOR_MCCARTNEY,
+  [YUHAN_TAO.slug]: YUHAN_TAO,
+  [JACE_HOWARD.slug]: JACE_HOWARD,
+  [MARIA_FERNANDEZ_COSTANTINO.slug]: MARIA_FERNANDEZ_COSTANTINO,
+  [RAYMOND_CHANG.slug]: RAYMOND_CHANG,
+  [CRYSTAL_MILDWATERS.slug]: CRYSTAL_MILDWATERS,
+  [PARK_SEONG_YONG.slug]: PARK_SEONG_YONG,
+  [CLAUDIA_CAYMEL_ROMERO.slug]: CLAUDIA_CAYMEL_ROMERO,
+  [DANIEL_TRAXLER.slug]: DANIEL_TRAXLER,
+  [ALIA_BROWN.slug]: ALIA_BROWN,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
