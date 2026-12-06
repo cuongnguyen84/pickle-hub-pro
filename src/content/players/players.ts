@@ -60870,6 +60870,10 @@ export const SYABIL_SHAHARUDIN: PlayerProfile = {
     "en": "Kuala Lumpur, Malaysia",
     "vi": "Kuala Lumpur, Malaysia"
   },
+  "plays": {
+    "en": "Left-handed",
+    "vi": "Tay trái"
+  },
   "meta": {
     "en": {
       "title": "Syabil Shaharudin - Profile, Rankings, Titles and News",
@@ -61078,6 +61082,11 @@ export const YAAMUNAN_VENKATESAN: PlayerProfile = {
     "en": "Tustin, California, USA",
     "vi": "Tustin, California, Hoa Kỳ"
   },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heightCm": 180,
   "meta": {
     "en": {
       "title": "Yaamunan Venkatesan - Profile, Rankings, Titles and News",
@@ -61178,6 +61187,10 @@ export const JOSE_MARIA_PAGUE: PlayerProfile = {
       "en": "No verified DUPR rating found on the dupr.com public tables or his DUPR-powered pickleball.com record, read on December 4, 2026.",
       "vi": "Không tìm thấy điểm DUPR đã xác minh trên các bảng công khai dupr.com hay hồ sơ DUPR trên pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026."
     }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
   },
   "meta": {
     "en": {
@@ -61295,6 +61308,10 @@ export const MACKONNER_DY: PlayerProfile = {
   "residence": {
     "en": "Vancouver, British Columbia, Canada",
     "vi": "Vancouver, British Columbia, Canada"
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
   },
   "meta": {
     "en": {
@@ -61653,6 +61670,11 @@ export const JAMIE_VOELKER: PlayerProfile = {
     "en": "Minnesota, USA",
     "vi": "Minnesota, Hoa Kỳ"
   },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "heightCm": 183,
   "meta": {
     "en": {
       "title": "Jamie Voelker - Profile, Rankings, Titles and News",
