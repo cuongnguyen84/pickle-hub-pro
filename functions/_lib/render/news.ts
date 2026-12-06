@@ -7,9 +7,11 @@ import type { SupabaseClient } from "../supabase";
 import { buildHtml, htmlResponse } from "../html";
 import {
   escapeHtml,
-  buildTitle,
   SITE_NAME,
   buildMetaDescription,
+  SEO_TITLE_MAX_CHARS,
+  truncateClean,
+  truncateTitleClean,
   absImage,
   breadcrumb,
   bilingualHreflang,
@@ -363,8 +365,21 @@ async function renderNewsArticleByLang(
 
   const extraMeta = [robotsMeta, ...hreflangs].filter(Boolean).join("\n");
 
-  const title = buildTitle(r.title, " | ThePickleHub");
-  const description = buildMetaDescription(r.summary, { type: "default", title: r.title });
+  // News clamp (2026-12-06, Bot SEO audit; blog standard of PR #1011
+  // approved for news): title <= 60 chars and description <= 160 UTF-8
+  // bytes, both cut at a word boundary with NO ellipsis appended. The
+  // shared buildTitle / buildMetaDescription / buildHtml clamps append
+  // "..." or an ellipsis and could slice mid-word, so the article values
+  // are clean-clamped here first; buildHtml's own clamp is then a no-op.
+  const fullTitle = `${r.title} | ThePickleHub`;
+  const title = Array.from(fullTitle).length <= SEO_TITLE_MAX_CHARS
+    ? fullTitle
+    : truncateTitleClean(r.title, SEO_TITLE_MAX_CHARS);
+  const rawSummary = typeof r.summary === "string" ? r.summary : "";
+  const descriptionBase = rawSummary.length > 160
+    ? rawSummary
+    : buildMetaDescription(r.summary, { type: "default", title: r.title });
+  const description = truncateClean(descriptionBase, 160);
   const image = absImage(r.image_url || "", siteUrl);
   const url = `${siteUrl}${canonicalPath}`;
 
@@ -373,7 +388,7 @@ async function renderNewsArticleByLang(
   const bc = breadcrumb([
     { label: homeLabel, href: siteUrl },
     { label: newsListLabel, href: `${siteUrl}${language === "vi" ? "/vi/news" : "/news"}` },
-    { label: r.title.length > 60 ? r.title.slice(0, 60) + "…" : r.title },
+    { label: truncateTitleClean(r.title, SEO_TITLE_MAX_CHARS) },
   ]);
 
   const jsonLd: Record<string, unknown> = {
