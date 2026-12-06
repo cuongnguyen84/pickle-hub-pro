@@ -58081,6 +58081,1229 @@ export const CLARE_BUTLER: PlayerProfile = {
   "newsTitleToken": "Butler"
 };
 
+export const NICHOLAS_WISEMAN: PlayerProfile = {
+  "slug": "nicholas-wiseman",
+  "name": "Nicholas Wiseman",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 242,
+  "wprPoints": "112.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Asia Beijing Open 2026",
+        "vi": "PPA Tour Asia Beijing Open năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles semifinal",
+        "vi": "Bán kết đôi nam"
+      },
+      "sub": {
+        "en": "With Zefeng Li",
+        "vi": "Cùng Zefeng Li"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Nicholas Wiseman - Profile, Ranking and Titles",
+      "description": "Nicholas Wiseman profile: American pro ranked WPR world No. 242 with 112.5 points, PPA Tour Asia Beijing Open men's doubles semifinalist with Zefeng Li, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Nicholas Wiseman - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Nicholas Wiseman: tay vợt Hoa Kỳ xếp hạng 242 thế giới WPR với 112,5 điểm, vào bán kết đôi nam PPA Tour Asia Beijing Open cùng Zefeng Li, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Nicholas Wiseman is a professional pickleball player representing the United States. As of December 4, 2026, he is ranked No. 242 in the men's World Pickleball Rankings with 112.5 points.",
+      "Wiseman competed on the PPA Tour Asia circuit in 2026. At the Beijing Open, he reached the men's doubles semifinals with Zefeng Li after the pair knocked out the No. 4 seeds Joseph Wild and George Wall in three games.",
+      "Wiseman and Li lost their Beijing semifinal to Hien Truong and Quan Do and then lost the bronze match to Eunggwon Kim and Hong Kit Wong. His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Nicholas Wiseman là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 242 trên bảng xếp hạng WPR nam với 112,5 điểm.",
+      "Wiseman thi đấu trên hệ thống PPA Tour Asia năm 2026. Tại Beijing Open, anh vào bán kết đôi nam cùng Zefeng Li sau khi cặp đôi này loại hạt giống số 4 Joseph Wild và George Wall trong ba ván.",
+      "Wiseman và Li thua trận bán kết tại Beijing trước Hien Truong và Quan Do, rồi thua trận tranh huy chương đồng trước Eunggwon Kim và Hong Kit Wong. Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Asia Beijing Open men's doubles semifinal",
+        "vi": "Bán kết đôi nam PPA Tour Asia Beijing Open"
+      },
+      "detail": {
+        "en": "Reached the men's doubles semifinals with Zefeng Li after beating No. 4 seeds Joseph Wild and George Wall in three games.",
+        "vi": "Vào bán kết đôi nam cùng Zefeng Li sau khi thắng hạt giống số 4 Joseph Wild và George Wall trong ba ván."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Nicholas Wiseman?",
+        "a": "Nicholas Wiseman is an American professional pickleball player who competed on the PPA Tour Asia circuit in 2026."
+      },
+      {
+        "q": "What is Nicholas Wiseman's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 242 in the men's WPR with 112.5 points."
+      },
+      {
+        "q": "What are Nicholas Wiseman's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What was Nicholas Wiseman's Beijing Open result?",
+        "a": "He reached the men's doubles semifinals with Zefeng Li at the PPA Tour Asia Beijing Open 2026."
+      },
+      {
+        "q": "Who did Nicholas Wiseman and Zefeng Li beat in Beijing?",
+        "a": "They knocked out the No. 4 seeds Joseph Wild and George Wall in three games."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Nicholas Wiseman là ai?",
+        "a": "Nicholas Wiseman là vận động viên pickleball chuyên nghiệp người Hoa Kỳ, thi đấu trên hệ thống PPA Tour Asia năm 2026."
+      },
+      {
+        "q": "Nicholas Wiseman xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 242 trên bảng WPR nam với 112,5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Nicholas Wiseman là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Kết quả của Nicholas Wiseman tại Beijing Open là gì?",
+        "a": "Anh vào bán kết đôi nam cùng Zefeng Li tại PPA Tour Asia Beijing Open 2026."
+      },
+      {
+        "q": "Nicholas Wiseman và Zefeng Li đã thắng ai tại Beijing?",
+        "a": "Họ loại hạt giống số 4 Joseph Wild và George Wall trong ba ván."
+      }
+    ]
+  },
+  "newsSlugToken": "nicholas-wiseman",
+  "newsTitleToken": "Nicholas Wiseman"
+};
+
+export const STEPHEN_MADONIA: PlayerProfile = {
+  "heroImage": "/images/players/stephen-madonia-hero.webp",
+  "heroImage768": "/images/players/stephen-madonia-hero-768.webp",
+  "heroAlt": {
+    "en": "Stephen Madonia in a black-and-white PPA portrait with a raised fist.",
+    "vi": "Stephen Madonia trong ảnh chân dung PPA đen trắng, nắm tay giơ cao."
+  },
+  "slug": "stephen-madonia",
+  "name": "Stephen Madonia",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 241,
+  "wprPoints": "112.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Tennis background",
+        "vi": "Nền tảng quần vợt"
+      },
+      "value": {
+        "en": "Division 1 college tennis",
+        "vi": "Quần vợt đại học Division 1"
+      },
+      "sub": {
+        "en": "Earned multiple ATP points",
+        "vi": "Từng giành nhiều điểm ATP"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Stephen Madonia - Profile, Ranking and Titles",
+      "description": "Stephen Madonia profile: American pro ranked WPR world No. 241 with 112.5 points, former Division 1 college tennis player who earned ATP points before switching to pickleball in 2023, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Stephen Madonia - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Stephen Madonia: tay vợt Hoa Kỳ xếp hạng 241 thế giới WPR với 112,5 điểm, cựu tay vợt quần vợt đại học Division 1 từng giành điểm ATP trước khi chuyển sang pickleball năm 2023, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Stephen Madonia is a professional pickleball player representing the United States on the PPA Tour. As of December 4, 2026, he is ranked No. 241 in the men's World Pickleball Rankings with 112.5 points.",
+      "Madonia transitioned to pickleball in 2023 after an accomplished tennis career. He competed at the Division 1 collegiate level and earned multiple ATP points before committing fully to professional pickleball.",
+      "No verified professional pickleball title for Madonia was found on official pages read on December 4, 2026, so his titles timeline is left empty rather than filled with unverified results. His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Stephen Madonia là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 241 trên bảng xếp hạng WPR nam với 112,5 điểm.",
+      "Madonia chuyển sang pickleball năm 2023 sau sự nghiệp quần vợt thành công. Anh từng thi đấu quần vợt đại học Division 1 và giành nhiều điểm ATP trước khi tập trung hoàn toàn vào pickleball chuyên nghiệp.",
+      "Không tìm thấy danh hiệu pickleball chuyên nghiệp đã xác minh của Madonia trên các trang chính thức đọc ngày 4 tháng 12 năm 2026, nên dòng thời gian danh hiệu được để trống thay vì điền kết quả chưa kiểm chứng. Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Stephen Madonia?",
+        "a": "Stephen Madonia is an American professional pickleball player on the PPA Tour who switched from tennis in 2023."
+      },
+      {
+        "q": "What is Stephen Madonia's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 241 in the men's WPR with 112.5 points."
+      },
+      {
+        "q": "What are Stephen Madonia's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What is Stephen Madonia's tennis background?",
+        "a": "He competed at the Division 1 collegiate level and earned multiple ATP points."
+      },
+      {
+        "q": "Has Stephen Madonia won a professional pickleball title?",
+        "a": "No verified professional pickleball title was found on official pages read on December 4, 2026, so his titles timeline is left empty."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Stephen Madonia là ai?",
+        "a": "Stephen Madonia là vận động viên pickleball chuyên nghiệp người Hoa Kỳ trên PPA Tour, chuyển từ quần vợt sang pickleball năm 2023."
+      },
+      {
+        "q": "Stephen Madonia xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 241 trên bảng WPR nam với 112,5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Stephen Madonia là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Nền tảng quần vợt của Stephen Madonia là gì?",
+        "a": "Anh từng thi đấu quần vợt đại học Division 1 và giành nhiều điểm ATP."
+      },
+      {
+        "q": "Stephen Madonia đã giành danh hiệu pickleball chuyên nghiệp nào chưa?",
+        "a": "Không tìm thấy danh hiệu pickleball chuyên nghiệp đã xác minh trên các trang chính thức đọc ngày 4 tháng 12 năm 2026, nên dòng thời gian danh hiệu được để trống."
+      }
+    ]
+  },
+  "newsSlugToken": "stephen-madonia",
+  "newsTitleToken": "Stephen Madonia"
+};
+
+export const MARK_GROWCOTT: PlayerProfile = {
+  "slug": "mark-growcott",
+  "name": "Mark Growcott",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 243,
+  "wprPoints": "110.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Baton Rouge PPA Challenger 2025",
+        "vi": "PPA Challenger Baton Rouge năm 2025"
+      },
+      "value": {
+        "en": "Men's doubles gold",
+        "vi": "Huy chương vàng đôi nam"
+      },
+      "sub": {
+        "en": "With Chris Jammal",
+        "vi": "Cùng Chris Jammal"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Mark Growcott - Profile, Ranking and Titles",
+      "description": "Mark Growcott profile: pro ranked WPR world No. 243 with 110.8 points, Baton Rouge PPA Challenger men's doubles champion with Chris Jammal and former LSU tennis doubles standout, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Mark Growcott - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Mark Growcott: tay vợt xếp hạng 243 thế giới WPR với 110,8 điểm, vô địch đôi nam PPA Challenger Baton Rouge cùng Chris Jammal và cựu tay vợt đôi quần vợt LSU, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Mark Growcott is a professional pickleball player listed with the United States flag in the men's World Pickleball Rankings. As of December 4, 2026, he is ranked No. 243 with 110.8 points.",
+      "Growcott brings a high-level tennis background to pickleball. LSU tennis sources describe him as an England native who played at Tyler Junior College before LSU, where he and Ken Skupski formed one of the leading college doubles teams.",
+      "In pickleball, Growcott won the Baton Rouge PPA Challenger men's doubles title with Chris Jammal in April 2025, beating Bret Berryman and Jose Martinez in three games. His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Mark Growcott là vận động viên pickleball chuyên nghiệp được ghi cờ Hoa Kỳ trên bảng xếp hạng WPR nam. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 243 với 110,8 điểm.",
+      "Growcott mang nền tảng quần vợt đẳng cấp cao vào pickleball. Các nguồn quần vợt của LSU mô tả anh là người gốc Anh, từng học tại Tyler Junior College trước khi đến LSU, nơi anh cùng Ken Skupski tạo thành một trong những cặp đôi đại học hàng đầu.",
+      "Ở pickleball, Growcott vô địch đôi nam PPA Challenger Baton Rouge cùng Chris Jammal vào tháng 4 năm 2025, thắng Bret Berryman và Jose Martinez trong ba ván. Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2025,
+      "title": {
+        "en": "Baton Rouge PPA Challenger men's doubles gold",
+        "vi": "Huy chương vàng đôi nam PPA Challenger Baton Rouge"
+      },
+      "detail": {
+        "en": "Won the men's doubles pro main draw final with Chris Jammal on April 5, beating Bret Berryman and Jose Martinez 8-11, 11-9, 11-8.",
+        "vi": "Vô địch vòng chính đôi nam chuyên nghiệp cùng Chris Jammal vào ngày 5 tháng 4, thắng Bret Berryman và Jose Martinez với tỉ số 8-11, 11-9, 11-8."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Mark Growcott?",
+        "a": "Mark Growcott is a professional pickleball player with a former LSU tennis doubles background."
+      },
+      {
+        "q": "What is Mark Growcott's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 243 in the men's WPR with 110.8 points."
+      },
+      {
+        "q": "What are Mark Growcott's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What title has Mark Growcott won in pickleball?",
+        "a": "He won the Baton Rouge PPA Challenger men's doubles title with Chris Jammal in April 2025."
+      },
+      {
+        "q": "What is Mark Growcott's tennis background?",
+        "a": "LSU sources describe him as an England native who played at Tyler Junior College before LSU and formed a leading college doubles team with Ken Skupski."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Mark Growcott là ai?",
+        "a": "Mark Growcott là vận động viên pickleball chuyên nghiệp, từng là tay vợt đôi quần vợt của LSU."
+      },
+      {
+        "q": "Mark Growcott xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 243 trên bảng WPR nam với 110,8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Mark Growcott là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Mark Growcott đã giành danh hiệu pickleball nào?",
+        "a": "Anh vô địch đôi nam PPA Challenger Baton Rouge cùng Chris Jammal vào tháng 4 năm 2025."
+      },
+      {
+        "q": "Nền tảng quần vợt của Mark Growcott là gì?",
+        "a": "Các nguồn của LSU mô tả anh là người gốc Anh, từng học tại Tyler Junior College trước khi đến LSU và cùng Ken Skupski tạo thành cặp đôi đại học hàng đầu."
+      }
+    ]
+  },
+  "newsSlugToken": "mark-growcott",
+  "newsTitleToken": "Mark Growcott"
+};
+
+export const LENNARD_TEBBING: PlayerProfile = {
+  "heroImage": "/images/players/lennard-tebbing-hero.webp",
+  "heroImage768": "/images/players/lennard-tebbing-hero-768.webp",
+  "heroAlt": {
+    "en": "Lennard Tebbing smiling in a portrait at an urban pickleball venue.",
+    "vi": "Lennard Tebbing mỉm cười trong ảnh chân dung tại một sân pickleball đô thị."
+  },
+  "slug": "lennard-tebbing",
+  "name": "Lennard Tebbing",
+  "hasVi": true,
+  "country": {
+    "en": "Germany",
+    "vi": "Đức"
+  },
+  "countryCode": "de",
+  "tourLabel": "PPA Tour",
+  "wprRank": 244,
+  "wprPoints": "108.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Tour Europe Barcelona Open 2026",
+        "vi": "PPA Tour Europe Barcelona Open năm 2026"
+      },
+      "value": {
+        "en": "Men's doubles silver",
+        "vi": "Huy chương bạc đôi nam"
+      },
+      "sub": {
+        "en": "With Tom Protzek",
+        "vi": "Cùng Tom Protzek"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Lennard Tebbing - Profile, Ranking and Titles",
+      "description": "Lennard Tebbing profile: German pro ranked WPR world No. 244 with 108.8 points, PPA Tour Europe Barcelona Open men's doubles silver medallist with Tom Protzek, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Lennard Tebbing - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Lennard Tebbing: tay vợt Đức xếp hạng 244 thế giới WPR với 108,8 điểm, huy chương bạc đôi nam PPA Tour Europe Barcelona Open cùng Tom Protzek, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Lennard Tebbing is a professional pickleball player representing Germany. As of December 4, 2026, he is ranked No. 244 in the men's World Pickleball Rankings with 108.8 points.",
+      "Tebbing made his mark on the first PPA Tour Europe stop in Barcelona in 2026. With Tom Protzek, he beat Grayson Goldin and Jhonnatan Medina Alvarez in the men's doubles semifinals before losing the final to Alexander Serrano Ruano and Jorge Rodriguez.",
+      "The Barcelona final finished 11-7, 5-11, 11-5 for Serrano Ruano and Rodriguez, giving Tebbing and Protzek the silver medal. His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Lennard Tebbing là vận động viên pickleball chuyên nghiệp đại diện Đức. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 244 trên bảng xếp hạng WPR nam với 108,8 điểm.",
+      "Tebbing tạo dấu ấn tại điểm dừng đầu tiên của PPA Tour Europe ở Barcelona năm 2026. Cùng Tom Protzek, anh thắng Grayson Goldin và Jhonnatan Medina Alvarez ở bán kết đôi nam trước khi thua trận chung kết trước Alexander Serrano Ruano và Jorge Rodriguez.",
+      "Trận chung kết tại Barcelona kết thúc với tỉ số 11-7, 5-11, 11-5 cho Serrano Ruano và Rodriguez, mang về huy chương bạc cho Tebbing và Protzek. Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Europe Barcelona Open men's doubles silver",
+        "vi": "Huy chương bạc đôi nam PPA Tour Europe Barcelona Open"
+      },
+      "detail": {
+        "en": "Finished second with Tom Protzek, losing the final to Alexander Serrano Ruano and Jorge Rodriguez 11-7, 5-11, 11-5.",
+        "vi": "Về nhì cùng Tom Protzek, thua trận chung kết trước Alexander Serrano Ruano và Jorge Rodriguez với tỉ số 11-7, 5-11, 11-5."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Lennard Tebbing?",
+        "a": "Lennard Tebbing is a German professional pickleball player who competed at the first PPA Tour Europe stop in Barcelona."
+      },
+      {
+        "q": "What is Lennard Tebbing's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 244 in the men's WPR with 108.8 points."
+      },
+      {
+        "q": "What are Lennard Tebbing's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What medal did Lennard Tebbing win in Barcelona?",
+        "a": "He won men's doubles silver with Tom Protzek at the PPA Tour Europe Barcelona Open 2026."
+      },
+      {
+        "q": "Who beat Lennard Tebbing in the Barcelona final?",
+        "a": "Alexander Serrano Ruano and Jorge Rodriguez beat Tebbing and Protzek 11-7, 5-11, 11-5."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Lennard Tebbing là ai?",
+        "a": "Lennard Tebbing là vận động viên pickleball chuyên nghiệp người Đức, từng thi đấu tại điểm dừng đầu tiên của PPA Tour Europe ở Barcelona."
+      },
+      {
+        "q": "Lennard Tebbing xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 244 trên bảng WPR nam với 108,8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Lennard Tebbing là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Lennard Tebbing giành huy chương gì tại Barcelona?",
+        "a": "Anh giành huy chương bạc đôi nam cùng Tom Protzek tại PPA Tour Europe Barcelona Open 2026."
+      },
+      {
+        "q": "Ai đã thắng Lennard Tebbing trong trận chung kết Barcelona?",
+        "a": "Alexander Serrano Ruano và Jorge Rodriguez thắng Tebbing và Protzek với tỉ số 11-7, 5-11, 11-5."
+      }
+    ]
+  },
+  "newsSlugToken": "lennard-tebbing",
+  "newsTitleToken": "Lennard Tebbing"
+};
+
+export const RYAN_HENRY: PlayerProfile = {
+  "slug": "ryan-henry",
+  "name": "Ryan Henry",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Úc"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 245,
+  "wprPoints": "108.8",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "MLP Australia Melbourne opener 2026",
+        "vi": "MLP Australia Melbourne opener năm 2026"
+      },
+      "value": {
+        "en": "Premier champion",
+        "vi": "Vô địch Premier"
+      },
+      "sub": {
+        "en": "With The Coasters",
+        "vi": "Cùng The Coasters"
+      }
+    }
+  ],
+  "residence": {
+    "en": "Willoughby East, New South Wales",
+    "vi": "Willoughby East, New South Wales"
+  },
+  "meta": {
+    "en": {
+      "title": "Ryan Henry - Profile, Ranking and Titles",
+      "description": "Ryan Henry profile: Australian pro ranked WPR world No. 245 with 108.8 points, PPA Tour Australia men's doubles silver medallist and MLP Australia Melbourne Premier champion with The Coasters, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Ryan Henry - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Ryan Henry: tay vợt Úc xếp hạng 245 thế giới WPR với 108,8 điểm, huy chương bạc đôi nam PPA Tour Australia và vô địch Premier MLP Australia Melbourne cùng The Coasters, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Ryan Henry is a professional pickleball player representing Australia. As of December 4, 2026, he is ranked No. 245 in the men's World Pickleball Rankings with 108.8 points.",
+      "Henry reached PPA Tour Australia men's doubles finals in 2026. He took silver with Harrison Brown at the Sydney 125 and silver with Mitch Hargreaves at the Moreton Bay 125, where Joseph Wild and George Wall won the final.",
+      "Henry also won the MLP Australia Melbourne Premier opener with The Coasters alongside Danni-Elle Townsend, Roman Esteraja, and Tayah Cross. His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Ryan Henry là vận động viên pickleball chuyên nghiệp đại diện Úc. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 245 trên bảng xếp hạng WPR nam với 108,8 điểm.",
+      "Henry vào các trận chung kết đôi nam PPA Tour Australia năm 2026. Anh giành huy chương bạc cùng Harrison Brown tại Sydney 125 và huy chương bạc cùng Mitch Hargreaves tại Moreton Bay 125, nơi Joseph Wild và George Wall thắng trận chung kết.",
+      "Henry cũng vô địch giải mở màn Premier của MLP Australia tại Melbourne cùng The Coasters, bên cạnh Danni-Elle Townsend, Roman Esteraja và Tayah Cross. Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "MLP Australia Melbourne Premier champion",
+        "vi": "Vô địch Premier MLP Australia Melbourne"
+      },
+      "detail": {
+        "en": "Won the opening Premier event of the 2026 MLP Australia season with The Coasters.",
+        "vi": "Vô địch sự kiện Premier mở màn mùa MLP Australia 2026 cùng The Coasters."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Tour Australia Sydney 125 men's doubles silver",
+        "vi": "Huy chương bạc đôi nam PPA Tour Australia Sydney 125"
+      },
+      "detail": {
+        "en": "Finished second with Harrison Brown in the men's pro doubles at Sydney 125.",
+        "vi": "Về nhì cùng Harrison Brown ở nội dung đôi nam chuyên nghiệp tại Sydney 125."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "PPA Australia Moreton Bay 125 men's doubles silver",
+        "vi": "Huy chương bạc đôi nam PPA Australia Moreton Bay 125"
+      },
+      "detail": {
+        "en": "Reached the men's doubles final with Mitch Hargreaves and lost to Joseph Wild and George Wall.",
+        "vi": "Vào chung kết đôi nam cùng Mitch Hargreaves và thua Joseph Wild cùng George Wall."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Ryan Henry?",
+        "a": "Ryan Henry is an Australian professional pickleball player listed from Willoughby East, New South Wales in PPA Tour Australia brackets."
+      },
+      {
+        "q": "What is Ryan Henry's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 245 in the men's WPR with 108.8 points."
+      },
+      {
+        "q": "What are Ryan Henry's DUPR ratings?",
+        "a": "His current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Ryan Henry win in MLP Australia?",
+        "a": "He won the Melbourne Premier opener with The Coasters in 2026."
+      },
+      {
+        "q": "What PPA Tour Australia medals has Ryan Henry won?",
+        "a": "He took men's doubles silver with Harrison Brown at Sydney 125 and with Mitch Hargreaves at Moreton Bay 125."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Ryan Henry là ai?",
+        "a": "Ryan Henry là vận động viên pickleball chuyên nghiệp người Úc, được ghi từ Willoughby East, New South Wales trong các nhánh đấu PPA Tour Australia."
+      },
+      {
+        "q": "Ryan Henry xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 245 trên bảng WPR nam với 108,8 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Ryan Henry là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của anh không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Ryan Henry đã thắng gì tại MLP Australia?",
+        "a": "Anh vô địch giải Premier mở màn tại Melbourne cùng The Coasters năm 2026."
+      },
+      {
+        "q": "Ryan Henry đã giành huy chương PPA Tour Australia nào?",
+        "a": "Anh giành huy chương bạc đôi nam cùng Harrison Brown tại Sydney 125 và cùng Mitch Hargreaves tại Moreton Bay 125."
+      }
+    ]
+  },
+  "newsSlugToken": "ryan-henry",
+  "newsTitleToken": "Ryan Henry"
+};
+
+export const CHANTAL_MABIE: PlayerProfile = {
+  "heroImage": "/images/players/chantal-mabie-hero.webp",
+  "heroImage768": "/images/players/chantal-mabie-hero-768.webp",
+  "heroAlt": {
+    "en": "Chantal Mabie wearing her PPA Challenger Series medal and holding a Franklin paddle at the net.",
+    "vi": "Chantal Mabie đeo huy chương PPA Challenger Series, cầm vợt Franklin bên lưới."
+  },
+  "slug": "chantal-mabie",
+  "name": "Chantal Mabie",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 241,
+  "wprPoints": "64.4",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Series women's singles",
+        "vi": "Đơn nữ PPA Challenger Series"
+      },
+      "value": {
+        "en": "No. 14",
+        "vi": "Hạng 14"
+      },
+      "sub": {
+        "en": "212 points",
+        "vi": "212 điểm"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Chantal Mabie - Profile, Ranking and Titles",
+      "description": "Chantal Mabie profile: American pro ranked WPR world No. 241 with 64.4 points, No. 14 in the PPA Challenger Series women's singles standings with 212 points, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Chantal Mabie - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Chantal Mabie: tay vợt Hoa Kỳ xếp hạng 241 thế giới WPR với 64,4 điểm, hạng 14 đơn nữ PPA Challenger Series với 212 điểm, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Chantal Mabie is a professional pickleball player representing the United States. As of December 4, 2026, she is ranked No. 241 in the women's World Pickleball Rankings with 64.4 points.",
+      "Mabie is listed No. 14 in the PPA Challenger Series women's singles standings with 212 points. In 2026 she played pro main draws at PPA Challenger events in Portland and Atlanta, including women's singles, women's doubles, and mixed doubles.",
+      "No verified professional title for Mabie was found on official or trusted pages read on December 4, 2026, so her titles timeline is left empty rather than filled with unverified results. Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Chantal Mabie là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 241 trên bảng xếp hạng WPR nữ với 64,4 điểm.",
+      "Mabie đứng hạng 14 trên bảng đơn nữ PPA Challenger Series với 212 điểm. Năm 2026, cô thi đấu các vòng chính chuyên nghiệp tại các giải PPA Challenger ở Portland và Atlanta, gồm đơn nữ, đôi nữ và đôi nam nữ.",
+      "Không tìm thấy danh hiệu chuyên nghiệp đã xác minh của Mabie trên các trang chính thức hoặc đáng tin đọc ngày 4 tháng 12 năm 2026, nên dòng thời gian danh hiệu được để trống thay vì điền kết quả chưa kiểm chứng. Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Chantal Mabie?",
+        "a": "Chantal Mabie is an American professional pickleball player who competes in PPA Challenger pro draws."
+      },
+      {
+        "q": "What is Chantal Mabie's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 241 in the women's WPR with 64.4 points."
+      },
+      {
+        "q": "What are Chantal Mabie's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "Where does Chantal Mabie stand in the PPA Challenger Series?",
+        "a": "She is listed No. 14 in the PPA Challenger Series women's singles standings with 212 points."
+      },
+      {
+        "q": "Has Chantal Mabie won a professional title?",
+        "a": "No verified professional title was found on official or trusted pages read on December 4, 2026, so her titles timeline is left empty."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Chantal Mabie là ai?",
+        "a": "Chantal Mabie là vận động viên pickleball chuyên nghiệp người Hoa Kỳ, thi đấu các vòng chính chuyên nghiệp của PPA Challenger."
+      },
+      {
+        "q": "Chantal Mabie xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 241 trên bảng WPR nữ với 64,4 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Chantal Mabie là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Chantal Mabie đứng ở đâu trên bảng PPA Challenger Series?",
+        "a": "Cô đứng hạng 14 trên bảng đơn nữ PPA Challenger Series với 212 điểm."
+      },
+      {
+        "q": "Chantal Mabie đã giành danh hiệu chuyên nghiệp nào chưa?",
+        "a": "Không tìm thấy danh hiệu chuyên nghiệp đã xác minh trên các trang chính thức hoặc đáng tin đọc ngày 4 tháng 12 năm 2026, nên dòng thời gian danh hiệu được để trống."
+      }
+    ]
+  },
+  "newsSlugToken": "chantal-mabie",
+  "newsTitleToken": "Chantal Mabie"
+};
+
+export const DANA_RAUGUST: PlayerProfile = {
+  "slug": "dana-raugust",
+  "name": "Dana Raugust",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 243,
+  "wprPoints": "62.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Canada vs USA Women's Pro Pickleball Challenge",
+        "vi": "Canada vs USA Women's Pro Pickleball Challenge"
+      },
+      "value": {
+        "en": "Gold medal",
+        "vi": "Huy chương vàng"
+      },
+      "sub": {
+        "en": "With Lauren Van Metre",
+        "vi": "Cùng Lauren Van Metre"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Dana Raugust - Profile, Ranking and Titles",
+      "description": "Dana Raugust profile: American pro ranked WPR world No. 243 with 62.5 points, Canada vs USA Women's Pro Pickleball Challenge gold medallist with Lauren Van Metre and ESPN Honolulu Open women's doubles finalist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Dana Raugust - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Dana Raugust: tay vợt Hoa Kỳ xếp hạng 243 thế giới WPR với 62,5 điểm, huy chương vàng Canada vs USA Women's Pro Pickleball Challenge cùng Lauren Van Metre và vào chung kết đôi nữ ESPN Honolulu Open, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Dana Raugust is a professional pickleball player representing the United States. As of December 4, 2026, she is ranked No. 243 in the women's World Pickleball Rankings with 62.5 points.",
+      "Raugust won the gold medal at the first Canada vs USA Women's Pro Pickleball Challenge with Lauren Van Metre, where the pair were reported as the American gold-medal pair. She later reached the women's final at the ESPN Honolulu Open with Xiao Yi Wang-Beckvall.",
+      "In Honolulu, Raugust and Wang-Beckvall lost the women's final to Jamie Haas and Christina Chin. Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Dana Raugust là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 243 trên bảng xếp hạng WPR nữ với 62,5 điểm.",
+      "Raugust giành huy chương vàng tại Canada vs USA Women's Pro Pickleball Challenge đầu tiên cùng Lauren Van Metre, nơi cặp đôi này được ghi nhận là cặp giành vàng của Hoa Kỳ. Sau đó cô vào chung kết đôi nữ tại ESPN Honolulu Open cùng Xiao Yi Wang-Beckvall.",
+      "Tại Honolulu, Raugust và Wang-Beckvall thua trận chung kết đôi nữ trước Jamie Haas và Christina Chin. Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "Canada vs USA Women's Pro Pickleball Challenge gold",
+        "vi": "Huy chương vàng Canada vs USA Women's Pro Pickleball Challenge"
+      },
+      "detail": {
+        "en": "Won the gold medal with Lauren Van Metre at the first Canada vs USA Women's Pro Pickleball Challenge at Lynnwood Ranch.",
+        "vi": "Giành huy chương vàng cùng Lauren Van Metre tại Canada vs USA Women's Pro Pickleball Challenge đầu tiên ở Lynnwood Ranch."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "ESPN Honolulu Open women's doubles silver",
+        "vi": "Huy chương bạc đôi nữ ESPN Honolulu Open"
+      },
+      "detail": {
+        "en": "Reached the women's final with Xiao Yi Wang-Beckvall and lost to Jamie Haas and Christina Chin.",
+        "vi": "Vào chung kết đôi nữ cùng Xiao Yi Wang-Beckvall và thua Jamie Haas cùng Christina Chin."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Dana Raugust?",
+        "a": "Dana Raugust is an American professional pickleball player who has competed in PPA and APP pro events."
+      },
+      {
+        "q": "What is Dana Raugust's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 243 in the women's WPR with 62.5 points."
+      },
+      {
+        "q": "What are Dana Raugust's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Dana Raugust win at the Canada vs USA challenge?",
+        "a": "She won the gold medal with Lauren Van Metre at the first Canada vs USA Women's Pro Pickleball Challenge."
+      },
+      {
+        "q": "What was Dana Raugust's Honolulu Open result?",
+        "a": "She reached the women's final with Xiao Yi Wang-Beckvall and lost to Jamie Haas and Christina Chin."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Dana Raugust là ai?",
+        "a": "Dana Raugust là vận động viên pickleball chuyên nghiệp người Hoa Kỳ, từng thi đấu các sự kiện chuyên nghiệp của PPA và APP."
+      },
+      {
+        "q": "Dana Raugust xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 243 trên bảng WPR nữ với 62,5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Dana Raugust là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Dana Raugust đã thắng gì tại thử thách Canada vs USA?",
+        "a": "Cô giành huy chương vàng cùng Lauren Van Metre tại Canada vs USA Women's Pro Pickleball Challenge đầu tiên."
+      },
+      {
+        "q": "Kết quả của Dana Raugust tại Honolulu Open là gì?",
+        "a": "Cô vào chung kết đôi nữ cùng Xiao Yi Wang-Beckvall và thua Jamie Haas cùng Christina Chin."
+      }
+    ]
+  },
+  "newsSlugToken": "dana-raugust",
+  "newsTitleToken": "Dana Raugust"
+};
+
+export const BELLA_NELSON: PlayerProfile = {
+  "slug": "bella-nelson",
+  "name": "Bella Nelson",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 244,
+  "wprPoints": "62.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "APP U.S. Collegiate Championships 2026",
+        "vi": "APP U.S. Collegiate Championships năm 2026"
+      },
+      "value": {
+        "en": "Team champion",
+        "vi": "Vô địch đồng đội"
+      },
+      "sub": {
+        "en": "Florida Atlantic team captain",
+        "vi": "Đội trưởng Florida Atlantic"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Bella Nelson - Profile, Ranking and Titles",
+      "description": "Bella Nelson profile: American pro ranked WPR world No. 244 with 62.5 points, Florida Atlantic team captain and 2026 APP U.S. Collegiate Championships team champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Bella Nelson - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Bella Nelson: tay vợt Hoa Kỳ xếp hạng 244 thế giới WPR với 62,5 điểm, đội trưởng Florida Atlantic và vô địch đồng đội APP U.S. Collegiate Championships 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Bella Nelson is a professional pickleball player representing the United States. As of December 4, 2026, she is ranked No. 244 in the women's World Pickleball Rankings with 62.5 points.",
+      "Nelson is best known from college pickleball with Florida Atlantic University. She captained Florida Atlantic to the 2026 APP Selkirk U.S. Collegiate Championships team title, where the Owls beat Utah Tech three games to one in the championship final.",
+      "Nelson also reached collegiate mixed doubles finals in 2025 and 2026, finishing as runner-up with Aidan Schenk in 2025 and with Alec LaMacchio in 2026. Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Bella Nelson là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 244 trên bảng xếp hạng WPR nữ với 62,5 điểm.",
+      "Nelson được biết đến nhiều từ pickleball đại học cùng Florida Atlantic University. Cô làm đội trưởng Florida Atlantic giành chức vô địch đồng đội APP Selkirk U.S. Collegiate Championships 2026, nơi Owls thắng Utah Tech ba ván một trong trận chung kết.",
+      "Nelson cũng vào chung kết đôi nam nữ đại học năm 2025 và 2026, về nhì cùng Aidan Schenk năm 2025 và cùng Alec LaMacchio năm 2026. Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "APP Selkirk U.S. Collegiate Championships team gold",
+        "vi": "Huy chương vàng đồng đội APP Selkirk U.S. Collegiate Championships"
+      },
+      "detail": {
+        "en": "Captained Florida Atlantic to the national team title, beating Utah Tech three games to one in the championship final.",
+        "vi": "Làm đội trưởng Florida Atlantic giành chức vô địch đồng đội quốc gia, thắng Utah Tech ba ván một trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "APP U.S. Collegiate Championships mixed doubles silver",
+        "vi": "Huy chương bạc đôi nam nữ APP U.S. Collegiate Championships"
+      },
+      "detail": {
+        "en": "Reached the mixed doubles final with Alec LaMacchio and lost to Mary Monson and Liam Duffin.",
+        "vi": "Vào chung kết đôi nam nữ cùng Alec LaMacchio và thua Mary Monson cùng Liam Duffin."
+      }
+    },
+    {
+      "year": 2025,
+      "title": {
+        "en": "APP U.S. Collegiate Championships mixed doubles silver",
+        "vi": "Huy chương bạc đôi nam nữ APP U.S. Collegiate Championships"
+      },
+      "detail": {
+        "en": "Reached the mixed doubles final with Aidan Schenk and lost to Alexandra McDonald and Jack Munro.",
+        "vi": "Vào chung kết đôi nam nữ cùng Aidan Schenk và thua Alexandra McDonald cùng Jack Munro."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Bella Nelson?",
+        "a": "Bella Nelson is an American pickleball player known from Florida Atlantic University college pickleball."
+      },
+      {
+        "q": "What is Bella Nelson's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 244 in the women's WPR with 62.5 points."
+      },
+      {
+        "q": "What are Bella Nelson's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What did Bella Nelson win with Florida Atlantic?",
+        "a": "She captained Florida Atlantic to the 2026 APP Selkirk U.S. Collegiate Championships team title."
+      },
+      {
+        "q": "Has Bella Nelson reached a collegiate mixed doubles final?",
+        "a": "Yes. She was runner-up with Aidan Schenk in 2025 and with Alec LaMacchio in 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Bella Nelson là ai?",
+        "a": "Bella Nelson là vận động viên pickleball người Hoa Kỳ, được biết đến từ pickleball đại học cùng Florida Atlantic University."
+      },
+      {
+        "q": "Bella Nelson xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 244 trên bảng WPR nữ với 62,5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Bella Nelson là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Bella Nelson đã thắng gì cùng Florida Atlantic?",
+        "a": "Cô làm đội trưởng Florida Atlantic giành chức vô địch đồng đội APP Selkirk U.S. Collegiate Championships 2026."
+      },
+      {
+        "q": "Bella Nelson đã vào chung kết đôi nam nữ đại học chưa?",
+        "a": "Rồi. Cô về nhì cùng Aidan Schenk năm 2025 và cùng Alec LaMacchio năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "bella-nelson",
+  "newsTitleToken": "Bella Nelson"
+};
+
+export const AMANDA_TEO: PlayerProfile = {
+  "slug": "amanda-teo",
+  "name": "Amanda Teo",
+  "hasVi": true,
+  "country": {
+    "en": "Singapore",
+    "vi": "Singapore"
+  },
+  "countryCode": "sg",
+  "tourLabel": "PPA Tour",
+  "wprRank": 242,
+  "wprPoints": "62.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PickleSlam 2026",
+        "vi": "PickleSlam năm 2026"
+      },
+      "value": {
+        "en": "Women's doubles bronze",
+        "vi": "Huy chương đồng đôi nữ"
+      },
+      "sub": {
+        "en": "With Zermaine Lew",
+        "vi": "Cùng Zermaine Lew"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Amanda Teo - Profile, Ranking and Titles",
+      "description": "Amanda Teo profile: Singapore pro ranked WPR world No. 242 with 62.5 points, PickleSlam 2026 women's doubles bronze medallist with Zermaine Lew and No. 2 in Singapore women's open doubles, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Amanda Teo - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Amanda Teo: tay vợt Singapore xếp hạng 242 thế giới WPR với 62,5 điểm, huy chương đồng đôi nữ PickleSlam 2026 cùng Zermaine Lew và hạng 2 đôi nữ mở rộng Singapore, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Amanda Teo is a professional pickleball player representing Singapore. As of December 4, 2026, she is ranked No. 242 in the women's World Pickleball Rankings with 62.5 points.",
+      "Teo is listed as Amanda Teo Sing Lee at No. 2 in the Singapore Pickleball women's open doubles ranking for 2025 with 120 points. Her pickleball.com profile lists her as right-handed and entered for the PPA Asia 125 Malaysia Johor Championships 2026.",
+      "At PickleSlam 2026 in Singapore, Teo won women's doubles bronze with Zermaine Lew. Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Amanda Teo là vận động viên pickleball chuyên nghiệp đại diện Singapore. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 242 trên bảng xếp hạng WPR nữ với 62,5 điểm.",
+      "Teo được ghi tên Amanda Teo Sing Lee ở hạng 2 bảng đôi nữ mở rộng của Singapore Pickleball năm 2025 với 120 điểm. Hồ sơ pickleball.com của cô ghi cô thuận tay phải và có tên tại PPA Asia 125 Malaysia Johor Championships 2026.",
+      "Tại PickleSlam 2026 ở Singapore, Teo giành huy chương đồng đôi nữ cùng Zermaine Lew. Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PickleSlam women's doubles bronze",
+        "vi": "Huy chương đồng đôi nữ PickleSlam"
+      },
+      "detail": {
+        "en": "Won women's doubles bronze with Zermaine Lew at PickleSlam 2026 in Singapore.",
+        "vi": "Giành huy chương đồng đôi nữ cùng Zermaine Lew tại PickleSlam 2026 ở Singapore."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Amanda Teo?",
+        "a": "Amanda Teo is a Singapore professional pickleball player also listed as Amanda Teo Sing Lee in Singapore rankings."
+      },
+      {
+        "q": "What is Amanda Teo's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 242 in the women's WPR with 62.5 points."
+      },
+      {
+        "q": "What are Amanda Teo's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What medal did Amanda Teo win at PickleSlam 2026?",
+        "a": "She won women's doubles bronze with Zermaine Lew."
+      },
+      {
+        "q": "Which hand does Amanda Teo play with?",
+        "a": "Her pickleball.com profile lists her as right-handed."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Amanda Teo là ai?",
+        "a": "Amanda Teo là vận động viên pickleball chuyên nghiệp người Singapore, cũng được ghi tên Amanda Teo Sing Lee trong bảng xếp hạng Singapore."
+      },
+      {
+        "q": "Amanda Teo xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 242 trên bảng WPR nữ với 62,5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Amanda Teo là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Amanda Teo giành huy chương gì tại PickleSlam 2026?",
+        "a": "Cô giành huy chương đồng đôi nữ cùng Zermaine Lew."
+      },
+      {
+        "q": "Amanda Teo thuận tay nào?",
+        "a": "Hồ sơ pickleball.com của cô ghi cô thuận tay phải."
+      }
+    ]
+  },
+  "newsSlugToken": "amanda-teo",
+  "newsTitleToken": "Amanda Teo"
+};
+
+export const SIMONE_LEONARD: PlayerProfile = {
+  "slug": "simone-leonard",
+  "name": "Simone Leonard",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 245,
+  "wprPoints": "62.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Rate Championships mixed doubles",
+        "vi": "Đôi nam nữ PPA Rate Championships"
+      },
+      "value": {
+        "en": "Round of 32",
+        "vi": "Vòng 32"
+      },
+      "sub": {
+        "en": "With Oliver Frank",
+        "vi": "Cùng Oliver Frank"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Simone Leonard - Profile, Ranking and Titles",
+      "description": "Simone Leonard profile: American pro ranked WPR world No. 245 with 62.5 points, PPA mixed doubles competitor who reached the Rate Championships Round of 32 with Oliver Frank, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Simone Leonard - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Simone Leonard: tay vợt Hoa Kỳ xếp hạng 245 thế giới WPR với 62,5 điểm, thi đấu đôi nam nữ PPA và vào vòng 32 Rate Championships cùng Oliver Frank, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Simone Leonard is a professional pickleball player representing the United States. As of December 4, 2026, she is ranked No. 245 in the women's World Pickleball Rankings with 62.5 points.",
+      "Leonard has competed in PPA mixed doubles draws with Oliver Frank. At the Rate Championships, Leonard and Frank advanced to the mixed doubles Round of 32 after a withdrawal opened their path in the draw.",
+      "Leonard also played the CIBC Texas Open 2025 mixed doubles pro qualifier with Eli Steiner, losing in the Round of 16 to Lexi Jensen and Oliver Frank. Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+    ],
+    "vi": [
+      "Simone Leonard là vận động viên pickleball chuyên nghiệp đại diện Hoa Kỳ. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 245 trên bảng xếp hạng WPR nữ với 62,5 điểm.",
+      "Leonard từng thi đấu các nhánh đôi nam nữ PPA cùng Oliver Frank. Tại Rate Championships, Leonard và Frank vào vòng 32 đôi nam nữ sau khi một cặp rút lui mở đường cho họ trong nhánh đấu.",
+      "Leonard cũng thi đấu vòng loại đôi nam nữ chuyên nghiệp CIBC Texas Open 2025 cùng Eli Steiner, thua ở vòng 16 trước Lexi Jensen và Oliver Frank. Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2024,
+      "title": {
+        "en": "PPA Rate Championships mixed doubles Round of 32",
+        "vi": "Vòng 32 đôi nam nữ PPA Rate Championships"
+      },
+      "detail": {
+        "en": "Advanced to the mixed doubles Round of 32 with Oliver Frank after a withdrawal in the draw.",
+        "vi": "Vào vòng 32 đôi nam nữ cùng Oliver Frank sau khi một cặp rút lui trong nhánh đấu."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Simone Leonard?",
+        "a": "Simone Leonard is an American professional pickleball player who has competed in PPA mixed doubles draws."
+      },
+      {
+        "q": "What is Simone Leonard's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 245 in the women's WPR with 62.5 points."
+      },
+      {
+        "q": "What are Simone Leonard's DUPR ratings?",
+        "a": "Her current DUPR ratings are not listed in the public tables on dupr.com read on December 4, 2026, so no DUPR rating is shown on this profile."
+      },
+      {
+        "q": "What was Simone Leonard's Rate Championships result?",
+        "a": "She advanced to the mixed doubles Round of 32 with Oliver Frank."
+      },
+      {
+        "q": "Who did Simone Leonard play with at the CIBC Texas Open 2025?",
+        "a": "She played the mixed doubles pro qualifier with Eli Steiner."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Simone Leonard là ai?",
+        "a": "Simone Leonard là vận động viên pickleball chuyên nghiệp người Hoa Kỳ, từng thi đấu các nhánh đôi nam nữ PPA."
+      },
+      {
+        "q": "Simone Leonard xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 245 trên bảng WPR nữ với 62,5 điểm."
+      },
+      {
+        "q": "Điểm DUPR của Simone Leonard là bao nhiêu?",
+        "a": "Điểm DUPR hiện tại của cô không có trong các bảng công khai trên dupr.com đọc ngày 4 tháng 12 năm 2026, nên hồ sơ không ghi điểm DUPR."
+      },
+      {
+        "q": "Kết quả của Simone Leonard tại Rate Championships là gì?",
+        "a": "Cô vào vòng 32 đôi nam nữ cùng Oliver Frank."
+      },
+      {
+        "q": "Simone Leonard thi đấu cùng ai tại CIBC Texas Open 2025?",
+        "a": "Cô thi đấu vòng loại đôi nam nữ chuyên nghiệp cùng Eli Steiner."
+      }
+    ]
+  },
+  "newsSlugToken": "simone-leonard",
+  "newsTitleToken": "Simone Leonard"
+};
+
 
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
@@ -58449,6 +59672,16 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "polina-libo", name: "Polina Libo", countryCode: "", status: "live", hasVi: true },
   { slug: "jose-martinez", name: "Jose Martinez", countryCode: "us", status: "live", hasVi: true },
   { slug: "clare-butler", name: "Clare Butler", countryCode: "au", status: "live", hasVi: true },
+  { slug: "nicholas-wiseman", name: "Nicholas Wiseman", countryCode: "us", status: "live", hasVi: true },
+  { slug: "stephen-madonia", name: "Stephen Madonia", countryCode: "us", status: "live", hasVi: true },
+  { slug: "mark-growcott", name: "Mark Growcott", countryCode: "us", status: "live", hasVi: true },
+  { slug: "lennard-tebbing", name: "Lennard Tebbing", countryCode: "de", status: "live", hasVi: true },
+  { slug: "ryan-henry", name: "Ryan Henry", countryCode: "au", status: "live", hasVi: true },
+  { slug: "chantal-mabie", name: "Chantal Mabie", countryCode: "us", status: "live", hasVi: true },
+  { slug: "dana-raugust", name: "Dana Raugust", countryCode: "us", status: "live", hasVi: true },
+  { slug: "bella-nelson", name: "Bella Nelson", countryCode: "us", status: "live", hasVi: true },
+  { slug: "amanda-teo", name: "Amanda Teo", countryCode: "sg", status: "live", hasVi: true },
+  { slug: "simone-leonard", name: "Simone Leonard", countryCode: "us", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -58818,6 +60051,16 @@ const PROFILES: Record<string, PlayerProfile> = {
   [POLINA_LIBO.slug]: POLINA_LIBO,
   [JOSE_MARTINEZ.slug]: JOSE_MARTINEZ,
   [CLARE_BUTLER.slug]: CLARE_BUTLER,
+  [NICHOLAS_WISEMAN.slug]: NICHOLAS_WISEMAN,
+  [STEPHEN_MADONIA.slug]: STEPHEN_MADONIA,
+  [MARK_GROWCOTT.slug]: MARK_GROWCOTT,
+  [LENNARD_TEBBING.slug]: LENNARD_TEBBING,
+  [RYAN_HENRY.slug]: RYAN_HENRY,
+  [CHANTAL_MABIE.slug]: CHANTAL_MABIE,
+  [DANA_RAUGUST.slug]: DANA_RAUGUST,
+  [BELLA_NELSON.slug]: BELLA_NELSON,
+  [AMANDA_TEO.slug]: AMANDA_TEO,
+  [SIMONE_LEONARD.slug]: SIMONE_LEONARD,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
@@ -59096,6 +60339,7 @@ export const PLAYERS_HUB_COPY = {
     jp: { en: "Japan", vi: "Nhật Bản" },
     nl: { en: "Netherlands", vi: "Hà Lan" },
     cn: { en: "China", vi: "Trung Quốc" },
+    sg: { en: "Singapore", vi: "Singapore" },
     sk: { en: "Slovakia", vi: "Slovakia" },
     il: { en: "Israel", vi: "Israel" },
     co: { en: "Colombia", vi: "Colombia" },
