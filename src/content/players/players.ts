@@ -55343,6 +55343,997 @@ export const ELISE_FORTINO: PlayerProfile = {
   "newsTitleToken": "Fortino"
 };
 
+export const ROMAN_ESTAREJA: PlayerProfile = {
+  "slug": "roman-estareja",
+  "name": "Roman Estareja",
+  "hasVi": true,
+  "country": {
+    "en": "Malaysia",
+    "vi": "Malaysia"
+  },
+  "countryCode": "my",
+  "tourLabel": "PPA Tour",
+  "wprRank": 217,
+  "wprPoints": "137.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and the DUPR rating on his pickleball.com profile is masked, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của anh bị che, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Kuala Lumpur, KUL",
+    "vi": "Kuala Lumpur, KUL"
+  },
+  "meta": {
+    "en": {
+      "title": "Roman Estareja - Profile, Ranking and Titles",
+      "description": "Roman Estareja profile: WPR world No. 217 with 137.5 points, PPA Tour Asia pro, Franklin Singapore Open 2026 men's doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Roman Estareja - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Roman Estareja: số 217 thế giới WPR với 137,5 điểm, tay vợt chuyên nghiệp hệ thống PPA Tour Asia, vô địch đôi nam Franklin Singapore Open 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Roman Estareja is a professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, he is ranked No. 217 in the men's World Pickleball Rankings with 137.5 points. He is 33 years old, plays right-handed, and is based in Kuala Lumpur, KUL, according to his PPA Tour profile. His playing nationality is left blank in this profile because the sources conflict: the PPA Tour and pickleball.com list Malaysia, while DinkBank and World Pickleball Magazine describe him as American.",
+      "Estareja plays mainly on the PPA Tour Asia circuit and in the Asia-Pacific region. In May 2026 he played the Panas Kuala Lumpur Open, losing in men's singles in the Round of 32 to Marco Leung 11-7, 11-5, and winning in men's doubles in the Round of 32 with Colin Wong against Ho Hoan and Nguyen Hung Anh 11-8, 11-9. He has also played in MLP Australia Season 1, where he was the MVP of the final event in Brisbane.",
+      "In October 2026 he won the men's doubles title at the inaugural Franklin Singapore Pickleball Open with Joshua Yoo, and in November 2026 he took the mixed doubles bronze medal at the Sabah Open with Nursharneem Shamsuddin, losing the semifinal to Quang Duong and Bao Duong 11-2 before beating Stefan Walter and Shan Danial 15-9 in the bronze-medal match. He was registered for the PPA Asia 125 PJ Tokyo Challenger from December 7 to 9, 2026. He has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables or his pickleball.com profile, where the rating is masked."
+    ],
+    "vi": [
+      "Roman Estareja là vận động viên pickleball chuyên nghiệp thi đấu trên hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 217 trên bảng xếp hạng WPR nam với 137,5 điểm. Anh 33 tuổi, thuận tay phải và sống tại Kuala Lumpur, KUL, theo hồ sơ PPA Tour của anh. Quốc tịch thi đấu của anh được để trống trong hồ sơ này vì các nguồn mâu thuẫn: PPA Tour và pickleball.com ghi Malaysia, trong khi DinkBank và World Pickleball Magazine mô tả anh là người Mỹ.",
+      "Estareja chủ yếu thi đấu trên hệ thống PPA Tour Asia và ở khu vực châu Á - Thái Bình Dương. Tháng 5 năm 2026 anh dự Panas Kuala Lumpur Open, thua ở vòng 32 đơn nam trước Marco Leung 11-7, 11-5, và thắng ở vòng 32 đôi nam cùng Colin Wong trước Ho Hoan và Nguyen Hung Anh 11-8, 11-9. Anh cũng từng thi đấu tại MLP Australia Season 1, nơi anh là MVP của sự kiện cuối tại Brisbane.",
+      "Tháng 10 năm 2026 anh vô địch đôi nam tại Franklin Singapore Pickleball Open lần đầu tiên cùng Joshua Yoo, và tháng 11 năm 2026 anh giành huy chương đồng đôi nam nữ tại Sabah Open cùng Nursharneem Shamsuddin, thua bán kết trước Quang Duong và Bao Duong 11-2 rồi thắng Stefan Walter và Shan Danial 15-9 trong trận tranh huy chương đồng. Anh đã đăng ký dự PPA Asia 125 PJ Tokyo Challenger từ ngày 7 đến ngày 9 tháng 12 năm 2026. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình, nơi điểm bị che."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Franklin Singapore Pickleball Open men's doubles champion",
+        "vi": "Vô địch đôi nam Franklin Singapore Pickleball Open"
+      },
+      "detail": {
+        "en": "Men's doubles title at the inaugural Franklin Singapore Pickleball Open with Joshua Yoo.",
+        "vi": "Vô địch đôi nam tại Franklin Singapore Pickleball Open lần đầu tiên cùng Joshua Yoo."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Sabah Open mixed doubles bronze",
+        "vi": "Huy chương đồng đôi nam nữ Sabah Open"
+      },
+      "detail": {
+        "en": "Mixed doubles bronze at the Sabah Open with Nursharneem Shamsuddin, beating Stefan Walter and Shan Danial 15-9 in the bronze-medal match.",
+        "vi": "Huy chương đồng đôi nam nữ tại Sabah Open cùng Nursharneem Shamsuddin, thắng Stefan Walter và Shan Danial 15-9 trong trận tranh huy chương đồng."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Roman Estareja?",
+        "a": "Roman Estareja is a professional pickleball player on the PPA Tour Asia circuit, 33 years old, right-handed, based in Kuala Lumpur, KUL."
+      },
+      {
+        "q": "What is Roman Estareja's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 217 in the men's WPR with 137.5 points."
+      },
+      {
+        "q": "What are Roman Estareja's biggest pickleball results in 2026?",
+        "a": "He won the men's doubles title at the inaugural Franklin Singapore Pickleball Open with Joshua Yoo and took the mixed doubles bronze medal at the Sabah Open with Nursharneem Shamsuddin. He was also the MVP of the final event of MLP Australia Season 1 in Brisbane."
+      },
+      {
+        "q": "What nationality does Roman Estareja play for?",
+        "a": "This profile leaves his playing nationality blank because the sources conflict: the PPA Tour and pickleball.com list Malaysia, while DinkBank and World Pickleball Magazine describe him as American. The decision is for the Master Agent and Bot QA before merge."
+      },
+      {
+        "q": "What is Roman Estareja's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and the DUPR rating on his pickleball.com profile is masked, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Roman Estareja là ai?",
+        "a": "Roman Estareja là vận động viên pickleball chuyên nghiệp thi đấu trên hệ thống PPA Tour Asia, 33 tuổi, thuận tay phải, sống tại Kuala Lumpur, KUL."
+      },
+      {
+        "q": "Roman Estareja xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 217 trên bảng WPR nam với 137,5 điểm."
+      },
+      {
+        "q": "Thành tích pickleball lớn nhất của Roman Estareja năm 2026 là gì?",
+        "a": "Anh vô địch đôi nam tại Franklin Singapore Pickleball Open lần đầu tiên cùng Joshua Yoo và giành huy chương đồng đôi nam nữ tại Sabah Open cùng Nursharneem Shamsuddin. Anh cũng là MVP của sự kiện cuối tại MLP Australia Season 1 ở Brisbane."
+      },
+      {
+        "q": "Roman Estareja thi đấu cho quốc gia nào?",
+        "a": "Hồ sơ này để trống quốc tịch thi đấu của anh vì các nguồn mâu thuẫn: PPA Tour và pickleball.com ghi Malaysia, trong khi DinkBank và World Pickleball Magazine mô tả anh là người Mỹ. Quyết định thuộc về Master Agent và Bot QA trước khi merge."
+      },
+      {
+        "q": "Điểm DUPR của Roman Estareja là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của anh bị che, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "estareja",
+  "newsTitleToken": "Estareja"
+};
+
+export const LACHY_DONNELLY: PlayerProfile = {
+  "slug": "lachy-donnelly",
+  "name": "Lachy Donnelly",
+  "hasVi": true,
+  "country": {
+    "en": "Australia",
+    "vi": "Australia"
+  },
+  "countryCode": "au",
+  "tourLabel": "PPA Tour",
+  "wprRank": 218,
+  "wprPoints": "135.4",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and the DUPR rating on his pickleball.com profile is masked, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của anh bị che, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Australia's No. 1 junior",
+        "vi": "Số 1 trẻ Australia"
+      },
+      "value": {
+        "en": "Leads Junior Boys Singles",
+        "vi": "Dẫn đầu đơn nam trẻ"
+      },
+      "sub": {
+        "en": "PPA Australia / Pickleball Australia junior rankings",
+        "vi": "Bảng xếp hạng trẻ PPA Australia / Pickleball Australia"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Gold Coast, Qld",
+    "vi": "Gold Coast, Qld"
+  },
+  "meta": {
+    "en": {
+      "title": "Lachy Donnelly - Profile, Ranking and Titles",
+      "description": "Lachy Donnelly profile: WPR world No. 218 with 135.4 points, Australian junior No. 1 from the Gold Coast, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Lachy Donnelly - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Lachy Donnelly: số 218 thế giới WPR với 135,4 điểm, tay vợt trẻ số 1 Australia đến từ Gold Coast, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Lachy Donnelly is an Australian professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 218 in the men's World Pickleball Rankings with 135.4 points. He is 17 years old, plays right-handed, and is based in Gold Coast, Qld, according to his PPA Tour profile.",
+      "Donnelly is Australia's number one junior and leads the Junior Boys Singles rankings of PPA Australia / Pickleball Australia. He plays PPA Tour Australia events against senior professionals while still a junior, and he was described by PPA Tour Australia as its top-ranked junior.",
+      "At the Australia Pickleball Cup in Brisbane in October 2026 he lost in men's singles to Liam Jesperson 12-10, 11-9, played men's doubles with Wesley Vine and mixed doubles with Seina Shima. At the PPA125 Sydney 2026 he finished 17th in men's doubles with Ashton Chan with a 2-1 record, and at the PPA250 Melbourne 2026 he played men's doubles with Liam Jesperson. He was registered for the PPA125 Adelaide from December 11 to 13, 2026. He has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables or his pickleball.com profile, where the rating is masked."
+    ],
+    "vi": [
+      "Lachy Donnelly là vận động viên pickleball chuyên nghiệp người Australia thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 218 trên bảng xếp hạng WPR nam với 135,4 điểm. Anh 17 tuổi, thuận tay phải và sống tại Gold Coast, Qld, theo hồ sơ PPA Tour của anh.",
+      "Donnelly là tay vợt trẻ số 1 Australia và dẫn đầu bảng đơn nam trẻ của PPA Australia / Pickleball Australia. Anh thi đấu tại các giải PPA Tour Australia gặp các tay vợt chuyên nghiệp đàn anh dù vẫn còn là tay vợt trẻ, và được PPA Tour Australia mô tả là tay vợt trẻ xếp hạng cao nhất của mình.",
+      "Tại Australia Pickleball Cup ở Brisbane tháng 10 năm 2026, anh thua đơn nam trước Liam Jesperson 12-10, 11-9, đánh đôi nam cùng Wesley Vine và đôi nam nữ cùng Seina Shima. Tại PPA125 Sydney 2026 anh xếp hạng 17 đôi nam cùng Ashton Chan với thành tích 2-1, và tại PPA250 Melbourne 2026 anh đánh đôi nam cùng Liam Jesperson. Anh đã đăng ký dự PPA125 Adelaide từ ngày 11 đến ngày 13 tháng 12 năm 2026. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình, nơi điểm bị che."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Lachy Donnelly?",
+        "a": "Lachy Donnelly is an Australian professional pickleball player, 17 years old, right-handed, based in Gold Coast, Qld, and Australia's number one junior."
+      },
+      {
+        "q": "What is Lachy Donnelly's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 218 in the men's WPR with 135.4 points."
+      },
+      {
+        "q": "What is Lachy Donnelly's junior standing?",
+        "a": "He is Australia's number one junior and leads the Junior Boys Singles rankings of PPA Australia / Pickleball Australia."
+      },
+      {
+        "q": "What events has Lachy Donnelly played in 2026?",
+        "a": "He played the Australia Pickleball Cup in Brisbane, finished 17th in men's doubles with Ashton Chan at the PPA125 Sydney 2026, and played men's doubles with Liam Jesperson at the PPA250 Melbourne 2026."
+      },
+      {
+        "q": "What is Lachy Donnelly's DUPR rating?",
+        "a": "No DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and the DUPR rating on his pickleball.com profile is masked, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Lachy Donnelly là ai?",
+        "a": "Lachy Donnelly là vận động viên pickleball chuyên nghiệp người Australia, 17 tuổi, thuận tay phải, sống tại Gold Coast, Qld, và là tay vợt trẻ số 1 Australia."
+      },
+      {
+        "q": "Lachy Donnelly xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 218 trên bảng WPR nam với 135,4 điểm."
+      },
+      {
+        "q": "Lachy Donnelly đứng ở đâu trong bảng trẻ?",
+        "a": "Anh là tay vợt trẻ số 1 Australia và dẫn đầu bảng đơn nam trẻ của PPA Australia / Pickleball Australia."
+      },
+      {
+        "q": "Lachy Donnelly đã dự những giải nào năm 2026?",
+        "a": "Anh dự Australia Pickleball Cup ở Brisbane, xếp hạng 17 đôi nam cùng Ashton Chan tại PPA125 Sydney 2026 và đánh đôi nam cùng Liam Jesperson tại PPA250 Melbourne 2026."
+      },
+      {
+        "q": "Điểm DUPR của Lachy Donnelly là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của anh bị che, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "donnelly",
+  "newsTitleToken": "Donnelly"
+};
+
+export const PARTH_MODY: PlayerProfile = {
+  "slug": "parth-mody",
+  "name": "Parth Mody",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 219,
+  "wprPoints": "134.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No Open DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read Dec 4, 2026. He only appears on the junior age-group tables (singles 5.717, doubles 5.454, age 18), which are not Open ratings.",
+      "vi": "Không ghi điểm DUPR Open: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026. Anh chỉ có tên ở bảng nhóm tuổi trẻ (đơn 5,717, đôi 5,454, 18 tuổi), không phải điểm Open."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$750",
+        "vi": "750 đô la Mỹ"
+      },
+      "sub": {
+        "en": "2026 $600, 2025 $150, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Năm 2026 600 đô la Mỹ, năm 2025 150 đô la Mỹ, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Johns Creek, GA",
+    "vi": "Johns Creek, GA"
+  },
+  "meta": {
+    "en": {
+      "title": "Parth Mody - Profile, Ranking and Titles",
+      "description": "Parth Mody profile: WPR world No. 219 with 134.5 points, American pro from Johns Creek, Charlotte PPA Challenger 2026 mixed doubles quarter-finalist, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Parth Mody - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Parth Mody: số 219 thế giới WPR với 134,5 điểm, tay vợt chuyên nghiệp người Mỹ đến từ Johns Creek, vào tứ kết đôi nam nữ Charlotte PPA Challenger 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Parth Mody is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, he is ranked No. 219 in the men's World Pickleball Rankings with 134.5 points. He is 18 years old, plays right-handed, and is based in Johns Creek, GA, according to his PPA Tour profile.",
+      "Mody plays mainly on the PPA Challenger circuit in the United States. In 2026 he played the Opelika, Macon, Boise, Punta Gorda and Charleston Metro PPA Challengers, and at the Charlotte PPA Challenger in September 2026 he reached the mixed doubles quarterfinals with Jaeda Minniefield, losing to the eventual champions Jarryd Woog and Lauren Cole 5-11, 11-8, 11-5 after winning the first game. He was among the men's singles leaders in the 2026 PPA Challenger Series midseason rankings.",
+      "He was introduced at the PickleCon Brick Wall Pro Series Futures Game in July 2026 as an 18-year-old PPA Challenger Series Pro Medalist, ranked second in men's doubles in the Brick Wall Southeast, but the specific Challenger medal behind that label has not been verified, so no medal is listed here. He is not registered for any upcoming tournament. He has no PPA Tour title yet and no Open DUPR rating on the public Open top-50 tables or his pickleball.com profile. His career prize money stands at $750, all from PPA play."
+    ],
+    "vi": [
+      "Parth Mody là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 219 trên bảng xếp hạng WPR nam với 134,5 điểm. Anh 18 tuổi, thuận tay phải và sống tại Johns Creek, GA, theo hồ sơ PPA Tour của anh.",
+      "Mody chủ yếu thi đấu trên hệ thống PPA Challenger tại Hoa Kỳ. Năm 2026 anh dự các giải Opelika, Macon, Boise, Punta Gorda và Charleston Metro PPA Challenger, và tại Charlotte PPA Challenger tháng 9 năm 2026 anh vào tứ kết đôi nam nữ cùng Jaeda Minniefield, thua cặp vô địch Jarryd Woog và Lauren Cole 5-11, 11-8, 11-5 sau khi thắng ván đầu. Anh nằm trong nhóm dẫn đầu đơn nam tại bảng xếp hạng giữa mùa PPA Challenger Series 2026.",
+      "Anh được giới thiệu tại PickleCon Brick Wall Pro Series Futures Game tháng 7 năm 2026 với tư cách tay vợt 18 tuổi, huy chương PPA Challenger Series Pro, xếp hạng 2 đôi nam khu vực Brick Wall Southeast, nhưng huy chương Challenger cụ thể đứng sau danh xưng đó chưa được xác minh nên hồ sơ này không ghi huy chương nào. Anh không đăng ký giải sắp tới nào. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR Open trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình. Tổng tiền thưởng sự nghiệp của anh là 750 đô la Mỹ, toàn bộ từ PPA."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Parth Mody?",
+        "a": "Parth Mody is an American professional pickleball player, 18 years old, right-handed, based in Johns Creek, GA, who plays mainly on the PPA Challenger circuit."
+      },
+      {
+        "q": "What is Parth Mody's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 219 in the men's WPR with 134.5 points."
+      },
+      {
+        "q": "What is Parth Mody's best result in 2026?",
+        "a": "He reached the mixed doubles quarterfinals at the Charlotte PPA Challenger in September 2026 with Jaeda Minniefield, losing to the eventual champions Jarryd Woog and Lauren Cole 5-11, 11-8, 11-5."
+      },
+      {
+        "q": "What is Parth Mody's DUPR rating?",
+        "a": "No Open DUPR rating is listed for him: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no rating is published on his pickleball.com profile, read December 4, 2026. He only appears on the junior age-group tables (singles 5.717, doubles 5.454, age 18), which are not Open ratings."
+      },
+      {
+        "q": "Has Parth Mody won a PPA Challenger medal?",
+        "a": "He was introduced as a PPA Challenger Series Pro Medalist at PickleCon in July 2026, but the specific Challenger medal has not been verified, so no medal is listed in this profile as of December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Parth Mody là ai?",
+        "a": "Parth Mody là vận động viên pickleball chuyên nghiệp người Mỹ, 18 tuổi, thuận tay phải, sống tại Johns Creek, GA, chủ yếu thi đấu trên hệ thống PPA Challenger."
+      },
+      {
+        "q": "Parth Mody xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 219 trên bảng WPR nam với 134,5 điểm."
+      },
+      {
+        "q": "Thành tích tốt nhất của Parth Mody năm 2026 là gì?",
+        "a": "Anh vào tứ kết đôi nam nữ tại Charlotte PPA Challenger tháng 9 năm 2026 cùng Jaeda Minniefield, thua cặp vô địch Jarryd Woog và Lauren Cole 5-11, 11-8, 11-5."
+      },
+      {
+        "q": "Điểm DUPR của Parth Mody là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR Open của anh: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và hồ sơ pickleball.com của anh cũng không công bố điểm nào, đọc ngày 4 tháng 12 năm 2026. Anh chỉ có tên ở bảng nhóm tuổi trẻ (đơn 5,717, đôi 5,454, 18 tuổi), không phải điểm Open."
+      },
+      {
+        "q": "Parth Mody đã giành huy chương PPA Challenger nào chưa?",
+        "a": "Anh được giới thiệu là huy chương PPA Challenger Series Pro tại PickleCon tháng 7 năm 2026, nhưng huy chương Challenger cụ thể chưa được xác minh nên hồ sơ này không ghi huy chương nào tính đến ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "mody",
+  "newsTitleToken": "Mody"
+};
+
+export const DUSTIN_WANG: PlayerProfile = {
+  "slug": "dustin-wang",
+  "name": "Dustin Wang",
+  "hasVi": true,
+  "country": {
+    "en": "Taiwan",
+    "vi": "Đài Loan"
+  },
+  "countryCode": "tw",
+  "tourLabel": "PPA Tour",
+  "wprRank": 220,
+  "wprPoints": "132.5",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no pickleball.com profile could be found for him, read Dec 4, 2026. His exact singles and doubles ratings are unknown.",
+      "vi": "Không ghi điểm DUPR: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và không tìm thấy hồ sơ pickleball.com của anh, đọc ngày 4 tháng 12 năm 2026. Điểm đơn và đôi chính xác của anh chưa rõ."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "2026 PPA Tour Asia titles",
+        "vi": "Danh hiệu PPA Tour Asia 2026"
+      },
+      "value": {
+        "en": "2",
+        "vi": "2"
+      },
+      "sub": {
+        "en": "PickleSlam mixed doubles and Osaka Open men's doubles",
+        "vi": "Đôi nam nữ PickleSlam và đôi nam Osaka Open"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Dustin Wang - Profile, Ranking and Titles",
+      "description": "Dustin Wang profile: WPR world No. 220 with 132.5 points, Taiwanese pro on the PPA Tour Asia circuit, PickleSlam 2026 mixed doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Dustin Wang - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Dustin Wang: số 220 thế giới WPR với 132,5 điểm, tay vợt chuyên nghiệp người Đài Loan thi đấu trên hệ thống PPA Tour Asia, vô địch đôi nam nữ PickleSlam 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Dustin Wang is a Taiwanese professional pickleball player on the PPA Tour Asia circuit. As of December 4, 2026, he is ranked No. 220 in the men's World Pickleball Rankings with 132.5 points. He has no athlete page on the main PPA Tour site, so his age, handedness and residence are not published in any source read.",
+      "Wang broke through on the PPA Tour Asia circuit in 2026. At the PickleSlam in Singapore in April 2026 he won the mixed doubles title with Ting Wen Wang, beating Sieu Ee Toi and Mohd. Shahmirzzy Kelvin 15-13 in the final. At the Leapmotor Singapore Open in 2026 he won a mixed doubles Round of 32 match with Ting Wen Wang against Sophia Tran and Jimmy Liong Kai Long 11-5, 11-9.",
+      "At the Hong Kong Slam in 2026 he played men's doubles with GuangSian Lin, winning in the Round of 64 against Timothy Foo and Ken Unique Dela Cruz 11-3, 11-5 before losing in the Round of 32 to Federico Staksrud and Hayden Patriquin 11-2, 11-5. At the Osaka Open in October 2026 he won the men's doubles title with Minsung Kim, winning the final 11-7, 11-9. He has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables; no pickleball.com profile could be found for him."
+    ],
+    "vi": [
+      "Dustin Wang là vận động viên pickleball chuyên nghiệp người Đài Loan thi đấu trên hệ thống PPA Tour Asia. Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 220 trên bảng xếp hạng WPR nam với 132,5 điểm. Anh không có trang vận động viên trên trang PPA Tour chính nên tuổi, tay thuận và nơi ở của anh không được công bố trong bất kỳ nguồn nào đã đọc.",
+      "Wang bứt phá trên hệ thống PPA Tour Asia năm 2026. Tại PickleSlam ở Singapore tháng 4 năm 2026, anh vô địch đôi nam nữ cùng Ting Wen Wang, thắng Sieu Ee Toi và Mohd. Shahmirzzy Kelvin 15-13 trong trận chung kết. Tại Leapmotor Singapore Open 2026, anh thắng trận vòng 32 đôi nam nữ cùng Ting Wen Wang trước Sophia Tran và Jimmy Liong Kai Long 11-5, 11-9.",
+      "Tại Hong Kong Slam 2026, anh đánh đôi nam cùng GuangSian Lin, thắng vòng 64 trước Timothy Foo và Ken Unique Dela Cruz 11-3, 11-5 rồi thua vòng 32 trước Federico Staksrud và Hayden Patriquin 11-2, 11-5. Tại Osaka Open tháng 10 năm 2026, anh vô địch đôi nam cùng Minsung Kim, thắng chung kết 11-7, 11-9. Anh chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai; không tìm thấy hồ sơ pickleball.com của anh."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "PickleSlam mixed doubles champion",
+        "vi": "Vô địch đôi nam nữ PickleSlam"
+      },
+      "detail": {
+        "en": "Mixed doubles title at the PickleSlam (PPA Asia 125) in Singapore with Ting Wen Wang, beating Sieu Ee Toi and Mohd. Shahmirzzy Kelvin 15-13 in the final.",
+        "vi": "Vô địch đôi nam nữ tại PickleSlam (PPA Asia 125) ở Singapore cùng Ting Wen Wang, thắng Sieu Ee Toi và Mohd. Shahmirzzy Kelvin 15-13 trong trận chung kết."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Osaka Open men's doubles champion",
+        "vi": "Vô địch đôi nam Osaka Open"
+      },
+      "detail": {
+        "en": "Men's doubles title at the Osaka Open with Minsung Kim, winning the final 11-7, 11-9.",
+        "vi": "Vô địch đôi nam tại Osaka Open cùng Minsung Kim, thắng chung kết 11-7, 11-9."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Dustin Wang?",
+        "a": "Dustin Wang is a Taiwanese professional pickleball player who plays on the PPA Tour Asia circuit. He has no athlete page on the main PPA Tour site, so his age, handedness and residence are not published."
+      },
+      {
+        "q": "What is Dustin Wang's world ranking?",
+        "a": "As of December 4, 2026, he is ranked No. 220 in the men's WPR with 132.5 points."
+      },
+      {
+        "q": "What are Dustin Wang's biggest pickleball results in 2026?",
+        "a": "He won the mixed doubles title at the PickleSlam in Singapore with Ting Wen Wang and the men's doubles title at the Osaka Open with Minsung Kim."
+      },
+      {
+        "q": "Why is there no PPA athlete page for Dustin Wang?",
+        "a": "His PPA Tour athlete page returns a 404 as of December 4, 2026, and no pickleball.com profile could be found for him. He is a PPA Tour Asia player who does not yet have a page on the main PPA Tour site."
+      },
+      {
+        "q": "What is Dustin Wang's DUPR rating?",
+        "a": "His exact DUPR rating is unknown: he does not appear on the Open men's singles or doubles top-50 tables on dupr.com, and no pickleball.com profile could be found, read December 4, 2026. World Pickleball Magazine only says he is rated above 5 in singles and doubles, with no exact number."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Dustin Wang là ai?",
+        "a": "Dustin Wang là vận động viên pickleball chuyên nghiệp người Đài Loan thi đấu trên hệ thống PPA Tour Asia. Anh không có trang vận động viên trên trang PPA Tour chính nên tuổi, tay thuận và nơi ở của anh không được công bố."
+      },
+      {
+        "q": "Dustin Wang xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, anh xếp hạng 220 trên bảng WPR nam với 132,5 điểm."
+      },
+      {
+        "q": "Thành tích pickleball lớn nhất của Dustin Wang năm 2026 là gì?",
+        "a": "Anh vô địch đôi nam nữ tại PickleSlam ở Singapore cùng Ting Wen Wang và vô địch đôi nam tại Osaka Open cùng Minsung Kim."
+      },
+      {
+        "q": "Vì sao không có trang vận động viên PPA cho Dustin Wang?",
+        "a": "Trang vận động viên PPA Tour của anh trả về lỗi 404 tính đến ngày 4 tháng 12 năm 2026, và không tìm thấy hồ sơ pickleball.com của anh. Anh là VĐV hệ thống PPA Tour Asia, chưa có trang trên trang PPA Tour chính."
+      },
+      {
+        "q": "Điểm DUPR của Dustin Wang là bao nhiêu?",
+        "a": "Điểm DUPR chính xác của anh chưa rõ: anh không có tên trong top 50 bảng đơn nam hay đôi nam Open trên dupr.com, và không tìm thấy hồ sơ pickleball.com, đọc ngày 4 tháng 12 năm 2026. World Pickleball Magazine chỉ nói anh được đánh giá trên 5 ở cả đơn và đôi, không có con số cụ thể."
+      }
+    ]
+  },
+  "newsSlugToken": "wang",
+  "newsTitleToken": "Wang"
+};
+
+export const SPENCER_LIANG: PlayerProfile = {
+  "slug": "spencer-liang",
+  "name": "Spencer Liang",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 217,
+  "wprPoints": "79.3",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and the DUPR rating on her pickleball.com profile is masked, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của cô bị che, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$2,000",
+        "vi": "2.000 đô la Mỹ"
+      },
+      "sub": {
+        "en": "2025 $2,000, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Năm 2025 2.000 đô la Mỹ, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Washington, MD",
+    "vi": "Washington, MD"
+  },
+  "meta": {
+    "en": {
+      "title": "Spencer Liang - Profile, Ranking and Titles",
+      "description": "Spencer Liang profile: WPR world No. 217 with 79.3 points, American pro from Washington, Brick Wall National Championship 2026 women's doubles semifinal winner, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Spencer Liang - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Spencer Liang: số 217 thế giới WPR với 79,3 điểm, tay vợt chuyên nghiệp người Mỹ đến từ Washington, thắng bán kết đôi nữ Brick Wall National Championship 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Spencer Liang is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, she is ranked No. 217 in the women's World Pickleball Rankings with 79.3 points. She is 31 years old, plays right-handed, and is based in Washington, MD, according to her PPA Tour profile.",
+      "Liang plays mainly on the PPA Challenger circuit in the United States. At the Brick Wall National Championship 2026 in Richmond, Virginia, she won the women's doubles semifinal with Aibika Kalsarieva, beating Tia Elpusan and Nicole Eugenio 12-10, 5-11, 8-11. At the Atlanta PPA Challenger in August 2026 she played mixed doubles with Wesley Hanson.",
+      "Her PPA Tour profile lists 1 of 4 tournaments played. She has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables or her pickleball.com profile, where the rating is masked. Her career prize money stands at $2,000, all from PPA play in 2025, with no prize money recorded in 2026."
+    ],
+    "vi": [
+      "Spencer Liang là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 217 trên bảng xếp hạng WPR nữ với 79,3 điểm. Cô 31 tuổi, thuận tay phải và sống tại Washington, MD, theo hồ sơ PPA Tour của cô.",
+      "Liang chủ yếu thi đấu trên hệ thống PPA Challenger tại Hoa Kỳ. Tại Brick Wall National Championship 2026 ở Richmond, Virginia, cô thắng trận bán kết đôi nữ cùng Aibika Kalsarieva trước Tia Elpusan và Nicole Eugenio 12-10, 5-11, 8-11. Tại Atlanta PPA Challenger tháng 8 năm 2026, cô đánh đôi nam nữ cùng Wesley Hanson.",
+      "Hồ sơ PPA Tour của cô ghi đã dự 1 trong 4 giải đấu được liệt kê. Cô chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình, nơi điểm bị che. Tổng tiền thưởng sự nghiệp của cô là 2.000 đô la Mỹ, toàn bộ từ PPA năm 2025, chưa có tiền thưởng ghi nhận năm 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Spencer Liang?",
+        "a": "Spencer Liang is an American professional pickleball player, 31 years old, right-handed, based in Washington, MD, who plays mainly on the PPA Challenger circuit."
+      },
+      {
+        "q": "What is Spencer Liang's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 217 in the women's WPR with 79.3 points."
+      },
+      {
+        "q": "What is Spencer Liang's best result in 2026?",
+        "a": "She won the women's doubles semifinal at the Brick Wall National Championship 2026 in Richmond, Virginia, with Aibika Kalsarieva, beating Tia Elpusan and Nicole Eugenio 12-10, 5-11, 8-11."
+      },
+      {
+        "q": "Has Spencer Liang won a PPA Tour title?",
+        "a": "No PPA Tour title has been found for her in the sources read as of December 4, 2026."
+      },
+      {
+        "q": "What is Spencer Liang's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and the DUPR rating on her pickleball.com profile is masked, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Spencer Liang là ai?",
+        "a": "Spencer Liang là vận động viên pickleball chuyên nghiệp người Mỹ, 31 tuổi, thuận tay phải, sống tại Washington, MD, chủ yếu thi đấu trên hệ thống PPA Challenger."
+      },
+      {
+        "q": "Spencer Liang xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 217 trên bảng xếp hạng WPR nữ với 79,3 điểm."
+      },
+      {
+        "q": "Thành tích tốt nhất của Spencer Liang năm 2026 là gì?",
+        "a": "Cô thắng trận bán kết đôi nữ tại Brick Wall National Championship 2026 ở Richmond, Virginia, cùng Aibika Kalsarieva, trước Tia Elpusan và Nicole Eugenio 12-10, 5-11, 8-11."
+      },
+      {
+        "q": "Spencer Liang đã vô địch giải PPA Tour nào chưa?",
+        "a": "Không tìm thấy danh hiệu PPA Tour nào của cô trong các nguồn đã đọc tính đến ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Điểm DUPR của Spencer Liang là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của cô bị che, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "liang",
+  "newsTitleToken": "Liang"
+};
+
+export const COURTENAY_LEONARD: PlayerProfile = {
+  "slug": "courtenay-leonard",
+  "name": "Courtenay Leonard",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 218,
+  "wprPoints": "78",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and the DUPR rating on her pickleball.com profile is masked, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của cô bị che, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "PPA Challenger Series women's singles No. 21",
+        "vi": "Số 21 đơn nữ PPA Challenger Series"
+      },
+      "value": {
+        "en": "108 points",
+        "vi": "108 điểm"
+      },
+      "sub": {
+        "en": "Challenger Series rankings, updated Oct 6, 2026",
+        "vi": "Bảng xếp hạng Challenger Series, cập nhật ngày 6 tháng 10 năm 2026"
+      }
+    }
+  ],
+  "meta": {
+    "en": {
+      "title": "Courtenay Leonard - Profile, Ranking and Titles",
+      "description": "Courtenay Leonard profile: WPR world No. 218 with 78 points, PPA Challenger Series women's singles No. 21, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Courtenay Leonard - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Courtenay Leonard: số 218 thế giới WPR với 78 điểm, số 21 đơn nữ PPA Challenger Series, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Courtenay Leonard is a professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, she is ranked No. 218 in the women's World Pickleball Rankings with 78 points. She has no athlete page on the PPA Tour site, so her age, handedness, residence and playing nationality are not published in any source read, and this profile leaves them blank.",
+      "Leonard plays mainly on the PPA Challenger circuit in the United States. She is ranked No. 21 in women's singles in the PPA Challenger Series with 108 points, updated October 6, 2026. In 2026 she played women's doubles at the Newport Beach, Boise, Seattle and Wisconsin PPA Challengers and at the Opendoor Pickleball World Championships.",
+      "At the Newport Beach PPA Challenger she played women's doubles with Kathryn Glavinovich, losing to the team of Lingwei Kong 11-2, 11-3. At the Boise PPA Challenger she played women's doubles with Diana Kozenyatko, losing to Chloe Igleski and Marianna Petrei 11-1. At the Seattle PPA Challenger she played women's doubles with Wendy Weston and mixed doubles with Luke Wasson, losing to Jace Morris and Kelly Goodnow 11-2. She has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables or her pickleball.com profile, where the rating is masked."
+    ],
+    "vi": [
+      "Courtenay Leonard là vận động viên pickleball chuyên nghiệp thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 218 trên bảng xếp hạng WPR nữ với 78 điểm. Cô không có trang vận động viên trên trang PPA Tour nên tuổi, tay thuận, nơi ở và quốc tịch thi đấu của cô không được công bố trong bất kỳ nguồn nào đã đọc, và hồ sơ này để trống các trường đó.",
+      "Leonard chủ yếu thi đấu trên hệ thống PPA Challenger tại Hoa Kỳ. Cô xếp hạng 21 đơn nữ tại PPA Challenger Series với 108 điểm, cập nhật ngày 6 tháng 10 năm 2026. Năm 2026 cô đánh đôi nữ tại các giải Newport Beach, Boise, Seattle và Wisconsin PPA Challenger và tại Opendoor Pickleball World Championships.",
+      "Tại Newport Beach PPA Challenger, cô đánh đôi nữ cùng Kathryn Glavinovich, thua đội của Lingwei Kong 11-2, 11-3. Tại Boise PPA Challenger, cô đánh đôi nữ cùng Diana Kozenyatko, thua Chloe Igleski và Marianna Petrei 11-1. Tại Seattle PPA Challenger, cô đánh đôi nữ cùng Wendy Weston và đôi nam nữ cùng Luke Wasson, thua Jace Morris và Kelly Goodnow 11-2. Cô chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình, nơi điểm bị che."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Courtenay Leonard?",
+        "a": "Courtenay Leonard is a professional pickleball player who plays mainly on the PPA Challenger circuit in the United States. She has no athlete page on the PPA Tour site, so her age, handedness and residence are not published."
+      },
+      {
+        "q": "What is Courtenay Leonard's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 218 in the women's WPR with 78 points. She is also ranked No. 21 in women's singles in the PPA Challenger Series with 108 points."
+      },
+      {
+        "q": "What events has Courtenay Leonard played in 2026?",
+        "a": "She played women's doubles at the Newport Beach, Boise, Seattle and Wisconsin PPA Challengers and at the Opendoor Pickleball World Championships 2026."
+      },
+      {
+        "q": "What nationality does Courtenay Leonard play for?",
+        "a": "This profile leaves her playing nationality blank because no official source states it: she has no PPA Tour athlete page and her pickleball.com profile shows no flag or country. Playing Challenger events in the United States does not prove a playing nationality."
+      },
+      {
+        "q": "What is Courtenay Leonard's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and the DUPR rating on her pickleball.com profile is masked, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Courtenay Leonard là ai?",
+        "a": "Courtenay Leonard là vận động viên pickleball chuyên nghiệp chủ yếu thi đấu trên hệ thống PPA Challenger tại Hoa Kỳ. Cô không có trang vận động viên trên trang PPA Tour nên tuổi, tay thuận và nơi ở của cô không được công bố."
+      },
+      {
+        "q": "Courtenay Leonard xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 218 trên bảng WPR nữ với 78 điểm. Cô cũng xếp hạng 21 đơn nữ tại PPA Challenger Series với 108 điểm."
+      },
+      {
+        "q": "Courtenay Leonard đã dự những giải nào năm 2026?",
+        "a": "Cô đánh đôi nữ tại các giải Newport Beach, Boise, Seattle và Wisconsin PPA Challenger và tại Opendoor Pickleball World Championships 2026."
+      },
+      {
+        "q": "Courtenay Leonard thi đấu cho quốc gia nào?",
+        "a": "Hồ sơ này để trống quốc tịch thi đấu của cô vì không có nguồn chính thức nào ghi: cô không có trang vận động viên PPA Tour và hồ sơ pickleball.com của cô không hiện cờ hay quốc gia. Việc thi đấu các giải Challenger tại Hoa Kỳ không chứng minh quốc tịch thi đấu."
+      },
+      {
+        "q": "Điểm DUPR của Courtenay Leonard là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của cô bị che, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "leonard",
+  "newsTitleToken": "Leonard"
+};
+
+export const GINA_LI: PlayerProfile = {
+  "slug": "gina-li",
+  "name": "Gina Li",
+  "hasVi": true,
+  "country": {
+    "en": "United States",
+    "vi": "Hoa Kỳ"
+  },
+  "countryCode": "us",
+  "tourLabel": "PPA Tour",
+  "wprRank": 219,
+  "wprPoints": "77.1",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and the DUPR rating on her pickleball.com profile is masked, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của cô bị che, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "extraStats": [
+    {
+      "label": {
+        "en": "Career prize money",
+        "vi": "Tổng tiền thưởng sự nghiệp"
+      },
+      "value": {
+        "en": "$331",
+        "vi": "331 đô la Mỹ"
+      },
+      "sub": {
+        "en": "2026 $331, all PPA, DinkBank Nov 26, 2026",
+        "vi": "Năm 2026 331 đô la Mỹ, toàn bộ từ PPA, DinkBank ngày 26 tháng 11 năm 2026"
+      }
+    }
+  ],
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "residence": {
+    "en": "Hillsborough, NJ",
+    "vi": "Hillsborough, NJ"
+  },
+  "meta": {
+    "en": {
+      "title": "Gina Li - Profile, Ranking and Titles",
+      "description": "Gina Li profile: WPR world No. 219 with 77.1 points, American pro from Hillsborough, Portland PPA Challenger 2026 women's doubles main-draw player, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Gina Li - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Gina Li: số 219 thế giới WPR với 77,1 điểm, tay vợt chuyên nghiệp người Mỹ đến từ Hillsborough, vào vòng đấu chính đôi nữ Portland PPA Challenger 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Gina Li is an American professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, she is ranked No. 219 in the women's World Pickleball Rankings with 77.1 points. She is 32 years old, plays right-handed, and is based in Hillsborough, NJ, according to her PPA Tour profile.",
+      "Li plays mainly on the PPA Challenger circuit in the United States. At the Portland PPA Challenger in June 2026 she reached the professional women's doubles main draw. Her pickleball.com profile lists her as an Amateur-ranked player, right-handed, with DUPR ID ZNX26L, and she was registered for the PPA ASIA 125 PJ TOKYO Challenger from December 7 to 9, 2026, in Koto-ku, Japan.",
+      "She was also listed in the 19+ Open draw at the WPC Hong Kong Open from December 3 to 6, 2026, which was still in progress when this profile was written, so no result from that event is listed here. She has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables or her pickleball.com profile, where the rating is masked. Her career prize money stands at $331, all from PPA play in 2026."
+    ],
+    "vi": [
+      "Gina Li là vận động viên pickleball chuyên nghiệp người Mỹ thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 219 trên bảng xếp hạng WPR nữ với 77,1 điểm. Cô 32 tuổi, thuận tay phải và sống tại Hillsborough, NJ, theo hồ sơ PPA Tour của cô.",
+      "Li chủ yếu thi đấu trên hệ thống PPA Challenger tại Hoa Kỳ. Tại Portland PPA Challenger tháng 6 năm 2026, cô vào vòng đấu chính đôi nữ chuyên nghiệp. Hồ sơ pickleball.com của cô ghi cô là VĐV hạng Amateur, thuận tay phải, DUPR ID ZNX26L, và cô đã đăng ký dự PPA ASIA 125 PJ TOKYO Challenger từ ngày 7 đến ngày 9 tháng 12 năm 2026 tại Koto-ku, Nhật Bản.",
+      "Cô cũng có tên trong danh sách 19+ Open tại WPC Hong Kong Open từ ngày 3 đến ngày 6 tháng 12 năm 2026, giải vẫn đang diễn ra lúc viết hồ sơ này nên không ghi kết quả nào từ giải đó tại đây. Cô chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình, nơi điểm bị che. Tổng tiền thưởng sự nghiệp của cô là 331 đô la Mỹ, toàn bộ từ PPA năm 2026."
+    ]
+  },
+  "titles": [],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Gina Li?",
+        "a": "Gina Li is an American professional pickleball player, 32 years old, right-handed, based in Hillsborough, NJ, who plays mainly on the PPA Challenger circuit."
+      },
+      {
+        "q": "What is Gina Li's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 219 in the women's WPR with 77.1 points."
+      },
+      {
+        "q": "What is Gina Li's best result in 2026?",
+        "a": "She reached the professional women's doubles main draw at the Portland PPA Challenger in June 2026. No title, final or medal has been found for her in the sources read as of December 4, 2026."
+      },
+      {
+        "q": "What is Gina Li doing in December 2026?",
+        "a": "She was listed in the 19+ Open draw at the WPC Hong Kong Open from December 3 to 6, 2026, and she was registered for the PPA ASIA 125 PJ TOKYO Challenger from December 7 to 9, 2026. No results from either event were available when this profile was written."
+      },
+      {
+        "q": "What is Gina Li's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and the DUPR rating on her pickleball.com profile is masked, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Gina Li là ai?",
+        "a": "Gina Li là vận động viên pickleball chuyên nghiệp người Mỹ, 32 tuổi, thuận tay phải, sống tại Hillsborough, NJ, chủ yếu thi đấu trên hệ thống PPA Challenger."
+      },
+      {
+        "q": "Gina Li xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 219 trên bảng xếp hạng WPR nữ với 77,1 điểm."
+      },
+      {
+        "q": "Thành tích tốt nhất của Gina Li năm 2026 là gì?",
+        "a": "Cô vào vòng đấu chính đôi nữ chuyên nghiệp tại Portland PPA Challenger tháng 6 năm 2026. Không tìm thấy danh hiệu, trận chung kết hay huy chương nào của cô trong các nguồn đã đọc tính đến ngày 4 tháng 12 năm 2026."
+      },
+      {
+        "q": "Gina Li đang làm gì trong tháng 12 năm 2026?",
+        "a": "Cô có tên trong danh sách 19+ Open tại WPC Hong Kong Open từ ngày 3 đến ngày 6 tháng 12 năm 2026, và đã đăng ký dự PPA ASIA 125 PJ TOKYO Challenger từ ngày 7 đến ngày 9 tháng 12 năm 2026. Chưa có kết quả nào từ hai giải này lúc viết hồ sơ."
+      },
+      {
+        "q": "Điểm DUPR của Gina Li là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của cô bị che, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "li",
+  "newsTitleToken": "Li"
+};
+
+export const CLARA_CONTIS: PlayerProfile = {
+  "slug": "clara-contis",
+  "name": "Clara Contis",
+  "hasVi": true,
+  "country": {
+    "en": "Spain",
+    "vi": "Tây Ban Nha"
+  },
+  "countryCode": "es",
+  "tourLabel": "PPA Tour",
+  "wprRank": 220,
+  "wprPoints": "76.6",
+  "wprAsOf": {
+    "en": "December 4, 2026",
+    "vi": "Ngày 4 tháng 12 năm 2026"
+  },
+  "dupr": {
+    "note": {
+      "en": "No DUPR rating is listed: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and the DUPR rating on her pickleball.com profile is masked, read Dec 4, 2026.",
+      "vi": "Không ghi điểm DUPR: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của cô bị che, đọc ngày 4 tháng 12 năm 2026."
+    }
+  },
+  "plays": {
+    "en": "Right-handed",
+    "vi": "Tay phải"
+  },
+  "meta": {
+    "en": {
+      "title": "Clara Contis - Profile, Ranking and Titles",
+      "description": "Clara Contis profile: WPR world No. 220 with 76.6 points, Spanish pro, Costa del Sol Mijas Open 2026 mixed doubles champion, titles timeline, latest news and FAQs on ThePickleHub."
+    },
+    "vi": {
+      "title": "Clara Contis - Hồ sơ, thứ hạng và danh hiệu",
+      "description": "Hồ sơ Clara Contis: số 220 thế giới WPR với 76,6 điểm, tay vợt chuyên nghiệp người Tây Ban Nha, vô địch đôi nam nữ Costa del Sol Mijas Open 2026, dòng thời gian danh hiệu, tin mới nhất và hỏi đáp."
+    }
+  },
+  "bio": {
+    "en": [
+      "Clara Contis is a Spanish professional pickleball player on the Carvana PPA Tour. As of December 4, 2026, she is ranked No. 220 in the women's World Pickleball Rankings with 76.6 points. She is 22 years old and plays right-handed, according to her PPA Tour profile. Her residence is not listed on her PPA Tour profile.",
+      "Contis plays mainly on the Spanish and European pickleball circuits, most often with María Pintor Rodríguez. At the Costa del Sol Mijas Open 2026 on the Pickle Pro Tour, the official circuit of the Royal Spanish Tennis Federation (RFET), she won the mixed doubles title with Pep Canyadell, beating Candela Pérez and Alberto Horcajuelo 19-21, 21-15, 21-19, and finished runner-up in women's doubles with María Pintor, losing to María Costantino and Sabrina Méndez 21-12, 21-13.",
+      "At the Barcelona Open 2026 on the Pickle Pro Tour in October 2026 she finished runner-up in women's doubles with María Pintor, losing to Sabrina Méndez and María Costantino 21-14, 21-15, and at the RTA2000 Farnham 2026 in England she took the women's doubles bronze medal with María Pintor Rodríguez. At the PPA Tour Europe Barcelona Open 2026 (P250) she played women's doubles with María Pintor Rodríguez. These titles are from the Pickle Pro Tour and the RTA Tour, not the PPA Tour. She has no PPA Tour title yet and no DUPR rating on the public Open top-50 tables or her pickleball.com profile, where the rating is masked."
+    ],
+    "vi": [
+      "Clara Contis là vận động viên pickleball chuyên nghiệp người Tây Ban Nha thi đấu trên PPA Tour. Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 220 trên bảng xếp hạng WPR nữ với 76,6 điểm. Cô 22 tuổi và thuận tay phải, theo hồ sơ PPA Tour của cô. Nơi ở của cô không được ghi trên hồ sơ PPA Tour.",
+      "Contis chủ yếu thi đấu trên hệ thống pickleball Tây Ban Nha và châu Âu, thường xuyên nhất cùng María Pintor Rodríguez. Tại Costa del Sol Mijas Open 2026 thuộc Pickle Pro Tour, hệ thống giải chính thức của Liên đoàn Quần vợt Hoàng gia Tây Ban Nha (RFET), cô vô địch đôi nam nữ cùng Pep Canyadell, thắng Candela Pérez và Alberto Horcajuelo 19-21, 21-15, 21-19, và về nhì đôi nữ cùng María Pintor, thua María Costantino và Sabrina Méndez 21-12, 21-13.",
+      "Tại Barcelona Open 2026 thuộc Pickle Pro Tour tháng 10 năm 2026, cô về nhì đôi nữ cùng María Pintor, thua Sabrina Méndez và María Costantino 21-14, 21-15, và tại RTA2000 Farnham 2026 ở Anh, cô giành huy chương đồng đôi nữ cùng María Pintor Rodríguez. Tại PPA Tour Europe Barcelona Open 2026 (P250), cô đánh đôi nữ cùng María Pintor Rodríguez. Các danh hiệu này thuộc Pickle Pro Tour và RTA Tour, không phải PPA Tour. Cô chưa có danh hiệu PPA Tour nào và không có điểm DUPR trong top 50 Open công khai hay trên hồ sơ pickleball.com của mình, nơi điểm bị che."
+    ]
+  },
+  "titles": [
+    {
+      "year": 2026,
+      "title": {
+        "en": "Costa del Sol Mijas Open mixed doubles champion",
+        "vi": "Vô địch đôi nam nữ Costa del Sol Mijas Open"
+      },
+      "detail": {
+        "en": "Mixed doubles title at the Costa del Sol Mijas Open (Pickle Pro Tour) with Pep Canyadell, beating Candela Pérez and Alberto Horcajuelo 19-21, 21-15, 21-19.",
+        "vi": "Vô địch đôi nam nữ tại Costa del Sol Mijas Open (Pickle Pro Tour) cùng Pep Canyadell, thắng Candela Pérez và Alberto Horcajuelo 19-21, 21-15, 21-19."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Costa del Sol Mijas Open women's doubles runner-up",
+        "vi": "Á quân đôi nữ Costa del Sol Mijas Open"
+      },
+      "detail": {
+        "en": "Women's doubles runner-up at the Costa del Sol Mijas Open (Pickle Pro Tour) with María Pintor, losing to María Costantino and Sabrina Méndez 21-12, 21-13.",
+        "vi": "Á quân đôi nữ tại Costa del Sol Mijas Open (Pickle Pro Tour) cùng María Pintor, thua María Costantino và Sabrina Méndez 21-12, 21-13."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "Barcelona Open women's doubles runner-up",
+        "vi": "Á quân đôi nữ Barcelona Open"
+      },
+      "detail": {
+        "en": "Women's doubles runner-up at the Barcelona Open (Pickle Pro Tour) with María Pintor, losing to Sabrina Méndez and María Costantino 21-14, 21-15.",
+        "vi": "Á quân đôi nữ tại Barcelona Open (Pickle Pro Tour) cùng María Pintor, thua Sabrina Méndez và María Costantino 21-14, 21-15."
+      }
+    },
+    {
+      "year": 2026,
+      "title": {
+        "en": "RTA2000 Farnham women's doubles bronze",
+        "vi": "Huy chương đồng đôi nữ RTA2000 Farnham"
+      },
+      "detail": {
+        "en": "Women's doubles bronze at the RTA2000 Farnham with María Pintor Rodríguez.",
+        "vi": "Huy chương đồng đôi nữ tại RTA2000 Farnham cùng María Pintor Rodríguez."
+      }
+    }
+  ],
+  "faq": {
+    "en": [
+      {
+        "q": "Who is Clara Contis?",
+        "a": "Clara Contis is a Spanish professional pickleball player, 22 years old, right-handed, who plays mainly on the Spanish and European circuits, most often with María Pintor Rodríguez."
+      },
+      {
+        "q": "What is Clara Contis's world ranking?",
+        "a": "As of December 4, 2026, she is ranked No. 220 in the women's WPR with 76.6 points."
+      },
+      {
+        "q": "What are Clara Contis's biggest pickleball results in 2026?",
+        "a": "She won the mixed doubles title at the Costa del Sol Mijas Open with Pep Canyadell, finished runner-up in women's doubles at the Mijas Open and the Barcelona Open with María Pintor, and took the women's doubles bronze medal at the RTA2000 Farnham with María Pintor Rodríguez."
+      },
+      {
+        "q": "Are Clara Contis's 2026 titles PPA Tour titles?",
+        "a": "No. Her 2026 titles and medals are from the Pickle Pro Tour in Spain and the RTA Tour, not the PPA Tour. She has no PPA Tour title yet."
+      },
+      {
+        "q": "What is Clara Contis's DUPR rating?",
+        "a": "No DUPR rating is listed for her: she does not appear on the Open women's singles or doubles top-50 tables on dupr.com, and the DUPR rating on her pickleball.com profile is masked, read December 4, 2026."
+      }
+    ],
+    "vi": [
+      {
+        "q": "Clara Contis là ai?",
+        "a": "Clara Contis là vận động viên pickleball chuyên nghiệp người Tây Ban Nha, 22 tuổi, thuận tay phải, chủ yếu thi đấu trên hệ thống Tây Ban Nha và châu Âu, thường xuyên nhất cùng María Pintor Rodríguez."
+      },
+      {
+        "q": "Clara Contis xếp hạng bao nhiêu thế giới?",
+        "a": "Tính đến ngày 4 tháng 12 năm 2026, cô xếp hạng 220 trên bảng xếp hạng WPR nữ với 76,6 điểm."
+      },
+      {
+        "q": "Thành tích pickleball lớn nhất của Clara Contis năm 2026 là gì?",
+        "a": "Cô vô địch đôi nam nữ tại Costa del Sol Mijas Open cùng Pep Canyadell, về nhì đôi nữ tại Mijas Open và Barcelona Open cùng María Pintor, và giành huy chương đồng đôi nữ tại RTA2000 Farnham cùng María Pintor Rodríguez."
+      },
+      {
+        "q": "Các danh hiệu năm 2026 của Clara Contis có phải danh hiệu PPA Tour không?",
+        "a": "Không. Các danh hiệu và huy chương năm 2026 của cô thuộc Pickle Pro Tour tại Tây Ban Nha và RTA Tour, không phải PPA Tour. Cô chưa có danh hiệu PPA Tour nào."
+      },
+      {
+        "q": "Điểm DUPR của Clara Contis là bao nhiêu?",
+        "a": "Hồ sơ không ghi điểm DUPR của cô: cô không có tên trong top 50 bảng đơn nữ hay đôi nữ Open trên dupr.com, và điểm DUPR trên hồ sơ pickleball.com của cô bị che, đọc ngày 4 tháng 12 năm 2026."
+      }
+    ]
+  },
+  "newsSlugToken": "contis",
+  "newsTitleToken": "Contis"
+};
+
 
 export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "anna-leigh-waters", name: "Anna Leigh Waters", countryCode: "us", status: "live", hasVi: true },
@@ -55693,6 +56684,14 @@ export const PLAYER_INDEX: PlayerIndexEntry[] = [
   { slug: "frida-mudsam", name: "Frida Mudsam", countryCode: "us", status: "live", hasVi: true },
   { slug: "kayla-williams", name: "Kayla Williams", countryCode: "us", status: "live", hasVi: true },
   { slug: "elise-fortino", name: "Elise Fortino", countryCode: "us", status: "live", hasVi: true },
+  { slug: "roman-estareja", name: "Roman Estareja", countryCode: "my", status: "live", hasVi: true },
+  { slug: "lachy-donnelly", name: "Lachy Donnelly", countryCode: "au", status: "live", hasVi: true },
+  { slug: "parth-mody", name: "Parth Mody", countryCode: "us", status: "live", hasVi: true },
+  { slug: "dustin-wang", name: "Dustin Wang", countryCode: "tw", status: "live", hasVi: true },
+  { slug: "spencer-liang", name: "Spencer Liang", countryCode: "us", status: "live", hasVi: true },
+  { slug: "courtenay-leonard", name: "Courtenay Leonard", countryCode: "us", status: "live", hasVi: true },
+  { slug: "gina-li", name: "Gina Li", countryCode: "us", status: "live", hasVi: true },
+  { slug: "clara-contis", name: "Clara Contis", countryCode: "es", status: "live", hasVi: true },
 ];
 
 const PROFILES: Record<string, PlayerProfile> = {
@@ -56044,6 +57043,14 @@ const PROFILES: Record<string, PlayerProfile> = {
   [FRIDA_MUDSAM.slug]: FRIDA_MUDSAM,
   [KAYLA_WILLIAMS.slug]: KAYLA_WILLIAMS,
   [ELISE_FORTINO.slug]: ELISE_FORTINO,
+  [ROMAN_ESTAREJA.slug]: ROMAN_ESTAREJA,
+  [LACHY_DONNELLY.slug]: LACHY_DONNELLY,
+  [PARTH_MODY.slug]: PARTH_MODY,
+  [DUSTIN_WANG.slug]: DUSTIN_WANG,
+  [SPENCER_LIANG.slug]: SPENCER_LIANG,
+  [COURTENAY_LEONARD.slug]: COURTENAY_LEONARD,
+  [GINA_LI.slug]: GINA_LI,
+  [CLARA_CONTIS.slug]: CLARA_CONTIS,
 };
 
 export function getPlayerProfile(slug: string): PlayerProfile | undefined {
