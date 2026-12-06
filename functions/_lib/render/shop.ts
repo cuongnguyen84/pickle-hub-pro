@@ -108,12 +108,12 @@ function mediaUrl(mediaBase: string, publicPath: string): string | null {
 /**
  * Both locales are real, distinct URLs, so hreflang is a valid signal here.
  *
- * x-default → VI (SEO audit 2026-08-29, PO chọn phương án a): the taxonomy,
- * the seller copy and 95% of the buyers are Vietnamese, and the EN page is a
- * translated frame around a Vietnamese description. Sending an unmatched
- * locale to the half-translated page was the wrong fallback. Must agree with
- * sitemap-shop.xml.ts — conflicting x-default between HTML and sitemap makes
- * Google drop the pair.
+ * x-default -> EN (decision reversed 2026-12-06, Bot SEO external audit):
+ * the homepage, /tools and every other section point x-default at the EN
+ * URL, and shop was the lone exception (SEO audit 2026-08-29, option a -
+ * superseded). An unmatched locale now gets the same fallback everywhere
+ * on the site. Must agree with sitemap-shop.xml.ts - conflicting x-default
+ * between HTML and sitemap makes Google drop the pair.
  */
 function localePair(siteUrl: string, path: string) {
   const enUrl = `${siteUrl}${path}`;
@@ -124,7 +124,7 @@ function localePair(siteUrl: string, path: string) {
     alternates: [
       { hreflang: "en", href: enUrl },
       { hreflang: "vi", href: viUrl },
-      { hreflang: "x-default", href: viUrl },
+      { hreflang: "x-default", href: enUrl },
     ],
   };
 }

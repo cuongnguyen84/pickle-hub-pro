@@ -1,3 +1,4 @@
+// v223 - 2026-12-06: shop x-default hreflang unified to the EN URL (render/shop.ts + sitemap-shop.xml.ts) to match the rest of the site; bump so shop SSR re-renders instead of serving the v222 shell.
 // v222 - 2026-12-05: Google Discover - buildHtml now emits a default robots meta (max-image-preview:large) on content pages that do not pass their own robots meta; bump so blog, news, player and tournament SSR re-renders instead of serving the v221 shell.
 // v215 - 2026-12-04: player-profiles round 28 (rebase after country-filter PR #1252) - 10 new bilingual profiles (Jake Anderson, Qing Chen, Wesley Burrows, Monika Wynne, Easton Horricks, Katerina Valos, Ryan Lam, Kaifen Yi, Wade Heerboth, Kelsey Laurente), hub now lists 278 profiles in both languages; bump so hub and profile SSR re-render instead of serving the v215 shell.
 // v214 - 2026-12-04: players hub country filter becomes a single scrollable chip row (plus Bulgaria country name); bump so hub SSR re-renders instead of serving the v214 shell.
@@ -52,5 +53,5 @@
 // v160 invalidates cached bot/human heads containing unguarded analytics tags.
 // v159 added the AI-chat landing pages and tools hub; retain those routes.
 export function prerenderCacheKey(pathname: string, human = false): string {
-  return `pr:v222:${human ? "human:" : ""}${pathname}`;
+  return `pr:v223:${human ? "human:" : ""}${pathname}`;
 }
